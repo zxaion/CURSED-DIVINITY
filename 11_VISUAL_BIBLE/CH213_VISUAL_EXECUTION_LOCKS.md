@@ -59,7 +59,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the paper plane; show the crescent and comparison interval with enough page edge to preserve their relationship.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
-6. **Identity / references:** No character is explicitly staged in this beat; render a prop / evidence insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy.
 8. **Expression / performance:** Keep faces out of frame; emphasize the crescent mark and the matching spacing interval without adding a character reaction.
 9. **Environment / props:** registry copy, rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -114,7 +114,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The measured spacing falls within the limits of the copied material. Shiori shows the two readings side by side without claiming an exact original match. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The measured spacing falls within the limits of the copied material. Shiori shows the two readings side by side without claiming an exact original match.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -150,7 +150,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The torn edge carries no surviving date. Kael turns the sheet only enough for Aoi to inspect the margin. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The torn edge carries no surviving date. Kael turns the sheet only enough for Aoi to inspect the margin.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -168,7 +168,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: No custodian mark appears along the exposed edge. Aoi checks the remaining margin before setting the sheet flat again. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. custodian — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No custodian mark appears along the exposed edge. Aoi checks the remaining margin before setting the sheet flat again.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -222,7 +222,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi shifts the rubbing so the two passes can be seen separately. Neither hand can be identified from the surviving marks. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Aoi shifts the rubbing so the two passes can be seen separately. Neither hand can be identified from the surviving marks.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -276,7 +276,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira leaves the right hand resting against his knee and continues looking with his left hand clear of the papers. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira leaves the right hand resting against his knee and continues looking with his left hand clear of the papers.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** papers; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -402,7 +402,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the category marks again. The registry copy identifies a type of station, not a named location. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Aoi checks the category marks again. The registry copy identifies a type of station, not a named location.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
 9. **Environment / props:** registry copy; no invented signs, symbols or equipment.
@@ -420,7 +420,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: She turns the page toward Akira. No station name appears in the available field. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** She turns the page toward Akira. No station name appears in the available field.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -456,7 +456,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: No route code matches the registry category. Shiori leaves the map unchanged. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No route code matches the registry category. Shiori leaves the map unchanged.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** registry, map; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -582,7 +582,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi closes the notes halfway, leaving the incomplete entry visible. The station and destination fields remain blank. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Aoi closes the notes halfway, leaving the incomplete entry visible. The station and destination fields remain blank.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -618,7 +618,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The plate carries the interval but lacks the final stroke visible on the rubbing. Shiori points to the missing portion. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The plate carries the interval but lacks the final stroke visible on the rubbing. Shiori points to the missing portion.
 8. **Expression / performance:** Eyes follow the indicated object or direction; expression held and deliberate, with no theatrical emphasis.
 9. **Environment / props:** rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -726,7 +726,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks back at the rubbing. It offers no direction along the visible path. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira looks back at the rubbing. It offers no direction along the visible path.
 8. **Expression / performance:** Show the eye-line shift named in the beat; keep the mouth relaxed and let the turn carry the reaction.
 9. **Environment / props:** rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -798,7 +798,7 @@
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori takes the map and leads the group back toward the ridge path. Kael checks that the frame can be carried without striking the shelter. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Shiori takes the map and leads the group back toward the ridge path. Kael checks that the frame can be carried without striking the shelter.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
 9. **Environment / props:** frame, map, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
