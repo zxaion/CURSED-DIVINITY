@@ -1,6 +1,6 @@
 # CHAPTER 217 — A Door That Refuses — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_217_a_door_that_refuses.md` (blob `812d06f928ad3e8ed9172a1ac1b85f98126252fa`)  
+**Source:** `09_EPISODES/chapter_217_a_door_that_refuses.md` (blob `274517e8b8492054c1caa26c8538f54eff57bde2`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
