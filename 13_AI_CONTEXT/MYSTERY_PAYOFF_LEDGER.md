@@ -130,3 +130,17 @@ Keep these evidence items separate from the Amaya copy/rotation test, the academ
 | M-44 | Dead keeper remnant | A residual voice identifies itself as a keeper no longer living and offers one passage/record if the group restores displaced name tiles and leaves originals in place. | Identity, nature, full limits, and whether the bargain can be fulfilled remain unknown. Do not equate it with the outer guardian beast. |
 
 Keep M-35–M-44 separate from M-29–M-34 and from Amaya's drawing, the Eternal Soul Stone, Black Seraphim and Nao Fujita until direct evidence connects them.
+
+
+## Chapters 121–130 mystery progression — 2027-01-01
+- **Soul Archive:** Household and witness entries are discovered; one child appears as a witness to a closure, not as a confirmed experiment subject. The archive's missing names remain unresolved.
+- **NULL GENESIS:** The phrase appears in a damaged relation field with no subject. It is a historical archive label, not evidence that Akira has awakened it, not proof of an eighth Origin, and not a link to the Eternal Soul Stone.
+- **Before Humanity:** The label is placed before the earliest human calendar marker, but the dating convention may be symbolic. No pre-human entity or event is confirmed.
+- **False History:** The academy's Seven Origins chart is a later summary and the archive contains competing sequences. No complete alternate cosmology is revealed.
+- **Keeper account:** The remnant reports coercive soul binding and a revolt, but remains a limited witness. The ancient demonic presence is separate and not identified as the keeper.
+- **Abyssal Echo:** Intermittent Abyssal energy leaks from the deeper chamber; no safe containment method or source identity is known.
+- **King's memory:** One bounded memory imprint shows a king hesitating over a binding order; his decision is not shown.
+- **Kaito's withheld page:** A copied disposition fragment contains a name he is searching for. The person, their status and Kaito's broader motive remain unresolved.
+- **Mio / Borrowed Perspective:** The effect is temporary visual distortion only; physical cross-checking defeats the demonstrated overlay. It does not rewrite memory, control minds or change physical reality.
+- **Zorielle:** Observation begins off-panel. No appearance, location, allegiance, motive or identity details are revealed.
+- Keep the claimant, missing folio, Genesis Scripture fragment, soul-experiment records, keeper remnant and ancient demonic presence separate unless later direct evidence connects them.

@@ -97,3 +97,14 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - The script family, seven recesses, Genesis Scripture fragment, ancient demonic presence, soul experiment records, claimant and keeper remnant remain distinct, partially understood evidence threads.
 - Chapter 120 ends with a custodial bargain and an unopened-to-the-reader wall of names. The names and the keeper's identity remain unknown.
 - Before Chapter 121, read Chapters 117–120 and the updated character-state, chronology, continuity, route, custody and mystery ledgers.
+
+
+## 11. Saga III current checkpoint — Chapters 121–130 (2027-01-01)
+- Chapters 121–130 are written CANON with 45 narrative panels each and matching 16-field visual locks.
+- The Soul Archive, NULL GENESIS label, pre-calendar chronology, competing Origin summaries and king-memory imprint are incomplete records; none provides a full cosmological explanation or activates Akira's power.
+- Mio Tachibana debuts in Chapter 125. Borrowed Perspective is a temporary visual-perception distortion only, with line-of-sight, brief duration, blurred-vision cost and physical cross-check counterplay. It does not alter memory or free will.
+- Zorielle begins observing the group off-panel; do not add identity, location, faction, motive or visual details.
+- The seal is failing and intermittent Abyssal energy leaks from the deeper chamber. The keeper remnant is distinct from the ancient demonic presence.
+- Kaito's withheld copied disposition fragment is exposed in Chapter 130; the named person remains unidentified and Kaito's wider allegiance remains unknown.
+- Akira's Chapter 085 injuries and medical restrictions persist; no repeat Solar Armor, NULL GENESIS awakening, TSUKUYOMI awakening or realm crossing.
+- Next writing batch: Chapters 131–140. Preserve the broken trust after Chapter 130 and follow the roadmap's Black Seraphim hunt/Varkesh escalation without forcing Akira into combat before clearance.

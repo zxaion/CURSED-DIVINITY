@@ -78,3 +78,18 @@ No map transfer, portal activation, or realm crossing is established by this bat
 | Keeper remnant | The voice speaks through the stone after the name tile is returned. No physical artifact is transferred to the team. | Identity, source and limits |
 
 The original tablets and scripture fragment remain in the ruin. The team has photographs and limited transcriptions only.
+
+
+## Lower archive — Chapters 121–130 custody update (2027-01-01)
+| Object | Confirmed state / custody | Unresolved |
+|---|---|---|
+| Household/name panels | Remain fixed in the archive wall; Aoi photographs them. | Full list, missing names and original purpose |
+| NULL GENESIS index sheet | Found in a dry wall pocket; photographed and temporarily handled in a protective sleeve, then left on the chamber table within the agreed boundary. | Missing subject and disposition fields; authorship and meaning |
+| Chronology fragments | Original pieces remain on the archive table; team holds photographs and its own tracing. | Dating scale and missing interval |
+| Seven Origin sequence copies | Aoi/Shiori make separate copies of the two competing arrangements; original archive marks remain untouched. | Which, if either, reflects the earliest complete account |
+| Mio's contact strip | Mio leaves a folded strip on the stair; Aoi photographs and seals it as an unverified lead. | Contents, ownership, intended use |
+| Seal wedge | Daichi draws the displaced wedge out with a long-handled tool; it remains on the floor outside the crack. | Original position and whether it can be safely restored |
+| Keeper statement | Aoi records the voice's account; no physical object is transferred. | Keeper identity and account corroboration |
+| King memory panel | Remains fixed in the archive wall; Akira views one brief imprint. | Full memory, king identity and final decision |
+| Kaito's disposition copy | Kaito reveals and briefly holds a copy; he returns it to the table. It is not an original tablet. | Named person, source page, prior custody and current ownership claim |
+The original Genesis Scripture fragment and all original tablets remain in the ruin. No original archive material is removed by the team.

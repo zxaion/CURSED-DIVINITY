@@ -103,3 +103,11 @@
 - **Character references:** Approved sheets are used for recurring visible cast, including Kaito Fujimori. The unnamed claimant and keeper voice remain unidentified; new ruin environments remain TEXT-LOCK ONLY.
 - **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lineart, color, lettering/layout, final visual QC, binary asset archival, chapter completion or publication/release.
 - **Separate pending gates:** Artwork generation/approval, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate.
+
+
+## Chapters 121–130 — written canon and visual specification record (2027-01-01)
+- **Written status:** Chapters 121–130 are assistant-authored CANON under delegated creative authority. Each contains 45 narrative panels (450 total).
+- **Visual specification:** Ten matching 16-field visual execution lock files cover 450/450 panels (7,200 fields). Two character visibility matrices cover 225 panels each.
+- **Story scope:** The lower archive reveals household/witness records, an incomplete NULL GENESIS index label, pre-calendar chronology fragments and competing Seven Origins summaries. Mio Tachibana debuts with bounded Borrowed Perspective; the seal fails and Abyssal energy leaks intermittently; the keeper gives a limited account; Akira views one king-memory fragment; Kaito's withheld copied disposition fragment is exposed.
+- **Continuity:** Akira remains medically restricted; no repeat Solar Armor, NULL GENESIS awakening, TSUKUYOMI awakening or realm crossing. Keeper and ancient demonic presence remain distinct. Amaya's Chapter 121 intercut is non-identifying. Zorielle's observation remains off-panel.
+- **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lettering/layout, final visual QC, binary archival, chapter completion or publication/release.

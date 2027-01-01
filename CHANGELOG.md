@@ -2055,3 +2055,12 @@
 - Chapter 120 introduces a residual keeper voice and a custodial bargain: restore displaced name tiles and leave original tablets in place.
 - Created ten matching 16-field visual locks for 450/450 panels (7,200 fields), two 225-row character visibility matrices, and updated character state, chronology, continuity, route, custody, mysteries, location, chapter status, production approval, current state, next tasks and master index.
 - Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+
+## 2027-01-01 — Saga III Chapters 121–130
+- Added ten assistant-authored CANON English-master scripts (45 panels each; 450 total) and ten matching 16-field visual locks (450/450; 7,200 fields).
+- Added two character visibility matrices covering all 450 panels.
+- Advanced the lower archive mystery: household records, NULL GENESIS index label, pre-calendar fragments, competing Origin summaries, seal failure, intermittent Abyssal leakage, keeper testimony, king-memory fragment and Kaito's withheld copied page.
+- Introduced Mio Tachibana and bounded Borrowed Perspective; began Zorielle's off-panel observation without identity details.
+- Updated character-state, chronology, artifact-custody, mystery/payoff, current-state, chapter-status, continuity and next-task records.
+- No artwork, lettering, final visual QC, archival, chapter completion or publication approval was added.

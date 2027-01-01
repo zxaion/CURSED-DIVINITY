@@ -2112,3 +2112,18 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Chapter 119 lineage is a claimant's statement, not verified genealogy. The worn seal outline is not authenticated.
 - The Chapter 120 keeper remnant is not identified as the outer guardian beast or a named character. The bargain is custodial: restore displaced name tiles and leave original tablets in place. No magical oath, soul price or ability to control the team is established.
 - Amaya's Chapter 113 beat remains a separate, locationless intercut. No relation to the ruin, Genesis Scripture, soul experiments, Kaito, claimant or keeper is established.
+
+
+## 2027-01-01 — Chapters 121–130
+- Created ten English-master chapters at 45 narrative panels each and matching 16-field visual locks for all 450 panels.
+- Added two panel-level character visibility matrices, each covering 225 panels; name mentions are marked as visibility candidates, and off-panel keeper/observer sources remain unseen.
+- Chapter 121 advances Amaya's separate drawing thread through her rejection of one unsupported copied stroke; no protected identity or location detail is added.
+- Chapter 122 records NULL GENESIS as an incomplete archive label only; Akira does not awaken or activate a power.
+- Chapter 123 preserves uncertainty over pre-calendar dating; Chapter 124 reveals later editing and competing Origin sequences without reconstructing the full cosmology.
+- Chapter 125 introduces Mio Tachibana and bounded Borrowed Perspective; Zorielle's observation begins off-panel without identity details.
+- Chapter 126–127 show seal failure and intermittent Abyssal leakage without opening the deeper chamber or identifying the ancient presence.
+- Chapter 128 gives the keeper remnant a limited witness account of coercive soul binding and the kingdom's fall; it remains distinct from the ancient demonic presence.
+- Chapter 129 is a brief archive memory imprint, not a power event or possession.
+- Chapter 130 reveals Kaito's withheld copied disposition fragment and the personal reason for his secrecy; no original tablet is removed and the person named remains unidentified.
+- Akira's medical restrictions, injuries, prior NULL TRACE strain and Chapter 110 Solar Armor costs persist. No realm crossing or TSUKUYOMI awakening.
+- No Veil appearance/clue or statue event is added. Artwork and release gates remain separate.

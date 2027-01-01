@@ -1818,3 +1818,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Keep the ancient demonic presence behind its sealed chamber unless a later scene earns a breach or contact.
 - [ ] Continue Amaya's independent agency within the next 6–8 chapter interval, with all protected location/identity/recipient boundaries intact.
 - [ ] Artwork generation, lettering, visual QC, archival, chapter completion and publication remain separate gates.
+
+
+## Chapters 121–130 closeout — 2027-01-01
+- [x] Develop Chapters 121–130 as English-master assistant-authored CANON (450 narrative panels; 45 each).
+- [x] Create ten matching 16-field visual execution locks for 450/450 panels (7,200 fields).
+- [x] Create two character visibility matrices covering 225 panels each.
+- [x] Advance Amaya's independent drawing investigation in Chapter 121 without revealing protected location, captor, route, destination, recipient or another speaker.
+- [x] Introduce the archive's NULL GENESIS label as an incomplete historical classification only; no Akira awakening or identity conclusion.
+- [x] Introduce Mio Tachibana and bound Borrowed Perspective to temporary visual distortion with observable counterplay.
+- [x] Keep the keeper remnant separate from the ancient demonic presence; preserve all original records and name tiles under the custodial bargain.
+- [x] Reveal Kaito's withheld copied disposition fragment and personal motive without identifying the named person or proving any faction connection.
+- [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+- **Next working batch:** Chapters 131–140. Continue from the team's fractured trust after Kaito's disclosure; follow the roadmap's Black Seraphim hunt and Varkesh escalation without making Akira combat-ready or forcing a new transformation.

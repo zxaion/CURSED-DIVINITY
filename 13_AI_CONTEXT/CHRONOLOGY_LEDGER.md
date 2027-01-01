@@ -163,3 +163,17 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **Chapter 119:** An unnamed claimant says they descend from the lost kingdom and presents a worn seal outline. The lineage claim remains unverified.
 - **Chapter 120:** A displaced name tile is returned to its recess. A residual keeper voice offers access to one record passage if the team leaves original tablets in place and restores displaced name tiles. The arch opens; the team has not yet read the names beyond it.
 - Absolute dates, exact elapsed recovery time, Amaya intercut synchronization, Kaito's source, the claimant's lineage, the ancient presence's identity and the keeper's identity remain OPEN.
+
+
+## Chapters 121–130 chronology checkpoint — 2027-01-01
+- **Chapter 121:** The team reads household and witness entries in the lower archive under the keeper's custodial terms. Aoi finds a child listed as a west-hall witness; the displaced name tile remains unreadable. Amaya separately removes an unsupported copied stroke and keeps her copy separate from the original.
+- **Chapter 122:** A damaged index contains the phrase NULL GENESIS in a relation field with no surviving subject name. It is recorded as an archival label only; Akira has no activation or visible power event.
+- **Chapter 123:** A damaged chronology strip places the NULL GENESIS label before the earliest human calendar marker. The dating system may be symbolic; no claim that a person or anomaly predates humanity is confirmed.
+- **Chapter 124:** The academy's Seven Origins chart is shown to be a later summary. The archive preserves two competing sequences and an unresolved third line; the original cosmology is not reconstructed.
+- **Chapter 125:** Mio Tachibana demonstrates Borrowed Perspective as a brief visual-perception distortion. The team cross-checks the apparent lamp position against physical contact and shadow geometry. Zorielle observes from an unshown vantage; identity and location remain withheld.
+- **Chapter 126:** The seal behind the seven recesses begins to fail. The team withdraws without removing a name or crossing the keeper's marked boundary.
+- **Chapter 127:** Intermittent Abyssal energy moves outward from the deeper sealed chamber. The keeper states it cannot command the lower chamber; the ancient presence remains separate and unidentified.
+- **Chapter 128:** The keeper gives a limited witness account: the council ordered soul binding, trials continued after refusal, and the lower chamber answered during the revolt. Dates and complete outcomes remain missing.
+- **Chapter 129:** Akira views one brief memory imprint of an ancient king hesitating over a binding order. The image ends before the king's decision; no power activation, possession or complete historical account occurs.
+- **Chapter 130:** Kaito reveals a copied disposition fragment he had withheld and attempts to remove it from the table. He returns it after the keeper's warning. The name he seeks remains unread and unidentified.
+- Exact calendar dates and elapsed time remain OPEN. No realm crossing occurs.

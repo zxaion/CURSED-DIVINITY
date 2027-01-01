@@ -173,3 +173,18 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Continuity:** Akira remains medically restricted; Chapter 110's Solar Armor is not repeated. The team remains in the Human Realm and does not cross the outer guardian boundary. Amaya's Chapter 113 intercut is locationless and reveals no protected information.
 - **Evidence:** Kaito's folio remains missing; the Genesis Scripture fragment and original tablets remain in the ruin; the claimant's lineage is unverified; the ancient presence and keeper remnant remain unidentified.
 - **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
+
+
+## Chapters 121–130 — 2027-01-01
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 121 | The Soul Archive | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 122 | The Unwritten Record | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 123 | Before Humanity | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 124 | The False History | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 125 | The Shadow Beneath | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 126 | The Broken Seal | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 127 | The Abyssal Echo | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 128 | The Forgotten Guardian | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 129 | The King's Last Memory | Assistant-authored CANON | 45 | 16-field complete | Pending |
+| 130 | The First Betrayal | Assistant-authored CANON | 45 | 16-field complete | Pending |

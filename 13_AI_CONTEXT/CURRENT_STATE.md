@@ -2239,3 +2239,14 @@ Last updated: 2027-01-01
 - The original Genesis Scripture fragment and tablets remain in the ruins; the team has photographs and limited transcriptions only.
 - Next main-series writing batch: Chapters 121–130.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+
+## Saga III checkpoint — Chapters 121–130 (2027-01-01)
+- Chapters 121–130 are assistant-authored CANON English-master scripts with 45 narrative panels each (450 total) and matching 16-field visual locks for 450/450 panels (7,200 fields).
+- Two character visibility matrices cover 225 panels each. They are text-derived visibility candidates and must be checked against the actual panel crop before artwork generation.
+- The lower archive reveals household/witness records, a damaged NULL GENESIS index label, pre-calendar chronology fragments and competing Seven Origins summaries. These records remain incomplete; NULL GENESIS is not awakened and is not identified with Akira by the archive.
+- Mio Tachibana debuts in Chapter 125. Borrowed Perspective is temporary visual-perception distortion; it does not change memory, free will or physical reality. Zorielle's observation is off-panel and does not reveal identity details.
+- The seal begins failing in Chapter 126; intermittent Abyssal energy emerges in Chapter 127. The keeper remnant's account and the ancient demonic presence remain separate.
+- Chapter 129's king-memory imprint is a limited archive effect, not an Akira ability. Chapter 130 exposes Kaito's withheld copied disposition fragment and fractures the team's trust.
+- Akira's injuries and medical restrictions remain active; no repeat Solar Armor, combat clearance, realm crossing or TSUKUYOMI awakening occurs.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
