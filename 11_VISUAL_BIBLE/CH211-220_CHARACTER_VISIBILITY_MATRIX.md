@@ -230,3 +230,228 @@
 | CH215 P43 | Akira | Akira: "One crossing got us here. It doesn't buy the next one." | Scarred threshold shelf |
 | CH215 P44 | Object / action insert; character visibility not explicit | scar remains untouched | Scarred threshold shelf |
 | CH215 P45 | Object / action insert; character visibility not explicit | party continues. | Scarred threshold shelf |
+| CH216 P01 | Shiori | Shiori lays out frame, tools and evidence | Abyss ridge / Amaya intercut |
+| CH216 P02 | Object / action insert; character visibility not explicit | lower brace is bent | Abyss ridge / Amaya intercut |
+| CH216 P03 | Kael | Kael tests it. | Abyss ridge / Amaya intercut |
+| CH216 P04 | Object / action insert; character visibility not explicit | Frame shifts under light pressure | Abyss ridge / Amaya intercut |
+| CH216 P05 | Shiori | Shiori checks route notes | Abyss ridge / Amaya intercut |
+| CH216 P06 | Object / action insert; character visibility not explicit | next threshold has lower cargo tolerance. | Abyss ridge / Amaya intercut |
+| CH216 P07 | Aoi | Aoi separates registry copies from tools | Abyss ridge / Amaya intercut |
+| CH216 P08 | Akira | Akira counts supplies seated | Abyss ridge / Amaya intercut |
+| CH216 P09 | Object / action insert; character visibility not explicit | right hand trembles. | Abyss ridge / Amaya intercut |
+| CH216 P10 | Kael | Kael sets damaged tripod beside frame | Abyss ridge / Amaya intercut |
+| CH216 P11 | Kael | Kael: "This won't survive another crossing." | Abyss ridge / Amaya intercut |
+| CH216 P12 | Shiori | Shiori checks clamp. | Abyss ridge / Amaya intercut |
+| CH216 P13 | Aoi | Aoi keeps waterproof evidence sleeve | Abyss ridge / Amaya intercut |
+| CH216 P14 | Shiori | Shiori marks two spare stakes nonessential | Abyss ridge / Amaya intercut |
+| CH216 P15 | Kael | Kael objects to losing spare anchor pin. | Abyss ridge / Amaya intercut |
+| CH216 P16 | Akira | Akira studies bent brace and worn pin | Abyss ridge / Amaya intercut |
+| CH216 P17 | Akira | Akira: "Keep the pin. Lose the thing that can't hold it." | Abyss ridge / Amaya intercut |
+| CH216 P18 | Kael | Kael tests clamp. | Abyss ridge / Amaya intercut |
+| CH216 P19 | Object / action insert; character visibility not explicit | Clamp slips without catching | Abyss ridge / Amaya intercut |
+| CH216 P20 | Object / action insert; character visibility not explicit | tripod is unusable | Abyss ridge / Amaya intercut |
+| CH216 P21 | Shiori | Shiori records it for discard. | Abyss ridge / Amaya intercut |
+| CH216 P22 | Aoi | Aoi ties damaged pieces together | Abyss ridge / Amaya intercut |
+| CH216 P23 | Object / action insert; character visibility not explicit | they won't be mistaken for a supply cache | Abyss ridge / Amaya intercut |
+| CH216 P24 | Kael | Kael shifts remaining weight. | Abyss ridge / Amaya intercut |
+| CH216 P25 | Object / action insert; character visibility not explicit | Frame sits level for one breath | Abyss ridge / Amaya intercut |
+| CH216 P26 | Object / action insert; character visibility not explicit | brace remains bent | Abyss ridge / Amaya intercut |
+| CH216 P27 | Shiori | Shiori refuses to call it repaired. | Abyss ridge / Amaya intercut |
+| CH216 P28 | Akira | Akira changes the load list to his left hand | Abyss ridge / Amaya intercut |
+| CH216 P29 | Object / action insert; character visibility not explicit | tremor interrupts his writing | Abyss ridge / Amaya intercut |
+| CH216 P30 | Object / action insert; character visibility not explicit | he stops and rests. | Abyss ridge / Amaya intercut |
+| CH216 P31 | Kael | Kael removes the cracked clamp | Abyss ridge / Amaya intercut |
+| CH216 P32 | Object / action insert; character visibility not explicit | it cannot be reused | Abyss ridge / Amaya intercut |
+| CH216 P33 | Object / action insert; character visibility not explicit | the frame remains flexed. | Abyss ridge / Amaya intercut |
+| CH216 P34 | Shiori | Shiori checks the route window notes | Abyss ridge / Amaya intercut |
+| CH216 P35 | Object / action insert; character visibility not explicit | reduced cargo may help stability | Abyss ridge / Amaya intercut |
+| CH216 P36 | Object / action insert; character visibility not explicit | it does not guarantee passage. | Abyss ridge / Amaya intercut |
+| CH216 P37 | Akira | Akira: "We leave the tripod. We don't leave the record." | Abyss ridge / Amaya intercut |
+| CH216 P38 | Aoi | Aoi seals the evidence | Abyss ridge / Amaya intercut |
+| CH216 P39 | Kael | Kael sets aside scrap. | Abyss ridge / Amaya intercut |
+| CH216 P40 | Object / action insert; character visibility not explicit | Group takes lighter frame and evidence | Abyss ridge / Amaya intercut |
+| CH216 P41 | Object / action insert; character visibility not explicit | no one claims the route is cleared | Abyss ridge / Amaya intercut |
+| CH216 P42 | Object / action insert; character visibility not explicit | next marker remains ahead. | Abyss ridge / Amaya intercut |
+| CH216 P43 | Amaya | Amaya compares the working copy with the concealed original, then tears the working copy across the altered interval. | Abyss ridge / Amaya intercut |
+| CH216 P44 | Amaya | She drops the pieces into separate water cups; the ink loosens and the measurements become unreadable. | Abyss ridge / Amaya intercut |
+| CH216 P45 | Amaya | Astaroth waits for the corrected interval; Amaya keeps the original hidden, but destroys her own comparison record and loses the measurements she had made. | Abyss ridge / Amaya intercut |
+| CH217 P01 | Object / action insert; character visibility not explicit | Threshold sits between pale stone faces | Threshold / side platform |
+| CH217 P02 | Shiori | Shiori checks frame feet | Threshold / side platform |
+| CH217 P03 | Aoi | Aoi reads the authenticated destination signature. | Threshold / side platform |
+| CH217 P04 | Kael | Kael braces frame | Threshold / side platform |
+| CH217 P05 | Object / action insert; character visibility not explicit | a brief window forms | Threshold / side platform |
+| CH217 P06 | Shiori | Shiori crosses and reaches far marker. | Threshold / side platform |
+| CH217 P07 | Kael | Kael follows with frame | Threshold / side platform |
+| CH217 P08 | Object / action insert; character visibility not explicit | boundary flickers around lower brace | Threshold / side platform |
+| CH217 P09 | Object / action insert; character visibility not explicit | he steadies it without forcing passage. | Threshold / side platform |
+| CH217 P10 | Aoi | Aoi crosses with evidence sleeve | Threshold / side platform |
+| CH217 P11 | Akira | Akira approaches last | Threshold / side platform |
+| CH217 P12 | Shiori | Shiori guides him along the marked line. | Threshold / side platform |
+| CH217 P13 | Akira | Boundary brightens at Akira's step | Threshold / side platform |
+| CH217 P14 | Object / action insert; character visibility not explicit | it folds inward and pushes him back | Threshold / side platform |
+| CH217 P15 | Object / action insert; character visibility not explicit | he catches himself with left hand. | Threshold / side platform |
+| CH217 P16 | Akira | Akira's right-hand tremor worsens briefly | Threshold / side platform |
+| CH217 P17 | Object / action insert; character visibility not explicit | he keeps the hand open | Threshold / side platform |
+| CH217 P18 | Akira | Akira: "I didn't touch it." | Threshold / side platform |
+| CH217 P19 | Kael | Kael checks threshold edge | Threshold / side platform |
+| CH217 P20 | Object / action insert; character visibility not explicit | marker intact | Threshold / side platform |
+| CH217 P21 | Object / action insert; character visibility not explicit | no physical obstruction explains the rejection. | Threshold / side platform |
+| CH217 P22 | Aoi | Aoi compares receiving signature with frame reading | Threshold / side platform |
+| CH217 P23 | Object / action insert; character visibility not explicit | signature matches record | Threshold / side platform |
+| CH217 P24 | Akira | response to Akira does not. | Threshold / side platform |
+| CH217 P25 | Akira, Shiori | Shiori asks Akira to step back | Threshold / side platform |
+| CH217 P26 | Object / action insert; character visibility not explicit | he does | Threshold / side platform |
+| CH217 P27 | Object / action insert; character visibility not explicit | boundary settles | Threshold / side platform |
+| CH217 P28 | Object / action insert; character visibility not explicit | the other three remain across. | Threshold / side platform |
+| CH217 P29 | Kael | Kael offers to move frame closer | Threshold / side platform |
+| CH217 P30 | Shiori | Shiori refuses to alter anchor during active window | Threshold / side platform |
+| CH217 P31 | Object / action insert; character visibility not explicit | window closes. | Threshold / side platform |
+| CH217 P32 | Akira, Aoi | Aoi checks Akira for injury | Threshold / side platform |
+| CH217 P33 | Object / action insert; character visibility not explicit | no new mark appears | Threshold / side platform |
+| CH217 P34 | Akira | Akira remains on near side. | Threshold / side platform |
+| CH217 P35 | Akira | Akira: "So it doesn't like my entry." | Threshold / side platform |
+| CH217 P36 | Aoi | Aoi: "We don't know that. It rejected this crossing condition." | Threshold / side platform |
+| CH217 P37 | Kael | Kael checks brace alignment | Threshold / side platform |
+| CH217 P38 | Object / action insert; character visibility not explicit | Close on the lower frame foot: its edge sits outside the worn groove. | Threshold / side platform |
+| CH217 P39 | Akira, Shiori | Shiori guides the foot back into the groove; the group watches the frame, not Akira. | Threshold / side platform |
+| CH217 P40 | Object / action insert; character visibility not explicit | The gauge rises slightly. The threshold stays closed; the adjustment explains nothing about the earlier rejection. | Threshold / side platform |
+| CH217 P41 | Shiori | Shiori refuses a second forced attempt | Threshold / side platform |
+| CH217 P42 | Akira | Akira waits. | Threshold / side platform |
+| CH217 P43 | Unidentified figure | Figure appears on far side | Threshold / side platform |
+| CH217 P44 | Unidentified figure | it points toward a narrow side platform | Threshold / side platform |
+| CH217 P45 | Unidentified figure | platform has separate boundary line and socket. | Threshold / side platform |
+| CH218 P01 | Unidentified watcher | Watcher with basket of stone fragments approaches side platform | Side platform / socket |
+| CH218 P02 | Object / action insert; character visibility not explicit | it carries a compact anchor stone | Side platform / socket |
+| CH218 P03 | Shiori | Shiori keeps frame back. | Side platform / socket |
+| CH218 P04 | Aoi | Aoi photographs stone before placement | Side platform / socket |
+| CH218 P05 | Unidentified watcher | watcher fits it into shallow socket | Side platform / socket |
+| CH218 P06 | Object / action insert; character visibility not explicit | gauge rises below stable window. | Side platform / socket |
+| CH218 P07 | Kael | Kael checks stone for cracks | Side platform / socket |
+| CH218 P08 | Object / action insert; character visibility not explicit | thin line runs near base | Side platform / socket |
+| CH218 P09 | Akira | Akira remains on near side. | Side platform / socket |
+| CH218 P10 | Unidentified watcher | Watcher points toward damaged marker farther down ridge | Side platform / socket |
+| CH218 P11 | Shiori | Shiori asks whether marker is the price | Side platform / socket |
+| CH218 P12 | Unidentified watcher | watcher nods. | Side platform / socket |
+| CH218 P13 | Unidentified watcher | Watcher places narrow slate on platform | Side platform / socket |
+| CH218 P14 | Aoi | Aoi reads scratched terms | Side platform / socket |
+| CH218 P15 | Object / action insert; character visibility not explicit | one future repair service at lower shelf marker. | Side platform / socket |
+| CH218 P16 | Akira | Akira: "One marker. One repair. No open-ended claim." | Side platform / socket |
+| CH218 P17 | Unidentified watcher | watcher taps service line | Side platform / socket |
+| CH218 P18 | Object / action insert; character visibility not explicit | slate remains between them. | Side platform / socket |
+| CH218 P19 | Shiori | Shiori asks if service applies only if anchor is used | Side platform / socket |
+| CH218 P20 | Unidentified watcher | watcher nods | Side platform / socket |
+| CH218 P21 | Object / action insert; character visibility not explicit | no other term is offered. | Side platform / socket |
+| CH218 P22 | Kael | Kael asks whether they may decline and leave anchor unused | Side platform / socket |
+| CH218 P23 | Unidentified watcher | watcher slides stone halfway from socket. | Side platform / socket |
+| CH218 P24 | Object / action insert; character visibility not explicit | Choice is clear | Side platform / socket |
+| CH218 P25 | Object / action insert; character visibility not explicit | no anchor means no assisted passage | Side platform / socket |
+| CH218 P26 | Akira | Akira studies the damaged marker. | Side platform / socket |
+| CH218 P27 | Akira | Akira: "We'll take the service. Write the scope exactly." | Side platform / socket |
+| CH218 P28 | Aoi | Aoi copies terms | Side platform / socket |
+| CH218 P29 | Shiori | Shiori checks the wording. | Side platform / socket |
+| CH218 P30 | Object / action insert; character visibility not explicit | Record names only the lower shelf marker and its repair | Side platform / socket |
+| CH218 P31 | Object / action insert; character visibility not explicit | no deadline or additional service appears | Side platform / socket |
+| CH218 P32 | Unidentified watcher | watcher adds its mark. | Side platform / socket |
+| CH218 P33 | Unidentified watcher | Watcher reseats anchor stone | Side platform / socket |
+| CH218 P34 | Object / action insert; character visibility not explicit | gauge rises | Side platform / socket |
+| CH218 P35 | Object / action insert; character visibility not explicit | thin crack at its base lengthens | Side platform / socket |
+| CH218 P36 | Kael | Kael watches the stone. | Side platform / socket |
+| CH218 P37 | Shiori | Shiori waits for stable reading | Side platform / socket |
+| CH218 P38 | Object / action insert; character visibility not explicit | the window forms briefly | Side platform / socket |
+| CH218 P39 | Kael | Kael braces frame without touching anchor. | Side platform / socket |
+| CH218 P40 | Aoi | Aoi crosses with evidence | Side platform / socket |
+| CH218 P41 | Shiori | Shiori follows | Side platform / socket |
+| CH218 P42 | Akira | Akira steps through last and is admitted after brief resistance. | Side platform / socket |
+| CH218 P43 | Akira | Akira lands hard and catches frame with left hand | Side platform / socket |
+| CH218 P44 | Object / action insert; character visibility not explicit | anchor stone shifts | Side platform / socket |
+| CH218 P45 | Aoi, Unidentified watcher | The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid. | Side platform / socket |
+| CH219 P01 | Object / action insert; character visibility not explicit | Ridge opens onto broad pale shelf | Outer inhabited shelf |
+| CH219 P02 | Object / action insert; character visibility not explicit | low buildings cluster behind a layered boundary wall | Outer inhabited shelf |
+| CH219 P03 | Object / action insert; character visibility not explicit | smoke rises from one roof. | Outer inhabited shelf |
+| CH219 P04 | Kael | Kael scans wall | Outer inhabited shelf |
+| CH219 P05 | Resident | two residents carry water | Outer inhabited shelf |
+| CH219 P06 | Object / action insert; character visibility not explicit | they stop when they see the party and portable frame. | Outer inhabited shelf |
+| CH219 P07 | Shiori | Shiori keeps frame outside wall | Outer inhabited shelf |
+| CH219 P08 | Aoi | Aoi raises registry sleeve | Outer inhabited shelf |
+| CH219 P09 | Resident | one resident points to the sleeve. | Outer inhabited shelf |
+| CH219 P10 | Akira | Akira stays several steps back | Outer inhabited shelf |
+| CH219 P11 | Object / action insert; character visibility not explicit | his right hand rests close to his side | Outer inhabited shelf |
+| CH219 P12 | Object / action insert; character visibility not explicit | gauge remains steady. | Outer inhabited shelf |
+| CH219 P13 | Object / action insert; character visibility not explicit | Child kneels to replace loose pebble in boundary groove | Outer inhabited shelf |
+| CH219 P14 | Object / action insert; character visibility not explicit | pebble fits | Outer inhabited shelf |
+| CH219 P15 | Object / action insert; character visibility not explicit | child checks next stone. | Outer inhabited shelf |
+| CH219 P16 | Kael | Kael notices repair layers in wall | Outer inhabited shelf |
+| CH219 P17 | Object / action insert; character visibility not explicit | each uses different stone | Outer inhabited shelf |
+| CH219 P18 | Shiori | Shiori records sequence without dates. | Outer inhabited shelf |
+| CH219 P19 | Resident | Resident approaches outer marker | Outer inhabited shelf |
+| CH219 P20 | Object / action insert; character visibility not explicit | asks where group came from | Outer inhabited shelf |
+| CH219 P21 | Akira | Akira points back toward ridge. | Outer inhabited shelf |
+| CH219 P22 | Akira | Akira: "We came through a damaged route. We repaired one stone on the way." | Outer inhabited shelf |
+| CH219 P23 | Resident | resident asks about anchor. | Outer inhabited shelf |
+| CH219 P24 | Kael | Kael says anchor was borrowed under one recorded service obligation | Outer inhabited shelf |
+| CH219 P25 | Resident | resident studies the frame. | Outer inhabited shelf |
+| CH219 P26 | Resident | Resident points toward sheltered path beyond wall | Outer inhabited shelf |
+| CH219 P27 | Object / action insert; character visibility not explicit | no invitation to enter settlement | Outer inhabited shelf |
+| CH219 P28 | Shiori | Shiori asks to approach outer shelter. | Outer inhabited shelf |
+| CH219 P29 | Resident | Resident nods once but keeps hand on wall | Outer inhabited shelf |
+| CH219 P30 | Object / action insert; character visibility not explicit | permission remains limited | Outer inhabited shelf |
+| CH219 P31 | Resident | residents return to carrying water. | Outer inhabited shelf |
+| CH219 P32 | Aoi | Aoi marks path as possible rest point | Outer inhabited shelf |
+| CH219 P33 | Shiori | Shiori warns stable pressure doesn't prove a safe return | Outer inhabited shelf |
+| CH219 P34 | Akira | Akira looks inward. | Outer inhabited shelf |
+| CH219 P35 | Object / action insert; character visibility not explicit | Faint cadence appears on marker farther inside shelf | Outer inhabited shelf |
+| CH219 P36 | Akira | Akira compares spacing with Chapter 213 rubbing | Outer inhabited shelf |
+| CH219 P37 | Object / action insert; character visibility not explicit | final stroke is obscured. | Outer inhabited shelf |
+| CH219 P38 | Akira | Akira: "The route continues past them." | Outer inhabited shelf |
+| CH219 P39 | Kael | Kael looks toward deeper ridge | Outer inhabited shelf |
+| CH219 P40 | Object / action insert; character visibility not explicit | smoke hides next marker. | Outer inhabited shelf |
+| CH219 P41 | Shiori | Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. | Outer inhabited shelf |
+| CH219 P42 | Resident | One resident resumes carrying water; the other watches the frame rather than the travelers. | Outer inhabited shelf |
+| CH219 P43 | Kael, Resident | Kael looks back toward them, waiting. Neither resident moves to join the group. | Outer inhabited shelf |
+| CH219 P44 | Akira | Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable. | Outer inhabited shelf |
+| CH219 P45 | Object / action insert; character visibility not explicit | The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. | Outer inhabited shelf |
+| CH220 P01 | Resident | At first light, party waits beside outer shelter while resident repairs boundary groove | Outer shelter / boundary groove |
+| CH220 P02 | Shiori | Shiori keeps frame out of work space. | Outer shelter / boundary groove |
+| CH220 P03 | Aoi | Aoi presents registry copy without crossing marked line | Outer shelter / boundary groove |
+| CH220 P04 | Resident | resident compares cadence with worn wall mark | Outer shelter / boundary groove |
+| CH220 P05 | Object / action insert; character visibility not explicit | spacing matches. | Outer shelter / boundary groove |
+| CH220 P06 | Object / action insert; character visibility not explicit | Wall mark is older and partly covered by repairs | Outer shelter / boundary groove |
+| CH220 P07 | Kael | Kael notices several distinct stone layers | Outer shelter / boundary groove |
+| CH220 P08 | Object / action insert; character visibility not explicit | each uses different wedges. | Outer shelter / boundary groove |
+| CH220 P09 | Resident | Resident brings three boundary stones from beneath bench | Outer shelter / boundary groove |
+| CH220 P10 | Object / action insert; character visibility not explicit | each carries a different repair mark | Outer shelter / boundary groove |
+| CH220 P11 | Aoi | Aoi photographs them in order. | Outer shelter / boundary groove |
+| CH220 P12 | Object / action insert; character visibility not explicit | One mark matches oldest registry copy | Outer shelter / boundary groove |
+| CH220 P13 | Akira | Akira compares it with relay rubbing | Outer shelter / boundary groove |
+| CH220 P14 | Object / action insert; character visibility not explicit | cadence persists across repairs. | Outer shelter / boundary groove |
+| CH220 P15 | Shiori | Shiori asks if cadence belongs to settlement | Outer shelter / boundary groove |
+| CH220 P16 | Resident | resident shakes head and points beyond wall | Outer shelter / boundary groove |
+| CH220 P17 | Object / action insert; character visibility not explicit | no local signature is confirmed. | Outer shelter / boundary groove |
+| CH220 P18 | Object / action insert; character visibility not explicit | Seraphine's note says pattern may be shared infrastructure | Outer shelter / boundary groove |
+| CH220 P19 | Aoi | Aoi records that limitation | Outer shelter / boundary groove |
+| CH220 P20 | Akira | Akira leaves Amaya's location blank. | Outer shelter / boundary groove |
+| CH220 P21 | Kael | Kael asks how long settlement has stood | Outer shelter / boundary groove |
+| CH220 P22 | Resident | resident points to faded carving | Outer shelter / boundary groove |
+| CH220 P23 | Object / action insert; character visibility not explicit | wall is shown with a smaller roof. | Outer shelter / boundary groove |
+| CH220 P24 | Shiori | Shiori records carving without assigning date | Outer shelter / boundary groove |
+| CH220 P25 | Object / action insert; character visibility not explicit | no calendar or founding name is provided | Outer shelter / boundary groove |
+| CH220 P26 | Resident | residents continue their work. | Outer shelter / boundary groove |
+| CH220 P27 | Resident | Another resident stacks three stones beside groove | Outer shelter / boundary groove |
+| CH220 P28 | Object / action insert; character visibility not explicit | the stack holds | Outer shelter / boundary groove |
+| CH220 P29 | Object / action insert; character visibility not explicit | a fourth stone makes it slip. | Outer shelter / boundary groove |
+| CH220 P30 | Kael | Kael catches the loose stone before it rolls | Outer shelter / boundary groove |
+| CH220 P31 | Resident | resident gestures for him to return it | Outer shelter / boundary groove |
+| CH220 P32 | Kael | Kael waits for direction. | Outer shelter / boundary groove |
+| CH220 P33 | Resident | Resident adjusts base stone | Outer shelter / boundary groove |
+| CH220 P34 | Kael | Kael sets loose stone back | Outer shelter / boundary groove |
+| CH220 P35 | Object / action insert; character visibility not explicit | stack holds | Outer shelter / boundary groove |
+| CH220 P36 | Object / action insert; character visibility not explicit | small repair is accepted. | Outer shelter / boundary groove |
+| CH220 P37 | Akira | Akira watches the repair | Outer shelter / boundary groove |
+| CH220 P38 | Object / action insert; character visibility not explicit | distant cadence remains visible beyond wall | Outer shelter / boundary groove |
+| CH220 P39 | Object / action insert; character visibility not explicit | he looks toward the deeper ridge. | Outer shelter / boundary groove |
+| CH220 P40 | Akira | Akira: "They keep this place standing one stone at a time." | Outer shelter / boundary groove |
+| CH220 P41 | Shiori | Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated. | Outer shelter / boundary groove |
+| CH220 P42 | Aoi | Aoi notes layered boundary system has no single controlling anchor | Outer shelter / boundary groove |
+| CH220 P43 | Kael | Kael asks for an escort | Outer shelter / boundary groove |
+| CH220 P44 | Resident | resident points only to outer path. | Outer shelter / boundary groove |
+| CH220 P45 | Shiori, Resident | Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified. | Outer shelter / boundary groove |
