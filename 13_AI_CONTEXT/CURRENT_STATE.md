@@ -2455,3 +2455,14 @@ Last updated: 2027-01-01
 - Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval added.
 - **Next pair:** CH173–174. Preserve Avelune's bounded reflection/resonance sensory overlay and keep her faction OPEN; do not infer Black Seraphim membership from the CH172 attack.
+
+
+## Latest completed visual-spec pair — CH173–174 (2027-01-02)
+- CH173 — The Dream Eater: 48 panels; REVISI RINGAN; 16-field locks 48 × 16 = 768 fields; visibility matrix 48 rows.
+- CH174 — The False Reality: 46 panels; REVISI RINGAN; 16-field locks 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English-master scripts unchanged; source blob SHAs embedded in each lock.
+- Added shared environment/effect continuity lock. Avelune's Dream Eater remains a bounded sensory overlay requiring reflective sightline plus three-note resonance; counterplay is covering/breaking reflective anchors and disrupting resonance. Avelune's sensory orientation destabilizes; faction OPEN.
+- CH174 scenes are false sensory overlays, not physical travel or reality change. Akira's missing childhood nickname remains unresolved; no verified Amaya communication or presence.
+- Akira remains medically restricted; Reina's ankle strain persists. No power activation, medical clearance or combat.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+- **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
