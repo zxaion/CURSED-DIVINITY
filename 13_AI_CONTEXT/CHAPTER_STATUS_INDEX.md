@@ -524,3 +524,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | 181 | The Afterimage | 45 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
 | 182 | The Broken Surface | 45 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
+
+
+| 183 | The Sealed Case | 46 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
+| 184 | The Three Notes | 46 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
