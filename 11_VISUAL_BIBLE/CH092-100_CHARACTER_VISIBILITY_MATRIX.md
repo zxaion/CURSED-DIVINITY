@@ -355,7 +355,7 @@
 | CH099-P34 | Yuto Takamine | Dialogue: NONE |
 | CH099-P35 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
 | CH099-P36 | Akira Kurogane | Dialogue: NONE |
-| CH099-P37 | No named recurring character | Dialogue: NONE |
+| CH099-P37 | Akira Kurogane | Dialogue: NONE |
 | CH099-P38 | Amaya Kurogane | Dialogue: NONE |
 | CH099-P39 | Amaya Kurogane | Dialogue: NONE |
 | CH099-P40 | Amaya Kurogane | Dialogue: NONE |
