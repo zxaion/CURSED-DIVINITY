@@ -2230,3 +2230,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The single shopping list begins on the counter in P01 and is moved to the table by P19; the separate refrigerator note is the household schedule.
 - The closed food container remains on the table after P36. The anonymous observer's only visible clothing detail is a plain neutral dark sleeve; no identity or faction is implied.
 - Image prompts use an original digital hand-painted anime identity. The Moonveil Pendant remains wrapped in its usual drawer and is not involved in the street observation.
+
+
+## 2027-01-01 — Chapter 002–003 visual-lock synchronization
+- Updated the affected 16-field locks to match the panel script: Chapter 002 P24–P26 door/helper continuity and P52 neutral sleeve; Chapter 003 P01/P19 shopping-list and refrigerator-note continuity, P36 food-container placement, and P46 observer sleeve.
+- Narrative panel counts and dialogue remain unchanged; Chapter 002 P01–P02 remain untouched.
