@@ -1,6 +1,6 @@
 # CHAPTER 219 — Beyond the First Boundary — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_219_beyond_the_first_boundary.md` (blob `50ed83e41257b5f78875549e912dcd3486ffe370`)  
+**Source:** `09_EPISODES/chapter_219_beyond_the_first_boundary.md` (blob `31fbd504873f04adcfdb0050b2e6b0e716bab54d`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
