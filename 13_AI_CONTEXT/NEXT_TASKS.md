@@ -1770,3 +1770,25 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
 
 **Next working batch:** Chapters 092–100. Chapter 092 onward is not currently present as active script files; develop sequentially from the roadmap and Chapter 091 end-state. Preserve the one-off Radiant Edge event, Akira's injury/NULL TRACE costs, and the next Amaya agency beat due within 6–8 chapters.
+
+## Chapters 092–100 closeout — 2027-01-01
+- [x] Create Chapters 092–100 as sequential 45-panel English master scripts under delegated creative authority.
+- [x] Preserve the single Chapter 091 Radiant Edge output; no repeat, full SOLARIUS form, Solar Armor or combat.
+- [x] Establish the Chapter 092 overheating risk and a Chapter 097 passive recognition check without attempting output.
+- [x] Make Chapter 093 a seated, non-contact team strategy victory; Akira's initial assumption is corrected and the team contribution is necessary.
+- [x] Add Amaya's Chapter 094 private seen/not-seen index and Chapter 099 objective FIND THE COMPLETE SOURCE without revealing her location or recipient.
+- [x] Keep SOLARIUS records incomplete; Solar Armor remains a tentative interpretation, not a manifested form.
+- [x] Create and verify 405 matching 16-field visual locks (6,480 fields), 405-row character visibility matrix and voice cards.
+- [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publisher/release approval remain separate gates.
+
+## Next working batch: Chapters 101–109
+1. Start with the established roadmap and Chapter 100 end-state; read the current character-state ledger and relevant character sheets before scripting.
+2. Preserve Akira's unresolved Chapter 085 left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and NULL TRACE/Eidolon strain. Do not invent recovery or clearance.
+3. If the Chapter 108 strength encounter requires physical participation, establish explicit in-story medical clearance first; otherwise redesign the beat as a non-contact or observation-based defeat without contradicting the roadmap's purpose.
+4. Keep SOLARIUS at Classic Radiance only until its control and costs are earned. Solar Armor remains a record-based possibility; do not manifest it merely because Chapter 109 is titled “The Solar Armor.”
+5. Keep the two historical SOLARIUS accessions incomplete and separate; no direct connection to NULL GENESIS, Amaya's drawing or the academy security case without independent evidence.
+6. Amaya's Chapter 099 private objective is to find the complete source. Her next independent decision should occur within 6–8 chapters; do not reveal her location, captor, route, destination or recipient.
+7. Nao Fujita remains unaccounted for; do not infer her condition or connect her to Kanda or the structural fault without a scene that establishes it.
+8. Chapter 104 introduces Aoi Akane as an independent testimony analyst; she can identify divergences in witness accounts, not automatically solve the missing-expedition mystery.
+9. Chapter 107 introduces Shiori Amane as a dimensional cartographer; she maps threshold geometry but cannot open gates alone.
+10. Build the next batch's panel-specific 16-field locks and character visibility matrix after the scripts are complete; keep unverified environment references text-locked.
