@@ -875,3 +875,10 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Case / evidence:** case shifted less than a handspan; strap angle changed; seal remains closed but is not certified untouched; scrape ends before cabinet base; latch plate pressure line is not a broken lock. Coating crescent is separate from CH182 fleck, CH179 disc fragments / dried film and prepared reflective film.
 - **Power boundary:** no TSUKUYOMI output in CH183–184. Ordinary notes do not reproduce Avelune's prepared three-note resonance / Dream Eater. No faction attribution or new power rule.
 - **Amaya:** no independent action CH183–185; CH186 remains next location-opaque decision, 14 chapters after CH172.
+
+## 2027-01-02 — CH185–186 checkpoint
+- **Akira / CH185:** remains seated and medically restricted. False positive is an ordinary misidentification of a grout seam; no TSUKUYOMI response. Visual fatigue/headache eases after rest; missing nickname cadence remains unresolved. Chooses Kael first and Reina second for watch from his chair.
+- **Reina:** ankle strain persists; accepts watch position after objecting to order.
+- **Sanctuary case:** remains sealed and unmoved. Shorter scrape is reflected in corrected sketch; cause remains unknown. Matte screen remains between Akira and polished arch.
+- **Amaya / CH186:** rejects inaccurate interval copy, tears it, preserves original folded in concealed lining, keeps rejected strip separate, and leaves final stroke blank. Location, captor, route, destination, recipient and speaker remain OPEN / unseen.
+- **No new power, medical clearance, weapon activation, attacker identity or causal link between Amaya's paper scene and sanctuary evidence.**
