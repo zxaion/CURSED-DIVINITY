@@ -860,7 +860,8 @@
 9. **Environment and props:** Only source-named tablet, route map, scenario sheet, timer, bed, sheet, drawing, scrap or drawer; preserve positions.
 10. **Lighting and palette:** Neutral medical/academy practical lighting; unidentified Amaya room remains restrained and text-locked. No power light.
 11. **Motion and effects:** NONE unless source explicitly describes tremor or screen update.
-12. **Dialogue / narration / SFX:** REINA: “That's the win. Not one person's call.” Add lettering separately; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** REINA: “We changed course before it cost us the cache.” Add lettering separately; no text rendered in artwork.
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: Reina folds the route sheet. **REINA:** We changed course before it cost us the cache. Visible recurring cast: Reina; anonymous roles only if stated. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png. Location: Arcane Academy strategy room, text-locked with no invented environment sheet. Background BG-1. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented character design, extra figures, extra props, power effects, transformation, armor, weapon, healing, combat, physical training or readable text. Do not reveal Amaya's location or any recipient.
