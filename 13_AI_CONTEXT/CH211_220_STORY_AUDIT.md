@@ -244,3 +244,11 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - Reconcile the CH207 roadmap / active-script SOLARIUS discrepancy separately; no change was made here.
 
 **Gate:** CH211–220 remains **REVISI BESAR**. No artwork, lettering, visual QC, archival or publication approval is implied. No master episode script or PRODUCTION_APPROVALS.md entry was changed in this pass.
+
+
+### Continued source-to-lock QA — 2027-01-02
+- **CH211 P41/P44:** restored all four party members to the visible staging where the source says everyone stops and the group moves to the solid wall; matrix synchronized.
+- **CH214 P41:** changed the lock from a print-only insert to the four-person detour around the repeated impressions; matrix synchronized.
+- **CH215 P38/P45:** showed the group's restrained reaction to the vibration and their departure along the indicated ridge, while keeping the watcher anonymous and behind; matrix synchronized.
+- Re-ran targeted identity and group-visibility checks across the sampled chapter ranges. Remaining prop-only inserts were retained where the actual panel beat is a close detail rather than a character action.
+- This remains a targeted QA pass, not a complete 450-panel review. The batch verdict remains REVISI BESAR.
