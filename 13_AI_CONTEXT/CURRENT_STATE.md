@@ -2192,3 +2192,10 @@ Last updated: 2026-12-30
 - Amaya's Chapter 086 independent action preserves her original drawing; Amaya's Chapter 086 line is self-directed; no additional speaker or identity clue appears.
 - Nao Fujita remains unaccounted for; no abduction or injury is confirmed.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+## Visual execution verification — Chapters 083–091 (2027-01-01)
+- The nine 16-field visual-lock files were rebuilt at panel level. All 405 panels have full CH###-P## IDs, valid scene locations, specific blocking, visible cast/anonymous roles, exact dialogue/SFX, and continuity handoffs.
+- The character visibility matrix has 405 rows and separately identifies recurring cast, approved sheet paths, other visible roles and location. Chapter 084 P32–P33 are off-panel voice-only beats.
+- The Chapter 086 voice-card mismatch was removed: Amaya speaks to herself; no unseen voice is present.
+- Verification passed: 405/405 locks, 6,480 numbered fields, sequential IDs, source SHA matches, exact dialogue/SFX coverage and Field 6/13 reference agreement.
+- Written scripts remain unchanged; artwork and release gates remain pending.
