@@ -13,9 +13,9 @@
 
 **2. Scroll / format:** Tall establishing / transition; 9:16 target; vary crop and negative space.
 
-**3. Location / time:** Temporary field-team staging room, Human Realm; route-review table. Exact site identity unspecified. Interior, subdued practical light; no exterior landmark or named facility.
+**3. Location / time:** Exterior immediately outside the temporary field-team staging point, Human Realm; no identifiable landmark or named facility. Daylight is not specified; keep ambient light neutral and consistent with the preceding interior.
 
-**4. POV / camera:** Objective observer; eye-level medium or detail shot, neutral 50mm feel; preserve one master axis.
+**4. POV / camera:** Objective observer; eye-level medium shot, neutral 50mm feel; preserve the group's established screen direction as it moves outside.
 
 **5. Composition / blocking:** Akira occupy only positions justified by the described action; preserve lettering-safe negative space. Keep route papers and equipment separate unless the beat explicitly joins them.
 
@@ -81,9 +81,9 @@
 
 **2. Scroll / format:** Short-to-standard close insert; 9:16 target; vary crop and negative space.
 
-**3. Location / time:** Temporary field-team staging room, Human Realm; route-review table. Exact site identity unspecified. Interior, subdued practical light; no exterior landmark or named facility.
+**3. Location / time:** Exterior immediately outside the temporary field-team staging point, Human Realm; Akira requests the next map as the team prepares to move. No identifiable landmark or named facility.
 
-**4. POV / camera:** Objective observer; eye-level close or medium shot, neutral 50mm feel; preserve one master axis.
+**4. POV / camera:** Objective observer; eye-level medium close-up, neutral 50mm feel; preserve the group's established screen direction.
 
 **5. Composition / blocking:** Akira occupy only positions justified by the described action; preserve lettering-safe negative space. Keep route papers and equipment separate unless the beat explicitly joins them.
 
