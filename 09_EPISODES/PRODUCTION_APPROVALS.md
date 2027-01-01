@@ -464,3 +464,12 @@
 - CH195 empty cradle passes before case approach. CH196 case moves onto non-wheeled cradle only a few inches; one unexplained internal rattle stops the move. Outer seal remains closed; inner latch fractionally raised.
 - CH197 needs a visible bridge from CH196's partial move to the alcove position stated at its opening.
 - No artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is granted.
+
+
+## Chapters 197–198 — audit and visual-spec synchronization (2027-01-02)
+- Existing English-master scripts retained unchanged: CH197 45 panels; CH198 45 panels.
+- Both receive REVISI RINGAN. Six-question audits, three issues and three strengths per chapter recorded in `13_AI_CONTEXT/CH191_200_STORY_AUDIT.md`.
+- Added 16-field visual execution locks (720 fields each) and script-derived visibility matrices (45 rows each); exact source blob SHAs embedded.
+- CH197 opens with case already in alcove although CH196 ends only a few inches past first floor seam; missing transfer remains a written continuity issue and is not invented in artwork.
+- CH198 passive test yields no second katana tick or gauge response. P30 sheath handling by Akira conflicts with standing no-blade-handling restriction; flagged for written reconciliation.
+- No artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is granted.
