@@ -24,7 +24,7 @@ Yuto checks that the accession numbers remain separate.
 **YUTO:** Are these enough to call it a sequence?
 
 ### Panel 05
-**SERAPHINE:** Enough to suspect more than one configuration. Not enough to map the stages.
+**SERAPHINE:** It points to another configuration. The rest of the sequence is missing.
 
 ### Panel 06
 She lays the two reproductions side by side without aligning their damaged edges.
