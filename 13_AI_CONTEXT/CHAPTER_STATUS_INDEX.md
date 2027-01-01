@@ -528,3 +528,12 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | 183 | The Sealed Case | 46 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
 | 184 | The Three Notes | 46 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
+
+## Latest production checkpoint — CH185–186 (2027-01-02)
+- CH185 — The Cost of Looking: 45 panels; REVISI RINGAN; visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH186 — The Stroke She Kept: 46 panels; REVISI RINGAN; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English master scripts unchanged; source SHAs embedded in locks. Shared environment / prop continuity lock added.
+- CH185 false positive remains an ordinary grout-seam misidentification; no TSUKUYOMI response. Akira remains seated and medically restricted.
+- CH186 Amaya rejects unsupported interval, preserves original and leaves final stroke blank; location opacity remains intact.
+- No artwork, lettering, rendered-panel QC, binary archival, chapter completion or publication/release approval implied.
+- **Next pair:** CH187–188. Preserve CH187's two faint metallic ticks from Akira's sheathed katana as an unexplained observation only; no bond, recognition, awakening or activation. Recheck CH188 source and carry-forward.
