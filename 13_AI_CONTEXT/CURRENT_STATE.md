@@ -2668,3 +2668,11 @@ Last updated: 2027-01-01
 - CH216 Amaya action remains independent and location-opaque; CH217 rejection cause remains unknown; CH218 service obligation remains exactly one repair at the lower shelf marker; CH219–220 permission remains outer-shelter approach only.
 - Final six-question reader audit, continuity verification and per-chapter weakest-panel assessment remain pending. Batch verdict remains REVISI BESAR until that audit is completed.
 - No artwork, lettering, rendered QC, archival, chapter completion or publication/release approval is implied.
+
+
+## CH211–220 reference and visual-lock QA correction — 2027-01-02
+- Repository re-check confirms `New character/Akane aoi.png` and `New character/Shiori Amane.png` are approved Batch 09 sheets. Any older note saying these characters are TEXT-LOCK ONLY or that sheets were not found in BATCH_01–08 is historically scoped to that earlier folder-only check and is superseded.
+- All ten visual-lock source blob references match the current master-script blobs at this check.
+- The 16-field count is structurally present (720 numbered fields per chapter), but field count is not a quality guarantee. Spot-checking found generic placeholder language in some composition / identity fields, including object-only panels, and several prompts still need panel-specific visual QA. The locks are therefore synchronized by source hash but are NOT yet declared final-ready.
+- CH221 is absent from the current `09_EPISODES` directory listing. CH210 exists and is available for the preceding continuity check.
+- Batch verdict remains REVISI BESAR pending visual-lock cleanup and final reader-facing audit. No artwork or publisher approval is implied.
