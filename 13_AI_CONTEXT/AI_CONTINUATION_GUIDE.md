@@ -108,3 +108,14 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Kaito's withheld copied disposition fragment is exposed in Chapter 130; the named person remains unidentified and Kaito's wider allegiance remains unknown.
 - Akira's Chapter 085 injuries and medical restrictions persist; no repeat Solar Armor, NULL GENESIS awakening, TSUKUYOMI awakening or realm crossing.
 - Next writing batch: Chapters 131–140. Preserve the broken trust after Chapter 130 and follow the roadmap's Black Seraphim hunt/Varkesh escalation without forcing Akira into combat before clearance.
+
+
+## Saga IV checkpoint — Chapters 211–220 (2027-01-01)
+- Chapters 211–220 are written CANON scripts with 45 narrative panels each; the batch audit is REVISI RINGAN before visual production.
+- Chapter 213's Amaya-associated cadence is network evidence only, not a personal locator; no date, station or destination is known.
+- Chapter 216 advances Amaya's independent thread through her refusal to provide Astaroth a corrected interval; keep her scene location-opaque.
+- Chapter 217's threshold rejection of Akira has no diagnosed cause. Chapter 218's temporary anchor admits him under one specific, recorded future repair service at the lower shelf marker.
+- Chapters 219–220 establish an inhabited boundary shelf with multi-generation maintenance; the party remains outside the inner settlement and has no escort or safe return route.
+- Akira remains medically restricted; no power activation, training or combat clearance. Reina, Miko and the sealed lunar case remain in the Human Realm.
+- Pre-existing conflict: the Saga IV roadmap's Chapter 207 SOLARIUS-assisted marker beat conflicts with the active Chapter 207 script, which records no output. Do not alter Chapter 207 without publisher direction.
+- Next writing batch: Chapters 221–230, Arc B — The Quiet Country. Preserve the community's independence and internal disagreements; introduce Reina Kurose as a separate character in Chapter 229 only, following the roadmap and character dossier.
