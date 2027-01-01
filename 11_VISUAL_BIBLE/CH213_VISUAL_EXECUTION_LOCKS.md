@@ -1,6 +1,6 @@
 # CHAPTER 213 — A Familiar Trace — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_213_a_familiar_trace.md` (blob `8413f6ffb077162cd15e1fb09021c1d19ae3bbaa`)  
+**Source:** `09_EPISODES/chapter_213_a_familiar_trace.md` (blob `60a3eef1d67e3aadc7ee2c230d80efa6dfd8ad35`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
