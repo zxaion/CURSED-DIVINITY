@@ -11,7 +11,7 @@
 | P03 | None explicitly named | NONE | Prop / spatial insert | It remains raised. |
 | P04 | Kael | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png | Character action / reaction | Kael checks each corner of the empty cradle. |
 | P05 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | Reina stands at the rear-right support with her ankle braced. |
-| P06 | Seraphine | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png | Character action / reaction | Seraphine asks if she can bear the position. |
+| P06 | Seraphine, Reina (implied addressee) | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | Seraphine asks whether Reina can bear the position. |
 | P07 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | REINA: "I can guide. If it hurts, I stop." |
 | P08 | Kael | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png | Character action / reaction | Kael nods and takes more of the load. |
 | P09 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Character action / reaction | Akira follows the route on the map. |
