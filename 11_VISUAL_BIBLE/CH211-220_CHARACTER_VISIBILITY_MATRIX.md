@@ -9,8 +9,8 @@
 | CH211 P02 | Kael | Kael catches it | Abyss ridge / shelter |
 | CH211 P03 | Akira | Akira: "It had a direction." | Abyss ridge / shelter |
 | CH211 P04 | Shiori | Shiori pins map | Abyss ridge / shelter |
-| CH211 P05 | Object / action insert; character visibility not explicit | ridge matches | Abyss ridge / shelter |
-| CH211 P06 | Object / action insert; character visibility not explicit | needle points behind them. | Abyss ridge / shelter |
+| CH211 P05 | Shiori | She traces the mapped ridge and looks up at the matching landform | Abyss ridge / shelter |
+| CH211 P06 | Kael, Akira | Both turn toward the empty track as the needle settles behind them | Abyss ridge / shelter |
 | CH211 P07 | Aoi | Aoi checks ring | Abyss ridge / shelter |
 | CH211 P08 | Kael | Kael turns casing | Abyss ridge / shelter |
 | CH211 P09 | Object / action insert; character visibility not explicit | needle returns to obsolete bearing. | Abyss ridge / shelter |
