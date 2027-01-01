@@ -18,7 +18,7 @@
 ## 16-field panel locks
 
 ### P01
-1. **Beat / purpose:** Watcher with basket of stone fragments approaches side platform; preserve exact beat, add no cause or clue.
+1. **Beat / purpose:** The same anonymous basket carrier approaches the side platform and stops outside its boundary.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Side platform and shallow socket; direct continuation of the far platform shown in CH217 P43–45.
 4. **POV / camera:** Medium-wide view from the established platform axis; include approach path and boundary line.
@@ -28,12 +28,12 @@
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** Basket of stone fragments; shallow socket and separate boundary line.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
+11. **Motion / effects:** Measured approach followed by a clear stop; no effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Continue directly from CH217: the same anonymous basket carrier approaches the side platform and stops outside its separate boundary line. Keep basket silhouette consistent and face unreadable. Socket remains unused. No extra people, symbols, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Direct continuation of CH217 P43–45: preserve the same basket carrier, basket shape, platform and boundary orientation. Do not introduce a new watcher.
-16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
+16. **QC:** Same basket carrier as CH217; basket and platform continuity clear.
 
 ### P02
 1. **Beat / purpose:** it carries a compact anchor stone; preserve exact beat, add no cause or clue.
