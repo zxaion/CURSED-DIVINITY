@@ -796,15 +796,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: The figure points toward a narrow side platform. It does not approach the group. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+5. **Composition / blocking:** A distant, anonymous figure stands on the far side and points toward the narrow side platform. Keep the figure small and separated from the group; do not reveal facial features, clothing insignia or identifying details.
+6. **Identity / references:** One distant anonymous figure; identity, affiliation and appearance beyond a generic silhouette remain unknown. Do not use a named character design.
 7. **Pose / action:** it points toward a narrow side platform;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The figure points toward a narrow side platform. It does not approach the group. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show one small, distant anonymous figure on the far side pointing toward a narrow side platform, without approaching the group. Keep the face and identifying details unreadable; do not imply a faction or identity. No extra characters, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
