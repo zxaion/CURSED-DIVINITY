@@ -2780,3 +2780,19 @@ Last updated: 2027-01-01
 
 ### CH249 cadence correction — 2027-01-02
 - CH249 expanded to 60 panels to include Amaya's next location-opaque independent action, eight chapters after CH241. She preserves a torn register corner showing two different ink-pressure strokes beneath an erased line, concealing it with her original. The second hand remains unidentified; no captor, route, destination or recipient is revealed.
+
+
+## Saga IV checkpoint — Chapters 251–260 (2027-01-02)
+- CH251–260 are scripted as scene-level English masters with varied sequential panel counts: 53, 55, 54, 51, 57, 56, 52, 58, 50 and 59 (539 total; all at least 50 and no repeated count in the batch).
+- CH251 Akira uses NULL TRACE once to interrupt the narrow connection from the copied witness mark to the Name-Eater's effect. The interruption is brief; it does not destroy the entity or remove the anchor. Fine-motor precision worsens and right-hand response remains delayed.
+- CH252 Tarin explains that an echo cannot restore the missing original record or the intent behind its witness mark. A separate first-person statement is filed with the witness line left blank.
+- CH253 Reina Kurose refuses to purchase, certify or circulate Tarin's testimony, accepting a lost opportunity; her promise governs only her own conduct and does not settle her old service debt.
+- CH254–255 Kael finds one shared filing code between the old broker service slip and an Ash Register fragment. The overlap does not establish a shared author, command or faction responsibility.
+- CH256 a staged rescue message reuses the false route interval and an imitation witness mark. It claims a woman matching Akira's missing sister is beyond a Cinder relay, but has no source, date, signature or destination. The party refuses to pursue it.
+- CH257 the unnamed cursed visitor from CH233–234 refuses the echo broker's voluntary contract to carry the false rescue message. The visitor's limit remains one known medicine delivery for an unnamed dependent. Amaya independently advances her investigation in a location-opaque intercut seven chapters after CH250; no location or identity is revealed.
+- CH258 the keeper closes the original register to further consultation. The party retains a partial index of public relay references, with missing destinations left blank.
+- CH259 Akira accepts the partial index over the unverified pale-haired impression; the two remain separate and neither is treated as an Amaya locator.
+- CH260 the partial index identifies a candidate path toward an abandoned Cinder-era transit station with no known name. It is not a verified route or safe crossing.
+- Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use, combat, training, strenuous lifting or blade handling. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
+- Tarin and family remain in the Quiet Country. The Name-Eater remains unresolved; its copied slip stays under keeper control. The Quiet Country remains independent.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
