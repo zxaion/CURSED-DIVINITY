@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 47  
 **Primary focus:** A surviving archive comparison establishes that Amaya's family line carries a Tsukuyomi inheritance, but the evidence does not reveal her location, captor, condition or the full purpose of that bloodline.
 
 ## Continuity
