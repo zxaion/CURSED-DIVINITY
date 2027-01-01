@@ -2026,3 +2026,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Record story audit, character-state and continuity checkpoints.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** Process CH159–160. Preserve Akira's unresolved memory gap, his medical restrictions, and the separation between personal recollection and the Stone ritual. Do not attribute his missing cadence to the Stone, Amaya, the lunar relic or a new ability without evidence.
+
+
+## Next production pair — CH161–162
+- Continue with CH161–162 after CH159–160 visual-spec synchronization.
+- Read CH161 and CH162 English-master scripts, CH160 as previous context and CH163 as next context; recheck current ledger and production approvals.
+- CH159–160 carry-forward: Akira remains medically restricted; the missing nickname cadence and soul-response discontinuity remain unlinked; the first/second thread readings stay separate; no awakening or power activation.
+- Track Amaya's next meaningful independent decision within CH164–166, since her last captivity action was CH158. Preserve location opacity.
+- Verify existing lock/matrix files before creating; no artwork or publication approval implied.
