@@ -22,15 +22,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael spots a set of prints pressed into the pale grit along the ridge. He stops before stepping across the first impression. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael spots prints in pale grit; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael spots prints in pale grit. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: copied footprints. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael spots a set of prints pressed into the pale grit along the ridge. He stops before stepping across the first impression. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -40,15 +40,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** they lead toward obsolete compass bearing; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. they lead toward obsolete compass bearing. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: wrapped compass. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -58,15 +58,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori raises a hand to stop the group. She keeps everyone behind the first print while Aoi moves to a clear viewing angle. Stage Shiori and Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Shiori stops group.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori stops group.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori raises a hand to stop the group. She keeps everyone behind the first print while Aoi moves to a clear viewing angle. Visible characters: Shiori, Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -76,15 +76,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: A close view shows a split heel in the first impression. The split is sharply defined against the pale grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** One print has split heel; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. One print has split heel. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A close view shows a split heel in the first impression. The split is sharply defined against the pale grit. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -94,15 +94,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira looks down at the print, then at the group's footwear. He compares the visible soles without moving closer. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira compares boots; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira compares boots. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks down at the print, then at the group's footwear. He compares the visible soles without moving closer. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -112,15 +112,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: None of the group's boots has the split-heel pattern. Kael checks his own tread and steps back from the impression. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** none has that pattern.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. none has that pattern.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: None of the group's boots has the split-heel pattern. Kael checks his own tread and steps back from the impression. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -130,15 +130,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi measures the second print from its outer edge. She holds the measuring strip above the grit rather than pressing it into the impression. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi measures second print; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Aoi measures second print. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Aoi. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi measures the second print from its outer edge. She holds the measuring strip above the grit rather than pressing it into the impression. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -148,15 +148,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: The second print has nearly the same depth as the first. Aoi records the measurement without brushing away the surrounding grit. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** depth matches first; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. depth matches first. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The second print has nearly the same depth as the first. Aoi records the measurement without brushing away the surrounding grit. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -166,15 +166,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael finds a third impression farther along the line. Its heel is turned at the same angle as the first two. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael finds third with same angle.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael finds third with same angle.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael finds a third impression farther along the line. Its heel is turned at the same angle as the first two. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -184,15 +184,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael looks along the repeated marks. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael: "Someone copied a footprint."; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** Kael "Someone copied a footprint." Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael: "Someone copied a footprint.". Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks along the repeated marks. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -202,15 +202,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the gaps between the impressions. His gaze moves from one heel to the next. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira checks gaps; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira checks gaps. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira studies the gaps between the impressions. His gaze moves from one heel to the next. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -220,15 +220,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: The intervals repeat with near-identical spacing. Akira keeps his hands at his sides and does not step into the line. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** each interval repeats almost exactly.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. each interval repeats almost exactly.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The intervals repeat with near-identical spacing. Akira keeps his hands at his sides and does not step into the line. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -238,15 +238,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the slope beside the prints. She sights along the ground from the side rather than standing over the impressions. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks slope; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori checks slope. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori checks the slope beside the prints. She sights along the ground from the side rather than standing over the impressions. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -256,15 +256,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: The section is nearly level. Loose grit lies across the same shallow plane around each print. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** ground level; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. ground level. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The section is nearly level. Loose grit lies across the same shallow plane around each print. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -274,15 +274,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori compares the depth readings with the ground profile. Natural pressure alone does not account for the uniform depth, but she does not name a maker. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** natural pressure cannot explain uniform depth.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. natural pressure cannot explain uniform depth.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori compares the depth readings with the ground profile. Natural pressure alone does not account for the uniform depth, but she does not name a maker. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -292,15 +292,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the trail from the side, then from above. She keeps the full line and its relation to the ridge in frame. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi photographs trail; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Aoi photographs trail. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Aoi. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi photographs the trail from the side, then from above. She keeps the full line and its relation to the ridge in frame. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -310,15 +310,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Seraphine's notes contain no active-residue reading; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Seraphine's notes contain no active-residue reading. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -328,15 +328,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi closes the notes. No source is confirmed by the photographs or the available records. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** no source confirmed.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. no source confirmed.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi closes the notes. No source is confirmed by the photographs or the available records. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -346,15 +346,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael finds scrape crossing heel impression; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael finds scrape crossing heel impression. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -364,15 +364,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira leans slightly to see the crossing line. The scrape cuts across the pressed heel rather than following its edge. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira points to overlap; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira points to overlap. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira leans slightly to see the crossing line. The scrape cuts across the pressed heel rather than following its edge. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -382,15 +382,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: The overlap places the scrape later than the heel impression. Akira indicates the order with two short gestures. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** scrape came later.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. scrape came later.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The overlap places the scrape later than the heel impression. Akira indicates the order with two short gestures. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -400,15 +400,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori writes “possible deliberate alteration” beside the photograph reference. She does not mark the trail as a confirmed trap. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori records deliberate alteration as possible; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori records deliberate alteration as possible. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori writes “possible deliberate alteration” beside the photograph reference. She does not mark the trail as a confirmed trap. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -418,15 +418,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: The author field remains blank. Aoi leaves it that way rather than assigning a person or group. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** author unknown; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. author unknown. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The author field remains blank. Aoi leaves it that way rather than assigning a person or group. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -436,15 +436,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: The trail begins beside a marker that has been turned away from the ridge. Shiori compares its position with the route they followed. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** trail begins at turned marker.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. trail begins at turned marker.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: boundary marker. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The trail begins beside a marker that has been turned away from the ridge. Shiori compares its position with the route they followed. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -454,15 +454,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: A fresh wedge is visible beneath the turned marker. Kael keeps his hands away from it and checks the angle from the side. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Fresh wedge beneath marker; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Fresh wedge beneath marker. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: boundary marker. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A fresh wedge is visible beneath the turned marker. Kael keeps his hands away from it and checks the angle from the side. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -472,15 +472,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the marker and wedge together, then takes a second image showing the first print in relation to them. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi photographs both; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Aoi photographs both. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Aoi. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi photographs the marker and wedge together, then takes a second image showing the first print in relation to them. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -490,15 +490,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: The marker carries no readable name. Its turned face offers no identifying mark to the group. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** no readable name appears.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. no readable name appears.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The marker carries no readable name. Its turned face offers no identifying mark to the group. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -508,15 +508,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi places the relay cadence notes beside the print measurements, leaving a clear gap between them. She compares the intervals without merging the evidence. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi compares prints with relay cadence; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Aoi compares prints with relay cadence. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Aoi. Props: copied footprints. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi places the relay cadence notes beside the print measurements, leaving a clear gap between them. She compares the intervals without merging the evidence. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -526,15 +526,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** no matching interval appears; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. no matching interval appears. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -544,15 +544,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** evidence stays separate.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. evidence stays separate.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -562,15 +562,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira watches her separate the sleeves. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "Keep those separate. We don't have a connection."; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** Akira "Keep those separate. We don't have a connection." Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira: "Keep those separate. We don't have a connection.". Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches her separate the sleeves. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -580,15 +580,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael turns to check the ridge behind them. He scans the open track and the rocks along its edge. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael checks behind; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael checks behind. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael turns to check the ridge behind them. He scans the open track and the rocks along its edge. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -598,15 +598,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: No one follows the group. Kael sees no movement on the track and turns back toward the prints. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** no one follows.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. no one follows.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No one follows the group. Kael sees no movement on the track and turns back toward the prints. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -616,15 +616,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks along the line toward the obsolete bearing. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori asks if trail is bait; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori asks if trail is bait. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori looks along the line toward the obsolete bearing. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -634,15 +634,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Kael; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Kael: approved BATCH_01/Kael Veyron sheet.png; gauntlet drained
+5. **Composition / blocking:** Single readable instant from the source beat: Kael studies the turned marker and the repeated heel pattern. Stage Kael only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael says it may divert travelers; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Kael says it may divert travelers. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Kael. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael studies the turned marker and the repeated heel pattern. Visible characters: Kael. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -652,15 +652,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: He looks over the broken lip beyond the last impression. He cannot name who made the trail or why. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** he cannot name maker.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. he cannot name maker.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: He looks over the broken lip beyond the last impression. He cannot name who made the trail or why. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -670,15 +670,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira glances toward the old compass bearing, then back to the prints. The wrapped compass remains with the group. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks at old bearing; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira looks at old bearing. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira glances toward the old compass bearing, then back to the prints. The wrapped compass remains with the group. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -688,15 +688,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Akira; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Akira: approved BATCH_01/Akira.png; daily outfit black zip hoodie (narrow upper-back stripe), white crew tee, black cargo joggers with blue hanging straps, black-white-blue high-tops
+5. **Composition / blocking:** Single readable instant from the source beat: Akira points toward the bearing without stepping onto the trail. Stage Akira only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "It points that way. Doesn't make prints true."; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** Akira "It points that way. Doesn't make prints true." Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Akira: "It points that way. Doesn't make prints true.". Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Akira. Props: copied footprints. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira points toward the bearing without stepping onto the trail. Visible characters: Akira. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -706,15 +706,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi seals the print photographs in their own sleeve. She keeps the relay material separate. Stage Aoi only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi seals photos; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Aoi seals photos. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Aoi. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi seals the print photographs in their own sleeve. She keeps the relay material separate. Visible characters: Aoi. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -724,15 +724,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori signals that nobody should touch or follow the impressions. The group holds its position until Kael clears the alternate line. Stage Kael and Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori orders trail untouched; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori orders trail untouched. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori signals that nobody should touch or follow the impressions. The group holds its position until Kael clears the alternate line. Visible characters: Kael, Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -742,15 +742,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: The group walks around the prints on intact ground. No one crosses or disturbs the repeated impressions. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** group walks around it.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. group walks around it.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group walks around the prints on intact ground. No one crosses or disturbs the repeated impressions. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -760,15 +760,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: The copied prints end at a broken lip in the ridge. The last impression is complete, but no further mark appears beyond it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Copied prints end at broken lip; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Copied prints end at broken lip. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: copied footprints. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The copied prints end at a broken lip in the ridge. The last impression is complete, but no further mark appears beyond it. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -778,15 +778,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Prop / environment insert for the exact source beat: Below the lip, no visible passage continues from the print line. The view offers no safe route down. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** no passage lies beyond; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. no passage lies beyond. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Below the lip, no visible passage continues from the print line. The view offers no safe route down. Visible characters: none; object / environment only. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -796,15 +796,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Only the object / group members required by the stated action; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Only the object / group members required by the stated action: Only the object / group members required by the stated action
+5. **Composition / blocking:** Single readable instant from the source beat: Kael turns back toward the ridge. Shiori leads the group away from the broken lip. Stage Kael and Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** team returns to ridge.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. team returns to ridge.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Only the object / group members required by the stated action. Props: Only props stated in source.. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael turns back toward the ridge. Shiori leads the group away from the broken lip. Visible characters: Kael, Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
@@ -814,15 +814,15 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori leads the group away from the copied prints; the compass remains covered; no pursuer is identified. Stage Shiori only where the action requires them; keep the stated contact point and spatial relation legible. BG level follows the existing scene master; preserve the established camera axis.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori leads the group away from the copied prints; the compass remains covered; no pursuer is identified.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** wrapped compass, copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain. Vertical 9:16. Shiori leads the group away from the copied prints; the compass remains covered; no pursuer is identified.. Location: Abyss ridge / narrow shelter approach; time unknown. Visible: Shiori. Props: wrapped compass, copied footprints. One readable instant, restrained acting, no text.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori leads the group away from the copied prints; the compass remains covered; no pursuer is identified. Visible characters: Shiori. Keep all props and geography limited to the source beat; no extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
