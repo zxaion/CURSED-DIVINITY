@@ -137,7 +137,7 @@ Akira looks at the empty witness line on the clerk's form.
 He says, "We don't get to keep every answer."
 
 ### Panel 44
-The group holds position while the resident finishes the task. No one claims the missing information or extends the agreement beyond its written terms.
+The clerk folds the unsigned form and carries it away. The resident leaves without giving a name.
 
 ### Panel 45
 Aoi replies, "We don't get to keep the witness, either."
