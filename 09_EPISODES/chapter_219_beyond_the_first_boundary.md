@@ -131,22 +131,23 @@ Kael looks toward the deeper ridge. He keeps his position beside the portable fr
 Smoke drifts across the next marker and hides its lower edge. No further route detail can be read.
 
 ### Panel 41
-Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work.
+Shiori leads the group along the permitted outer approach. The path narrows between the wall and a raised stone lip; she keeps the portable frame behind the marked settlement line.
 
 ### Panel 42
-One resident resumes carrying water. The other watches the frame rather than the travelers.
+The frame's lower foot catches against the raised lip at the bend. The group stops before the flexed brace takes more strain.
 
 ### Panel 43
-Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group.
+Kael reaches toward the frame to lift its lower side. Shiori raises a hand to stop him; twisting the already flexed brace could worsen the damage.
 
 ### Panel 44
-Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable.
+Akira looks from the narrow bend to the frame. His right hand stays open at his side. **Akira:** "The path has formally declined our equipment."
 
 ### Panel 45
-The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
+Shiori orders the frame backed out to the broad outer shelf. The group gives up the shelter approach for now rather than separating from the frame or forcing its damaged brace.
 
 ## End-state
-- The group reaches the outer boundary of an inhabited region and receives limited permission to approach its outer shelter; no settlement entry or escort is granted.
+- The group reaches the inhabited outer shelf and receives limited permission to approach the outer shelter. The narrow approach catches the damaged frame; the group backs out to the broad outer shelf rather than forcing the brace or separating from the frame.
+- No settlement entry, escort, or help finding Amaya is granted. The group has not reached or entered the outer shelter.
 - A further cadence marker is visible beyond the wall, but its final stroke is obscured. It indicates a continuing route lead, not Amaya's location.
 - The one-marker repair obligation from CH218 remains outstanding. The temporary anchor stone was retained by its custodian and is not available for reuse.
 - The relay cadence remains infrastructure evidence, not a personal locator; the copied footprint trail remains separate and unattributed.
