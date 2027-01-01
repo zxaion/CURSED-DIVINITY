@@ -373,7 +373,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Amaya stands alone beside the half-closed door. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-2. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Amaya stands alone beside the half-closed door. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -393,7 +393,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-3; reason: spatial orientation or cause-and-effect is necessary; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Her expression is distorted by the basin. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -407,7 +407,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Her expression is distorted by the basin. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-3. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Her expression is distorted by the basin. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1053,7 +1053,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: The scene cuts to Amaya alone in an unidentified, visually unlocatable room. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-3. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: The scene cuts to Amaya alone in an unidentified, visually unlocatable room. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1073,7 +1073,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1087,7 +1087,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1107,7 +1107,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: On a fresh scrap, she lays out the three observed beats: registration, command, resistance. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1121,7 +1121,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: On a fresh scrap, she lays out the three observed beats: registration, command, resistance. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: On a fresh scrap, she lays out the three observed beats: registration, command, resistance. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1141,7 +1141,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: She leaves the interval between command and resistance blank. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1155,7 +1155,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She leaves the interval between command and resistance blank. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She leaves the interval between command and resistance blank. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1175,7 +1175,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Her pencil hovers over the gap; she starts to add a duration, then stops. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1189,7 +1189,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Her pencil hovers over the gap; she starts to add a duration, then stops. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Her pencil hovers over the gap; she starts to add a duration, then stops. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1223,7 +1223,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Amaya crosses out the unsupported duration before the mark can become a claim. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: Amaya crosses out the unsupported duration before the mark can become a claim. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1243,7 +1243,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: She folds the scrap around the incomplete sequence and keeps it separate from the original. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1257,7 +1257,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She folds the scrap around the incomplete sequence and keeps it separate from the original. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: She folds the scrap around the incomplete sequence and keeps it separate from the original. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
@@ -1277,7 +1277,7 @@
 
 **5. Composition / blocking:** Object, architecture or reaction crop; do not invent a visible speaker. Background BG-1; reason: close-up or prop carries the beat; anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Keep character linework dominant and simplify nonessential architecture.
 
-**6. Character identity / exact approved refs:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Apply exact approved face, hair, eyes, proportions and canonical outfit. Dialogue-only speakers remain off-panel unless staged. No invented costume or character.
+**6. Character identity / exact approved refs:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove. Show clear anatomy and contact points; no extra gesture or contact. Akira's medical restrictions persist; no strenuous action or power output.
 
@@ -1291,7 +1291,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no dialogue/narration/SFX specified in this panel block. Lettering separate; no text, balloons, captions, legible writing or SFX inside generated art.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, confident indigo-brown linework, two-step cel shadows, dry-brush edges, painterly gouache environment, cool blue-violet shadows and warm bounce light. Background BG-1. No text, balloons, captions, logos, watermark or embedded SFX.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon scroll paneling, 9:16. Depict exactly one instant: The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove. Setting anchor: Court: channel boundary, basin, outer step, arch and western rim. Amaya intercut: NONE — LOCATION INTENTIONALLY UNLOCATABLE. Visible approved refs: Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png
 
 **14. Negative prompt / prohibitions:** No invented action, character, costume, prop, architecture, symbol, mechanism, supernatural glow, portal, realm crossing, Veil clue, special-character clue, Amaya location clue, readable text, watermark, speech balloon or lettering. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Do not turn remembered imagery into objective recording or current Amaya appearance.
 
