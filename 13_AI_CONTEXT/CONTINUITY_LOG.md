@@ -2600,3 +2600,7 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - All 450 continuity handoffs now preserve established location, screen axis, character side, outfit, injury and named prop state, with only source-stated changes.
 - Structural and source check: 45 panels / 720 fields per chapter; 45 action and 45 motion fields per chapter; all ten visual-lock source hashes match current master scripts.
 - No episode script, dialogue, approval entry, canon premise, power mechanic or character-state event changed. This is text specification QA only; rendered-art QC and final reader audit remain open.
+
+### Boundary verification — 2027-01-02
+- Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
+- Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
