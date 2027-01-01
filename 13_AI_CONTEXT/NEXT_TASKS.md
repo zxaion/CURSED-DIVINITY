@@ -1988,3 +1988,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Create 16-field visual locks and panel-by-panel character visibility matrices after story revision and approval.
 - [ ] Artwork, lettering, rendered-image QC, archival, chapter completion and publication/release remain pending.
 - **Next writing batch:** Chapters 221–230, Arc B — The Quiet Country. Enter the settlement only under local supervision; preserve internal disagreement and avoid treating residents as a single faction.
+
+
+## CH151–152 visual production closeout — 2027-01-01
+- [x] Read the active CH150–153 source scripts and relevant canon / character-state references.
+- [x] Preserve CH151 (45 panels) and CH152 (47 panels) English-master story and dialogue unchanged.
+- [x] Add 16-field visual locks for all 92 panels; exact source script SHAs embedded.
+- [x] Add CH151 and CH152 character visibility matrices with exact approved Amaya, Edmund and Astaroth reference paths; unnamed guards/attendants remain unidentified.
+- [x] Add text-only environment continuity lock for the holding room, passage and Stone chamber.
+- [x] Record pair-level audit, continuity and character-state checkpoints; existing CH151–160 voice cards cover the speaking cast.
+- [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next visual-spec batch:** CH153–154. Preserve Astaroth's account as his perspective, not objective history; no Stone outcome or new power before its scripted cause, condition and cost.
