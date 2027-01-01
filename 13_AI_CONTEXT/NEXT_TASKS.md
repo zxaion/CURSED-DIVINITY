@@ -2526,3 +2526,19 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Amaya's next independent action is due by CH313 at the latest (6–8 chapters after CH305); keep location, captor, route, destination and recipient unknown and do not add a new technique without setup.
 - [ ] Maintain Akira's reflected-perception limitation and medical restrictions; do not reuse the spent Abyss route or repair Kael's equipment without a grounded scene and cost.
 - [ ] Maintain varied 50–70 narrative panel counts; do not pad scenes.
+
+## Saga V — Chapters 311–320 completion (2027-01-02)
+- [x] Script CH311–320 as English-master scene scripts; panel counts 50, 52, 54, 51, 55, 53, 55, 55, 55 and 55 (535 total, varied and within 50–70).
+- [x] Deliver the Sixfold Notice to six realm offices without collapsing their jurisdictional interests.
+- [x] Advance Amaya's independent thread at CH313, eight chapters after CH305, preserving location/captor/route/destination/recipient opacity.
+- [x] Keep the municipal worker's voluntary account narrow, sealed and identity-protected.
+- [x] Show Human Realm consequences through temporary service-lane evacuation without confirming a threshold or forcing Akira into combat.
+- [x] Restore the omitted Compulsory Oaths refusal context without excusing coercion or inventing affected identities.
+- [x] Close Arc A at CH320 with no emergency mandate; begin Arc B at CH321.
+
+### Immediate next batch — CH321–330
+1. Open the Sixfold Dissent arc with six seats and incompatible priorities.
+2. Introduce Renji Takamura as an independent order-first ideological rival; he is not a realm delegate, faction subordinate or presumed Astaroth loyalist.
+3. Give each realm a specific interest and internal disagreement; do not write six monolithic factions.
+4. Keep Akira's medical restrictions, reflected-perception limitation and power progression intact.
+5. Amaya's next independent action is due by CH321–329; preserve all location and recipient boundaries.
