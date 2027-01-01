@@ -318,3 +318,61 @@
 - Amaya's last active captivity chapter in this batch is CH158. Track the next meaningful independent Amaya decision within the CH164–166 window; do not reveal her location or connect her to Akira's anomalies without evidence.
 - Existing CH151_160_CHARACTER_VOICE_CARDS.md remains sufficient; no new speaking character or voice card is required.
 - **Per-chapter verdict:** CH159 — REVISI RINGAN; CH160 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
+
+
+## Pair-level review — CH161–162 (2027-01-02)
+
+### CH161 — The Second Origin
+**Verdict: REVISI RINGAN.** The survey produces a concrete discovery and a cautious route hypothesis, but the relationship between the second curve, the damaged SOLARIUS accession and the newly exposed slope needs strict visual separation. The CANON script is retained unchanged in this production synchronization.
+
+1. **What does Akira want?** He wants to determine whether the second lunar reading points to a real route beyond the known archive passage, while comparing it with the damaged SOLARIUS accession (P08–15, P20–26).
+2. **What blocks him?** The two alignments are not yet a confirmed route, the inscriptions differ despite broad symmetry, and the slope/stone ledge is physically unstable (P04–15, P20–24, P35–39).
+3. **What choice does he make, and what does it cost?** He refuses to lift the cracked plate before Shiori maps its position, leaving the object untouched and accepting a slower investigation rather than risking damage or an unsafe move (P24–27, P32–34, P43–44); no physical cost is confirmed.
+4. **What changes by the end?** The second Origin becomes a plausible direction on the survey, but remains an unverified possibility rather than an accessible route or Akira power (P30–34, P39–45).
+5. **What moment will readers remember?** The cracked plate carries two incomplete circular paths, one old and darkened, the other interrupted cleanly (P24, P30–33).
+6. **Why continue to the next chapter?** The unstable slope and second reading lead the team toward a slower route and the sanctuary revealed in CH162 (P35–45; CH162 P01–12).
+
+**Three largest issues**
+- **P12–15:** The broad symmetry between the stone shapes and damaged SOLARIUS accession risks implying lineage or power inheritance. **Impact:** readers may assume the Second Origin is Akira's next form. **Fix:** maintain the difference in inscriptions and Seraphine's explicit caution; visually avoid shared glow, identical glyphs or an activation response.
+- **P20–34:** The groove, folded cloth and cracked plate are a sequence of discoveries, but the plate's relation to the two curves is still only spatial. **Impact:** a too-explicit visual could turn the object into a solved diagram. **Fix:** show the recessed edge and plate position clearly, but leave the two incomplete paths uninterpreted; no lifting, turning or touching.
+- **P35–45:** The scrape and rolling pebble create a threat beat without revealing a figure. **Impact:** a hidden enemy could be implied by a silhouette or eye glint that the script does not establish. **Fix:** keep the source off-screen and ambiguous; the only visible movement is the pebble and loose slope material.
+
+**Three strengths to preserve**
+- **P01–11:** The second alignment becomes a spatially legible route question through Shiori's survey rather than exposition.
+- **P24–34:** Akira asks the team not to lift the plate, and the interrupted circle creates a strong mystery image without solving it.
+- **P35–45:** The slope warning makes the team's slower route a practical response, not an arbitrary delay.
+
+### CH162 — The Moonlit Sanctuary
+**Verdict: REVISI RINGAN.** The sanctuary is a satisfying physical discovery with a strong final image, while the residual gauge reading and incomplete inscription must not be overstated as proof of occupancy, builders or function.
+
+1. **What does Akira want?** He wants to establish whether the newly found structure is the sanctuary suggested by the second lunar reading and whether it is empty or still active (P03–13, P18–22).
+2. **What blocks him?** The gauge shows only residual activity, the arch has no visible mechanism, the inscription is only partly understood, and his right hand trembles while he holds the notebook (P12–28, P29–33).
+3. **What choice does he make, and what does it cost?** He pauses before the arch and does not step onto the central plinth; he lets Reina take the notebook and accepts carrying the map instead (P29–33, P43–45). The cost is a practical concession to his unresolved hand impairment, not a new injury.
+4. **What changes by the end?** The team finds and enters a local Human Realm sanctuary-like court, but its purpose, builders and occupancy remain unknown and no stable threshold is detected (P35–46).
+5. **What moment will readers remember?** The sheltered court contains moon-shaped channels even though the morning sky has no moonlight (P35–37).
+6. **Why continue to the next chapter?** The team enters together while keeping the arch in view, with the structure's purpose still unread and its channels unexplained (P43–46; CH163 P01 onward).
+
+**Three largest issues**
+- **P18–22:** The gauge's one needle shift and Seraphine's wording could be read as proof someone is inside. **Impact:** residual activity may be mistaken for a living guardian or active portal. **Fix:** keep the needle movement brief and modest; preserve Seraphine's cautious distinction between residual activity and occupancy.
+- **P23–28:** Miko recognizes a family of marks but cannot read the sentence. **Impact:** a fully legible inscription could accidentally reveal a translation or builder identity. **Fix:** show only two repeated marks; all remaining inscription stays worn and unreadable.
+- **P29–33:** Akira's trembling right hand and notebook transfer are important but easy to stage incorrectly. **Impact:** a firm grip or unguarded action could contradict his medical state. **Fix:** show the tremor before Reina takes the notebook; Akira then carries the map without implying recovery or new fine-motor control.
+
+**Three strengths to preserve**
+- **P11–22:** The arch and gauge provide a clear distinction between physical access, residual activity and unknown occupancy.
+- **P29–33:** Reina's practical assistance and Akira's dry reply preserve their relationship without a sentimental speech.
+- **P35–46:** The moon-shaped channels under a moonless morning sky create a memorable sanctuary image; the team enters cautiously without claiming a function.
+
+### Shared continuity / production check
+- CH161 has 45 sequential narrative panels; CH162 has 46. Both meet the 45–70 main-chapter requirement.
+- Both English-master scripts remain unchanged. Added 45 × 16 = 720 and 46 × 16 = 736 visual-lock fields (1,456 total), plus 45- and 46-row script-derived visibility matrices.
+- CH161's translucent survey, old seven-recess sketch, scale marker, mineral dust, folded cloth, groove and cracked plate remain distinct objects. The plate is not lifted; its two incomplete paths remain uninterpreted.
+- CH161's broad symmetry with the damaged SOLARIUS accession does not establish lineage, access, activation or a new transformation. No TSUKUYOMI awakening or new Akira ability.
+- The scrape above the slope and rolling pebble do not establish an attacker, guardian, observer or creature. No figure appears.
+- CH162's sanctuary is a local Human Realm ruin. The arch has no door, hinge or visible mechanism; the gauge detects residual activity only, not an active passage or confirmed occupancy. No stable threshold or realm boundary.
+- The inscription remains partially unreadable. Miko recognizes a family of marks, not a full sentence or builder identity.
+- Akira's right-hand tremor and existing medical restrictions persist; Reina takes his notebook. No recovery, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- The moon-shaped channels are dry; there is no moonlight in the morning sky. The empty plinth remains untouched in CH162.
+- CH163's guardians are not introduced early in CH161–162. The three figures only emerge in CH163 P04; no statue movement, guardian silhouette or hint should be inserted before that panel.
+- Amaya has no independent scene in CH161–162. Her last action remains CH158; preserve the planned independent development window CH164–166, without revealing her location or linking her to the Second Origin.
+- No Veil clue, special-character identity clue, new faction, facility route, realm crossing or Amaya location is introduced.
+- **Per-chapter verdict:** CH161 — REVISI RINGAN; CH162 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
