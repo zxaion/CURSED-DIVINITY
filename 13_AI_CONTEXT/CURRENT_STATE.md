@@ -2897,3 +2897,10 @@ Last updated: 2027-01-01
 - Amaya's independent thread advances at CH321 and again at CH329, preserving the unidentified room and unknown captor, route, destination and recipient. She keeps each pulse measurement separate; no new Lunar Authority technique is used.
 - Renji's text dossier is at `04_CHARACTERS/renji_takamura.md`. No approved visual sheet was found; exact appearance and visual lock remain unavailable.
 - Next work: fully rewrite CH322–330 as drawable scenes before proceeding to CH331–340. Keep the six realm interests distinct and preserve the Custodians' unresolved split.
+
+
+## Saga V — Arc B scripting checkpoint (2027-01-02)
+- CH321 remains assistant-authored under delegated authority; publisher review and artwork gates are separate.
+- CH322–330 have been expanded from repetitive scaffolds into scene-level English master scripts: CH322 52 panels; CH323 54; CH324 51; CH325 55; CH326 53; CH327 55; CH328 55; CH329 55; CH330 55.
+- CH329 retains Amaya's independent, location-opaque measurement beat. No captive location, route, captor, destination or recipient is disclosed.
+- CH330 leaves existing local authorities in place; central emergency command is not restored. Artwork, lettering, visual locks and publication remain separate pending gates.
