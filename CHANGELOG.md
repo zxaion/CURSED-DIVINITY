@@ -2197,3 +2197,10 @@
 - Appended six-question audits, three principal issues and three strengths per chapter to the CH181–190 story audit.
 - Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
 - English master scripts unchanged. No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
+
+## 2027-01-02 — CH187–188 visual specification
+- Added 16-field visual execution locks for CH187 (46 panels / 736 fields) and CH188 (46 panels / 736 fields), embedding exact source script SHAs.
+- Added script-derived character visibility matrices (46 rows each) and shared sanctuary / prop continuity lock.
+- Appended six-question audits, three issues and three strengths per chapter to CH181–190 story audit.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
+- English master scripts unchanged. No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
