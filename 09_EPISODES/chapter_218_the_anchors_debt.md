@@ -140,7 +140,7 @@ Akira lands hard and catches frame with left hand
 anchor stone shifts
 
 ### Panel 45
-watcher removes it before crack spreads.
+Aoi confirms the copied slate entry; the watcher keeps the original; the group has crossed with one specific unpaid service obligation.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
