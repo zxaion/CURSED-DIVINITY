@@ -151,13 +151,13 @@ Akira asks for the clean original. Reina keeps one finger on it and says the bro
 ### Panel 48
 The broker looks at the slip again instead of asking.
 
-### Panel 43
+### Panel 49
 Shiori takes the party toward the public shelter. No agreement is signed.
 
-### Panel 44
+### Panel 50
 Reina watches them leave. She turns the original slip so the cancellation clause faces the broker.
 
-### Panel 45
+### Panel 51
 Akira glances back once. The broker is still reading.
 
 ## End-state
