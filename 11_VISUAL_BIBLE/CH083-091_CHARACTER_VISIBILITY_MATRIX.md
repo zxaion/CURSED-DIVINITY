@@ -80,8 +80,8 @@
 | CH084-P29 | Yuto Takamine | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png | None | Arcane Academy command / response coordination room; exact time not specified. |
 | CH084-P30 | No named recurring character | No recurring-character sheet | unnamed technician | Arcane Academy command / response coordination room; exact time not specified. |
 | CH084-P31 | No named recurring character | No recurring-character sheet | None | Lecture Hall E-3, east wing; exact time not specified. |
-| CH084-P32 | No named recurring character | No recurring-character sheet | anonymous student | Lecture Hall E-3, east wing; exact time not specified. |
-| CH084-P33 | No named recurring character | No recurring-character sheet | unnamed campus marshal | Lecture Hall E-3, east wing; exact time not specified. |
+| CH084-P32 | No named recurring character | No recurring-character sheet | None — voice only, off-panel | Lecture Hall E-3, east wing; exact time not specified. |
+| CH084-P33 | No named recurring character | No recurring-character sheet | None — voice only, off-panel | Lecture Hall E-3, east wing; exact time not specified. |
 | CH084-P34 | No named recurring character | No recurring-character sheet | None | Lecture Hall E-3, east wing; exact time not specified. |
 | CH084-P35 | Daichi Moriyama | New character/Daichi Moriyama.png | None | Lecture Hall E-3, east wing; exact time not specified. |
 | CH084-P36 | Maren Whitlock | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png | None | Lecture Hall E-3, east wing; exact time not specified. |
