@@ -152,7 +152,7 @@ He looks toward the window.
 
 ### Panel 44
 Elowen studies him.
-**ELOWEN:** We don't know what it answered.
+**ELOWEN:** What did you ask it?
 
 ### Panel 45
 A faint gold trace fades from the monitor.
