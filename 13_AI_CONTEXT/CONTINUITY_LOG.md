@@ -2422,3 +2422,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH186's original lunar sheet remains intact and returns to its concealed lining; partial copy stays blank at final stroke; rejected strip remains separate. Margin note changes from “SECOND INTERVAL FAILED” to “SECOND INTERVAL UNSUPPORTED”.
 - CH186 remains location-opaque: no architecture, signage, map, external landmark, captor, speaker, route, destination or recipient. Unseen shadow source is not identified.
 - Amaya's decision is independent of the sanctuary case and Akira's TSUKUYOMI. The 14-chapter gap after CH172 P47–50 is retained as a cadence issue, not concealed by invented scenes.
+
+## CH187–188 continuity lock — 2027-01-02
+- CH187 recovered lunar katana case is placed on padded table and remains sealed / unbroken; no opening, blade exposure, crest or provenance clue. Weight measured without opening.
+- Akira's own katana remains sheathed at his side; guard and wrap unchanged. Two faint metallic ticks occur once and do not repeat. Gauge has no response; no light, resonance, vibration visualization, bond, recognition, awakening or activation.
+- Team preserves current spacing. Reina shifts Akira's chair to face away from the case; he accepts. Akira remains medically restricted with right-hand tremor and left-forearm injury.
+- CH188 faint spiritual trace is registered by the gauge but imperceptible to Akira. Shiori checks marker position against floor seam; marker shifts and gauge follows. Opaque cap returns gauge to baseline; trace is no longer under test.
+- Akira's right-hand tremor persists; pulse elevated then settling; vision clears after quiet interval. No diagnosis of sensory deficit and no causal link to TSUKUYOMI, CH159–160 memory or soul-response anomalies.
+- Amaya CH186 remains separate and location-opaque. CH176 Dream Eater exit defect remains unresolved.
