@@ -177,7 +177,7 @@ The drawer remains locked. The Name-Eater is gone from sight, not destroyed.
 - Its observed effect requires a visible false record and someone speaking the false version; it causes nearby witnesses to misrecognize the target temporarily, but does not alter the target's body, erase their identity or permanently remove memory.
 - Its effective range is limited to roughly one room's width around the exposed record; it does not pursue beyond the marked record area.
 - Covering and separating the copied slip interrupts the immediate effect. A living witness using their own recognition can resist the confusion.
-- The Name-Eater is not destroyed, controlled or fully understood; its origin and wider limits remain OPEN.
+- The Name-Eater is not destroyed, controlled or fully understood; its origin, tag replenishment and wider limits remain OPEN.
 - Tarin and family remain together. The copied slip stays locked away under the keeper's control.
 - Akira remains medically restricted and does not activate a power in this chapter.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
