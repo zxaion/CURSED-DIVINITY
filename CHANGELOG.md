@@ -2072,7 +2072,7 @@
 - 2027-01-01: Added Chapters 151–160 (478 narrative panels) as assistant-authored CANON. Amaya's captivity arc now includes the first verified bounded Stone Nullification and the failed Threefold Offering operation; her threshold intervention carries a precision cost and does not free the Bound Witness. Akira's memory gap and Seraphine's incomplete soul-response reading remain unexplained. Visual locks, artwork and release gates remain pending.
 
 ## 2027-01-01 — Chapters 161–170
-- Added ten English-master scripts (456 narrative panels), story audit and character voice cards.
+- Added ten English-master scripts (458 narrative panels), story audit and character voice cards.
 - Added the Moonlit Sanctuary and bounded Lunar Guardian observation; advanced Akira's memory trial without confirming memory loss.
 - Amaya's earlier withheld lunar stroke gains one concrete spacing correspondence; no protected location or recipient information is exposed.
 - Recovered a sheathed lunar weapon; Akira's katana gives two faint proximity ticks without activation.

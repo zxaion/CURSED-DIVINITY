@@ -1872,7 +1872,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 ## Chapters 161–170 closeout — 2027-01-01
 
-- [x] Write Chapters 161–170 as English-master assistant-authored CANON (456 narrative panels; 45–48 each).
+- [x] Write Chapters 161–170 as English-master assistant-authored CANON (458 narrative panels; 45–48 each).
 - [x] Discover the local Moonlit Sanctuary and introduce bounded, non-hostile Lunar Guardian behavior.
 - [x] Advance Akira's memory trial through personal scenes, with temporary sequence confusion but no confirmed memory loss or restoration.
 - [x] Give Amaya's withheld lunar stroke one concrete geometric test without revealing protected information.

@@ -138,7 +138,7 @@
 
 ## Chapters 161–170 — written script record (2027-01-01)
 
-- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 456 narrative panels total.
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 458 narrative panels total.
 - **Story audit:** REVISI BESAR before visual production.
 - **Artwork approval:** NONE ADDED. No creator approval is implied for generated artwork, lettering/layout, final visual QC, binary archival, chapter completion or publication/release.
 - **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.

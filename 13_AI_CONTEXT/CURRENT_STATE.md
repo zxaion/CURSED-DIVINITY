@@ -2271,7 +2271,7 @@ Last updated: 2027-01-01
 - Visual locks and character visibility matrices for Chapters 141–160 remain pending; artwork and release gates remain separate.
 
 ## Chapters 161–170 — 2027-01-01
-- [x] Ten English-master scripts committed as assistant-authored CANON under delegated authority (456 narrative panels).
+- [x] Ten English-master scripts committed as assistant-authored CANON under delegated authority (458 narrative panels).
 - [x] Story audit and character voice cards added.
 - [x] Character-state and continuity records synchronized.
 - [ ] Revise the basin-trial repetition before visual production.
