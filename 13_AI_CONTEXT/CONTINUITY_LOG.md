@@ -2453,3 +2453,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH193: Amaya refuses to complete the fourth ritual interval. Original lunar sheet stays concealed and untouched; copy remains with Astaroth. Pressure mark remains incomplete and unreadable. Guard is unnamed and only partially visible. Location / route / destination / recipient remain unknown.
 - CH194: Court map establishes a proposed local relocation route to a wider alcove inside the same sanctuary court. Case does not move; empty cradle must be built and tested first. Loose flagstone is bridged by a board in the plan. Reina rests; no lift begins.
 - Preserve Akira's medical restrictions, Reina's ankle strain, Kael's drained gauntlet, closed outer seal and fractionally raised inner latch. No new sound, power, Stone event, realm crossing, Veil clue or statue event.
+
+
+## CH195–196 continuity lock — 2027-01-02
+- CH195 empty cradle is built and tested before the case is approached. One support block rocks; rear rail is shifted; one side block slips under sandbag load; reset plus second wedge allows final level pass. Case remains untouched.
+- Corner assignments: Kael front-left, Shiori front-right, Miko rear-left, Reina rear-right. Aoi watches seal; Akira calls route from map; Seraphine monitors team.
+- CH196 case is lifted fractionally onto the non-wheeled padded cradle; rails slide on floor, not wheels. It advances only a few inches past the first floor seam. Outer seal remains closed/unchanged; inner latch fractionally raised; gauge baseline.
+- CH196 P40 one faint internal rattle; all stop; sound does not repeat. No cause inferred and no link to Akira's katana tick or prior latch click.
+- Reina's ankle strain persists; team stops when it tightens. Akira remains seated and medically restricted; Kael's gauntlet remains drained.
+- CH197 opens with case in inner alcove despite CH196 showing only a few inches of movement. This is a continuity bridge to address in CH197; no unseen movement is to be implied as a shown event.
