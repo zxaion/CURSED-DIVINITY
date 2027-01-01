@@ -973,11 +973,8 @@
 3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.
 
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Background level: **BG-1**. Reason: retain only spatial cues needed to read the action.
-
-6. **Character identity and appearance:** No named recurring character visible. Other visible roles: anonymous student. Generic roles receive no invented names or signature accessories. No recurring-character sheet reference required.
-
-
+5. **Composition and blocking:** Foreground: the source-named speaker grille / room display. Midground: no visible person; the speaker is off-panel. Background: the established E-3 interior cue. Do not add a student or marshal silhouette. Background level: **BG-1**. Reason: this is a voice-only beat.
+6. **Character identity and appearance:** No character visible. The anonymous speaker is heard off-panel only; do not depict a face, body, reflection or silhouette.
 7. **Pose and action:** A student asks from inside. One captured instant; preserve exact hand, limb, prop contact, weight and direction stated. Do not add a second action.
 
 8. **Expression and performance:** Follow the source's visible action and dialogue. Use restrained, readable brows, eyelids, pupils, gaze and mouth; no generic shock, confidence or triumph. NONE for prop-only shots.
@@ -989,8 +986,7 @@
 11. **Motion and effects:** NONE.
 
 12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
-13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student asks from inside. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
-
+13. **Image-generation prompt:** Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon insert. Exact beat: A student asks from inside. Show the empty Lecture Hall E-3 interior and the source-named speaker/display only. No visible student, marshal, face, body or silhouette. Neutral emergency practical lighting, minimal BG-1. No captions, balloons, readable incidental text, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
 15. **Continuity handoff:** Previous: The speaker in E-3 clicks on. Current: A student asks from inside. Next: A marshal answers through the speaker. Preserve cast, location, injuries, props and knowledge; no unshown recovery, access or ability.
 
@@ -1004,11 +1000,8 @@
 3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.
 
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/door/display. Midground: unnamed campus marshal only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Background level: **BG-1**. Reason: retain only spatial cues needed to read the action.
-
-6. **Character identity and appearance:** No named recurring character visible. Other visible roles: unnamed campus marshal. Generic roles receive no invented names or signature accessories. No recurring-character sheet reference required.
-
-
+5. **Composition and blocking:** Foreground: the source-named speaker grille / room display. Midground: no visible person; the speaker is off-panel. Background: the established E-3 interior cue. Do not add a student or marshal silhouette. Background level: **BG-1**. Reason: this is a voice-only beat.
+6. **Character identity and appearance:** No character visible. The anonymous speaker is heard off-panel only; do not depict a face, body, reflection or silhouette.
 7. **Pose and action:** A marshal answers through the speaker. One captured instant; preserve exact hand, limb, prop contact, weight and direction stated. Do not add a second action.
 
 8. **Expression and performance:** Follow the source's visible action and dialogue. Use restrained, readable brows, eyelids, pupils, gaze and mouth; no generic shock, confidence or triumph. NONE for prop-only shots.
@@ -1020,8 +1013,7 @@
 11. **Motion and effects:** NONE.
 
 12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
-13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A marshal answers through the speaker. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: unnamed campus marshal. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed campus marshal only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
-
+13. **Image-generation prompt:** Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon insert. Exact beat: A marshal answers through the speaker. Show the empty Lecture Hall E-3 interior and the source-named speaker/display only. No visible student, marshal, face, body or silhouette. Neutral emergency practical lighting, minimal BG-1. No captions, balloons, readable incidental text, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
 15. **Continuity handoff:** Previous: A student asks from inside. Current: A marshal answers through the speaker. Next: The room absorbs the answer. One student looks at Nao's empty desk, then sits. Preserve cast, location, injuries, props and knowledge; no unshown recovery, access or ability.
 
