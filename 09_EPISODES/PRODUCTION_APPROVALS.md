@@ -167,3 +167,11 @@
 - **Continuity:** Akira remains medically restricted; no repeatable TSUKUYOMI, SOLARIUS, NULL GENESIS, training or combat clearance. Case remains sealed and unidentified. Amaya's location and recipient remain undisclosed. Reina's ankle strain and Kael's drained gauntlet remain unresolved.
 - **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 201–210 — written script record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON English-master scripts; 459 narrative panels (45–47 per chapter).
+- **Story scope:** Route evidence is verified without inventing a Chapter 197 signal; the team authenticates the three crossing requirements and enters the Abyss; arrival separation, environmental pressure, relay-mark discovery, identity-record discrepancy and first local boundary contact follow.
+- **Continuity:** Akira remains medically restricted and declines SOLARIUS output. No new transformation, repeatable TSUKUYOMI or NULL GENESIS activation. The Abyss crossing has no established return route. Amaya remains location-opaque. Boundary watchers are unidentified; no settlement access or faction is established.
+- **Visual specification:** 16-field locks and character visibility matrices remain pending.
+- **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.

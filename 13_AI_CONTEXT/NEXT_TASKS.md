@@ -1918,3 +1918,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Matching 16-field visual locks and panel-by-panel character visibility matrices remain pending.
 - [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate pending gates.
 - **Next writing batch:** Chapters 201–210. Begin Saga IV — The Shattered Covenant, with the team returning to the archive approach and pursuing the Stone evidence path; preserve all unresolved identities and avoid opening the sealed case without earned cause.
+
+
+## Chapters 201–210 closeout — 2027-01-01
+- [x] Write ten English-master scripts for Chapters 201–210 (459 narrative panels; all within 45–70).
+- [x] Correct the Saga IV roadmap's false reference to a Chapter 197 signal; Chapter 197 contains route-watch logistics only. The scripts use registry route evidence, not a personal signal.
+- [x] Establish and execute a constrained Human Realm-to-Abyss crossing using Origin Anchor, authenticated Destination Signature and Threshold Window.
+- [x] Preserve Akira's medical restriction; reject SOLARIUS output without earned clearance.
+- [x] Advance Amaya's independent thread in Chapters 203 and 208 without revealing her location or captor route.
+- [ ] Create matching 16-field visual locks and panel-by-panel character visibility matrices after story audit.
+- [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain pending.
+- **Next writing batch:** Chapters 211–220, continue Arc A — The Threshold Below. The route instrument may prove obsolete; preserve the local watchers' limited terms and do not invent a safe return route.

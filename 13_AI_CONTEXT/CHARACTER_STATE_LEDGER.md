@@ -629,3 +629,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Reina Ashford:** Ankle strain remains unresolved; she guides the relocation only within her limits and does not pursue or lift beyond her stated capacity.
 - **Kael Veyron:** Gauntlet charge remains drained; he uses leverage and physical support during the case relocation.
 - **Recovered lunar weapon/case:** Remains sealed, with unknown provenance, owner and function. Inner latch remains slightly raised. The click and Akira's earlier metallic tick remain unlinked and unreproduced. Case is moved within the same sanctuary court to a level padded cradle in the inner alcove.
+
+
+## Chapters 201–210 character-state update — 2027-01-01
+- **Akira Kurogane:** Continues under medical restriction with right-hand tremor and episodic visual strain. He accompanies the Chapter 204 crossing as a noncombat traveler under Seraphine's observation; this is not medical clearance, training clearance or combat clearance. He declines a proposed SOLARIUS test in Chapter 207. No SOLARIUS, TSUKUYOMI or NULL GENESIS activation occurs.
+- **Amaya Kurogane:** Chapter 203 identifies a copied boundary mark whose final stroke was altered; she conceals her original and gives Astaroth no destination. Chapter 208 rejects a copied mark with a missing lower hook. Both intercuts remain location-opaque; no captor, route, destination, recipient or additional speaker is revealed.
+- **Crossing:** Chapter 204 confirms a Human Realm-to-Abyss crossing using an Origin Anchor, authenticated Destination Signature and brief Threshold Window. Travelers arrive separated within a limited zone. No time displacement, safe return route or automatic return is established.
+- **Abyss:** Environmental pressure causes temporary spatial and sensory uncertainty, not identity erasure. The relay groove is physically observed but its active function and source remain unverified. Three local boundary watchers remain unidentified and do not grant settlement access.
+- **Reina / Miko:** Remain in the sanctuary court with the sealed lunar case; Reina's ankle strain remains unresolved. Kael's drained gauntlet remains without recharge.

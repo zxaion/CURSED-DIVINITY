@@ -2194,3 +2194,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains medically restricted; TSUKUYOMI is not repeatable on command. Reina's ankle strain and Kael's drained gauntlet remain unresolved.
 - No Stone activation, Threshold Opening, realm crossing, attacker identity, Avelune faction, Veil clue, statue event or special-character identity clue.
 - Next objective: return toward the archive records while maintaining the case's seal and the separate evidence tracks.
+
+
+## 2027-01-01 — Chapters 201–210
+- Chapters 201–203 verify the route requirements separately: sanctuary court Origin Anchor, authenticated receiving Destination Signature, and a brief Threshold Window. A repeated registry cadence is treated as route notation, not a personal signal or locator.
+- Chapter 197 contains no signal. The Saga IV roadmap's earlier reference to a signal from Chapter 197 was corrected to route evidence; the episode scripts remain the authority for what occurred.
+- Chapter 204 confirms a Human Realm-to-Abyss crossing. Travelers arrive separated within a limited zone; no time displacement or return route is established.
+- Chapters 205–208 establish gradual environmental pressure and record discrepancies without identity erasure. The relay groove is observed but its active function is not authenticated.
+- Chapters 209–210 introduce unidentified local boundary watchers. The party repairs a boundary stone and receives only limited permission to approach a sheltered path; no settlement access or alliance is granted.
+- Amaya's Chapter 203 and 208 intercuts advance her independent resistance while preserving location opacity.
+- Akira remains medically restricted and declines SOLARIUS output; no new power activation or clearance occurs.
