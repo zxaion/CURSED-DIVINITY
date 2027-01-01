@@ -2208,3 +2208,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] No case lift / movement before the scripted test passes; preserve the sealed outer seal and fractionally raised inner latch.
 - [ ] Maintain Akira's medical restriction, Reina's ankle strain, Kael's drained gauntlet and CH176 Dream Eater exit-mechanic defect.
 - [ ] Produce six-question audits, 16-field visual locks, visibility matrices and synchronized continuity / state records.
+
+
+## Next production pair — CH197–198 (2027-01-02)
+- [ ] Audit CH197–198 against CH196 ending and CH199 continuation; verify exact source files and approvals.
+- [ ] Priority: bridge CH196's partial move (case only a few inches past first floor seam) to CH197 P01's inner-alcove position with explicit, drawable movement; preserve case orientation and seal state.
+- [ ] Preserve CH196's one-time internal rattle as unexplained and non-repeating; do not attribute it to latch, floor, katana or supernatural cause.
+- [ ] Maintain Akira's medical restriction, Reina's ankle strain and Kael's drained gauntlet; no power activation or blade handling.
+- [ ] Continue Amaya's independent, location-opaque arc only if source timing calls for it; do not invent a link to sanctuary events.
+- [ ] Create six-question audits, 16-field locks, visibility matrices and synchronized continuity/state records; no artwork or publication approval implied.
