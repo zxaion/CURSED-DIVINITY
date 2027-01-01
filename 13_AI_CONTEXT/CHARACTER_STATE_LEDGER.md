@@ -1097,3 +1097,7 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Route:** CH285 residual CH218 anchor signature fails; physical anchor stone remains with custodian. CH286 verifies a new fixed Origin Anchor at the ridge and a Sanctuary Court destination signature. CH289 storm interrupts the window; CH290 the route becomes stable enough for one cycle but the crossing is deferred to CH294.
 - **Equipment:** portable frame remains in Abyss with flexed lower brace; Kael's gauntlet remains drained.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
+
+
+### Amaya cadence additions — CH281 / CH289 / CH297
+- **Amaya:** CH281 records a changing pulse interval in an unidentified room, eight chapters after CH273. CH289 compares the shortened interval and preserves both measurements, eight chapters after CH281. CH297 moves the concealed original to a second hiding fold after the interval shortens, eight chapters after CH289. All actions remain location-opaque; no captor, route, destination or recipient is revealed and no Lunar Authority technique is used.
