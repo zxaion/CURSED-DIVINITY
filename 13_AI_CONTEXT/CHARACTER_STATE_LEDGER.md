@@ -983,3 +983,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - Arrival route no longer visible from ridge; no disappearance or time shift. Sealed lunar case remains in sanctuary court, far behind; no transfer/opening.
 - Akira medical restriction, right-hand tremor, visual strain and left forearm injury persist. Kael's gauntlet drained.
 - Amaya has no intercut in CH209–210. Her last meaningful independent decision was CH208; next due by CH214–216, location opaque.
+
+
+## CH211–220 checkpoint — 2027-01-02
+- **Akira:** Remains medically restricted across the batch; right-hand tremor, episodic visual strain and left-forearm injury persist. He does not fight, train, handle a blade, deliberately activate power or perform strenuous repair. CH212 uses left hand to hold cloth; CH216 stops writing when tremor interrupts; CH217 is rejected at threshold and stays near side; CH218 crosses only after assisted passage and catches frame with left hand. No new ability, cause or permanent exclusion.
+- **Amaya:** CH216 P43–45 independently tears and dissolves her working comparison copy in separate water cups, losing her own measurements while preserving the concealed original. Her location, captor, route, destination and recipient remain unknown. Astaroth is referenced as waiting; his location / visibility is not established by this beat.
+- **Kael:** Gauntlet remains drained. He uses ordinary leverage / handling only. CH216 damaged tripod and cracked clamp are discarded; the frame remains flexed.
+- **Shiori / Aoi:** Continue their established text-only visual fallback; no matching sheets found in inspected BATCH_01–08 folders. Do not invent appearance details.
+- **Unidentified watchers / residents:** CH215 watcher, CH217 far-side figure, CH218 anchor custodian, CH219–220 residents remain unnamed and unidentified. No faction, species, rank, allegiance or motive is established.
+- **Anchor service:** CH218 records exactly one future repair service at the lower shelf marker. No deadline or additional service. The strained anchor stone is retained by its custodian after passage and is unavailable for reuse.
+- **Route / settlement:** CH219–220 reach an inhabited outer boundary shelf. Approach to outer shelter only; no settlement entry, escort, alliance or safe return route. Inner route remains unverified.
+- **Evidence:** Compass bearing obsolete; ridge map remains accurate. Mineral seam produces slight non-repeatable shift. Relay cadence is infrastructure evidence, not personal locator. Copied footprints remain separate and unattributed. Threshold scars show stability risk without a known recovery interval.
