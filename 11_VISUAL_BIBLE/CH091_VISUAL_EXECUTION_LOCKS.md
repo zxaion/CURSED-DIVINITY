@@ -1,6 +1,6 @@
 # CH091 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_091_the_solar_strike.md` — SHA `ba31e432a384de890383e0eabca0bfc3097a43b2`
+**Source master:** `09_EPISODES/chapter_091_the_solar_strike.md` — SHA `5a5439f4499d0a0402609e79ca5e4dedee022392`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
