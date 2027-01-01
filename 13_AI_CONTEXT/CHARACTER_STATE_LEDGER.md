@@ -557,3 +557,15 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Claimant:** The unnamed lineage claimant does not appear in this batch. Their lineage and seal remain unverified.
 - **Zorielle:** Begins observing the group in Chapter 125 from an unshown vantage. No face, location, allegiance, motive, ability or identity details are established.
 - **No Veil appearance or clue, statue event, special-character identity clue, realm crossing, TSUKUYOMI awakening or new Akira transformation is introduced.
+
+
+## Chapters 131–140 character-state update — 2027-01-01
+- **Akira Kurogane:** Remains medically restricted with unresolved Chapter 085 injuries, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain. No combat clearance or deliberate SOLARIUS output. In Chapter 134 he makes an incorrect route call that nearly causes Reina to fall; in Chapter 137 he voices an urge to force an activation but Seraphine stops the attempt before output. No power progression is gained.
+- **Reina Ashford:** Sustains a strained ankle during the failed upper-route crossing in Chapter 134. She continues with guarded movement through Chapter 136 and is not shown fully recovered.
+- **Kael Veyron:** His gauntlet's stored charge is drained by Varkesh in Chapter 132; no repair or recharge occurs. He cooperates with Reina in the retreat while retaining friction with her.
+- **Varkesh:** Appears as a Black Seraphim retrieval weapon. Demonstrated drain affects exposed active constructs along a sustained visible line; an obstruction interrupts one observed instance. Origin, complete mechanics and limits remain OPEN.
+- **Kaito Fujimori:** The hunters demand the copied name fragment, but this does not establish Kaito as their informant or faction member. The named person and his wider allegiance remain unknown.
+- **Amaya Kurogane:** Chapter 137 rejects a copied lunar curve that does not align with the original and preserves the original separately. Her scene remains unsynchronized and locationless; no captor, recipient, route, destination or additional speaker is revealed.
+- **Miko / Aoi / Shiori:** Miko identifies only a partial lunar writing family; Aoi preserves source separation and limits the lineage conclusion; Shiori continues local route mapping without opening a gate.
+- **Chapter 140 knowledge:** Akira and the group receive a bounded comparison supporting a Tsukuyomi bloodline connection to Amaya's family line. They do not learn her location, current condition, captor or the full purpose of the inheritance.
+- **No realm crossing, TSUKUYOMI awakening, new Akira transformation, Veil appearance/clue, statue event or special-character identity clue.**

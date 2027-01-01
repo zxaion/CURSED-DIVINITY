@@ -1831,3 +1831,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Reveal Kaito's withheld copied disposition fragment and personal motive without identifying the named person or proving any faction connection.
 - [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
 - **Next working batch:** Chapters 131–140. Continue from the team's fractured trust after Kaito's disclosure; follow the roadmap's Black Seraphim hunt and Varkesh escalation without making Akira combat-ready or forcing a new transformation.
+
+
+## Chapters 131–140 closeout — 2027-01-01
+- [x] Write Chapters 131–140 as English-master narrative scripts under delegated creative authority (45 panels each except Chapter 140 at 46; 451 panels total).
+- [x] Continue the Black Seraphim hunt and introduce Varkesh as a retrieval threat without making Akira combat-ready.
+- [x] Advance Amaya's independent thread in Chapter 137 through her rejection of an unreliable copied lunar curve while preserving the original.
+- [x] Establish a bounded observed condition for Varkesh's drain: exposed active constructs along a sustained visible line; physical obstruction interrupts the demonstrated effect, not necessarily all uses.
+- [x] Establish the surviving comparison as support for Amaya's Tsukuyomi family-line connection without revealing her current location or condition.
+- [x] Add story audit at `13_AI_CONTEXT/CH131_140_STORY_AUDIT.md`.
+- [ ] Create and verify matching 16-field visual execution locks for all 451 panels and panel-level character visibility matrices.
+- [ ] Complete the next continuity-ledger synchronization and voice-card updates before artwork production.
+- [ ] Artwork, lettering, rendered-panel QC, binary archival, chapter completion and publication remain separate pending gates.
+- **Next writing batch:** Chapters 141–150; continue the Amaya lineage consequence and the search for evidence she is alive, while respecting the Chapter 140 knowledge boundary.

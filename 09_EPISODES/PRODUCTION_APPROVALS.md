@@ -111,3 +111,11 @@
 - **Story scope:** The lower archive reveals household/witness records, an incomplete NULL GENESIS index label, pre-calendar chronology fragments and competing Seven Origins summaries. Mio Tachibana debuts with bounded Borrowed Perspective; the seal fails and Abyssal energy leaks intermittently; the keeper gives a limited account; Akira views one king-memory fragment; Kaito's withheld copied disposition fragment is exposed.
 - **Continuity:** Akira remains medically restricted; no repeat Solar Armor, NULL GENESIS awakening, TSUKUYOMI awakening or realm crossing. Keeper and ancient demonic presence remain distinct. Amaya's Chapter 121 intercut is non-identifying. Zorielle's observation remains off-panel.
 - **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lettering/layout, final visual QC, binary archival, chapter completion or publication/release.
+
+
+## Chapters 131–140 — written canon record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 451 narrative panels total (Chapters 131–139: 45 each; Chapter 140: 46).
+- **Story scope:** Black Seraphim pursuit; Varkesh's bounded energy-drain demonstration; Akira's consequential route error; Reina and Kael's defensive retreat; Amaya's separate rejection of an unreliable lunar copy; collapse of the lower archive route; partial lunar notation and bounded Tsukuyomi family-line confirmation.
+- **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS output, new transformation, realm crossing or deeper-chamber breach. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Kaito is not confirmed as the attackers' informant.
+- **Visual specification:** No 16-field locks or character visibility matrices have yet been added for this batch.
+- **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.

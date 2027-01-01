@@ -2127,3 +2127,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 130 reveals Kaito's withheld copied disposition fragment and the personal reason for his secrecy; no original tablet is removed and the person named remains unidentified.
 - Akira's medical restrictions, injuries, prior NULL TRACE strain and Chapter 110 Solar Armor costs persist. No realm crossing or TSUKUYOMI awakening.
 - No Veil appearance/clue or statue event is added. Artwork and release gates remain separate.
+
+
+## 2027-01-01 — Chapters 131–140
+- Wrote ten English-master scripts (451 narrative panels total) continuing the Lost Kingdom arc from Kaito's disclosure.
+- Black Seraphim attackers pursue the copied disposition fragment; their knowledge does not establish Kaito as their informant.
+- Varkesh demonstrates a bounded drain against exposed active constructs along a sustained visible line. A physical obstruction interrupts the demonstrated instance; this is not a complete ability specification or universal counter.
+- Akira remains medically restricted and does not deliberately activate SOLARIUS. His bad route call in Chapter 134 has a visible consequence; his urge to force an activation in Chapter 137 is stopped before output.
+- Reina's ankle strain and Kael's drained gauntlet persist; no recovery or repair is assumed.
+- Amaya independently rejects an unreliable copied lunar curve in Chapter 137 and preserves her original.
+- Chapter 140's surviving comparison supports a Tsukuyomi bloodline connection to Amaya's family line but does not reveal her current condition or location.
+- The archive route collapses; the original tablets remain behind. No realm crossing, deeper-chamber breach, Veil clue or statue event.
+- Visual execution locks and visibility matrices remain pending; artwork and release gates remain separate.

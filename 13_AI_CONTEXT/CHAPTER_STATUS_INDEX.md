@@ -188,3 +188,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 128 | The Forgotten Guardian | Assistant-authored CANON | 45 | 16-field complete | Pending |
 | 129 | The King's Last Memory | Assistant-authored CANON | 45 | 16-field complete | Pending |
 | 130 | The First Betrayal | Assistant-authored CANON | 45 | 16-field complete | Pending |
+
+
+## Chapters 131–140 — written script status (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 131 | The Black Seraphim's Hunt | Assistant-authored CANON | 45 | Pending | Pending |
+| 132 | The Devourer | Assistant-authored CANON | 45 | Pending | Pending |
+| 133 | A Soul Eater | Assistant-authored CANON | 45 | Pending | Pending |
+| 134 | The Unbreakable Will | Assistant-authored CANON | 45 | Pending | Pending |
+| 135 | A Sun Against the Abyss | Assistant-authored CANON | 45 | Pending | Pending |
+| 136 | The Last Defense | Assistant-authored CANON | 45 | Pending | Pending |
+| 137 | The Cost of Victory | Assistant-authored CANON | 45 | Pending | Pending |
+| 138 | The Broken Kingdom | Assistant-authored CANON | 45 | Pending | Pending |
+| 139 | A Memory of the Moon | Assistant-authored CANON | 45 | Pending | Pending |
+| 140 | The Pure Lunar Bloodline | Assistant-authored CANON | 46 | Pending | Pending |
+
+- Story audit: `13_AI_CONTEXT/CH131_140_STORY_AUDIT.md`. Audit verdict is REVISI RINGAN before visual production; visual locks and visibility matrices are not yet created.
