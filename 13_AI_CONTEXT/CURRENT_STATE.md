@@ -2861,3 +2861,20 @@ Last updated: 2027-01-01
 - Akira's reflected-perception limitation persists: reflections are unreliable for navigation and route judgment; ordinary direct vision remains usable. Medical restrictions and right-hand impairment persist.
 - Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. The route is spent.
 - No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+
+
+## Saga V checkpoint — Chapters 301–310 (2027-01-02)
+- CH301–310 are scene-level English-master scripts with sequential, varied panel counts 56, 53, 59, 51, 57, 54, 52, 58, 55 and 60 (555 total; all within 50–70).
+- CH301 the returned Cinder case enters restricted custody; seals and visible source sequence match. Missing ledger line, removed route leaf and unidentified witness remain separate gaps. Kael keeps the unattributed route strip separate.
+- CH302 a route marker responds in a Human Realm municipal utility annex, producing a brief blue line but no threshold or passage. Recent groove handling is visible; operator and motive remain unknown.
+- CH303 Miko and Seraphine compare permitted Cinder copies with independent registry material. Three entries match; one altered page and a missing custody signature prevent full chain-of-custody authentication.
+- CH304 a local Custodian confirms a route seal was renewed without the required witness chain. Operator field blank; no inference of negligence or deliberate bypass is resolved.
+- CH305 a public notice blames Abyss inhabitants collectively and calls the Cinder archive complete. This is unverified political messaging. Amaya advances her independent thread eight chapters after CH297 in an unidentified room, preserving a pulse record; no location or captor is revealed.
+- CH306 an unnamed municipal maintenance worker gives a bounded account that the second groove was absent at the previous inspection and appeared by the next morning. They saw an unmarked cart leave but not its operator. The original carbon copy stays with the worker; identity and testimony remain private.
+- CH307 the local Custodian refuses the municipal renewal log on jurisdictional grounds. A clerk's private remark about a request not to circulate the missing signature remains unverified.
+- CH308 the party protects the worker rather than publishing their account. A public-safe summary is submitted for limited review only.
+- CH309 Kael identifies a procedural resemblance to an Ash Register route-service sequence, not a common operator or author. The utility annex filing code and hardware differ.
+- CH310 separates three categories: local oversight gap, brokerable procedural reuse, and observed Black Seraphim retrieval. No unified conspiracy or faction-wide guilt is established. A temporary alternate corridor is agreed for utility workers while the annex remains sealed.
+- Arc A closes; the Sixfold Notice is being prepared for the six realm representatives. The party has not accepted an allegiance or emergency mandate.
+- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist; no power use, combat, training, strenuous lifting or blade handling. Kael's gauntlet remains drained; portable frame and flexed brace remain in the Abyss. The old route is spent.
+- The sealed lunar case remains closed and unactivated. Amaya's location remains unknown. No Veil identity or personal clue, statue event, Stone activation, new power or transformation is introduced.
