@@ -487,3 +487,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Shared environment/effect lock: `CH173-174_ENVIRONMENT_CONTINUITY_LOCK.md`.
 - Avelune's Dream Eater remains a bounded sensory overlay with reflective sightline + three-note resonance; faction OPEN. CH174 scenes are not physical travel or reality changes.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Verified repository update — Chapters 175–176 (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Audit / release |
+|---:|---|---|---:|---|---|---|
+| 175 | The Forgotten Face | Existing CANON English master; unchanged | 46 | 46 × 16 = 736 fields | 46 rows | REVISI RINGAN; artwork/release pending |
+| 176 | The Last Memory | Existing CANON English master; unchanged | 46 | 46 × 16 = 736 fields | 46 rows | REVISI BESAR; visual spec provisional pending exit-mechanic repair |
+- Shared continuity file: `CH175-176_ENVIRONMENT_CONTINUITY_LOCK.md`.
+- CH176 P33–37 do not visibly establish removal/disablement of the last viable reflective anchor after the resonance ends. This remains a written-story issue, not something the art prompt may invent.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
