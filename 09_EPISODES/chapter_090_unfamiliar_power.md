@@ -149,7 +149,7 @@ Akira turns his eyes toward them.
 
 ### Panel 44
 The physician lowers the chart.
-**PHYSICIAN:** Then we plan for it to happen again without warning.
+**PHYSICIAN:** Then we assume it can happen without warning.
 
 ### Panel 45
 The monitor settles, but the gold trace remains faintly visible.
