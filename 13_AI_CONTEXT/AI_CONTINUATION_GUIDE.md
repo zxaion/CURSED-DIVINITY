@@ -6,7 +6,7 @@
 
 ## 1. Main-series chapter limits
 - The main series contains exactly 700 chapters across seven sagas.
-- Every main chapter must contain **45–70 narrative panels inclusive**. Choose the count according to pacing; do not force 50.
+- Every main chapter must contain **at least 50 narrative panels**; the current operating range is 50–70. Exact counts must vary between chapters and be chosen for pacing. This creator instruction supersedes older 45-panel minimum wording.
 - Side stories, bonus chapters, spin-offs and film companion stories use separate directories and identifiers and do not count toward the 700 chapters.
 - A chapter's production notes, end-state summaries and handoff sections are not narrative panels.
 
