@@ -172,13 +172,13 @@ The marker group does not object to the temporary hold, but refuses to call it p
 ### Panel 55
 Aoi lets the silence stand. The resident leaves before anyone can ask for another statement.
 
-### Panel 43
+### Panel 56
 He says, "We don't get to keep every answer."
 
-### Panel 44
+### Panel 57
 The clerk folds the unsigned form and carries it away. The resident leaves without giving a name.
 
-### Panel 45
+### Panel 58
 Aoi replies, "We don't get to keep the witness, either."
 
 ## End-state
