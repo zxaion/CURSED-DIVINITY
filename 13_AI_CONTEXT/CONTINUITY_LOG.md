@@ -2481,3 +2481,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains seated / medically restricted; right-hand tremor and left forearm injury persist. Reina's ankle support / strain and Kael's drained gauntlet persist.
 - CH198 P30 sheath-handling conflict remains unresolved; do not invent a visual workaround or additional handling.
 - Amaya CH200 P41–44 adds one short mark beside the empty interval, leaves line incomplete and closes the page. Location, captor, route, destination, recipient, speaker and mark meaning remain unknown. No link to sanctuary case / archive.
+
+
+## CH201–202 continuity lock — 2027-01-02
+- CH201–202 remain in the established sanctuary inner court; case stays level on padded cradle, outer seal closed/unchanged, inner latch fractionally raised. No case movement, opening, click, Stone activation or inferred cause.
+- CH201 repeated copied notation appears at two separate boundary notes in different hands. It is route evidence only; source unknown; no personal signal, person, faction, destination, coordinates, custodian or locator. Instrument gives no reading on route papers; known local marker calibration registers.
+- Abyssal boundary registry strip supplies category only; no coordinates. Catalogue number is not a custodian identity. Shiori's P44 note “cadence observed; source unknown” is not a deciphered code or actual signal.
+- CH202 detection plate: steady response at local court boundary; uneven pulses at copied registry mark; three candidate positions on route overlay produce differing patterns. Keep all response on plate only; do not draw a visible seam, rift, gate, portal or opening.
+- CH202 old boundary-station reference gives a destination-signature format only. No authenticated signature and no current custodian. CH203 later authentic impression must not be backfilled into CH202.
+- CH202 P45 seam dims without opening; no Threshold Window or crossing is established.
+- Akira remains seated and medically restricted; right-hand tremor and left-forearm injury persist. CH202 P14 left-hand gesture is limited movement only, not recovery or clearance. Reina ankle support / strain and Kael drained gauntlet persist.
+- No Amaya intercut in CH201–202; next scripted location-opaque scene is CH203 P30–38, with no link to sanctuary case or route papers.
+- CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
