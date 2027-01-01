@@ -43,7 +43,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A close view shows a split heel in the first impression. The split is sharply defined against the pale grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A close view shows a split heel in the first impression. The split is sharply defined against the pale grit.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** grit; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The section is nearly level. Loose grit lies across the same shallow plane around each print. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The section is nearly level. Loose grit lies across the same shallow plane around each print.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** grit; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -313,7 +313,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail.
@@ -349,7 +349,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** grit; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit.
@@ -493,7 +493,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The marker carries no readable name. Its turned face offers no identifying mark to the group. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The marker carries no readable name. Its turned face offers no identifying mark to the group.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The marker carries no readable name. Its turned face offers no identifying mark to the group.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** prints; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -547,7 +547,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** relay rubbing, print photographs, sleeve; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: No one follows the group. Kael sees no movement on the track and turns back toward the prints. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** No one follows the group. Kael sees no movement on the track and turns back toward the prints.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** prints; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: No one follows the group. Kael sees no movement on the track and turns back toward the prints.
@@ -655,7 +655,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He looks over the broken lip beyond the last impression. He cannot name who made the trail or why. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** He looks over the broken lip beyond the last impression. He cannot name who made the trail or why.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -745,7 +745,7 @@
 5. **Composition / blocking:** Wide view of the four-person group taking the intact ground around the repeated prints. Keep every footpath visibly clear of the impressions; the group passes around the trail without crossing or disturbing it.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The group walks around the prints on intact ground. No one crosses or disturbs the repeated impressions.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** prints; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group walks around the prints on intact ground. No one crosses or disturbs the repeated impressions.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The copied prints end at a broken lip in the ridge. The last impression is complete, but no further mark appears beyond it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The copied prints end at a broken lip in the ridge. The last impression is complete, but no further mark appears beyond it.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** copied footprints; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -781,7 +781,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Below the lip, no visible passage continues from the print line. The view offers no safe route down. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Below the lip, no visible passage continues from the print line. The view offers no safe route down.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
