@@ -1,6 +1,6 @@
 # CH090 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_090_unfamiliar_power.md` — SHA `8280ca52ecb3bfad7e663e0719e1b9e880191f0f`
+**Source master:** `09_EPISODES/chapter_090_unfamiliar_power.md` — SHA `e560aecd111d56b794d780dc7f562ff45c8f0ecf`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
