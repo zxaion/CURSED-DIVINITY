@@ -2665,3 +2665,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 
 ### CH249 Amaya cadence correction — 2027-01-02
 - CH249 is 60 panels after adding Amaya's location-opaque independent decision. She preserves a torn register corner with two different ink-pressure strokes beneath an erased line; the second hand remains unidentified. The action is eight chapters after CH241 and does not reveal her location or introduce a new Lunar Authority technique.
+
+
+## CH251–260 continuity additions — 2027-01-02
+- CH251 NULL TRACE briefly interrupts one narrow connection from the copied witness mark to the Name-Eater's effect; it does not destroy the entity or remove its anchor. Akira's fine-motor precision and right-hand response worsen; no medical clearance follows.
+- CH252 Tarin explains that an echo cannot restore the missing original record or its original witness intent. A separate first-person statement leaves the witness line blank.
+- CH253 Reina Kurose refuses to purchase, certify or circulate Tarin's testimony. Her personal promise applies only to her own conduct; old broker debt remains separate and unsettled.
+- CH254–255 a filing code overlaps between the old broker service slip and an Ash Register fragment. This does not establish common authorship, a shared command, or faction-wide responsibility.
+- CH256 the staged rescue notice reuses the withdrawn false interval and a blurred witness-mark imitation. It has no sender, date, original, witness mark or destination; it is sealed and not pursued.
+- CH257 the unnamed cursed visitor from CH233–234 refuses a voluntary broker contract to carry the false rescue message, maintaining their limited commitment to one medicine delivery. Amaya's independent thread advances seven chapters after CH250 through a location-opaque decision; no new technique or location reveal.
+- CH258 the original register is closed to further consultation; the party retains only a partial public relay index with missing destinations.
+- CH259 Akira accepts the partial index as more reliable than the unverified pale-haired impression; they remain separate.
+- CH260 the partial index identifies a candidate route toward an unnamed abandoned Cinder-era transit station. No safe route or crossing conditions are established.
+- Akira's post-NULL TRACE impairment, Kael's drained gauntlet and flexed portable frame brace persist. The service passage remains collapsed and closed; Tarin and family remain in the settlement.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced.
