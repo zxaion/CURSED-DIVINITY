@@ -1,7 +1,9 @@
 # CHAPTER 037 — THE COMMON TABLE — VISUAL EXECUTION LOCKS
 
+**Source synchronization — 2027-01-01:** Verified against the active English master at SHA `d16e7ae8f8ebc6e70aba5202065241425b30aa7a`. The prior source version differs only in script-status metadata; narrative panels, dialogue, narration, SFX and panel order are unchanged. All panel locks remain 16-field and sequential. This synchronization does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
 **Status:** DRAFT — detailed panel locks authored under delegated creative development; publisher review pending.  
-**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `ab1aa1f3478ae75b7e9bb6cbbb06c4682e16ad8f`  
+**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `d16e7ae8f8ebc6e70aba5202065241425b30aa7a`  
 **Panel count:** 48 narrative panels · **Required fields:** 16 per panel · **Total fields:** 768  
 **Visual authority:** Japanese manga drawing, expression, linework and storytelling; vertical Webtoon panel layout and scroll rhythm only.  
 **Generation gate:** one panel at a time; no artwork, lineart, color, lettering or final QC is claimed by this text lock.

@@ -1,7 +1,9 @@
 # CHAPTER 034 — THE EVALUATION: PANEL VISUAL EXECUTION LOCKS
 
-**Status:** DETAILED FIELD AUDIT REVISION — pending owner review; source chapter remains DRAFT. No artwork generation or approval is implied.
-**Source:** `09_EPISODES/chapter_034_the_evaluation.md` · SHA `c11cfefcdc44a68b6443d22e953effe016802d29`
+**Source synchronization — 2027-01-01:** Verified against the active English master at SHA `a2d43abe3e8f27cbc1b476baffdde0d721b454c9`. The prior source version differs only in script-status metadata; narrative panels, dialogue, narration, SFX and panel order are unchanged. All panel locks remain 16-field and sequential. This synchronization does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
+**Status:** DETAILED FIELD AUDIT REVISION — pending owner review; source chapter is CANON under delegated story-development authority; visual-lock review remains separate. No artwork generation or approval is implied.
+**Source:** `09_EPISODES/chapter_034_the_evaluation.md` · SHA `a2d43abe3e8f27cbc1b476baffdde0d721b454c9`
 **Panel count:** 60 narrative panels, sequentially numbered.
 **Governing style:** Japanese manga drawing, acting, expression, linework and visual storytelling; vertical Webtoon panel layout and scroll rhythm only. Full-color manga illustration with confident variable-weight linework and painterly anime-film environments. No Korean manhwa style anchor.
 **Background policy:** Selective BG-0 to BG-3. BG-3 is not the default. Every panel specifies its reason, continuity anchor and simplification.

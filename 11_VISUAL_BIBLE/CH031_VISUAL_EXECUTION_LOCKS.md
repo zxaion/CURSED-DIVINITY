@@ -1,7 +1,9 @@
 # CHAPTER 031 — THE ECLIPSE ORDER: PANEL VISUAL EXECUTION LOCKS
 
+**Source synchronization — 2027-01-01:** Verified against the active English master at SHA `52638aee6b1ca75ba8839c27e48c599d8906e7a0`. The prior source version differs only in script-status metadata; narrative panels, dialogue, narration, SFX and panel order are unchanged. All panel locks remain 16-field and sequential. This synchronization does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
 **Status:** Corrected panel-level execution locks, rebuilt from the active English master on 2026-12-29. Artwork not generated or approved by this document.
-**Source:** `09_EPISODES/chapter_031_the_eclipse_order.md` — SHA `fe251236012be68b41e511b07620dcf7ed0034f1`.
+**Source:** `09_EPISODES/chapter_031_the_eclipse_order.md` — SHA `52638aee6b1ca75ba8839c27e48c599d8906e7a0`.
 **Panel count:** 50 narrative panels, sequential 01–50.
 **Governing style:** Japanese manga drawing and storytelling; vertical Webtoon panel layout and scroll pacing only. Full-color manga illustration, confident variable-weight linework, expressive manga acting appropriate to scene tone, painterly anime-film backgrounds. No Korean manhwa style anchor.
 **Character references:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; canonical outfit text authority: `04_CHARACTERS/akira_daily_outfit.md`. Soren: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`. Unnamed staff are text-lock only; do not invent named identities or reuse unrelated sheets.

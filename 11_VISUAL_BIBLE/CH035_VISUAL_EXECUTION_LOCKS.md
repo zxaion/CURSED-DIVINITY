@@ -1,7 +1,9 @@
 # CHAPTER 035 — THE DECISION: PANEL VISUAL EXECUTION LOCKS
 
+**Source synchronization — 2027-01-01:** Verified against the active English master at SHA `9106a23be6a225248e41199ad2c3e5a7d9e98db9`. The prior source version differs only in script-status metadata; narrative panels, dialogue, narration, SFX and panel order are unchanged. All panel locks remain 16-field and sequential. This synchronization does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
 **Status:** DETAILED DRAFT — owner review pending.
-**Source:** `09_EPISODES/chapter_035_the_decision.md` · SHA `6c6fff31d72f902ec244a96a1abc1bbcab155a0a`
+**Source:** `09_EPISODES/chapter_035_the_decision.md` · SHA `9106a23be6a225248e41199ad2c3e5a7d9e98db9`
 **Narrative panel count:** 58; sequential 01–58.
 **Visual standard:** Japanese manga drawing, acting, expression, linework and visual storytelling. Vertical Webtoon panel layout, scroll rhythm, gutters and reveal timing only. Full-color manga illustration with confident variable-weight linework and painterly environments.
 **Background policy:** Selective BG-0–BG-3. BG-3 is reserved for spatial establishment; close-ups and inserts use cropped cues or negative space. Character identity, face, hair, outfit, pose, expression, hands and action clarity take priority.

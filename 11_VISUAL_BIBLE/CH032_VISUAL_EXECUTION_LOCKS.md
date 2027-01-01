@@ -1,7 +1,9 @@
 # CHAPTER 032 — SIX PATHS: PANEL VISUAL EXECUTION LOCKS
 
-**Status:** Detailed visual lock derived from the active English master. Chapter script remains DRAFT; this document does not grant chapter or artwork approval.
-**Source:** `09_EPISODES/chapter_032_six_paths.md` · SHA `93bde806233c46a246a238e470efd3619067ccfa`
+**Source synchronization — 2027-01-01:** Verified against the active English master at SHA `31c885411a23faa4cc9f1a4d0686c5e18d04264e`. The prior source version differs only in script-status metadata; narrative panels, dialogue, narration, SFX and panel order are unchanged. All panel locks remain 16-field and sequential. This synchronization does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
+**Status:** Detailed visual lock derived from the active English master. Chapter script is CANON under delegated story-development authority; this visual lock remains subject to owner/publisher review. No artwork approval is implied.
+**Source:** `09_EPISODES/chapter_032_six_paths.md` · SHA `31c885411a23faa4cc9f1a4d0686c5e18d04264e`
 **Panel count:** 53 narrative panels, sequential 01–53.
 **Governing style:** Japanese manga visual language for character design, acting, linework and visual storytelling; vertical Webtoon paneling and scroll rhythm only. Premium full-color manga illustration, confident variable-weight linework, painterly anime-film backgrounds. No Korean manhwa style anchor.
 **Character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority — `04_CHARACTERS/akira_daily_outfit.md`. Soren — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`. Instructor, intake officer, six demonstrators, attendant, and technicians are unnamed adults; TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.
