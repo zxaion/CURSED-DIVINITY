@@ -45,8 +45,8 @@
 | P37 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Prop / spatial insert | Akira looks at the sealed case, then the papers. |
 | P38 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Character action / reaction | AKIRA: "We can't make this thing answer us." |
 | P39 | None explicitly named | NONE | Prop / spatial insert | He taps the archive copy instead. |
-| P40 | Amaya | TEXT-LOCK ONLY — exact approved sheet path not verified | Character action / reaction | Amaya's concealed original remains unseen. |
-| P41 | Amaya | TEXT-LOCK ONLY — exact approved sheet path not verified | Prop / spatial insert | Far away, Amaya opens her folded page. |
+| P40 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Character action / reaction | Amaya's concealed original remains unseen. |
+| P41 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Prop / spatial insert | Far away, Amaya opens her folded page. |
 | P42 | None explicitly named | NONE | Prop / spatial insert | She adds one short mark beside the empty interval. |
 | P43 | None explicitly named | NONE | Prop / spatial insert | She does not complete the line. |
 | P44 | None explicitly named | NONE | Prop / spatial insert | The page closes over the mark. |
