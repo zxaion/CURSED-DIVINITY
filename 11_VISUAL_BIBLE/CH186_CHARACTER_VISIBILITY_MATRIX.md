@@ -2,26 +2,26 @@
 
 **Source:** chapter_186_the_stroke_she_kept.md — 46 panels. Script-derived candidate visibility; final crop visibility requires artwork QC.
 
-| Panel | Visible characters | Dialogue | Crop / focal note |
+| Panel | Visible characters | Quoted dialogue | Crop / focal note |
 |---|---|---|---|
 | P01 | Amaya | No | tight evidence / hand insert |
 | P02 | Amaya | No | medium character action |
 | P03 | Amaya | No | reaction / environmental detail |
 | P04 | Amaya | No | tight evidence / hand insert |
-| P05 | Amaya | Yes | medium character action |
+| P05 | Amaya | No | medium character action |
 | P06 | Amaya | No | reaction / environmental detail |
 | P07 | Amaya | No | tight evidence / hand insert |
 | P08 | Amaya | No | medium character action |
 | P09 | Amaya | No | reaction / environmental detail |
 | P10 | Amaya | No | tight evidence / hand insert |
-| P11 | Amaya | No | medium character action |
+| P11 | Amaya | Yes | medium character action |
 | P12 | Amaya | No | reaction / environmental detail |
-| P13 | Amaya | Yes | tight evidence / hand insert |
+| P13 | Amaya | No | tight evidence / hand insert |
 | P14 | Amaya | No | medium character action |
 | P15 | Amaya | No | reaction / environmental detail |
 | P16 | Amaya | No | tight evidence / hand insert |
 | P17 | Amaya | No | medium character action |
-| P18 | Amaya | Yes | reaction / environmental detail |
+| P18 | Amaya | No | reaction / environmental detail |
 | P19 | Amaya | No | tight evidence / hand insert |
 | P20 | Amaya | No | medium character action |
 | P21 | Amaya | No | reaction / environmental detail |
