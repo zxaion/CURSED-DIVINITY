@@ -151,3 +151,52 @@
 - CH145–146 contain no Amaya intercut; CH144 remains her latest independent action. Her location, captor, route, destination and recipient remain unknown.
 - No Veil clue, statue event, Varkesh manifestation, deeper sealed-chamber breach or realm crossing.
 - **Per-chapter verdict:** CH145 — REVISI RINGAN before visual production, chiefly because P21–30 risks abstract interpretation and P45 is a broad establishing beat. CH146 — REVISI RINGAN before visual production, chiefly because P18–20 risks over-defining an incomplete translation and P28–32 leaves Kaito's withheld mistake unexplained by design. No story edits are made in this synchronization pass.
+
+
+## Detailed review — Chapters 147–148
+
+### CH147 — The Forgotten Moon
+1. **Akira's objective:** Understand why the older lunar record contains an inner arc missing from the later Seven Origins chart (P01–16).
+2. **Obstruction:** The old note is damaged, the later chart cites a vanished summary, and neither source can be treated as complete truth (P08–21).
+3. **Choice and cost:** Akira asks that the older source stay separate while Kaito hands over his copy; the group accepts that it still cannot restore the missing writing (P26–42).
+4. **Change:** The group now has grounds to suspect a later edit reduced the lunar symbol, but not the full history of Tsukuyomi or the motive behind the edit (P19–41).
+5. **Memorable moment:** Miko points to the second inner arc and says the moon mark had more than one line (P36–37).
+6. **Next-chapter pull:** The team follows the route to another fragment site, hoping for a surviving source beyond the edited chart (P40–45).
+
+**Three largest issues to monitor**
+- **P08–14:** Seraphine's caution and Miko's correction keep the history uncertain, but the dialogue could become a sequence of caveats. Preserve the visible difference between the one-arc chart and two-arc old fragment as the main storytelling.
+- **P18–21:** Reina's “easier to sell” line suggests deliberate simplification, while the broken citation only proves the source chain is incomplete. Do not visually imply a confirmed conspiracy or identify who edited the chart.
+- **P39–41:** “The group's picture of Tsukuyomi remains incomplete” is a summary beat. Visualize the separate sources and the unfilled comparison space; do not add a new narrator or invented text to make the panel appear more concrete.
+
+**Three strengths to preserve**
+- **P01–07:** The difference between the old and later crescent marks is immediately legible and gives the chapter a strong visual question.
+- **P26–35:** Kaito hands over the copy, Aoi photographs the fold, and nothing new appears beneath it; the trust beat produces no convenient clue.
+- **P36–45:** Miko states only what the group knows, and the team physically seals the older source before moving on.
+
+### CH148 — A World Beyond the Veil
+1. **Akira's objective:** Determine whether the ridge boundary could provide a route to Amaya (P06–15, P26–27).
+2. **Obstruction:** The survey geometry converges beyond the rock face but does not identify a destination or open the boundary (P10–15, P21–30).
+3. **Choice and cost:** The group chooses not to touch or cross the seam and withdraws, sacrificing immediate progress for a documented return line (P16–20, P31–45).
+4. **Change:** The team gains a mapped closed-threshold candidate, not access to another realm (P32–45).
+5. **Memorable moment:** Akira lets the transport board turn away after looking once more at the closed stone face (P41–44).
+6. **Next-chapter pull:** The site is documented but unresolved; its relationship to the lunar marks and any possible route remains open (P40–45).
+
+**Three largest issues to monitor**
+- **P13–15:** The grid converging beyond the rock face can be mistaken for proof of a destination. Keep the convergence as survey geometry only; Shiori cannot identify what lies beyond.
+- **P21–24:** The faint second edge exists only in one photograph. Do not turn it into an active supernatural line or a new hidden glyph.
+- **P36–38:** The low vibration creates tension, but the grooves remain unchanged. No opening, entity, voice, power response or realm transition may be added.
+
+**Three strengths to preserve**
+- **P03–05:** The rod shadow makes the boundary geometry readable without exposition-heavy magic.
+- **P16–20:** Kael's impulse and Reina's physical stop show independent character behavior; the drained gauntlet remains useless.
+- **P40–45:** The group names the site a candidate, turns away and records a return line; the decision has practical consequence without a false cliffhanger.
+
+### Shared continuity / production check
+- CH147 and CH148 each contain 45 sequential narrative panels; both meet the 45–70 requirement.
+- No story beat or dialogue was changed. Visual locks and matrices are derivative production specifications only; no artwork is generated or approved.
+- CH147's old fragment photograph, later academy chart, damaged note, source list and Kaito's disposition copy remain separate.
+- CH148's ridge grooves remain closed and unchanged; the grid responds only to rod movement. No threshold opens or realm crossing occurs.
+- Akira remains on the supported transport board with unresolved injuries and wrapped right hand. Reina's ankle strain and Kael's drained gauntlet persist.
+- Amaya has no intercut in CH147–148; CH144 remains her latest independent action. The 4-chapter gap is within the intended 6–8 chapter cadence.
+- No Veil clue, statue event, special-character clue, Varkesh manifestation or deeper sealed-chamber breach.
+- **Per-chapter verdict:** CH147 — REVISI RINGAN before visual production, chiefly because P18–21 risks over-claiming deliberate editing and P39 is a summary beat. CH148 — REVISI RINGAN before visual production, chiefly because P13–15 risks implying a known destination and P36–38 must remain a non-opening vibration. No story edits are made in this synchronization pass.
