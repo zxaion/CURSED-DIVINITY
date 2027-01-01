@@ -2380,3 +2380,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Reina's ankle strain persists. Guardian stays in western alcove; CH177 head turn is not emergence.
 - CH176 Dream Eater exit defect remains unresolved: resonance ends at P34, but final viable reflective anchor disablement is not shown; CH177–178 do not retroactively satisfy or explain it.
 - Amaya has no independent action in CH177–180; CH179–180 memory references are not agency. CH172 P47–50 remains her last independent decision. New location-opaque decision/consequence is overdue.
+
+
+## Chapters 179–180 continuity checkpoint — 2027-01-02
+- CH179 P24 transient pale-violet iris rings; fade by P27, eyes dark again at P31. No stable eye-color change or full transformation.
+- CH180 first limited TSUKUYOMI manifestation: present tactile contact with stone step coincides with one nearby reflected false continuity. One brief observation; Akira identifies the image as out of place without seeing through a wall.
+- Cost: pattern fractures when held longer, vision doubles, rings dim, breathing becomes uneven; CH181 carries forward fatigue and worsened right-hand tremor. Not repeatable on command. No armor, aura, projectile, domain, memory recovery, mind-reading, soul manipulation or broad illusion immunity.
+- TSUKUYOMI deeper source / inheritance mechanism remains OPEN. Do not link it directly to Amaya, Eternal Soul Stone, recovered lunar weapon or sanctuary.
+- Akira remains medically restricted; left-forearm injury and right-hand impairment persist. Katana sheathed; recovered weapon sealed. Basin remains covered and away from him. Guardian remains in western alcove.
+- Reina's ankle strain persists; Kael catches her elbow in CH179 P26.
+- CH176 Dream Eater exit-mechanic defect remains unresolved; CH179–180 do not repair it.
+- Amaya has no independent action in CH179–180 or CH181–185. CH186 contains the next location-opaque decision; interval from CH172 P47–50 to CH186 is 14 chapters, longer than the 6–8 chapter target.
