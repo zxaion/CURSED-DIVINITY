@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** The Threshold Below  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 43  
+**Narrative panel count:** 45  
 
 ## Panel-by-panel production script
 
@@ -136,6 +136,12 @@ Aoi adds a note: neither entry can identify a traveler.
 ### Panel 43
 The corrected copy is stored apart from the original impression.
 
+
+### Panel 44
+Aoi checks the displaced stroke against the registry's ruled guide.
+
+### Panel 45
+She marks the entry unresolved and closes the sleeve.
 
 ## End-state
 - Akira remains medically restricted; no deliberate/repeatable TSUKUYOMI, SOLARIUS or NULL GENESIS activation, training clearance or combat clearance. The tremor and visual strain persist.
