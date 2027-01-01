@@ -2586,3 +2586,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - All 450 motion / effects fields now state source-described motion or a static observational beat. No additional supernatural effect or ability was added.
 - Verified all ten current script / lock source hashes and structural counts (45 panels / 720 fields per chapter).
 - No episode script, dialogue, approval, character state or canon event changed. The remaining visual-lock QA dimensions are still open.
+## 2027-01-02 — CH211–212 visual performance / prop sync
+- CH211–212 expression fallback text now directs task-focused eyeline and restrained performance without inventing emotion.
+- Generic prop fallback text now preserves established objects and forbids unsupported additions.
+- CH212 P01 / P02 / P25 correctly identify the loose ceiling stone and worn staff where present.
+- No story, dialogue, character-state or canon changes.
