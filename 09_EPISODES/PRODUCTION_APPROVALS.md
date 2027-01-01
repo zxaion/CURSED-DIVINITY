@@ -92,3 +92,14 @@
 - **Story scope:** The northern expedition remains in the Human Realm; no realm crossing is shown. The village shadow effect, missing survey team, ancient map and guardian beast remain unidentified. Amaya's Chapter 106 rotation test advances her independent thread without revealing location, captor, route, destination, recipient or another speaker. Chapter 110 contains only one involuntary, incomplete Solar Armor manifestation with defined immediate limits and costs.
 - **Artwork approval:** NONE ADDED. This entry records written canon and visual specifications only. It is not creator approval of generated artwork, lineart, color, lettering/layout, final visual QC, binary asset archival, chapter completion or publication/release.
 - **Separate pending gates:** Artwork generation/approval, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate.
+
+## Chapters 111–120 — written canon and visual specification record (2027-01-01)
+
+- **Written status:** Chapters 111–120 are assistant-authored CANON under delegated creative authority.
+- **Narrative panels:** 45 per chapter; 450 sequential panels total.
+- **Visual specifications:** Ten matching 16-field execution-lock files cover 450/450 panels (7,200 numbered fields). Each lock records the matching English-master source SHA.
+- **Story progression:** Chapter 111 records the immediate cost of Chapter 110's incomplete Solar Armor and Akira's choice not to force another output. Chapter 112 introduces Kaito Fujimori with a limited, uncorroborated route lead. Chapter 113 discovers the lower drainage ruins and advances Amaya's separate drawing investigation. Chapters 114–116 establish partial script recognition, seven Origin-like recesses and a Genesis Scripture fragment. Chapters 117–120 awaken an unidentified ancient demonic presence, reveal coercive soul-experiment records, introduce an unverified lost-heir claimant and establish a custodial bargain with a residual keeper voice.
+- **Continuity:** The team remains in the Human Realm and does not cross the outer guardian boundary. Akira remains medically restricted; Solar Armor is not repeated. The missing folio, scripture fragment, claimant, ancient presence and keeper remain unresolved and distinct.
+- **Character references:** Approved sheets are used for recurring visible cast, including Kaito Fujimori. The unnamed claimant and keeper voice remain unidentified; new ruin environments remain TEXT-LOCK ONLY.
+- **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lineart, color, lettering/layout, final visual QC, binary asset archival, chapter completion or publication/release.
+- **Separate pending gates:** Artwork generation/approval, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate.

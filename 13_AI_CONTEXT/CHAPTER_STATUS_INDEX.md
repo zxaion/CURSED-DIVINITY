@@ -162,3 +162,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Continuity:** Akira remains medically restricted. Chapter 108's Classic Radiance flare and Chapter 110's first incomplete Solar Armor manifestation are single, costly events; neither grants combat or training clearance. Amaya's Chapter 106 drawing comparison is locationless and does not identify a captor, recipient, route or new speaker. Aoi Akane and Shiori Amane use their approved Batch 09 designs and defined roles.
 - **Evidence and route boundaries:** Northern Expedition is ordinary Human Realm transit; no realm crossing is established. The missing survey team remains unaccounted for. The village shadow effect, north-wall projection, map and guardian beast remain unresolved and separate.
 - **Artwork / lettering / QC / archival / chapter completion / release:** no artwork approval or publication status is claimed by this closeout.
+
+## Verified written and visual-specification closeout — Chapters 111–120 (2027-01-01)
+
+- **Active scripts:** Chapters 111–120 are present in `09_EPISODES/`.
+- **Written status:** Assistant-authored CANON under delegated creative authority; not artwork or publisher approval.
+- **Narrative panels:** 45 each; 450 sequential panels total.
+- **Visual specifications:** Ten matching 16-field execution-lock files cover 450/450 panels (7,200 fields); each lock records the matching script SHA.
+- **Character visibility:** Two matrices cover 225 panels each. Approved sheets are assigned for visible recurring cast; Kaito uses `New character/Kaito Fujimori .png`. The unnamed claimant, residual keeper voice and unavailable environments remain text-locked.
+- **Continuity:** Akira remains medically restricted; Chapter 110's Solar Armor is not repeated. The team remains in the Human Realm and does not cross the outer guardian boundary. Amaya's Chapter 113 intercut is locationless and reveals no protected information.
+- **Evidence:** Kaito's folio remains missing; the Genesis Scripture fragment and original tablets remain in the ruin; the claimant's lineage is unverified; the ancient presence and keeper remnant remain unidentified.
+- **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.

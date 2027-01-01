@@ -158,3 +158,17 @@ Still open:
 - **OPEN — Guardian beast:** an unidentified mineral-plated quadruped holds a carved boundary in Kurobane Forest. Do not name its species, faction or intent.
 - **OPEN — Solar Armor:** Chapter 110's partial manifestation is a single involuntary event. Complete form, deliberate trigger, duration, costs beyond the observed event, counterplay and mastery remain to be earned.
 - **Continuity separation:** these mysteries are not yet connected to Amaya's captivity, the Moonveil Pendant, the Eternal Soul Stone, Black Seraphim, the academy intrusion or the missing Nao Fujita.
+
+## Chapters 111–120 open mysteries — 2027-01-01
+
+- **OPEN — Solar Armor cost:** Chapter 111 confirms immediate heat elevation, fatigue and worsened right-hand tremor after the single Chapter 110 manifestation. Duration, cumulative cost, deliberate trigger and recovery remain untested.
+- **OPEN — Kaito's source and folio:** Kaito's lower-route rubbing is partial and uncorroborated. His field folio is missing from the drainage-court niche; source, remover, contents and destination are unknown.
+- **OPEN — Silent lower ruins:** The courtyard has an unusual lack of echo while the forest beyond remains audible. Cause, scope and relation to any other anomaly are unknown.
+- **OPEN — Ancient script:** Miko recognizes a script family and tentative entrance / return / count markers, but cannot translate the full text or identify the author.
+- **OPEN — Seven Thrones:** Seven throne-like recesses are visible; their arrangement is consistent with an Origin set. Individual names, chronology, purpose and the damaged seventh mark remain unresolved.
+- **OPEN — Genesis Scripture fragment:** An incomplete catalogue labels the recovered strip GENESIS SCRIPTURE — FRAGMENT. Only a few lines survive; authorship, date, full text and reliability are unknown.
+- **OPEN — Ancient demonic presence:** An unidentified presence awakens behind a sealed chamber and remains there after the team retreats. Identity, motive, origin, power, limits and relation to the old kingdom remain unknown.
+- **OPEN — Kingdom soul experiments:** Records indicate coercive tests involving soul persistence after refusal. Subject identities, complete methods, outcomes and who removed part of the record remain unknown.
+- **OPEN — Lost heir claimant:** An unnamed person claims descent from the lost kingdom. The seal outline is not authenticated; lineage, name, motive and connection to the archive remain unknown.
+- **OPEN — Dead keeper remnant:** A residual voice calls itself a keeper no longer living and offers one passage/record in exchange for leaving original tablets in place and restoring displaced name tiles. Identity, source, limits and whether the bargain can be fulfilled remain unknown.
+- These mysteries are not connected to the Mizunagi shadow effect, north-wall projection, missing survey team, outer guardian beast, Amaya's drawing, Eternal Soul Stone, Black Seraphim or Nao Fujita without later direct evidence.

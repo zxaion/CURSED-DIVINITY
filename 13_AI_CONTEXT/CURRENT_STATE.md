@@ -2226,3 +2226,16 @@ Last updated: 2027-01-01
 - Amaya's Chapter 106 rotation test advances her private investigation without revealing her location, captor, route, recipient or any extra speaker.
 - Next main-series writing batch: Chapters 111–120.
 - Artwork generation, lettering, visual QC, archival, chapter completion and publication remain separate; no Chapter 101–110 artwork approval is recorded.
+
+## Current story-development position — 2027-01-01
+
+- Main written canon now extends through **Chapter 120**.
+- Chapters 111–120 are assistant-authored CANON under delegated creative authority: 450 narrative panels total, with ten matching 16-field visual locks (7,200 numbered fields).
+- Saga III remains in the Human Realm. The lower drainage ruins are local terrain outside the outer guardian beast's carved boundary; no realm crossing is established.
+- Chapter 111 records the immediate cost of Chapter 110's incomplete Solar Armor. Akira does not repeat the manifestation and remains medically restricted.
+- Kaito Fujimori debuts in Chapter 112 with a partial, uncorroborated route lead; his field folio remains missing.
+- Chapter 113 advances Amaya's independent drawing investigation without revealing protected information.
+- Chapters 114–120 introduce partial script recognition, seven Origin-like recesses, a Genesis Scripture fragment, an unidentified awakened demonic presence, coercive soul-experiment records, an unverified lost-heir claimant and a custodial bargain with a residual keeper voice.
+- The original Genesis Scripture fragment and tablets remain in the ruins; the team has photographs and limited transcriptions only.
+- Next main-series writing batch: Chapters 121–130.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.

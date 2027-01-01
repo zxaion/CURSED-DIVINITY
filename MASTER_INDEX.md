@@ -592,3 +592,21 @@
 - [Character visibility matrix — Chapters 101–105](11_VISUAL_BIBLE/CH101-105_CHARACTER_VISIBILITY_MATRIX.md)
 - [Character visibility matrix — Chapters 106–110](11_VISUAL_BIBLE/CH106-110_CHARACTER_VISIBILITY_MATRIX.md)
 - [Chapters 101–110 story audit](13_AI_CONTEXT/CH101_110_STORY_AUDIT.md)
+
+## Saga III — The Lost Kingdom (Chapters 111–120)
+
+- [Chapter 111 — The Price of Ascension](09_EPISODES/chapter_111_the_price_of_ascension.md) — 45 panels
+- [Chapter 112 — A Different Kind of Enemy](09_EPISODES/chapter_112_a_different_kind_of_enemy.md) — 45 panels
+- [Chapter 113 — The Silent Ruins](09_EPISODES/chapter_113_the_silent_ruins.md) — 45 panels
+- [Chapter 114 — The Forgotten Language](09_EPISODES/chapter_114_the_forgotten_language.md) — 45 panels
+- [Chapter 115 — The Seven Thrones](09_EPISODES/chapter_115_the_seven_thrones.md) — 45 panels
+- [Chapter 116 — The First Scripture](09_EPISODES/chapter_116_the_first_scripture.md) — 45 panels
+- [Chapter 117 — The Ancient Demon](09_EPISODES/chapter_117_the_ancient_demon.md) — 45 panels
+- [Chapter 118 — A Kingdom's Sin](09_EPISODES/chapter_118_a_kingdoms_sin.md) — 45 panels
+- [Chapter 119 — The Lost Heir](09_EPISODES/chapter_119_the_lost_heir.md) — 45 panels
+- [Chapter 120 — A Deal with the Dead](09_EPISODES/chapter_120_a_deal_with_the_dead.md) — 45 panels
+- [Visual locks 111–115](11_VISUAL_BIBLE/CH111_VISUAL_EXECUTION_LOCKS.md) · [116–120](11_VISUAL_BIBLE/CH116_VISUAL_EXECUTION_LOCKS.md)
+- [Character visibility matrix 111–115](11_VISUAL_BIBLE/CH111-115_CHARACTER_VISIBILITY_MATRIX.md) · [116–120](11_VISUAL_BIBLE/CH116-120_CHARACTER_VISIBILITY_MATRIX.md)
+- [Story audit 111–120](13_AI_CONTEXT/CH111_120_STORY_AUDIT.md)
+- [Character voice cards 111–120](13_AI_CONTEXT/CH111_120_CHARACTER_VOICE_CARDS.md)
+- Next: Chapters 121–130.

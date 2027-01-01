@@ -149,3 +149,17 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **Chapter 109:** The group examines an old relief at the marker shelter. The overlapping plate motif is a visual clue only, not an authenticated technical manual.
 - **Chapter 110:** At a lower observation point, a falling stone fragment triggers one incomplete Solar Armor manifestation. The group withdraws to Mizunagi. No realm crossing or guardian pursuit is confirmed.
 - Exact absolute dates, travel durations beyond the stated same-day sequence, and synchronization with Amaya's parallel thread remain OPEN.
+
+## Chapters 111–120 chronology checkpoint — 2027-01-01
+
+- **Chapter 111:** Immediate aftermath of Chapter 110 at the Mizunagi guesthouse. Akira's heat remains elevated and his right-hand tremor interferes with a small task. No repeat activation; the ridge route remains closed.
+- **Chapter 112:** Kaito Fujimori approaches the team at the Mizunagi guesthouse and offers an uncorroborated lower-route rubbing in exchange for help retrieving his missing field folio.
+- **Chapter 113:** The team follows the partial mark to the lower drainage court in Kurobane Forest, still outside the guardian beast's carved boundary. They find a small ruin courtyard and an empty folio niche. A separate Amaya intercut occurs at an unsynchronized, unidentified location.
+- **Chapter 114:** Miko recognizes the script family and tentatively identifies repeated entrance, return and count markers; no complete translation is achieved.
+- **Chapter 115:** Seven throne-like recesses are documented. Their arrangement is consistent with an Origin set, but no names or full history are read.
+- **Chapter 116:** A folded strip labelled in an incomplete catalogue as GENESIS SCRIPTURE — FRAGMENT is found behind a stable wall panel. The fragment remains in its recess; only images and a limited transcription are made.
+- **Chapter 117:** A sealed chamber opens and an unidentified ancient demonic presence awakens. The team retreats without combat or contact; the stone panel closes.
+- **Chapter 118:** Photographs of a lower archive show records of coercive soul experiments, including repeated entries after refusal. Exact outcomes and identities are missing.
+- **Chapter 119:** An unnamed claimant says they descend from the lost kingdom and presents a worn seal outline. The lineage claim remains unverified.
+- **Chapter 120:** A displaced name tile is returned to its recess. A residual keeper voice offers access to one record passage if the team leaves original tablets in place and restores displaced name tiles. The arch opens; the team has not yet read the names beyond it.
+- Absolute dates, exact elapsed recovery time, Amaya intercut synchronization, Kaito's source, the claimant's lineage, the ancient presence's identity and the keeper's identity remain OPEN.

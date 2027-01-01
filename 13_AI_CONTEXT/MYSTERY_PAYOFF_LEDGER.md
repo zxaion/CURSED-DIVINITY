@@ -113,3 +113,20 @@ The previous Veil entry was incorrectly assigned M-13, which already belongs to 
 | M-34 | Partial Solar Armor manifestation | Chapter 110 shows an involuntary, localized white-gold plate effect that partially redirects one falling stone impact for under two seconds before fracturing. | No mastery, repeatability, complete form, universal defence, healing, flight or connection to the guardian is established. The event is not proof of the history/technical meaning of the carved relief. |
 
 Keep these evidence items separate from the Amaya copy/rotation test, the academy intrusion, the Black Seraphim marker, the old pendant and the Eternal Soul Stone unless later direct evidence connects them.
+
+## Chapters 111–120 mystery and evidence additions — 2027-01-01
+
+| ID | Evidence / mystery | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-35 | Kaito's lower-route rubbing | Three shallow cuts and a bent arrow indicate a local route below the retaining wall. | Source page, author, date, reliability and link to the outer guardian remain unverified. |
+| M-36 | Missing field folio | The drainage-court niche contains old binding cloth but no folio. | Remover, current location, contents, and connection to the missing survey team are unknown. |
+| M-37 | Silent lower ruins | A small courtyard has markedly reduced echo while the forest beyond remains audible. | Cause, scope and relation to Mizunagi's shadow effect or wall projection are unknown. |
+| M-38 | Ancient script | Miko recognizes a script family and tentatively reads repeated entrance / return / count markers. | Full translation, authorship, date and meaning remain unknown. |
+| M-39 | Seven throne-like recesses | Seven emblems are carved in a row; their arrangement is consistent with an Origin set. | Individual Origin names, chronology, purpose and damaged seventh mark remain unresolved. |
+| M-40 | Genesis Scripture fragment | A catalogue label identifies a folded strip as GENESIS SCRIPTURE — FRAGMENT; a few lines about first shaping and witnesses survive. | Full text, authorship, date, reliability and identity of the witnesses remain unknown. Do not infer NULL GENESIS or the Nameless Subject from this fragment. |
+| M-41 | Ancient demonic presence | A large unidentified presence awakens behind a sealed chamber; the group retreats without contact. | Identity, species, origin, motive, powers, limits and relation to the kingdom remain unknown. It is not the outer guardian beast. |
+| M-42 | Coercive soul experiments | Archive images show records of tests attempting to hold a soul after its owner refused; repeated entries continue across damaged dates. | Subjects, complete methods, exact outcomes, responsible rulers and missing disposition records remain unknown. |
+| M-43 | Lost heir claimant | An unnamed person claims descent from the lost kingdom and presents a worn seal outline. | Lineage, identity, authenticity, motive and relationship to the archive remain unverified. |
+| M-44 | Dead keeper remnant | A residual voice identifies itself as a keeper no longer living and offers one passage/record if the group restores displaced name tiles and leaves originals in place. | Identity, nature, full limits, and whether the bargain can be fulfilled remain unknown. Do not equate it with the outer guardian beast. |
+
+Keep M-35–M-44 separate from M-29–M-34 and from Amaya's drawing, the Eternal Soul Stone, Black Seraphim and Nao Fujita until direct evidence connects them.

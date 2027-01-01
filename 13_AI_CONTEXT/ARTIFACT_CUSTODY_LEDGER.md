@@ -63,3 +63,18 @@ No transfer is valid merely because a character refers to, studies, or recognize
 | Chapters 106–110 — route chart | Shiori's route overlay and team annotations are working observations based on the field copy. | Separate from the village original and Aoi's documentary field copy. | Whether any measured bend leads to a threshold or only describes local terrain |
 
 No map transfer, portal activation, or realm crossing is established by this batch.
+
+## Lower drainage ruins — Chapters 112–120 (2027-01-01)
+
+| Object | Confirmed state / custody | Unresolved |
+|---|---|---|
+| Kaito's field folio | Kaito claims he left a narrow folio in a dry niche near the lower drainage court. Chapter 113 finds the niche empty with old binding cloth only. Kaito does not recover the folio. | Original contents, remover, current holder/location, and whether it is connected to the missing survey team |
+| Kaito's rubbing | Kaito shows and gives the team a copy of three shallow cuts and a bent arrow. It is not the original page. | Source page, author, date, and accuracy |
+| Genesis Scripture fragment | A folded strip in a dark sleeve is found behind a stable wall panel; an incomplete catalogue labels it GENESIS SCRIPTURE — FRAGMENT. | Authorship, date, complete text, and prior custody |
+| Fragment access | Aoi photographs and records the strip; Miko reads only surviving strokes. The original sleeve and fragment are returned to the recess with a temporary protective cover. | Future access and preservation container |
+| Seven recesses | Seven shallow throne-like recesses remain in the lower ruin wall. No object is removed. | Original function and date |
+| Displaced name tile | A loose tile is found beside the damaged seventh recess and returned to its original groove in Chapter 120. | Full inscription and whose name it records |
+| Claimant's seal | The unnamed claimant leaves only an outline on scrap paper; the seal itself remains with the claimant. | Authenticity, custody history and lineage link |
+| Keeper remnant | The voice speaks through the stone after the name tile is returned. No physical artifact is transferred to the team. | Identity, source and limits |
+
+The original tablets and scripture fragment remain in the ruin. The team has photographs and limited transcriptions only.

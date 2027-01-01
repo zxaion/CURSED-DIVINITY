@@ -2096,3 +2096,19 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 108 contains one unstable involuntary Classic Radiance flare, not a repeat Radiant Edge. Chapter 110 is the first incomplete, involuntary Solar Armor manifestation: localized white-gold overlapping plates, under two seconds, one impact partially redirected, then fractured. Costs and medical restrictions remain active.
 - No Veil appearance/clue, statue event, special-character identity clue, NULL GENESIS manifestation or TSUKUYOMI awakening is introduced.
 - Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+## Chapters 111–120 continuity update — 2027-01-01
+
+- Akira's post-Chapter-110 symptoms persist into Chapter 111; no second Solar Armor output occurs. He remains medically restricted and uses only stable-ground escorted movement where shown. The original injury and NULL TRACE/Eidolon consequences remain unresolved.
+- The Chapter 110 guardian boundary is not crossed. Kaito's partial lower-route mark leads to the drainage court and ruins on the same side of the carved line.
+- The ruin's unusual lack of echo is a local observation only; it is not connected to the Mizunagi shadow effect or north-wall projection.
+- The original village map stays with the caretaker. The team's field copy, Kaito's rubbing, the ruin photographs and the tracing sheets remain separate objects.
+- Kaito's field folio is not recovered. Its empty niche and binding cloth do not identify who removed it or prove that the missing northern survey team took it.
+- Miko's recognition of the ancient script is partial. Entrance / return / count are tentative readings, not a complete translation.
+- Seven recesses are observed. Their arrangement is consistent with an Origin set, but no names, individual Origin identities or full cosmological history are confirmed in the ruin.
+- The Genesis Scripture fragment remains in its original recess. Only photographs and a limited transcription exist; the torn sentence is not reconstructed.
+- The awakened ancient demonic presence remains behind its sealed chamber. No fight, contact, injury or identification occurs. Do not equate it with the outer mineral-plated guardian beast.
+- The Chapter 118 records support coercive soul experiments and repeated trials after refusal, but not a complete account of every subject or outcome.
+- The Chapter 119 lineage is a claimant's statement, not verified genealogy. The worn seal outline is not authenticated.
+- The Chapter 120 keeper remnant is not identified as the outer guardian beast or a named character. The bargain is custodial: restore displaced name tiles and leave original tablets in place. No magical oath, soul price or ability to control the team is established.
+- Amaya's Chapter 113 beat remains a separate, locationless intercut. No relation to the ruin, Genesis Scripture, soul experiments, Kaito, claimant or keeper is established.

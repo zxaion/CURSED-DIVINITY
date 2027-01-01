@@ -1803,3 +1803,18 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue Amaya's independent agency thread within the next 6–8 chapter interval, without revealing protected identity/location/route/recipient information.
 - [ ] Continue to separate Human Realm travel from an actual realm crossing; a crossing requires all three documented Veil Accord conditions.
 - [ ] Generate, review and archive artwork only through the separate creator-controlled artwork gates. No artwork approval is implied by scripts or visual locks.
+
+## Immediate next batch — after Chapter 120 (2027-01-01)
+
+- [x] Develop Chapters 111–120 as English-master assistant-authored CANON (450 narrative panels).
+- [x] Create ten matching 16-field visual execution locks for 450/450 panels (7,200 fields) with matching source SHA values.
+- [x] Create two panel-level character visibility matrices covering 225 panels each.
+- [x] Update character state, chronology, continuity, route, custody, mystery, open-mystery, location, chapter-status and production-approval records.
+- [x] Add Kaito Fujimori's Chapter 112 debut and use his approved Batch 09 sheet reference.
+- [x] Advance Amaya's independent thread in Chapter 113 without revealing location, captor, route, destination or recipient.
+- [ ] Develop Chapters 121–130, continuing the lower archive and the consequences of the keeper's bargain without rushing the ancient presence or unverified claimant.
+- [ ] Preserve Akira's injury and no-clearance state; no repeat Solar Armor output until a separate earned activation condition and cost are established.
+- [ ] Keep the Genesis Scripture fragment, soul experiment records, missing folio, claimant and keeper remnant separate until direct evidence connects them.
+- [ ] Keep the ancient demonic presence behind its sealed chamber unless a later scene earns a breach or contact.
+- [ ] Continue Amaya's independent agency within the next 6–8 chapter interval, with all protected location/identity/recipient boundaries intact.
+- [ ] Artwork generation, lettering, visual QC, archival, chapter completion and publication remain separate gates.

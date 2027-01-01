@@ -86,3 +86,14 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Amaya's Chapter 106 action advances her independent thread without revealing location, captor, route, destination, recipient or another speaker.
 - The Northern Expedition mysteries (missing shadows, wall projection, missing team, survey map and guardian beast) remain separate until direct evidence links them.
 - Next writing batch begins at Chapter 111. Re-read Chapters 108–110 and the updated state/route/mystery ledgers before drafting the next ten chapters.
+
+## 10. Saga III current checkpoint — Chapters 111–120 (2027-01-01)
+
+- Chapters 111–120 are written CANON with 45 narrative panels each and matching 16-field visual locks.
+- Akira remains medically restricted. Chapter 111 records the immediate cost of the Chapter 110 Solar Armor manifestation; no further output occurs.
+- Kaito Fujimori debuts in Chapter 112 with partial information and a missing folio; his source and faction remain unknown.
+- The lower drainage ruins remain in the Human Realm and outside the outer guardian boundary. No realm crossing occurs.
+- Amaya's Chapter 113 intercut advances her private drawing investigation without revealing protected information.
+- The script family, seven recesses, Genesis Scripture fragment, ancient demonic presence, soul experiment records, claimant and keeper remnant remain distinct, partially understood evidence threads.
+- Chapter 120 ends with a custodial bargain and an unopened-to-the-reader wall of names. The names and the keeper's identity remain unknown.
+- Before Chapter 121, read Chapters 117–120 and the updated character-state, chronology, continuity, route, custody and mystery ledgers.

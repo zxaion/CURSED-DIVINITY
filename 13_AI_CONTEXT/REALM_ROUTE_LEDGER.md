@@ -56,3 +56,12 @@ A chapter title such as “Beyond the Veil,” “Lost Kingdom,” or “Road to
 - **No crossing:** No natural seam, prepared gate, Origin Anchor, Destination Signature or Threshold Window is used or confirmed in this batch.
 - **Local map:** The old survey map depicts a ridge route and three landmarks; it is not evidence of a realm route.
 - **Open:** The exact route beyond the stone boundary, the map's original destination, the missing survey team's location, and the expedition's return travel.
+
+## R-01 — Chapters 111–120 lower drainage extension
+
+- **Confirmed realm:** Human Realm. The lower drainage path and ruin courtyard are reached from Kurobane Forest by local terrain; no realm crossing is shown or implied.
+- **Boundary:** The route remains outside the carved stone line held by the mineral-plated guardian beast. The team does not pass the guardian or cross its boundary.
+- **Local route:** Lower retaining wall → drainage steps beneath a collapsed stone arch → low ruin courtyard → sealed archive arch. The route is local and walkable; it is not a portal, threshold or realm gate.
+- **Chapter 120 passage:** The keeper remnant opens a narrow passage inside the ruin's sealed archive. This is an internal passage within the same site, not a realm crossing.
+- **Open:** Exact full route beyond the sealed archive, whether it connects to another ruin chamber, and any later route beyond the guardian boundary.
+- No Origin Anchor, Destination Signature or Threshold Window is established or invoked in this batch.

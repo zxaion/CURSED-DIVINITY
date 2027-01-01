@@ -26,3 +26,21 @@
 - The guardian beast's species, intent, source, allegiance and ability remain unknown.
 - Keep the shadow effect, north-wall projection, missing survey team, abandoned camp, map, guardian boundary and Akira's SOLARIUS event as separate evidence threads.
 - Do not add new buildings, named officials, faction signs, hidden chambers or named Lost Kingdom locations without a scripted introduction and approved reference.
+
+## 4. Lower drainage ruins — Chapters 112–120
+
+- The lower drainage path descends beneath a collapsed stone arch to a small courtyard between broken walls. This is a local Human Realm site and remains outside the carved boundary held by the mineral-plated guardian beast.
+- The courtyard has reduced echo compared with the surrounding forest. Treat this as an observed acoustic anomaly; its cause is unknown. Do not connect it to the missing-shadow effect or north-wall projection.
+- The three landmarks on the village field map align with the ruin courtyard's corners. Kaito's rubbing shows three shallow cuts and a bent arrow pointing below the retaining wall; it is partial and uncorroborated.
+- A second root-covered arch bears the same three-cut mark. A shallow carved band contains repeated script marks. Miko recognizes the script family but has only tentative readings for entrance, return and count.
+- Seven shallow recesses sit beneath the dust near the sealed arch. The forms are consistent with an Origin set, but no individual names or complete history are confirmed.
+- A stable wall panel conceals a narrow recess containing a folded strip in a dark sleeve. An incomplete catalogue labels it GENESIS SCRIPTURE — FRAGMENT. The fragment remains in the recess; the team records photographs and limited transcription only.
+- A lower archive photograph shows rows of stone tablets with names, numbers, and columns for consent, refusal and unrecorded response. These indicate coercive soul experiments; identities and outcomes remain incomplete.
+- A sealed chamber contains an unidentified ancient demonic presence that awakens in Chapter 117. The team retreats. The chamber remains closed; the presence is not identified and is distinct from the outer guardian beast.
+- A displaced name tile is returned to its original groove in Chapter 120. A residual keeper voice then opens a narrow internal archive passage under a custodial bargain. The original tablets must remain in place and displaced name tiles must be restored.
+- No approved environment sheet exists. All lower drainage ruins, sealed archive, chamber and courtyard locations remain TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+
+## 5. Spatial and evidence continuity
+- The lower drainage ruins are not the Lost Kingdom's confirmed capital or a confirmed realm crossing. Do not assign a realm or kingdom name from the current evidence.
+- The lower archive passage is internal to the same ruin site; it is not a gate, portal or threshold to another realm.
+- Keep Kaito's missing folio, the Genesis Scripture fragment, seven recesses, soul experiment records, claimant's seal and keeper remnant separate unless later direct evidence connects them.
