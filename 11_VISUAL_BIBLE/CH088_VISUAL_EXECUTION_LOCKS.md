@@ -1,6 +1,6 @@
 # CH088 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `21c4d59b4514a9d826b00e248283079cd0b3dc8b`
+**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `0d30f8ced9c5371dcd95eb290c439e9e7aefdc29`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
@@ -29,7 +29,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira lies in a plain patient gown. A narrow bar of morning light reaches the edge of his blanket. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -60,7 +60,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: His right hand twitches once. He leaves it open. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -91,7 +91,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The monitor gives a soft tone. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -122,7 +122,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira looks at the window. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -153,7 +153,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He closes his eyes. The concentric solar mark from his dream returns. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -184,7 +184,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The ring hangs in darkness. No voice or figure accompanies it. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -215,7 +215,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A faint warmth gathers behind Akira's sternum. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -246,7 +246,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He opens his eyes. The room remains unchanged. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-2. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -277,7 +277,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The warmth moves with his breath, then fades when he holds it. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -308,7 +308,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira releases the breath slowly. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -339,7 +339,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A thin gold line appears across his chest, visible only for an instant. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -370,7 +370,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The monitor trace rises. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -401,7 +401,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The nurse looks from the monitor to Akira. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed nurse. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or monitor. Midground: unnamed nurse only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -432,7 +432,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira keeps his shoulders still. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -463,7 +463,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen enters with the physician. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -494,7 +494,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The physician checks the monitor leads. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -525,7 +525,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira stares at the gold line as it flickers again. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -556,7 +556,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The warmth reaches his right shoulder, then stops. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -587,7 +587,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: His fingers curl involuntarily. The tremor worsens. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -618,7 +618,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira relaxes his hand instead of forcing it closed. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -649,7 +649,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The concentric solar mark appears in his mind. Its four-point center brightens. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -680,7 +680,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He follows the pulse with one slow breath. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -711,7 +711,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A thin halo of amber light forms close to his body. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -742,7 +742,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The sheet lifts slightly from the warmth rising around him. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -773,7 +773,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The physician steps back. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -804,7 +804,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira looks down at the light. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -835,7 +835,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -866,7 +866,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The monitor alarm sounds. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -897,7 +897,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen moves the nurse clear of the bed. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed nurse. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed nurse only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-2. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -928,7 +928,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The light gathers around Akira's torso and right arm, forming an incomplete radiant outline. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -959,7 +959,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira's breath catches. His left arm remains secured and unmoving. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -990,7 +990,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The glow flares once, bright enough to cast sharp shadows across the wall. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1021,7 +1021,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The light contracts toward his chest. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1052,7 +1052,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira's head drops back against the pillow. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1083,7 +1083,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The halo disappears. The room returns to ordinary light. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-2. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1114,7 +1114,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The monitor continues its alarm for two more beats, then slows. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1145,7 +1145,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The nurse checks Akira's response. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: unnamed nurse. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation; unnamed nurse only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1176,7 +1176,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He gives a small nod. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1207,7 +1207,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The physician checks the readings. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1238,7 +1238,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen looks at the fading amber reflection on the wall. Location: Arcane Academy medical observation room. Visible recurring cast: Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action. Midground: Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1269,7 +1269,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The physician shakes their head. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where the beat shows them. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1300,7 +1300,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira's right hand lies open again. The tremor has not stopped. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1331,7 +1331,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He looks toward the window. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1362,7 +1362,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen studies him. Location: Arcane Academy medical observation room. Visible recurring cast: Akira Kurogane; Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane and Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
@@ -1393,7 +1393,7 @@
 
 11. **Motion and effects:** Only the source-described light, pulse or symbol; no added shape, armour or weapon.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** 
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A faint gold trace fades from the monitor. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral medical practical light; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
