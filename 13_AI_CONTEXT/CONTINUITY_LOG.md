@@ -2315,3 +2315,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH164 rim mark resembles CH161 interrupted circle; no common maker, function, route, builder or power link. Miko reads a sequence boundary, not a word.
 - Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - Amaya has no independent scene in CH163–164; last independent action remains CH158. Restore meaningful independent decision/consequence by CH166 without revealing location, route or destination.
+
+
+## 2027-01-02 — CH165–166 production synchronization
+- CH165 retained at 45 narrative panels; CH166 updated to 53 by adding an eight-panel independent Amaya intercut (P31–P38). The intercut records only registration, command and resistance from her prior observation; the interval stays blank. The original and new scrap remain separate; no duration, technique, new power, captor, location, route or recipient is established.
+- Added 16-field visual locks: CH165 45 × 16 = 720; CH166 53 × 16 = 848. Added 45- and 53-row script-derived visibility matrices and shared text-only environment continuity lock.
+- CH165 western-rim measurement establishes one interval fit only; the second notch remains damaged. CH166 stone token is physical and unclassified; no basin activation or power output.
+- Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- Audit verdicts: CH165 REVISI RINGAN; CH166 REVISI RINGAN. Artwork and publication gates remain separate.
