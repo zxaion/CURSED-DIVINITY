@@ -160,7 +160,19 @@ Akira asks whether the false student had been watching the tournament. Elowen sa
 A sealed evidence envelope contains the false student card, the contractor credential record, and the token's custody reference—three exhibits with separate labels.
 
 ### Panel 50
-The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved. **END CHAPTER 081.**
+The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved.
+### Panel 51
+In an unidentified room, Amaya lays the original drawing she retained after sending the partial copy in Chapter 074 beside a blank sheet.
+
+### Panel 52
+She aligns the two edges. One section of the original remains covered beneath her left palm.
+
+### Panel 53
+Amaya begins a second copy, then stops before filling in the covered section.
+
+### Panel 54
+She folds the incomplete copy separately from the original and slips both out of sight.
+**END CHAPTER 081.**
 
 ## End-state and QA
 - The false student identity is exposed: the person using the name Itsuki Arai is verified as Shunpei Kanda, a former temporary facilities contractor whose access was revoked.
@@ -173,4 +185,5 @@ The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AN
 - Akira remains provisional, unclassified, without written medical clearance, and restricted from physical training, sparring, combat, apparatus handling, and active-demonstration observation. Chapter 072's costs remain unresolved.
 - No NULL TRACE repeat, NULL SIGHT, power activation, SOLARIUS, Amaya location reveal, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Existing cast functions remain distinct: Shirome checks model assumptions; Daichi verifies inventory provenance; Haruto corrects rumor; Maren reinforces observation discipline; Elowen and Yuto maintain safety and institutional authority.
+- Amaya's independent thread advances in P51–P54: she starts a second copy but deliberately leaves the covered section incomplete, keeping it separate from the original. No location, recipient, route, destination or captor is identified.
 - Visual generation, lettering, visual QC, and publisher approval remain separate production gates.
