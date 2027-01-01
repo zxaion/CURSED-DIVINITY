@@ -2342,7 +2342,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ### CH211–220 visual-lock QA — 2027-01-02
-- [x] Correct targeted source-to-lock staging and character-visibility mismatches in CH211, CH212, CH216, CH217, CH219 and CH220.
+- [x] Correct targeted source-to-lock staging and character-visibility mismatches in CH211, CH212, CH214, CH215, CH216, CH217, CH219 and CH220.
 - [x] Clarify CH218 lower-shelf marker / service-slate / record prop continuity without adding a marker design or extra obligation.
 - [x] Update affected rows in CH211-220_CHARACTER_VISIBILITY_MATRIX.md and log findings in CH211_220_STORY_AUDIT.md.
 - [ ] Continue full source-to-lock QA across all 450 panels: exact actor visibility, props, pose, injury, spatial blocking, camera axis and prompt fidelity.
