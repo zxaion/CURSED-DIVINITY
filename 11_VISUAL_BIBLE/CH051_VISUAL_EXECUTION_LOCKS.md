@@ -100,6 +100,8 @@ No separate visual execution contract; derive only from the exact panel descript
 
  Preserve costume, screen direction, object custody, equipment condition, injuries, observer boundary, character knowledge and unresolved evidence. Akira remains Stage 0; Chapter 053 is his only NULL SIGHT manifestation and the cost remains separate from the unresolved shoulder injury. Lucien's lost anchor remains lost after Chapter 051. Reina's Chapter 051 displacement remains a consequence. The Cursed Spirit and local curse structure remain unresolved until the exact scripted change in Chapter 055.
 
+16. **QC acceptance criteria:** (1) Akira's timestamps and floor-tile positions are shown as ordinary notes, not a supernatural interface. (2) His exact approved face, layered black hair, black eyes and daily outfit match the Batch 01 sheet. (3) Keep his body behind the observer boundary; no physical action or power use is implied. (4) The screen or notebook contains only the three observed return times and tile positions, with no invented data. (5) Preserve the close-up crop and practical corridor lighting. (6) Keep the dialogue exact in separate lettering; do not imply that Akira has verified a stable cycle.
+
 ### CH051-P03
 
 1. **Panel ID and story beat:** CH051-P03. Soren notices the word cycle on Akira's screen. Dialogue: SOREN: “Three returns. You haven't tested the interval.” Purpose: convey this single beat and its immediate narrative change without combining later actions.
