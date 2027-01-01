@@ -920,3 +920,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Case:** CH195 empty cradle passes weighted and final level checks before case approach. CH196 case is transferred onto cradle and advances only a few inches past first floor seam. Outer seal closed/unchanged; inner latch fractionally raised; gauge baseline. One internal rattle at CH196 P40, not repeated or attributed.
 - **Next continuity:** CH197 opens with case in inner alcove, but CH196 does not show the complete route. Add a visible transition in CH197 before its watch setup; do not backfill the move as if it occurred on-page in CH196.
 - **Amaya:** No new appearance or action in CH195–196; keep her separate and location-opaque.
+
+
+## CH197–198 checkpoint — 2027-01-02
+- **Akira:** Remains seated and medically restricted; right-hand tremor persists. CH198 tests his own sheathed katana passively at distance from the sealed case; no second tick, no gauge response, no activation. P30 has him secure the sheath at his side, conflicting with the standing no-blade-handling restriction; flagged for written reconciliation, not silently changed.
+- **Case:** CH197 script places it inside inner court alcove, although CH196 ends only a few inches past first floor seam. Transfer interval remains unshown and is flagged as continuity gap. Outer seal closed/unchanged; inner latch fractionally raised. CH198 no movement/opening.
+- **Team:** Reina remains seated with ankle supported; strain persists. Kael's gauntlet remains drained. Covered reflective disc stays in separate container.
+- **Amaya:** No independent action in CH197–198; latest independent action remains CH193, location-opaque.
+- **Mystery boundaries:** No second katana tick, no gauge response, no bond/recognition/awakening, no cause inferred. CH196 internal rattle remains separate and unexplained.
