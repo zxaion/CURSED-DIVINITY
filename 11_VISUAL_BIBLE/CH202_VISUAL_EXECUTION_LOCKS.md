@@ -5,7 +5,7 @@
 **Source blob SHA:** `1b41dec20a2a9232b37591aec8c8e3c43bed06ed`  
 **Narrative panels:** 46  
 **Required field count:** 46 × 16 = 736.  
-**Environment reference:** TEXT-LOCK ONLY — no verified approved sanctuary-court image reference was identified in the current repository. Do not substitute statue-place assets.  
+**Environment reference:** TEXT-LOCK ONLY — no verified approved sanctuary-court image reference was identified in the inspected environment folders. Do not substitute statue-place assets.  
 **Visual style:** full-color original hand-painted anime; Japanese manga visual language; vertical Webtoon scroll paneling; indigo-brown linework, expressive manga eyes, simple noses, two-step cel shadows with dry-brush edges, cool blue-violet shadows and warm bounce, gouache-like backgrounds and paper grain.
 
 ## CH202-P01
