@@ -77,3 +77,8 @@
 - **Amaya:** Chapter 094 creates a private index from personally inspected details; Chapter 099 circles the concealed section and sets the private objective FIND THE COMPLETE SOURCE. No location, captor, route, destination, recipient or new speaker is revealed.
 - **Continuity:** Akira's serious left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and NULL TRACE/Eidolon strain remain unresolved. Radiant Edge remains a one-time Chapter 091 output. No physical training, combat, full SOLARIUS form, Solar Armor, healing or clearance is established.
 - **Separate production gates:** Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain pending and are not approved by this record.
+
+### Lettering and visibility addendum — Chapters 092–100 (2027-01-01)
+- Added exact document/display-text instructions to Field 12 for the Chapter 093 victory display; Chapter 094 SEEN / NOT SEEN index; Chapters 095–096 historical/classification text; Chapter 098 torn SOLAR— label; and Chapter 099 source-search note.
+- Generated artwork must not render these words; they are separate lettering overlays. The 405-row visibility matrix was refreshed after off-panel mention corrections.
+- All written and visual-lock panel counts remain 405/405; source SHA synchronization is retained. No artwork or release approval is added.
