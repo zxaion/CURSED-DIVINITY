@@ -160,13 +160,13 @@ The clerk says the name was recopied after the paper tore. The original strip is
 ### Panel 51
 Aoi closes her sleeve. She will not treat the darker ink as a newer statement.
 
-### Panel 43
+### Panel 52
 Akira looks at the blank witness line on the disputed strip before the tray is carried out.
 
-### Panel 44
+### Panel 53
 He says, "A copied name can travel farther than its owner."
 
-### Panel 45
+### Panel 54
 The older resident answers, "That's why we ask who stood there."
 
 ## End-state
