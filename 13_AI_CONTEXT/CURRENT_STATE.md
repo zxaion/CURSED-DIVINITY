@@ -2415,3 +2415,13 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; no healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Amaya has no independent action in CH163–164; restore a meaningful independent decision/consequence by CH166 at latest, keeping her location opaque.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
 - **Next visual-spec pair:** CH165–166. Resolve the Amaya parallel-arc gap in CH166 before locking its panels; preserve all existing canon and approvals.
+
+
+## Chapters 165–166 — visual specification synchronization (2027-01-02)
+- [x] CH165 English-master script retained unchanged at 45 panels; CH166 updated to 53 panels with an eight-panel Amaya independent intercut (P31–P38), assistant-authored under delegated creative authority.
+- [x] Added CH165 visual execution lock: 45 × 16 = 720 fields; CH166: 53 × 16 = 848 fields; source script SHAs embedded.
+- [x] Added CH165 and CH166 script-derived character visibility matrices: 45 and 53 rows.
+- [x] Added shared text-only environment continuity lock.
+- [x] Added six-question audits, three issues and three strengths for each chapter to CH161_170_STORY_AUDIT.md.
+- Amaya's intercut remains location-opaque and does not connect her note to the sanctuary, basin or Second Origin. The interval remains blank; no new technique or timing mechanic.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
