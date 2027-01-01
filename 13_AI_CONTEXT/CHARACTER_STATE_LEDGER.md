@@ -1041,3 +1041,7 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Name-Eater:** cursed entity exploiting one visible false identity record and a spoken false name. Observed effect: temporary misrecognition of nearby witnesses within roughly one room's width; no body alteration or permanent identity erasure. Each feeding consumes one attached paper tag; replenishment is unknown. Covering/separating the copy and living recognition interrupt the observed effect. Entity remains unresolved.
 - **Route / settlement:** service passage in CH247 collapses at the public-side boundary and is closed. No one crosses; no realm crossing occurs. Tarin and family remain inside the Quiet Country. Keeper controls the drawer and copied slip.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced. Amaya's actual location remains unknown.
+
+
+### CH249 Amaya continuation — 2027-01-02
+- **Amaya:** eight chapters after CH241, she independently preserves a torn register corner with two different ink-pressure strokes beneath an erased line, concealing it with her protected original. The second hand remains unidentified. No Lunar Authority technique is used; no location, captor, route, destination, recipient or additional speaker is revealed.
