@@ -1,172 +1,173 @@
 # CHAPTER 324 — The Cursed Petition
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: Cursed Realm residents bring two closure notices for the same crossing.
+Two closure notices are pinned to the same public board. One names a suspected broker group; the other names a different group.
 
 ### Panel 02
-A delegate points to the practical consequence: Cursed Realm residents bring two closure notices for the same crossing.
+A Cursed Realm resident removes both notices and lays them side by side on the hearing table. “Which one are we supposed to obey?”
 
 ### Panel 03
-A second voice challenges the first account: Cursed Realm residents bring two closure notices for the same crossing.
+The Cursed representative reads the first notice, then the second. “Neither names the person who issued it.”
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: Cursed Realm residents bring two closure notices for the same crossing.
+A local custodian shifts in their chair. “The notices came through separate channels.”
 
 ### Panel 05
-The exchange changes the terms of the discussion: Cursed Realm residents bring two closure notices for the same crossing.
+“Then why do they close the same crossing?” the resident asks.
 
 ### Panel 06
-The room settles around the matter: The notices name different suspected groups and carry different levels of authority.
+The custodian points to the authority marks. One is a local stamp; the other is a copied seal with no attached order.
 
 ### Panel 07
-A delegate points to the practical consequence: The notices name different suspected groups and carry different levels of authority.
+The Cursed representative pins a blank sheet over the public board's collective-blame wording. “Take the realm name off it.”
 
 ### Panel 08
-A second voice challenges the first account: The notices name different suspected groups and carry different levels of authority.
+A clerk hesitates. “The notice says the suspected group came from our realm.”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: The notices name different suspected groups and carry different levels of authority.
+“Then name the group,” the representative replies. “Don't make every family answer for it.”
 
 ### Panel 10
-The exchange changes the terms of the discussion: The notices name different suspected groups and carry different levels of authority.
+The clerk scrapes away the collective label. The two notices remain visible beneath it.
 
 ### Panel 11
-The room settles around the matter: The Cursed representative removes collective-blame wording from the public board.
+Three residents stand before the table. One holds an empty delivery crate; another grips a folded work schedule.
 
 ### Panel 12
-A delegate points to the practical consequence: The Cursed representative removes collective-blame wording from the public board.
+The first resident says, “The crossing carried food and parcels. We lost two deliveries yesterday.”
 
 ### Panel 13
-A second voice challenges the first account: The Cursed representative removes collective-blame wording from the public board.
+The second unfolds the schedule. Several shifts are crossed out. “I can't keep telling my employer the road might open.”
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The Cursed representative removes collective-blame wording from the public board.
+The third resident points to a hand-drawn footpath on the map. “People still use this path to reach the lower homes.”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The Cursed representative removes collective-blame wording from the public board.
+The Cursed representative asks, “Has anyone inspected it since the second notice?”
 
 ### Panel 16
-The room settles around the matter: Residents describe lost work, missed deliveries and a footpath they need restored.
+The custodian looks down. “No inspection is entered.”
 
 ### Panel 17
-A delegate points to the practical consequence: Residents describe lost work, missed deliveries and a footpath they need restored.
+Renji takes a pencil and writes **ISSUING OFFICE / RESPONSIBLE OFFICER** at the top of a fresh clause.
 
 ### Panel 18
-A second voice challenges the first account: Residents describe lost work, missed deliveries and a footpath they need restored.
+The Cursed representative reads it. “Add the time the closure began.”
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: Residents describe lost work, missed deliveries and a footpath they need restored.
+Renji adds **START TIME**. “A closure without a start time can last forever on paper.”
 
 ### Panel 20
-The exchange changes the terms of the discussion: Residents describe lost work, missed deliveries and a footpath they need restored.
+The Divine observer objects. “A public notice can expose an officer to retaliation.”
 
 ### Panel 21
-The room settles around the matter: Renji writes a clause requiring every closure to name its issuer.
+“Publish the office and the accountable role,” Renji says. “Keep personal contact details with the reviewer.”
 
 ### Panel 22
-A delegate points to the practical consequence: Renji writes a clause requiring every closure to name its issuer.
+The Human delegate nods toward the residents. “They still need someone who can answer.”
 
 ### Panel 23
-A second voice challenges the first account: Renji writes a clause requiring every closure to name its issuer.
+The custodian opens the local log. A row records the closure, but the source field is empty.
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: Renji writes a clause requiring every closure to name its issuer.
+The Cursed representative leans closer. “Was it empty when you received the order?”
 
 ### Panel 25
-The exchange changes the terms of the discussion: Renji writes a clause requiring every closure to name its issuer.
+“I can't tell,” the custodian says. “The entry was copied from a notice. The original wasn't attached.”
 
 ### Panel 26
-The room settles around the matter: Kael compares a credential format but keeps his separate route strip sealed.
+Kael sits at the end of the table, apart from the petitioners. He studies the copied credential format without unfolding his sealed route strip.
 
 ### Panel 27
-A delegate points to the practical consequence: Kael compares a credential format but keeps his separate route strip sealed.
+He compares the spacing and the order of the printed fields, then turns the notice face down.
 
 ### Panel 28
-A second voice challenges the first account: Kael compares a credential format but keeps his separate route strip sealed.
+Renji notices the movement. “You recognize the format?”
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: Kael compares a credential format but keeps his separate route strip sealed.
+Kael answers, “I recognize a layout. That doesn't identify the issuer.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: Kael compares a credential format but keeps his separate route strip sealed.
+The Cursed representative looks at him. “Can it tell us who made the copy?”
 
 ### Panel 31
-The room settles around the matter: The local custodian admits the order source is absent from the local log.
+“No.” Kael keeps his hands away from the sealed strip. “And I won't use a separate item to fill in a missing source.”
 
 ### Panel 32
-A delegate points to the practical consequence: The local custodian admits the order source is absent from the local log.
+The custodian pulls the local log closer. “Then the source stays absent.”
 
 ### Panel 33
-A second voice challenges the first account: The local custodian admits the order source is absent from the local log.
+Seraphine marks the gap on a duplicate, leaving the original log with its custodian. “We can preserve the omission without assigning a cause.”
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: The local custodian admits the order source is absent from the local log.
+One resident points at the closed footpath. “What can we do today?”
 
 ### Panel 35
-The exchange changes the terms of the discussion: The local custodian admits the order source is absent from the local log.
+The Cursed representative turns to the custodian. “Can two residents attend the next inspection?”
 
 ### Panel 36
-The room settles around the matter: Residents choose two spokespeople for an in-person route review.
+The custodian hesitates. “They can observe from the public boundary. They can't enter the restricted crossing.”
 
 ### Panel 37
-A delegate points to the practical consequence: Residents choose two spokespeople for an in-person route review.
+The first resident raises a hand. “I'll go. I know where the delivery route narrows.”
 
 ### Panel 38
-A second voice challenges the first account: Residents choose two spokespeople for an in-person route review.
+The second resident steps forward. “I'll go too. I use the footpath every morning.”
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: Residents choose two spokespeople for an in-person route review.
+The third resident stays seated, clutching the empty crate. “Someone still has to tell the lower homes.”
 
 ### Panel 40
-The exchange changes the terms of the discussion: Residents choose two spokespeople for an in-person route review.
+The Human delegate offers a copy of the amended notice form. “Take this. The contact and inspection date must be filled in.”
 
 ### Panel 41
-The room settles around the matter: The Cursed representative refuses to promise reopening before inspection.
+The Cursed representative reads the draft aloud: “Closure remains until local inspection. No reopening date is promised.”
 
 ### Panel 42
-A delegate points to the practical consequence: The Cursed representative refuses to promise reopening before inspection.
+The residents exchange a look. The first folds the form carefully; the second leaves the original notices flat on the table.
 
 ### Panel 43
-A second voice challenges the first account: The Cursed representative refuses to promise reopening before inspection.
+Renji adds an appeal line beneath the issuer field. “If the office refuses to review it, the refusal gets recorded.”
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: The Cursed representative refuses to promise reopening before inspection.
+The Divine observer asks, “Who decides whether the appeal is valid?”
 
 ### Panel 45
-The exchange changes the terms of the discussion: The Cursed representative refuses to promise reopening before inspection.
+The Cursed representative replies, “A reviewer outside the issuing office. We can name that role before the pilot begins.”
 
 ### Panel 46
-The room settles around the matter: The petition is accepted for local review, while the footpath remains closed.
+The custodian signs only the receipt for the petition. The authority field on the closure notice remains blank.
 
 ### Panel 47
-A delegate points to the practical consequence: The petition is accepted for local review, while the footpath remains closed.
+The clerk pins a new public copy to the board: **PETITION RECEIVED — INSPECTION PENDING**.
 
 ### Panel 48
-A second voice challenges the first account: The petition is accepted for local review, while the footpath remains closed.
+The residents leave with the inspection date and the contact form. The crossing remains closed on the map.
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The petition is accepted for local review, while the footpath remains closed.
+Kael watches the copied credential notice being sealed in its own sleeve. His separate route strip stays concealed and unopened.
 
 ### Panel 50
-The exchange changes the terms of the discussion: The petition is accepted for local review, while the footpath remains closed.
+The Cursed representative removes the old collective-blame label from the board and folds it into the petition file.
 
 ### Panel 51
-The two spokespeople receive copies of the appeal form and the date of the local review.
+Outside the hearing room, the two resident spokespeople stop at the closed footpath marker. One checks the inspection date again before they turn back.
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The Cursed Realm petition is accepted for local review. The crossing and footpath remain closed pending inspection; no reopening date is promised.
+- Two residents volunteer as public-boundary observers for the next inspection; a third remains responsible for informing lower-home residents.
+- The local log records a closure but lacks the original order and source. The omission is preserved without assigning intent or operator.
+- Collective-blame wording is removed from the public notice. The suspected group remains unidentified; no realm population is blamed.
+- Kael recognizes only a credential layout. He does not identify an issuer or connect it to a faction. His separate route strip remains sealed and separate from the Cinder case.
+- Renji adds issuer, start-time and appeal requirements but does not become a delegate or gain route expertise.
+- No new power, Covenant effect, faction attribution, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH325 continues from the political and personal state established here.
+- CH325 turns to the Divine delegation's defense of emergency coordination and the limits it is willing—or unwilling—to accept.
