@@ -611,3 +611,8 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH206 relay mark is physical but function unverified; no personal signature, source identity or reliable destination.
 - Akira remains medically restricted; Kael's gauntlet remains drained. Aoi / Shiori / Abyss environment references are text-lock only.
 - Artwork / lettering / final QC / archival / chapter completion / publication pending.
+
+## CH207–208 — 2027-01-02
+- CH207 The Price Of Light: 46 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 736 fields; visibility matrix 46 rows.
+- CH208 A Name Misplaced: 45 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 720 fields; visibility matrix 45 rows.
+- Shared continuity lock added. Written / visual-spec synchronization only; artwork, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
