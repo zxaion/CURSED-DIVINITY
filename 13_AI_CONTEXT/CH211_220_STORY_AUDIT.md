@@ -195,3 +195,19 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - **CH220 P43–45:** the resident's refusal of an escort is conveyed by the limited gesture; do not stage it as hostility or a formal alliance negotiation.
 
 **Batch status remains REVISI BESAR pending final audit.** The scene expansion is complete, but completion of the writing pass does not itself establish that all six story questions are strong or that every chapter is ready for panel production.
+
+
+## Repository re-verification and visual-lock QA — 2027-01-02
+
+- Re-fetched CH210 and all ten current CH211–220 master scripts. CH210 is present; CH221 is absent from the current `09_EPISODES` directory listing. The handoff stops at CH220; no premise or events are invented for CH221.
+- Re-fetched all ten visual locks. Every embedded source blob SHA matches its current master-script blob, and each lock contains 720 numbered fields for 45 panels.
+- **Important quality distinction:** matching hashes and complete field counts establish synchronization / structure, not panel-ready quality. Spot checks found generic placeholder wording in some identity and composition fields (for example, “Only the object / group members required by the stated action”), and some prompts are still too generic to function as precise production instructions. The locks require a panel-by-panel specificity pass before they can be called final.
+- Correct approved references are confirmed: Aoi Akane — `New character/Akane aoi.png`; Shiori Amane — `New character/Shiori Amane.png`. Older TEXT-LOCK ONLY notes based on BATCH_01–08-only inspection are superseded.
+- Akira's current daily outfit text specification remains controlling. Older generic sheet labels in some lock fields must not override `04_CHARACTERS/akira_daily_outfit.md`.
+- The six-question chapter audit exists for all ten chapters, but the batch verdict remains **REVISI BESAR**: the next work is not to repeat the six answers, but to validate them against CH210 continuity, inspect panel-level staging / voice / repetition, and repair the visual-lock placeholders. No chapter is promoted to SIAP PANEL.
+
+### Current handoff
+1. Clean all generic identity / composition / prompt placeholders in CH211–220 visual locks.
+2. Validate every visual lock against its current source panel, controlling character references, prop handoff and environment axis.
+3. Complete final cross-chapter audit and report three weakest revised panels per chapter.
+4. Stop at CH220 until CH221 master script is supplied or becomes available in the repository.
