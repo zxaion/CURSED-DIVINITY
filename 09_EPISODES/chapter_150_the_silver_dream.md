@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom / Lunar Legacy transition  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 47  
 **Primary focus:** Akira has a brief, non-verbal dream shaped by the lunar seam and his fear of losing Amaya; the dream provides no reliable memory, location or prophecy, and he wakes choosing to continue the search through verifiable evidence.
 
 ## Continuity

@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom / Lunar Legacy transition  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 48  
 **Primary focus:** The team determines that the Genesis Scripture fragment and the custody extract are separate records; a missing section prevents them from learning how the lunar bloodline relates to the Stone, and Kaito's withheld copy creates a personal choice.
 
 ## Continuity

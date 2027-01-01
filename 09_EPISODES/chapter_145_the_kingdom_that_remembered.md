@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom / Lunar Legacy transition  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** At the upper record site, the group finds a mechanism that preserves fragments of prior states but cannot restore missing history; Akira recognizes a limited relation to the NULL GENESIS archive label without awakening or using his power.
 
 ## Continuity

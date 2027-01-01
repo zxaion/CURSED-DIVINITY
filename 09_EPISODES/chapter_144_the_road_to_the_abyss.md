@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom / Lunar Legacy transition  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** The expedition chooses a route toward a second surviving record site rather than returning to the collapsed archive; the choice costs them their remaining safe shelter, while Amaya independently withholds a crucial copied stroke from an unseen process.
 
 ## Continuity

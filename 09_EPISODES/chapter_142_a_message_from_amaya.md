@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom / Lunar Legacy transition  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** A recovered Black Seraphim custody extract contains a dated, authenticated response under Amaya's known name and family branch, providing the first credible evidence she was alive after the abduction without exposing her location or present condition.
 
 ## Continuity
