@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom.
-8. **Expression / performance:** A restrained nod; hold the gaze on the addressee and avoid a broad smile.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -349,7 +349,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -421,7 +421,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives no answer. Their staff remains angled toward the intact ground. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The watcher gives no answer. Their staff remains angled toward the intact ground.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -439,7 +439,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** scarred shelf, staff, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
@@ -493,7 +493,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Nothing happens. The stone remains ordinary and still; no light, vibration or other response appears. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Nothing happens. The stone remains ordinary and still; no light, vibration or other response appears.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Her note contains only the placement and the absence of a response. The stone remains beside the shelf. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Her note contains only the placement and the absence of a response. The stone remains beside the shelf.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -691,7 +691,7 @@
 5. **Composition / blocking:** Keep the staff tip and intact stone in the foreground; in the background, show the four-person group registering the faint vibration with small, restrained shifts in posture. The scarred shelf remains unchanged and no threshold opens.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** scarred shelf, staff, stone, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
@@ -709,7 +709,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** gauge, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** route notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -799,7 +799,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The scars remain untouched. The small stone stays beside the older cut. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The scars remain untouched. The small stone stays beside the older cut.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** small stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Wide rear three-quarter view of Akira, Kael, Shiori and Aoi continuing along the intact ridge in the indicated direction. Keep the watcher behind beside the scarred shelf, not accompanying them; the route ahead remains unverified.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The party continues along the ridge in the direction indicated, without an escort or a confirmed safe route.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** scarred shelf, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
