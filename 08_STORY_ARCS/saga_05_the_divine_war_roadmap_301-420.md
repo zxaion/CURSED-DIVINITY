@@ -243,3 +243,9 @@ At Chapter 420:
 - CH314 identifies an outside-window notation but does not prove a crossing. CH315–316 show a limited Human Realm service disruption and evacuation without confirming supernatural causation.
 - CH317–318 restore the refusal column omitted from a Compulsory Oaths excerpt; coercion remains documented and the broadcast's source/editor remain unknown.
 - CH319's failure map preserves unsupported causal gaps. CH320 closes Arc A. Arc B — Sixfold Dissent begins CH321.
+
+## Arc B execution checkpoint — CH321–330 (2027-01-02)
+- CH321 “Six Seats, No Unity” scripted at 50 panels. Renji Takamura debuts as an independent order-first ideological rival, not a realm delegate or presumed Astaroth loyalist.
+- CH322–330 have scene scaffolds only and remain DRAFT pending full scene-level rewrite. Their planned functions remain: Human alert demand; Spirit memory/consent objection; Cursed petition; Divine defense; Abyssal local-control condition; Lost Dimension excluded records; closed-session trade; Akira's refusal to abandon Quiet Country; Custodian split.
+- Amaya's independent thread advances in CH321 and CH329 with all location/captor/route/destination/recipient boundaries preserved.
+- No central emergency command is restored by CH330; Custodians remain divided and only discuss a limited pilot.
