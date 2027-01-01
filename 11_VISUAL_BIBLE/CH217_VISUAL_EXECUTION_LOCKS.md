@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A brief window forms across the boundary. Its edge becomes visible from one stone face to the other. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A brief window forms across the boundary. Its edge becomes visible from one stone face to the other.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori steps through first and reaches the far marker. She turns back without moving the marker. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori steps through first and reaches the far marker. She turns back without moving the marker.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori steps through first and reaches the far marker. She turns back without moving the marker.
@@ -151,7 +151,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The boundary flickers around the lower brace. Kael pauses as the light wavers along the frame's edge. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The boundary flickers around the lower brace. Kael pauses as the light wavers along the frame's edge.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -169,7 +169,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief.
@@ -187,7 +187,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi crosses with the evidence sleeve held close against her body. She keeps the sleeve clear of the frame. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi crosses with the evidence sleeve held close against her body. She keeps the sleeve clear of the frame.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame, sleeve; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi crosses with the evidence sleeve held close against her body. She keeps the sleeve clear of the frame.
@@ -205,7 +205,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal.
@@ -241,7 +241,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him.
@@ -295,7 +295,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right-hand tremor briefly worsens. He draws the hand closer to his side without closing it. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His right-hand tremor briefly worsens. He draws the hand closer to his side without closing it.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -385,7 +385,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori scans the stone around Akira's position. No physical obstruction is visible that explains the rejection. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori scans the stone around Akira's position. No physical obstruction is visible that explains the rejection.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -475,7 +475,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira obeys and moves away from the boundary. He keeps his left hand close to his side. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Akira obeys and moves away from the boundary. He keeps his left hand close to his side.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira obeys and moves away from the boundary. He keeps his left hand close to his side.
@@ -493,7 +493,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The boundary settles after he withdraws. The opening remains closed. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The boundary settles after he withdraws. The opening remains closed.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The boundary settles after he withdraws. The opening remains closed.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The brief window closes. The boundary returns to its earlier faint state. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The brief window closes. The boundary returns to its earlier faint state.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The brief window closes. The boundary returns to its earlier faint state.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: No new mark appears on Akira. He remains standing on the near side. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** No new mark appears on Akira. He remains standing on the near side.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -691,7 +691,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A close view shows the lower frame foot sitting just outside the worn groove in the stone. The edge is visibly misaligned. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A close view shows the lower frame foot sitting just outside the worn groove in the stone. The edge is visibly misaligned.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame, boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained.
@@ -781,7 +781,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -799,7 +799,7 @@
 5. **Composition / blocking:** A distant, anonymous figure stands on the far side and points toward the narrow side platform. Keep the figure small and separated from the group; do not reveal facial features, clothing insignia or identifying details.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The figure points toward a narrow side platform. It does not approach the group.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The figure points toward a narrow side platform. It does not approach the group.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
