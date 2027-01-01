@@ -2406,7 +2406,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ## Next production work — after CH221–230 scripts
-1. Complete the six-question reader audit for CH221–230 and address any story-level blockers before visual production.
+1. Complete any remaining story-level corrections from the CH221–230 audit before visual production. The scripts now contain 539 sequential panels in varied chapter lengths (51–58 each).
 2. Build and verify matching 16-field visual execution locks and a 450-row character visibility matrix for CH221–230, using the approved Batch 09 sheets for Aoi Akane and Shiori Amane and existing exact references for recurring cast.
 3. Synchronize the character-state ledger, continuity log, current state, chapter status index and production records.
 4. Continue with CH231–240 in Arc B, preserving the Quiet Country's internal disagreement and the limits established by CH221–230.
