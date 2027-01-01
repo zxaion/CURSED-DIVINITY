@@ -20,7 +20,7 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-At the field station, Aoi opens the sleeve containing the black token photograph.
+At the field station, Aoi photographs the intact seal, then opens the sleeve containing the black token.
 
 ### Panel 02
 A small folded strip is visible beneath the token's backing impression.
