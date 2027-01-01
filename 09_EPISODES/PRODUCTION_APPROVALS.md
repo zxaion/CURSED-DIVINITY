@@ -341,3 +341,12 @@
 - **Visual specification:** Added `CH165_VISUAL_EXECUTION_LOCKS.md` (45 × 16 = 720 fields) and `CH166_VISUAL_EXECUTION_LOCKS.md` (53 × 16 = 848 fields), with exact source script blob SHAs. Added 45- and 53-row character visibility matrices and shared text-only environment continuity lock.
 - **Amaya continuity:** CH166's location-opaque intercut records registration, command and resistance from her prior observation. The interval remains blank; no timing mechanic, new technique, captor, location, route, destination or recipient is established.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 167–168 — written and visual production synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH167 has 45 narrative panels and CH168 has 46.
+- **Audit verdict:** CH167 — REVISI RINGAN; CH168 — REVISI RINGAN. Six-question audits and panel-specific findings are recorded in `13_AI_CONTEXT/CH161_170_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH167_VISUAL_EXECUTION_LOCKS.md` (45 × 16 = 720 fields) and `CH168_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script blob SHAs. Added 45- and 46-row script-derived character visibility matrices and shared text-only environment continuity lock.
+- **Continuity:** Token groove fits the first notch only; basin brightening is not a proven activation mechanism. Temporary sequence confusion is not memory loss. CH168's third trace remains instrument-detectable but imperceptible to Akira; ordinary senses remain intact. The pale dust band is angle-dependent and non-solid. No guardian emerges from the slightly opened alcove.
+- **Amaya:** No new scene in CH167–168. Next meaningful independent decision/consequence remains due by CH172–174; location opacity is preserved.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
