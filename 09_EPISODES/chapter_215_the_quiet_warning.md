@@ -8,139 +8,147 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-Watcher with worn staff waits ahead
+A lone watcher stands ahead on the ridge, holding a narrow staff with a worn grip. The watcher remains at a distance and does not block the path.
 
 ### Panel 02
-Kael stops group
+Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him.
 
 ### Panel 03
-watcher points toward two threshold scars.
+The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation.
 
 ### Panel 04
-Scars cross at angles
+The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
 
 ### Panel 05
-newer cut passes through older
+A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
 
 ### Panel 06
-Shiori studies overlap.
+Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side.
 
 ### Panel 07
-Watcher taps older scar then newer
+The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause.
 
 ### Panel 08
-Aoi asks if reuse caused damage
+Aoi looks from the crossing scars to the watcher.  
+**Aoi:** "Did reuse cause the damage?"
 
 ### Panel 09
-two fingers raised.
+The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings.
 
 ### Panel 10
-Kael studies staff's worn base
+Kael looks at the staff's base. Its lower end is worn smooth from repeated contact with stone.
 
 ### Panel 11
-Akira asks if threshold was reused
+Akira keeps his distance from the shelf.  
+**Akira:** "Was this threshold used again?"
 
 ### Panel 12
-watcher nods.
+The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom.
 
 ### Panel 13
-Watcher shakes head at frame
+The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here.
 
 ### Panel 14
-Akira: "We won't test it."
+Akira looks at the scarred shelf and then at the frame.  
+**Akira:** "We won't test it."
 
 ### Panel 15
-scarred shelf remains untouched.
+The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone.
 
 ### Panel 16
-Seraphine's notes warn scar cannot prove window
+Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window.
 
 ### Panel 17
-Aoi checks gauge
+Aoi checks the gauge while standing on intact ground. She keeps its sensor away from the scarred shelf.
 
 ### Panel 18
-reading fluctuates below threshold.
+The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise.
 
 ### Panel 19
-Shiori marks shelf unsafe
+Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning.
 
 ### Panel 20
-watcher points farther along ridge
+The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only.
 
 ### Panel 21
-no safe passage promised.
+The watcher remains where they are. No invitation, escort or assurance of a safe passage follows.
 
 ### Panel 22
-Kael asks if next marker is route
+Kael looks along the ridge, then back at the watcher.  
+**Kael:** "Is the next marker the route?"
 
 ### Panel 23
-watcher gives no answer
+The watcher gives no answer. Their staff remains angled toward the intact ground.
 
 ### Panel 24
-it points to intact ground.
+The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
 
 ### Panel 25
-Akira reads warning
+Akira watches the exchange without stepping forward. He reads the gesture as a warning to avoid the damaged shelf.
 
 ### Panel 26
-watcher places stone beside scar
+The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut.
 
 ### Panel 27
-stone does not activate.
+Nothing happens. The stone remains ordinary and still; no light, vibration or other response appears.
 
 ### Panel 28
-Aoi records stone position
+Aoi records the stone's position relative to the scar. She does not assign it a function.
 
 ### Panel 29
-no function assigned
+Her note contains only the placement and the absence of a response. The stone remains beside the shelf.
 
 ### Panel 30
-Kael asks how long it must settle.
+Kael looks from the low gauge reading to the scarred stone.  
+**Kael:** "How long does it need to settle?"
 
 ### Panel 31
-Watcher turns palm upward then closes it
+The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration.
 
 ### Panel 32
-Shiori cannot infer waiting period
+Shiori looks down at the notes and leaves the recovery field blank. She cannot infer a waiting period from the gesture.
 
 ### Panel 33
-gauge remains low.
+The gauge remains low. Aoi keeps it in view while the group prepares to withdraw.
 
 ### Panel 34
-Akira asks for escort
+Akira looks toward the watcher.  
+**Akira:** "Will you escort us?"
 
 ### Panel 35
-watcher points along ridge but stays
+The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group.
 
 ### Panel 36
-Kael: "Direction, not an escort."
+Kael watches the watcher remain in place.  
+**Kael:** "Direction, not an escort."
 
 ### Panel 37
-Watcher taps staff twice on intact stone
+The watcher taps the staff twice against intact stone. The taps are spaced evenly.
 
 ### Panel 38
-vibration travels
+A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
 
 ### Panel 39
-no threshold opens.
+No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
 
 ### Panel 40
-Shiori records repeated use as stability risk
+Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved.
 
 ### Panel 41
-group withdraws along intact ridge
+The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf.
 
 ### Panel 42
-watcher stays.
+The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side.
 
 ### Panel 43
-Akira: "One crossing got us here. It doesn't buy the next one."
+Akira looks back once at the shelf.  
+**Akira:** "One crossing got us here. It doesn't buy the next one."
 
 ### Panel 44
-scar remains untouched
+The scars remain untouched. The small stone stays beside the older cut.
 
 ### Panel 45
-party continues.
+The party continues along the ridge in the direction indicated, without an escort or a confirmed safe route.
 
 ## End-state
 - The compass bearing is obsolete; the map still describes the ridge accurately. The compass is covered and not used as route authority.
