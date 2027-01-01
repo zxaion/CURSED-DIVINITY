@@ -2112,9 +2112,9 @@ No separate visual execution contract; derive only from the exact panel descript
 
  Current panel: Wide shot: Reina holds the front; Lucien remains without the lost anchor; Seraphine monitors the reader; Soren stays beside Akira. The entity and distortion remain active. The team has information, not victory. Next panel: Final vertical panel: the floor mark dims. Akira's notebook remains open to the three-event sequence, while his other hand rests at his temple. The pale structural lines do not return. Cliffhanger: the team has a new lead beneath the conduit, but Akira cannot reproduce the perception and the curse remains active. SFX: …tik.
 
-## End-state and Chapte Preserve costume, screen direction, object custody, equipment condition, injuries, observer boundary, character knowledge and unresolved evidence. Akira remains Stage 0; Chapter 053 is his only NULL SIGHT manifestation and the cost remains separate from the unresolved shoulder injury. Lucien's lost anchor remains lost after Chapter 051. Reina's Chapter 051 displacement remains a consequence. The Cursed Spirit and local curse structure remain unresolved until the exact scripted change in Chapter 055.
-
 16. **QC acceptance criteria:** (1) The exact source beat, camera and one-instant action are visible. (2) All visible named characters match the exact approved sheets and outfit references. (3) The BG-3 background level, reason and scene geometry are correct. (4) Props, boundary positions, equipment state and screen direction match adjacent panels. (5) Dialogue/SFX remain exact in separate lettering, never embedded in art. (6) No unauthorized ability, repeat NULL SIGHT, identity, causal link, Veil clue, statue event or extra supernatural effect appears.
+
+## End-state and Chapte Preserve costume, screen direction, object custody, equipment condition, injuries, observer boundary, character knowledge and unresolved evidence. Akira remains Stage 0; Chapter 053 is his only NULL SIGHT manifestation and the cost remains separate from the unresolved shoulder injury. Lucien's lost anchor remains lost after Chapter 051. Reina's Chapter 051 displacement remains a consequence. The Cursed Spirit and local curse structure remain unresolved until the exact scripted change in Chapter 055.
 
 ### CH053-P56
 
