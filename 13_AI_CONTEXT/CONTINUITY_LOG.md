@@ -2391,3 +2391,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Reina's ankle strain persists; Kael catches her elbow in CH179 P26.
 - CH176 Dream Eater exit-mechanic defect remains unresolved; CH179–180 do not repair it.
 - Amaya has no independent action in CH179–180 or CH181–185. CH186 contains the next location-opaque decision; interval from CH172 P47–50 to CH186 is 14 chapters, longer than the 6–8 chapter target.
+
+
+## 2027-01-02 — CH181–182 visual / continuity synchronization
+- CH181 (45 panels) and CH182 (45 panels) English-master scripts preserved unchanged.
+- Both chapters audited REVISI RINGAN; detailed six-question audits, three issues and three strengths appended to CH181_190_STORY_AUDIT.md.
+- Added 16-field visual locks: CH181 45 × 16 = 720 fields; CH182 45 × 16 = 720 fields. Added 45-row character visibility matrices for each chapter and shared sanctuary environment continuity lock.
+- CH181 afterimage remains residual symptom, not second TSUKUYOMI activation. CH182 board / matte tile / blocked sightline interrupt the visible reflected line in this scene only; no universal counter or new technique.
+- Akira remains medically restricted; right-hand tremor and left-forearm injury persist. Katana sheathed; recovered lunar weapon sealed. Reina's ankle strain persists; guardian remains in western alcove.
+- CH182 black fleck is inert under the stated test and origin-unknown; not linked to attackers or earlier black film/disc fragments. CH176 Dream Eater exit defect remains open.
+- Amaya's CH186 action remains location-opaque; 14-chapter interval from CH172 remains beyond 6–8 chapter target.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
