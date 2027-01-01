@@ -2115,3 +2115,10 @@
 - Updated the source SHA in CH031–CH037 visual-lock files; corrected stale script-status wording in the CH032–CH034 lock headers.
 - Verified all 373 sequential panel locks and 5,968 numbered fields (exactly 16 fields per panel). Dialogue, narration, SFX, panel order and visual content were not changed.
 - Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate approval gates.
+
+
+## 2027-01-01 — Stage A2 CH011–CH020 visibility matrix
+- Added `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` with 504 unique panel-level rows.
+- Mapped crop-specific visible cast/partial elements and exact approved Akira/Amaya sheet paths; kept anonymous roles and the formless Chapter 018 distortion from receiving invented identities.
+- Documented mismatches between panel Camera/Visual descriptions and broad/incorrect Field 6 identity text for CH011, CH012–013, CH016–018 and CH020. Source locks and story scripts were not modified.
+- Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.

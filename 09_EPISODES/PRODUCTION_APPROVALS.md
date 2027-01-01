@@ -182,3 +182,9 @@
 - **Visual specification:** Existing lock files were retained and source-SHA synchronized to the active masters: CH031 50 panels; CH032 53; CH033 50; CH034 60; CH035 58; CH036 54; CH037 48. All 373 panels contain 16 ordered fields each (5,968 fields total).
 - **Change scope:** Historical source comparison confirmed metadata-only status changes in the scripts. No narrative panel, dialogue, narration, SFX, panel order or visual lock content was revised in this operation.
 - **Artwork approval:** NONE ADDED. Artwork, lineart/color, lettering/layout, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 011–020 — visibility matrix record (2027-01-01)
+- **Visual matrix:** `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` contains 504 unique panel rows (CH011 54; CH012–CH020 50 each), with visible-crop cast, exact approved recurring-character sheet paths and anonymous-role notes.
+- **Source limitations:** The matrix is text-derived. It records Field 6/crop conflicts in CH011, CH012–013, CH016–018 and CH020 for later reconciliation; no embedded 16-field lock or episode script was altered.
+- **Approval boundary:** Matrix creation is not artwork, lettering, rendered visual QC, archival, chapter completion or publication/release approval. No artwork approval added.

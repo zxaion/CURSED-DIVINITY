@@ -1937,4 +1937,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update all seven lock source SHAs and correct stale script-status wording in CH032–CH034 lock headers.
 - [x] Verify all 373 panel locks contain exactly 16 ordered fields (5,968 total fields).
 - [x] Keep artwork, lettering, final visual QC, archival, chapter completion and publication/release as separate pending gates.
-- **Next task:** Stage A2 — create missing character visibility matrices for Chapters 011–064, preserving existing matrix rows for Chapters 065–070.
+- [x] **Stage A2 — CH011–020:** created and verified the 504-row character visibility matrix; documented crop/Field 6 conflicts without editing locks.
+- **Next task:** Stage A3 — create the missing character visibility matrix for Chapters 021–030.
+
+
+## Stage A2 — CH011–020 visibility matrix (2027-01-01)
+- [x] Created `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` with 504 unique sequential panel rows.
+- [x] Mapped visible cast/partial elements and exact approved Akira/Amaya sheet paths; anonymous operatives, The Envoy, officers and responders remain text-locked with no invented sheets.
+- [x] Documented Field 6/crop mismatches in CH011, CH012–013, CH016–018 and CH020; did not change any source lock or story panel.
+- [x] Verified the matrix source SHAs against all ten active episode masters.
+- [ ] Rendered crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.
+- **Next task:** Stage A3 — Chapters 021–030 character visibility matrix.

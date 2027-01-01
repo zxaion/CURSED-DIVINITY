@@ -2320,3 +2320,10 @@ Last updated: 2027-01-01
 - Retrieved and compared each previously referenced source blob with the active script. Each of the seven source diffs contains only one status-metadata line change from DRAFT to assistant-authored CANON; narrative panel content, dialogue, narration, SFX and panel order are unchanged.
 - Verified 373/373 panel locks and 5,968/5,968 numbered fields: CH031 50, CH032 53, CH033 50, CH034 60, CH035 58, CH036 54, CH037 48; all fields 1–16 are present in order.
 - CH032–CH034 lock metadata now reflects the current script status. Visual-lock review and artwork gates remain separate; no artwork, lettering, final visual QC, archival, chapter completion or publication approval is claimed.
+
+
+## 2027-01-01 — Stage A2 character visibility matrix (CH011–CH020)
+- Created `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` with 504 unique panel rows across ten active scripts (CH011 54; CH012–CH020 50 each).
+- Mapped visible cast and partial character crops from panel Camera/Visual descriptions, attached exact approved Akira/Amaya sheet paths, and kept anonymous/generic roles text-locked.
+- Documented crop-to-Field 6 conflicts in CH011, CH012–013, CH016–018 and CH020. No source script, embedded 16-field lock, character sheet, dialogue or canon was edited.
+- Matrix is text-derived; rendered-image crop QC and all artwork/release gates remain pending.

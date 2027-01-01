@@ -321,3 +321,10 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Source-to-lock:** All seven visual-lock source SHAs now match the current active scripts. Historical source comparison found only a DRAFT-to-CANON status metadata change in each script; panel content was unchanged.
 - **Structure:** 373/373 sequential panels and 5,968/5,968 numbered fields verified; every panel has exactly fields 1–16.
 - **Visual review:** Lock review remains pending where previously recorded. No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Stage A2 — Chapters 011–020 character visibility (2027-01-01)
+- **Matrix:** `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` — 504 unique panel rows; CH011 54 and CH012–CH020 50 each.
+- **References:** Akira and Amaya use exact approved Batch 01 sheet paths. The Envoy, intruders, Black Seraphim operatives, officers and responder remain anonymous/generic with no invented character-sheet files.
+- **Source caveats:** Text-derived mapping documents Field 6/crop mismatches in CH011, CH012–013, CH016–018 and CH020. The matrix does not imply rendered-crop verification.
+- **Artwork/release:** Pending; no approval added.

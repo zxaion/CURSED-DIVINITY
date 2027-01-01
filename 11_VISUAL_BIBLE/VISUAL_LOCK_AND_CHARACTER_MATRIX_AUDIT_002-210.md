@@ -65,6 +65,7 @@ The following 11 matrix files were found and checked for panel-ID coverage and d
 | Matrix file | Chapters | Panel rows | Result |
 |---|---:|---:|---|
 | CH002-010_CHARACTER_VISIBILITY_MATRIX.md | 002–010 | 457 | Complete; unique panel rows |
+| CH011-020_CHARACTER_VISIBILITY_MATRIX.md | 011–020 | 504 | Complete; unique panel rows; text-derived crop conflicts documented |
 | CH065-073_CHARACTER_VISIBILITY_MATRIX.md | 065–073 | 453 | Complete; unique panel rows |
 | CH074-082_CHARACTER_VISIBILITY_MATRIX.md | 074–082 | 458 | Complete; unique panel rows |
 | CH083-091_CHARACTER_VISIBILITY_MATRIX.md | 083–091 | 405 | Complete; unique panel rows |
@@ -75,13 +76,13 @@ The following 11 matrix files were found and checked for panel-ID coverage and d
 | CH116-120_CHARACTER_VISIBILITY_MATRIX.md | 116–120 | 225 | Complete; unique panel rows |
 | CH121-125_CHARACTER_VISIBILITY_MATRIX.md | 121–125 | 225 | Complete; unique panel rows |
 | CH126-130_CHARACTER_VISIBILITY_MATRIX.md | 126–130 | 225 | Complete; unique panel rows |
-| **Total** | **75 chapters** | **3,637** | **All checked panel rows unique** |
+| **Total** | **85 chapters** | **4,141** | **All checked panel rows unique** |
 
 ### Missing character visibility matrices
 
-- **Chapters 011–064:** 54 chapters. This includes 011–060 and the 061–064 gap before the existing combined 065–073 matrix.
+- **Chapters 021–064:** 44 chapters. Chapter 011–020 is now covered by `CH011-020_CHARACTER_VISIBILITY_MATRIX.md`; the 061–064 gap remains before the existing combined 065–073 matrix.
 - **Chapters 131–210:** 80 chapters.
-- **Total missing:** 134 chapters.
+- **Total missing:** 124 chapters.
 
 Do not rebuild matrices for 002–010 or 065–130 merely to change file names or split/merge ranges. The existing panel-level records should remain the source until a documented structural reason requires a change.
 
@@ -90,7 +91,7 @@ Do not rebuild matrices for 002–010 or 065–130 merely to change file names o
 | Chapter range | 16-field lock | Character matrix | Required action |
 |---|---|---|---|
 | 002–010 | Complete; embedded in masters | Complete | Preserve; revalidate only if source changes |
-| 011–020 | Complete; embedded in masters | Missing | Create matrix |
+| 011–020 | Complete; embedded in masters | Complete; 504 rows | Preserve matrix; reconcile documented Field 6 conflicts in a later lock pass |
 | 021–029 | Complete; embedded in masters | Missing | Create matrix |
 | 030 | Complete; separate file, source-current | Missing | Create matrix |
 | 031–037 | Present; exact 16 fields, stale source SHA | Missing | Reconcile lock to active master, then create matrix |
@@ -156,3 +157,10 @@ For every future 10-chapter story batch, complete and QC the story first, then c
 ## Stage 1 remediation closeout — 2027-01-01
 
 **Status: COMPLETE.** The seven previously stale source references in CH031–CH037 have been reconciled to the active English-master blob SHAs. Before updating, each historical source blob was compared with its active script: in every chapter, the only changed line was the script-status metadata changing from DRAFT to assistant-authored CANON under delegated creative authority. Narrative panels, panel order, dialogue, narration and SFX are unchanged. Structural verification confirms 50/50, 53/53, 50/50, 60/60, 58/58, 54/54 and 48/48 sequential panel locks respectively, each with exactly 16 ordered fields per panel (373 panels; 5,968 fields). No visual content was rewritten. Artwork and all downstream approval gates remain separate.
+
+
+## Stage A2 closeout — Chapters 011–020 (2027-01-01)
+
+**Status: COMPLETE.** Added `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` with 504 unique panel rows (CH011 54; CH012–CH020 50 each). Each row maps the crop-specific visible cast/element, exact approved Akira/Amaya sheet path where applicable, and a note for partial crops or anonymous roles. The matrix is text-derived from the active episode Camera/Visual descriptions and embedded lock identity fields; rendered-image visibility remains subject to later artwork QC.
+
+**Important source conflicts preserved, not silently repaired:** CH011 Field 6 says “No character visible” in all 54 locks despite explicit Akira/Amaya/hostile-presence visuals; CH012–013 contain some over-broad recurring-character references in prop inserts; CH016–017 have broad cast descriptions; CH018's broad identity references do not match the anonymous chamber cast; CH020 uses generic “no character required” wording despite Akira/officer/responder visuals. No episode master, 16-field lock, character sheet, dialogue or canon was changed in Stage A2.

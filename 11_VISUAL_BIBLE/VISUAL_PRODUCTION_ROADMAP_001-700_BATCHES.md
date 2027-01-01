@@ -58,7 +58,7 @@ The status columns describe the repository snapshot at the date above. “Future
 | Batch | Chapters | Saga | Story block / arc | 16-field lock status | Character matrix status | Next production action |
 |---:|---|---|---|---|---|---|
 | 01 | 001–010 | Saga I — The Broken Moon | The Broken Moon | CH002–010 complete; CH001 outside this audit scope | CH002–010 complete; CH001 outside this audit scope | Maintain existing files; do not infer Chapter 001 visual package from this audit. |
-| 02 | 011–020 | Saga I — The Broken Moon | The Broken Moon | Complete; embedded in episode masters | Missing | Create matrix against the current 011–020 master scripts. |
+| 02 | 011–020 | Saga I — The Broken Moon | The Broken Moon | Complete; embedded in episode masters | **Complete; 504 unique panel rows** | Matrix created from crop-specific Camera/Visual descriptions; Field 6 conflicts are documented for later reconciliation. |
 | 03 | 021–030 | Saga I — The Broken Moon | The Broken Moon | Complete; embedded in 021–029 masters and separate CH030 file | Missing | Create matrix for all ten chapters; preserve existing locks. |
 | 04 | 031–040 | Saga I — The Broken Moon | The Hidden World | Complete; CH031–040 source-current after CH031–037 reconciliation | Missing | Create matrix; preserve reconciled lock content. |
 | 05 | 041–050 | Saga I — The Broken Moon | The Hidden World | Complete; separate files, source-current | Missing | Create matrix. |
@@ -135,7 +135,7 @@ The status columns describe the repository snapshot at the date above. “Future
 | Work unit | Chapters | Work |
 |---|---|---|
 | A1 | 031–037 | **COMPLETE 2027-01-01:** all seven lock source SHAs reconciled after confirming metadata-only script changes; 373/373 panels retain exactly 16 fields |
-| A2 | 011–020 | Create missing character visibility matrix |
+| A2 | 011–020 | **COMPLETE 2027-01-01:** created 504-row panel-by-panel visibility matrix; source conflicts documented without editing locks |
 | A3 | 021–030 | Create missing character visibility matrix; leave existing locks untouched |
 | A4 | 031–040 | Create missing character visibility matrix; include only verified visible-in-crop characters |
 | A5 | 041–050 | Create missing character visibility matrix |
