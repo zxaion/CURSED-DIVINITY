@@ -448,3 +448,10 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Pair audit: REVISI RINGAN for each chapter; see CH161_170_STORY_AUDIT.md.
 - Environment continuity lock: CH167–168; token, basin, pale dust band, gauge, arch and guardian alcove remain bounded as recorded.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Verified repository update — Chapters 167–171 (2027-01-02)
+- Active source files verified: CH167, CH168, CH169, CH170 and CH171 are present in `09_EPISODES/`.
+- CH169 script: 46 panels; CH170 script: 47 panels. Their existing CANON script status is unchanged.
+- CH169/170 visual locks and visibility matrices have now been added; pair audit and continuity updates are recorded in the relevant 13_AI_CONTEXT files.
+- This targeted verification does not claim a fresh recursive inventory of all 700 chapter paths or any artwork/release approval.
