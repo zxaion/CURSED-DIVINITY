@@ -2083,3 +2083,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update character-state ledger, continuity log, current state, status index and production approvals.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH171–172. Read CH171 and CH172 with CH170/173 context, current canon and ledger. Preserve CH171's non-mystical practical balance exercise and do not treat it as TSUKUYOMI activation. Amaya's next meaningful independent decision/consequence remains due by CH172–174; preserve location opacity and do not link her scene to Akira's sanctuary anomalies.
+
+
+## CH171–172 visual production closeout — 2027-01-02
+- [x] Read canon rules, story overview, continuation guide, CH170–173 scripts, current state ledger, production approvals, CH171–180 audit and voice cards, Avelune dossier and Black Seraphim faction dossier.
+- [x] Preserve CH171 (46 panels) and CH172 (50 panels) English-master scripts unchanged.
+- [x] Add 16-field visual locks: CH171 46 × 16 = 736 fields; CH172 50 × 16 = 800 fields; exact source script blob SHAs embedded.
+- [x] Add script-derived character visibility matrices with 46 and 50 rows.
+- [x] Add shared environment/prop continuity lock for sanctuary geometry, balance-test props, sealed lunar case, attack props, guardian intervention and Amaya's separate record scene.
+- [x] Append six-question audits, three principal issues and three strengths per chapter to CH171_180_STORY_AUDIT.md.
+- [x] Update character-state ledger, continuity log, current state, status index and production approvals.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH173–174. Read CH172 and CH173–175 context, current canon and ledger. Preserve Avelune's established Dream Eater activation, reflective anchor, three-note resonance, bounded sensory-only effect, counterplay and self-orientation cost. Her faction remains OPEN; no automatic Black Seraphim membership. Do not connect the attacker's information source to Avelune without explicit evidence.
