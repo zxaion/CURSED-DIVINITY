@@ -241,3 +241,58 @@
 - P34–36: Akira asks about TSUKUYOMI and Seraphine refuses to infer a connection; reports remain separate.
 
 **Continuity / canon:** CH187 recovered lunar katana remains sealed and of unknown owner, maker, provenance and function. Akira's own katana remains sheathed; two faint ticks occur once, do not repeat, and produce no gauge response. No bond, recognition, awakening or activation. CH188 trace is instrument-detectable but imperceptible to Akira in this test; opaque cap returns gauge to baseline. No sensory diagnosis or new power rule. Do not connect this mismatch to CH159–160 memory / soul-response anomalies or TSUKUYOMI. Akira remains medically restricted; right-hand tremor and left-forearm injury persist. Reina's ankle strain persists. Amaya's CH186 decision remains independent and location-opaque; no new Amaya scene or linkage. CH176 Dream Eater exit-mechanic defect remains unresolved. CH189 next-context script is a sanctuary attack beat; no attacker identity or route is established.
+
+## CH189–190 story audit — 2027-01-02
+
+### CH189 — The Measure of the Enemy
+**Verdict: REVISI RINGAN.** The attack has readable physical tactics and a consequential injury cost, but Akira has no clearly stated personal objective and the disc/resonance sequence needs careful visual staging to avoid implying an effect that the script does not establish.
+
+1. **Akira's objective:** His personal objective is not stated directly; the operational objective is to keep the team and sealed case protected while he remains inside the court (P04, P31–35), and he later checks whether anyone was hurt (P41).
+2. **Obstacle:** Two unidentified attackers approach from the broken arch and upper ledge, threatening the case screen and introducing a reflective disc with an incomplete three-note resonance (P08–22).
+3. **Choice and cost:** Reina intercepts the weighted line and pursues the upper figure, but her ankle buckles; Kael catches her and stops the chase, leaving the attackers' route unknown (P11–14, P25–30).
+4. **Change:** The team moves from waiting behind the inner marker to defending the court; the case remains sealed, the disc is covered and secured, and no attacker identity or route is established (P01–07, P34–45).
+5. **Memorable moment:** Reina catches the weighted hook with the pole and Kael uses the line's tension to pull the first attacker off balance (P10–14).
+6. **Next-chapter pull:** The attackers escape without identification, Reina's ankle remains strained, and the secured disc / damaged cord require a dawn reassessment in CH190 (P25–45; CH190 P01–11).
+
+**Three largest issues**
+- **P04, P31–33, P41:** Akira is kept seated and checks whether anyone was hurt, but the chapter never gives him a personal want beyond passive presence. **Impact:** the lead can feel removed from the chapter's central danger. **Fix:** in a later authorized story revision, give Akira one concrete, medically safe objective from his chair (for example, a specific warning or decision); do not invent combat or TSUKUYOMI use in this pass.
+- **P18–24:** The disc is covered before it can catch the lamp (P21), then the incomplete resonance begins (P22) and is interrupted beside it (P23–24). **Impact:** staging may accidentally suggest a reflective sightline or completed Dream Eater. **Fix:** keep the disc fully cloth-covered, show no reflection or overlay, and treat the resonance as faint/incomplete only; the pole strike is not a newly established general counter.
+- **P25–30:** The upper figure retreats while Reina's ankle buckles, Kael stops the chase, and the first attacker escapes. **Impact:** the two attackers' separation and the team's inability to pursue can become spatially confusing. **Fix:** preserve upper-ledge / broken-arch geography in a clear wide shot and keep Kael's catch of Reina distinct from the first attacker's escape.
+
+**Three strengths to preserve**
+- **P10–14:** The weighted hook, hooked pole and tension-based counter are concrete, drawable tactics rather than abstract power escalation.
+- **P18–24:** The covered disc and interrupted incomplete resonance maintain threat without confirming a Dream Eater effect.
+- **P25–27:** Reina's ankle gives the retreat a real cost, and Kael prioritizes stopping her over pursuit.
+
+### CH190 — The Boundary We Keep
+**Verdict: REVISI RINGAN.** Akira finds a useful restricted role in the map work, while the final katana tick and latch click create a strong unresolved image; several inspection beats and their sound timing need precise visual separation.
+
+1. **Akira wants:** He wants to contribute to the route map and later asks to attempt the reflection again (P15–19, P26).
+2. **Obstacle:** His medical restriction prevents physical participation or another reflection test, while the attacker's priority and the disc's maker remain unknown (P07–11, P24–27).
+3. **Choice and cost:** He uses his left hand to mark the blocked arch, accepts Kael's distance correction, and does not argue when Seraphine refuses another reflection test; he remains unable to test the ability or join the physical watch (P15–19, P26–29, P34).
+4. **Change:** The court shifts from immediate attack response to a paired watch plan and a route copy, then the case's inner latch is found slightly raised while the outer seal remains closed (P30–46).
+5. **Memorable moment:** Akira's katana gives one soft tick, followed by a single click from the case's inner latch; nobody approaches either object (P41–46).
+6. **Next-chapter pull:** The unexplained raised latch and click lead directly into CH191's decision to keep the seal untouched and investigate without opening the case (P35–46; CH191 P01–21).
+
+**Three largest issues**
+- **P05–11:** The cut cord, map mark, disc comparison and refusal to infer attacker priority arrive in a compact chain. **Impact:** the reader may mistake a cut cord for proof of the attackers' route or target. **Fix:** visually isolate the cut point and keep the map mark local; no route or priority attribution.
+- **P15–23:** Akira's map contribution, distance correction, case status and disc container create a procedural sequence. **Impact:** his character beat risks being buried under logistics. **Fix:** prioritize his left-hand mark and small acceptance of correction; use the prop checks as concise visual transitions.
+- **P35–46:** The shifted latch, angle checks, one katana tick and one latch click are close together. **Impact:** panel adjacency may falsely imply that the katana caused or answered the case. **Fix:** maintain separate compositions / sound sources and end with both objects untouched; no causal visual line.
+
+**Three strengths to preserve**
+- **P02–04:** Reina's refusal of another lecture gives her a distinct, stubborn voice without erasing the ankle strain.
+- **P15–19:** Akira contributes through a practical left-handed map mark and accepts correction; his injury changes his role without making him useless.
+- **P41–46:** The tick / click sequence is restrained and memorable; nobody reaches for either weapon and the outer seal remains closed.
+
+### Cross-chapter continuity / production checks
+- CH189 has 45 narrative panels; CH190 has 46. Both remain within the 45–70 chapter requirement.
+- CH189's outer cord / inner marker / broken arch / upper ledge geometry remains fixed. Attackers are unidentified; no faction, motive, route, source or priority is inferred.
+- CH189 weighted hook, hooked pole, reflective disc and three-note resonance remain distinct. The disc is covered before lamp reflection; resonance is faint/incomplete and interrupted by a strike beside the disc. No completed Dream Eater or new counter is established.
+- CH189 Reina's ankle buckles; Kael catches her shoulder and stops the chase. No healing or recovery. Akira remains seated; no TSUKUYOMI response.
+- CH190 cord cut does not establish attacker route. Disc similarity does not identify maker. Case remains sealed; inner latch is slightly raised; outer seal remains closed.
+- CH190's single katana tick and single latch click remain unconnected and unreproduced. Akira's own katana stays sheathed; recovered lunar blade remains sealed and of unknown provenance / function.
+- Akira remains medically restricted; right-hand tremor and left-forearm injury persist. Reina's ankle strain and Kael's drained gauntlet persist.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. CH189 does not repair or clarify it.
+- Amaya's CH186 action remains independent and location-opaque. CH189–190 contain no Amaya action and do not imply a sanctuary connection. CH191 records her next meaningful independent decision in CH193; preserve that schedule.
+- No attacker attribution, Avelune membership, Stone activation, portal, realm crossing, Veil clue, statue event or special-character clue.
+- Visual locks / matrices are script-derived production aids, not final rendered-image confirmation or artwork / lettering / publication approval.
