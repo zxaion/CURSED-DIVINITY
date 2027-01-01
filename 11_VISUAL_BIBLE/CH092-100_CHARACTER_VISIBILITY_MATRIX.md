@@ -1,8 +1,8 @@
 # CHARACTER VISIBILITY MATRIX — CHAPTERS 092–100
 
-**Scope:** 405 narrative panels. This matrix identifies characters physically visible in each panel; dialogue speakers and generic staff roles are listed separately where applicable. Mentions of absent characters are not treated as visual appearances.
+**Scope:** 405 narrative panels. This matrix lists characters physically visible in each panel. Dialogue mentions of an absent character do not count as a visual appearance. Anonymous staff are separated from named recurring cast.
 
-| Panel | Visible character(s) / anonymous role(s) | Dialogue / SFX source |
+| Panel | Visible character(s) / anonymous role(s) | Dialogue / SFX |
 |---|---|---|
 | CH092-P01 | Akira Kurogane | Dialogue: NONE |
 | CH092-P02 | Akira Kurogane | Dialogue: NONE |
@@ -161,7 +161,7 @@
 | CH095-P20 | Yuto Takamine | Dialogue: NONE |
 | CH095-P21 | Seraphine Noctis | Dialogue: NONE |
 | CH095-P22 | Elowen Calder | Dialogue: NONE |
-| CH095-P23 | Akira Kurogane, Elowen Calder | Dialogue: NONE |
+| CH095-P23 | Elowen Calder | Dialogue: NONE |
 | CH095-P24 | Seraphine Noctis | Dialogue: NONE |
 | CH095-P25 | Seraphine Noctis | Dialogue: NONE |
 | CH095-P26 | Elowen Calder | Dialogue: NONE |
@@ -191,7 +191,7 @@
 | CH096-P05 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH096-P06 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH096-P07 | Elowen Calder | Dialogue: NONE |
-| CH096-P08 | Akira Kurogane, Elowen Calder | Dialogue: NONE |
+| CH096-P08 | Elowen Calder | Dialogue: NONE |
 | CH096-P09 | Akira Kurogane | Dialogue: NONE |
 | CH096-P10 | Yuto Takamine | Dialogue: NONE |
 | CH096-P11 | Akira Kurogane | Dialogue: NONE |
@@ -330,7 +330,7 @@
 | CH099-P09 | Seraphine Noctis | Dialogue: NONE |
 | CH099-P10 | Seraphine Noctis | Dialogue: NONE |
 | CH099-P11 | Yuto Takamine | Dialogue: NONE |
-| CH099-P12 | Akira Kurogane, Yuto Takamine | Dialogue: NONE |
+| CH099-P12 | Yuto Takamine | Dialogue: NONE |
 | CH099-P13 | Seraphine Noctis | Dialogue: NONE |
 | CH099-P14 | Elowen Calder | Dialogue: NONE |
 | CH099-P15 | Elowen Calder | Dialogue: NONE |
@@ -410,14 +410,17 @@
 | CH100-P44 | No named recurring character | Dialogue: NONE |
 | CH100-P45 | No named recurring character | Dialogue: NONE |
 
-## Reference rules
-- Akira Kurogane: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`
-- Amaya Kurogane: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`
-- Elowen Calder: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`
-- Seraphine Noctis: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png`
-- Yuto Takamine: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`
-- Maren Whitlock: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`
-- Lucien Valcrest: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`
-- Reina Ashford: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png`
-- Anonymous physician/nurse roles have no invented personal identity or character-sheet assignment.
+## Verified approved character-sheet paths
+- Akira Kurogane — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`
+- Amaya Kurogane — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`
+- Elowen Calder — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`
+- Seraphine Noctis — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png`
+- Yuto Takamine — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`
+- Maren Whitlock — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`
+- Lucien Valcrest — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`
+- Reina Ashford — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png`
+
+## Production restrictions
+- Anonymous physician/nurse roles receive no invented personal identity or character-sheet assignment.
 - Medical, archive, strategy-room and Amaya-room environments remain TEXT-LOCK ONLY until an approved environment reference is verified.
+- Amaya is visible in the private intercuts in Chapter 094 P38–P43 and P45, and Chapter 099 P38–P44. No other person or voice is added to those scenes.
