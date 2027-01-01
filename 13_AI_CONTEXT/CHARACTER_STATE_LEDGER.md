@@ -668,3 +668,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Kaito Fujimori:** Continues withholding the copied name. The copied disposition fragment remains distinct from the token photograph and marker reading; his allegiance and the information source remain unknown.
 - **Aoi / Shiori / Miko / Seraphine / Mio:** CH133 observations remain bounded: Aoi keeps marker reading separate from token photograph; Shiori records the stone-corner geometry; Seraphine warns that the full trigger is unknown; Mio spots the line shift; Miko cannot give a precise duration count. No new ability or knowledge beyond those scene observations.
 - **Location / route:** The team remains in the Human Realm ravine and shallow shelter. CH134's upper cut proves unstable; the team redraws a lower route crossing the dry channel. No realm crossing or new destination.
+
+
+## Chapters 135–136 character-state checkpoint — 2027-01-01
+
+- **Akira Kurogane:** Remains on the supported transport board. His left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. CH135 records a temperature rise without visible power output. He asks whether SOLARIUS could blind Varkesh's line, but Seraphine refuses; Akira chooses terrain instead. No activation, training or combat clearance occurs.
+- **Reina Ashford:** Her ankle strain remains active. In CH135 her Aura flickers and collapses at the forearm; she steps back before worsening strain. In CH136 her ankle buckles during retreat and Kael catches her elbow. She later decides not to lead the next crossing; no recovery is established.
+- **Kael Veyron:** Gauntlet remains dark and unable to hold a charge. He uses physical distractions, beam/trough positioning and physical support only; no recharge or repair.
+- **Varkesh:** CH135's ward marker briefly relights when an obstruction blocks the exposed line; his contact darkens the slab and the marker is manually shut down. CH136 he remains at the channel mouth and does not enter. This does not establish a universal weakness, range limit or inability to enter.
+- **Daichi Moriyama:** Counts remaining supplies in CH135; CH136 team retreat proceeds with no new ability or role claim.
+- **Location / route:** Human Realm dry stone basin below ridge; retreat runs along the eastern wall through the narrow pass into the drainage channel and around the bend. No realm crossing or new destination.
