@@ -350,3 +350,11 @@
 - **Continuity:** Token groove fits the first notch only; basin brightening is not a proven activation mechanism. Temporary sequence confusion is not memory loss. CH168's third trace remains instrument-detectable but imperceptible to Akira; ordinary senses remain intact. The pale dust band is angle-dependent and non-solid. No guardian emerges from the slightly opened alcove.
 - **Amaya:** No new scene in CH167–168. Next meaningful independent decision/consequence remains due by CH172–174; location opacity is preserved.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 169–170 — written and visual production synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH169 has 46 narrative panels and CH170 has 47 (93 total).
+- **Audit verdict:** CH169 — REVISI RINGAN; CH170 — REVISI RINGAN. Six-question audits, three principal issues and three strengths are recorded in `13_AI_CONTEXT/CH161_170_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH169_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH170_VISUAL_EXECUTION_LOCKS.md` (47 × 16 = 752 fields), with exact source script blob SHAs. Added individual 46- and 47-row character visibility matrices and shared environment/prop continuity lock.
+- **Continuity:** Recovered weapon remains wrapped/sheathed with unknown provenance and function. CH170's two faint metallic ticks from Akira's own sheathed katana remain proximity observations only; no bond, recognition, awakening or activation. Akira remains medically restricted.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
