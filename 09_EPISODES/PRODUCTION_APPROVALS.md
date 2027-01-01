@@ -55,3 +55,10 @@
 - **Continuity boundaries:** Nao Fujita remains unaccounted for. The structural fault is not attributed to sabotage or a supernatural cause. Chapter 086 shows Amaya speaking to herself; no additional speaker or identity clue is added.
 - **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion or publication/release.
 - **Separate pending gates:** Artwork generation/approval, lettering/layout, final visual QC, binary asset archival, chapter completion and publication/release remain separate.
+
+### Visual-lock repair addendum — Chapters 083–091 (2027-01-01)
+- Rebuilt panel-specific Fields 1, 3, 5–13, 15 and 16 across all nine existing lock files. Field 1 now uses full CH###-P## IDs; locations are corrected per scene; composition and visible cast are specified per panel; exact dialogue, display text and SFX are restored in Field 12.
+- Corrected Field 6/13 approved sheet paths and named-cast descriptions using the verified character-sheet tree. Anonymous students and institutional roles are distinguished from recurring cast; Chapter 084 P32–P33 are voice-only/off-panel and must not show a speaker.
+- Updated the 405-row character visibility matrix with a separate “Other visible roles” column and corrected location strings. Chapter 086 voice-card contradiction removed: Amaya speaks to herself; no unseen voice is present.
+- Verified 405/405 sequential panels, 16 fields each (6,480 fields), exact source SHA matches, dialogue/SFX coverage, Field 6/13 reference agreement and corrected locations.
+- This repair changes visual execution specifications and production metadata only; no artwork or release approval is added.
