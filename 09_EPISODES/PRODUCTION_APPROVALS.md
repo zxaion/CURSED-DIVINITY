@@ -392,3 +392,13 @@
 - **Continuity:** Lunar response remains involuntary and unstable; Akira's injuries and right-hand tremor persist; katana remains sheathed and recovered blade sealed. No controlled transformation, medical clearance, combat or weapon activation.
 - **Open story issues:** CH176 P33–37 Dream Eater exit mechanic remains unresolved. Amaya has no independent action in CH177–180; CH172 P47–50 remains her last meaningful decision, so a location-opaque decision/consequence is overdue.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 179–180 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH179 has 47 narrative panels and CH180 has 45 (92 total).
+- **Audit verdict:** CH179 — REVISI RINGAN; CH180 — REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in 13_AI_CONTEXT/CH171_180_STORY_AUDIT.md.
+- **Visual specification:** Added CH179_VISUAL_EXECUTION_LOCKS.md (47 × 16 = 752 fields) and CH180_VISUAL_EXECUTION_LOCKS.md (45 × 16 = 720 fields), exact source script SHAs embedded. Added 47- and 45-row visibility matrices and shared CH179-180 environment/effect continuity lock.
+- **Power continuity:** Added TSUKUYOMI first-observation boundaries to 05_POWER_SYSTEM/eidolon_system.md. This records only the first limited output; deeper source / inheritance mechanism and later mastery remain OPEN. CH179 violet iris ring is transient; CH180 is not a mastered full transformation.
+- **Continuity:** Akira remains medically restricted; his katana stays sheathed and recovered lunar weapon remains sealed. CH176 Dream Eater exit defect remains unresolved.
+- **Amaya arc:** CH186 contains her next location-opaque decision, but the interval from CH172 P47–50 is 14 chapters, exceeding the 6–8 chapter target. Preserve the CH186 action and track subsequent agency at a tighter interval.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
