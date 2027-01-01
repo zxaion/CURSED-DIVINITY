@@ -2430,3 +2430,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH188 faint spiritual trace is registered by the gauge but imperceptible to Akira. Shiori checks marker position against floor seam; marker shifts and gauge follows. Opaque cap returns gauge to baseline; trace is no longer under test.
 - Akira's right-hand tremor persists; pulse elevated then settling; vision clears after quiet interval. No diagnosis of sensory deficit and no causal link to TSUKUYOMI, CH159–160 memory or soul-response anomalies.
 - Amaya CH186 remains separate and location-opaque. CH176 Dream Eater exit defect remains unresolved.
+
+## CH189–190 continuity lock — 2027-01-02
+- Sanctuary attack: outer cord / inner marker / broken arch / upper ledge preserved. Attackers remain unidentified and unclassified; no route, faction, source, motive or target priority established.
+- Hook and hooked pole remain separate from the reflective disc. Cloth covers the disc before it can catch the lamp. The incomplete three-note resonance is interrupted by a strike beside the covered disc; no Dream Eater overlay or new counter.
+- Reina's ankle strain persists after buckling; Kael stops the chase and later takes watch with her. No healing.
+- Akira stays seated in CH189, medically restricted in CH190; no TSUKUYOMI, NULL GENESIS, SOLARIUS, combat, training or blade handling.
+- Case stays sealed. CH190 inner latch sits fractionally higher; outer seal remains closed. Katana tick and latch click are separate unexplained events.
+- Amaya's CH186 decision remains location-opaque and unrelated to sanctuary events. CH193 is the next scheduled independent action.
