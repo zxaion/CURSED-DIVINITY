@@ -137,6 +137,12 @@ The token is secured apart from the lunar plate and survey copies.
 ### Panel 43
 The cost is strain and uncertainty, not a new power.
 
+### Panel 44
+The wrapped token is placed in a separate padded sleeve, away from the recovered blade.
+
+### Panel 45
+Akira asks Aoi to keep the sequence notes beside, not inside, his personal notebook.
+
 ## End-state
 - TSUKUYOMI has not awakened; no new Akira ability is gained.
 - Artwork, visual approval, lettering, archival, chapter completion and publication remain separate gates.

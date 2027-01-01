@@ -140,6 +140,9 @@ The trial exposed regret, not forgiveness.
 ### Panel 44
 The stone token remains where the guardian left it.
 
+### Panel 45
+Akira asks Shiori to leave the damaged notch untested until the team can measure it safely.
+
 ## End-state
 - TSUKUYOMI has not awakened; no new Akira ability is gained.
 - Artwork, visual approval, lettering, archival, chapter completion and publication remain separate gates.
