@@ -156,3 +156,64 @@
 - Aoi and Shiori approved character sheets were not found in inspected BATCH_01–08 folders; locks mark TEXT-LOCK ONLY. No approved environment reference was verified for sanctuary court, station or Abyss arrival.
 - CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved; no visual workaround.
 - Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## CH205 — Air That Remembers — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Chapter mengubah arrival separation menjadi kerja sama bertahap yang masuk akal, tetapi haze dan gangguan visual perlu dijaga sebagai observasi lokal agar tidak terbaca sebagai kekuatan atau manipulasi dokumen.
+
+1. **Apa yang diinginkan Akira?** Akira ingin memastikan pijakan dan menjaga hubungan visual dengan Shiori sambil bergerak menuju titik rujukan bersama (P03–07, P20–24, P37–40).
+2. **Apa yang menghalangi?** Jarak antaranggota, batu licin, arah udara yang tidak konsisten, haze dan kondisi medis Akira menghambat gerak aman (P01–07, P18–21, P28–30, P41–43).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira berhenti meraih ridge saat tremor meningkat, lalu menerima bantuan Kael dengan tangan kiri; ia tetap mengalami gangguan visual singkat dan tremor (P20–21, P38–43).
+4. **Apa yang berbeda di akhir dibanding awal?** Akira dan Kael mencapai ridge marker dan peta posisi memberi kelompok satu rujukan bersama, meski mereka belum sepenuhnya berada pada satu posisi (P38–45).
+5. **Momen mana yang akan diingat pembaca?** Akira berkedip dan tepi ridge kembali terlihat setelah sempat hilang dari pandangannya (P41–43).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Kelompok kini punya titik rujukan untuk membaca medan, tetapi route notation dan relay mark masih perlu dipahami (P44–45; CH206 P01–14).
+
+**Tiga masalah terbesar**
+- **P09–11:** route line tampak doubled di haze, lalu copy dinyatakan tidak berubah. Dampak: gambar bisa memberi kesan dokumen berubah. Perbaikan: efek doubling hanya pada persepsi / pandangan melalui haze; close-up P10–11 menunjukkan tinta asli tetap tunggal dan utuh.
+- **P12–15:** gerakan jari Kael tampak lambat lalu normal. Dampak: mudah dibaca sebagai gejala atau efek supernatural. Perbaikan: cukup satu beat visual singkat tanpa aura, blur temporal atau diagnosis.
+- **P41–43:** tepi ridge hilang sebentar lalu kembali. Dampak: bisa disalahartikan sebagai TSUKUYOMI atau ilusi. Perbaikan: tampilkan sebagai gangguan visual singkat yang tidak mengubah lingkungan; Akira berkedip dan tepi fisik tetap sama.
+
+**Tiga kekuatan yang jangan diubah**
+- P20–24: Akira berhenti meraih saat tremor meningkat; balasan singkatnya kepada Shiori menjaga suaranya.
+- P28–30: Kael menguji jarak secara praktis, terpeleset, lalu menyelamatkan pijakannya sendiri; tidak ada heroics berlebihan.
+- P38–40: bantuan Kael diterima dengan tangan kiri, lalu mereka bergerak bersama menuju ridge marker; ini regrouping yang terlihat, bukan teleportasi.
+
+**Kontinuitas / drawability:** Arrival zone tetap terbatas dan threshold sudah tidak terlihat. Aoi tetap di seberang gap sampai pergerakan bertahap terjadi. Akira tidak menggunakan tangan kanan untuk menopang; tangan kiri menerima forearm Kael. Frame tetap menjadi rujukan bersama. Haze tidak mengubah dokumen atau batu. Case tetap di sanctuary, tidak dibawa menyeberang.
+
+**Konflik kanon:** Tidak ada konflik fondasi. Haze / visual doubling tidak boleh ditafsirkan sebagai kemampuan baru atau mekanisme lintasan.
+
+## CH206 — A Mark In The Dark — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Penemuan relay mark memberi arah baru yang berguna, tetapi naskah sudah membatasi maknanya dengan baik; visual tidak boleh mengubah kemiripan cadence menjadi identitas, aktivasi atau tujuan yang pasti.
+
+1. **Apa yang diinginkan Akira?** Akira ingin membandingkan route notation dengan tanda fisik di ridge untuk menentukan apakah kelompok memiliki cabang perjalanan yang layak diuji (P01–16, P24–35).
+2. **Apa yang menghalangi?** Sudutnya hanya mirip, jaraknya berbeda, fungsi groove belum terverifikasi dan tidak ada instrumen terkalibrasi untuk menguji aktivitasnya (P04–06, P13–23).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira menahan Kael agar tidak langsung mengikuti cabang dan memilih rute bertanda hanya sampai ridge aman berikutnya; kemajuan dibatasi oleh ketidakpastian dan tremornya (P34–44).
+4. **Apa yang berbeda di akhir dibanding awal?** Tim menemukan relay groove fisik dan cabang kedua, tetapi keduanya belum membuktikan sumber identitas atau tujuan yang dapat diandalkan (P13–15, P31–45).
+5. **Momen mana yang akan diingat pembaca?** “Same rhythm. Different hand.” diikuti penegasan bahwa mark bukan personal signature (P08–15).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Tim memilih rute sampai ridge berikutnya, sementara CH207 menunjukkan marker yang belum lengkap dan belum ada safe forward window (P40–45; CH207 P01–08).
+
+**Tiga masalah terbesar**
+- **P13–23:** groove cocok dengan cadence, lalu ada pulse dan needle response. Dampak: pembaca bisa menyangka relay aktif. Perbaikan: jangan beri glow, cahaya, atau respons dramatis; needle kembali ke anchor frame dan fungsi tetap unverified.
+- **P26–29:** batu dapat dipindah dan dua goresan terlihat, tetapi umurnya tak diketahui. Dampak: mudah menjadi petunjuk pemakai tertentu. Perbaikan: tampilkan goresan tanpa alat, tangan atau jejak baru yang mengidentifikasi pembuat.
+- **P31–44:** cabang kedua berakhir di broken lip, tetapi tim memilih rute bertanda sampai ridge aman. Dampak: pembaca dapat mengira mereka sudah memilih cabang kedua atau menuju destinasi. Perbaikan: peta menandai cabang sebagai unverified dan batas perjalanan berhenti di ridge aman berikutnya.
+
+**Tiga kekuatan yang jangan diubah**
+- P08–15: Akira membedakan cadence dari personal signature dengan kalimat singkat yang khas.
+- P21–24: Kael ingin bergerak, Akira menahannya; konflik keputusan kecil memberi karakter pendukung kepentingan sendiri.
+- P34–45: keputusan tim tetap terbatas dan realistis; mark memberi arah, bukan identitas atau tujuan pasti.
+
+**Kontinuitas / drawability:** Map berada di flat slab; ridge cut dan groove adalah fitur fisik yang dapat digambar. Anchor frame tetap terpisah dari mark. Aoi memegang notes / foto, Shiori memegang map / frame sesuai staging. Akira tidak menyentuh groove atau frame, dan tangan kanan tetap tremor. Scratch age unknown. No calibrated instrument, no route destination.
+
+**Konflik kanon:** Tidak ada konflik fondasi. Jangan menghubungkan relay mark dengan Amaya, Astaroth, sanctuary case, Veil atau faction tertentu.
+
+## CH205–206 shared production review
+- English master scripts unchanged: CH205 45 panels; CH206 45 panels.
+- Added 16-field visual locks and 45-row visibility matrices for each chapter, with exact source blob SHAs.
+- CH205 haze / air effects remain local observations; route line is not altered on paper; Kael's momentary hand delay and Akira's brief edge-loss do not establish a new power or cause.
+- CH206 relay mark is physical but its function is unverified; cadence is not personal signature. Single pulse / needle movement are observations only. Scratches' age unknown; second branch unverified.
+- Akira remains medically restricted; right-hand tremor / visual strain and left forearm injury persist. Kael's gauntlet remains drained.
+- Aoi / Shiori references are TEXT-LOCK ONLY because no matching sheets were found in inspected BATCH_01–08 folders. Abyss environment reference also not verified.
+- CH207's incomplete ridge marker / possible window must remain distinct from CH206 relay groove and copied registry cadence.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
