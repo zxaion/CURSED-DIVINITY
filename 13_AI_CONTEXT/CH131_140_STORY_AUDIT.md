@@ -2,14 +2,14 @@
 
 **Date:** 2027-01-01  
 **Status:** Assistant-authored CANON under delegated creative authority; written scripts only.  
-**Scope:** Narrative scripts for Chapters 131–140. Visual execution locks, character visibility matrices, artwork, lettering, rendered-panel QC, archival and publication remain pending.
+**Scope:** Narrative scripts for Chapters 131–140. Visual execution locks and character visibility matrix are now complete for Chapters 131–132 only; Chapters 133–140 remain pending. Artwork, lettering, rendered-panel QC, archival and publication remain separate gates.
 
 ## Chapter-level six-question audit
 
 | Chapter | Protagonist's immediate want | Main obstruction | Choice and cost | End-state change | Memorable beat | Next-chapter pull |
 |---|---|---|---|---|---|---|
-| 131 | Get the team and copies out of the archive (P01–45) | Black Seraphim attackers and Kaito's compromised trust (P10–33) | Akira directs a retreat from the ledge; Kaito leaves his copy and the group abandons the blocked route (P36–44) | The team escapes, but the attackers know about the copied name (P41–45) | Kaito is specifically demanded by the hunters (P25–29) | Who told the hunters about the copy? |
-| 132 | Keep the team and evidence safe (P01–45) | Varkesh drains active constructs and targets the case (P08–35) | Kael uses a stone distraction; the group retreats and loses his gauntlet's stored charge (P36–45) | A stronger retrieval threat is established; the team cannot fight conventionally | Varkesh: “You brought a full charge. Thank you.” (P16–18) | What triggers and bounds the drain? |
+| 131 | Get the team and copies out of the archive (P01–46) | Black Seraphim attackers and Kaito's compromised trust (P10–33) | Akira directs a retreat from the ledge; the group abandons the blocked route and leaves without original material (P38–45) | The team escapes; the black token remains for documentation and the keeper panel stays dark (P43–46) | Kaito is specifically demanded by the hunters (P25–29) | Who told the hunters about the copy? |
+| 132 | Keep the team and evidence safe (P01–46) | Varkesh drains active constructs and targets the case (P08–35) | Kael uses an unpowered stone distraction; the group withdraws and his gauntlet remains drained (P36–46) | The team reaches temporary shelter; Varkesh watches from the ridge and does not pursue beyond the first standing stone (P38–46) | Varkesh: “You brought a full charge. Thank you.” (P16–18) | What triggers and bounds the drain? |
 | 133 | Understand Varkesh's drain enough to survive (P01–45) | The visible marker loses energy under Varkesh's sustained line (P15–31) | The team tests a physical obstruction rather than feeding more power; they preserve the marker and withdraw (P24–45) | A narrow line-of-sight interruption is observed, not a universal counter | The marker relights when the stone corner blocks the line (P25–30) | Can the team use terrain without exposing the case? |
 | 134 | Contribute to the route decision despite restrictions (P01–45) | Akira's injury and his own overconfident misread (P11–22) | He calls the upper route; Reina nearly falls and the team loses time and trust (P14–25) | Akira accepts that observation does not grant command or physical readiness | Reina: “You don't get to spend my legs for a guess.” (P25) | Can Akira regain practical trust without another bad call? |
 | 135 | Find a low-risk way to interrupt the drain (P01–45) | Varkesh can drain exposed active output and damage the obstruction (P09–36) | Akira asks the team to use terrain, not his unstable SOLARIUS; Seraphine ends the test when his temperature rises (P21–44) | They gain seconds, not victory; Akira's medical condition worsens without output | The slab darkens under Varkesh's hand (P29–35) | How long can they keep retreating with a damaged team? |
@@ -18,6 +18,14 @@
 | 138 | Save the copies and leave the failing ruins (P01–45) | Structural collapse and intermittent Abyssal vibration (P01–32) | The group abandons the archive route and carries only copies (P19–45) | The lower archive is physically inaccessible; the sealed presence remains contained | Keeper panel pulses once as the passage collapses (P32–35) | What can the surviving copies actually establish? |
 | 139 | Determine whether the lunar rubbing names Tsukuyomi (P01–45) | The rubbing is partial and its provenance is Kaito's uncorroborated account (P05–20) | Aoi preserves it separately and refuses to over-translate the mark (P34–45) | A lunar association is established, not a confirmed name or lineage | Miko: “Moon. That's all I can give you.” (P37) | Can the independent household record corroborate it? |
 | 140 | Learn whether Amaya's family line is tied to the lunar mark (P01–47) | Damaged strokes and mixed-source records (P01–22) | Akira accepts a limited conclusion and asks Aoi to preserve the missing stroke (P33–47) | The surviving comparison supports a Tsukuyomi bloodline connection to Amaya's family line, not her current condition or location | Akira recognizes the sibling relation marker beside the lunar notation (P14–22) | What did Astaroth need from Amaya, and where is she? |
+
+## Visual production synchronization — Chapters 131–132
+
+- CH131 script: 46 sequential panels (P01–P46); matching 16-field lock: 736 fields.
+- CH132 script: 46 sequential panels (P01–P46); duplicate closing heading corrected to P46 without changing either narrative beat; matching 16-field lock: 736 fields.
+- `11_VISUAL_BIBLE/CH131-132_CHARACTER_VISIBILITY_MATRIX.md` contains 92 panel rows.
+- Character visibility is text-derived and remains subject to actual crop verification and attaching the exact approved character-sheet images during generation.
+- Chapters 133–140 visual locks and visibility matrices remain pending.
 
 ## Continuity checks
 
