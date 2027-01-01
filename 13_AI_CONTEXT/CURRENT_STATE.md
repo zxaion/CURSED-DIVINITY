@@ -2199,3 +2199,19 @@ Last updated: 2026-12-30
 - The Chapter 086 voice-card mismatch was removed: Amaya speaks to herself; no unseen voice is present.
 - Verification passed: 405/405 locks, 6,480 numbered fields, sequential IDs, source SHA matches, exact dialogue/SFX coverage and Field 6/13 reference agreement.
 - Written scripts remain unchanged; artwork and release gates remain pending.
+
+## Chapters 092–100 — current story and production state (2027-01-01)
+- Chapters 092–100 now exist as assistant-authored CANON scripts, each with 45 narrative panels (405 total).
+- Matching visual execution locks cover 405/405 panels with 16 fields each (6,480 numbered fields). The 405-row visibility matrix and voice cards are present.
+- Akira remains medically restricted. Chapter 091 Radiant Edge remains a one-time output. Chapter 092 records heat risk without output; Chapter 097 records early-sensation awareness without output. No repeated Radiant Edge, Solar Armor, full SOLARIUS form, physical training or combat clearance.
+- The Chapter 093 first victory is a seated, non-contact team strategy simulation. It does not alter Akira's medical status or provisional cohort classification.
+- Historical SOLARIUS / CLASSIC RADIANCE references are incomplete and do not prove the event's identity. The possible Solar Armor reading is tentative; no form is manifested.
+- Amaya's Chapter 094 private index and Chapter 099 FIND THE COMPLETE SOURCE objective advance her parallel arc without revealing location, captor, route, destination or recipient.
+- Nao Fujita remains unresolved; no new location or condition is established.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+## Visual execution verification — Chapters 092–100 (2027-01-01)
+- Nine scripts and nine matching visual-lock files: 45/45 panels per chapter, 405 total.
+- Each lock has sequential panel IDs and exactly 16 numbered fields; source SHA values match the active scripts.
+- Character visibility matrix contains 405 panel rows. Exact approved character references are mapped; anonymous medical roles and unavailable environments remain TEXT-LOCK ONLY.
+- No artwork generation, lettering, final rendered-panel QC, archival or publisher/release approval is claimed.
