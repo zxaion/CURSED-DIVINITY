@@ -306,3 +306,12 @@
 - **Visual specification:** Added 16-field visual locks for all 94 panels, exact source script blob SHAs, 49- and 45-row character visibility matrices, and a shared text-only environment continuity lock.
 - **Continuity:** Threefold Offering components remain separate; identity reference is not consent; the Bound Witness remains resistant and bound; Amaya's intervention targets only the threshold boundary phase and stalls progression before Threshold Opening. No manifestation or release.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 159–160 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH159 and CH160 each contain 51 sequential narrative panels (102 total).
+- **Audit verdict:** CH159 — REVISI RINGAN; CH160 — REVISI RINGAN before artwork. Six-question audits and panel-specific findings are recorded in `13_AI_CONTEXT/CH151_160_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH159_VISUAL_EXECUTION_LOCKS.md` and `CH160_VISUAL_EXECUTION_LOCKS.md`, each with 51 × 16 = 816 fields and exact source script blob SHA. Added individual 51-row character visibility matrices and shared text-only environment continuity lock.
+- **Continuity:** Akira's missing nickname cadence and the unexplained soul-response discontinuity remain separate; no causal link, Amaya location, diagnosis, awakening, new ability or power activation. Akira's medical restrictions persist.
+- **Voice guidance:** Existing `13_AI_CONTEXT/CH151_160_CHARACTER_VOICE_CARDS.md` remains sufficient for all speakers; no new speaking identity or voice card required.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
