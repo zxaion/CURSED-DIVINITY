@@ -732,7 +732,7 @@
 3. **Location and time:** Unidentified room; exact time not specified; no weather. Environment TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 4. **POV and camera:** Objective eye-level medium-wide shot.
 5. **Composition and blocking:** Foreground: source-named map, tablet, sheet or hand action. Midground: no named recurring character in source-described positions. Background: one stable room cue. Preserve screen positions and balloon-safe space. Background level: **BG-3**. Reason: establish the room or scene transition. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded furniture and signage.
-6. **Character identity and appearance:** No named recurring character visible; anonymous role only where stated.. Generic roles remain anonymous
+6. **Character identity and appearance:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Elowen: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Preserve the source-described pose and outfit.
 
 7. **Pose and action:** Neither speaks for a moment. The monitor continues its steady rhythm. Capture one instant only; preserve exact hand and prop contact.
 8. **Expression and performance:** Source-accurate acting; specify restrained brows, gaze, mouth and jaw. Do not add triumph or hostility beyond the beat.
@@ -740,7 +740,7 @@
 10. **Lighting and palette:** Neutral medical/academy practical lighting; unidentified Amaya room remains restrained and text-locked. No power light.
 11. **Motion and effects:** NONE unless source explicitly describes tremor or screen update.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: Neither speaks for a moment. The monitor continues its steady rhythm. Visible recurring cast: none; anonymous roles only if stated. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location: Unidentified room, text-locked with no invented environment sheet. Background BG-3. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:**Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: Neither speaks for a moment. The monitor continues its steady rhythm. Visible recurring cast: none; anonymous roles only if stated. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location: Unidentified room, text-locked with no invented environment sheet. Background BG-3. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented character design, extra figures, extra props, power effects, transformation, armor, weapon, healing, combat, physical training or readable text. Do not reveal Amaya's location or any recipient.
 15. **Continuity handoff:** Previous: preceding panel and Chapter 092 medical restriction. Current: Neither speaks for a moment. The monitor continues its steady rhythm. Next: next source panel only. Preserve screen direction, prop custody, injury and knowledge; no unshown recovery or access.
