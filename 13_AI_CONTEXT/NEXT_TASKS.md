@@ -2190,3 +2190,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Amaya's CH193 decision is the next independent location-opaque beat; do not imply a sanctuary link or reveal captor, route, destination or recipient.
 - CH176 Dream Eater exit-mechanic defect remains unresolved. No Veil clue, statue event, portal or realm crossing.
 - Verify source SHAs, exact character references and existing lock/matrix files before creating 16-field locks. No artwork or publication approval implied.
+
+## Next production pair — CH193–194 (2027-01-02)
+- Audit CH193–194 against canon, approvals, ledger and continuity; read CH192 as previous context and CH195 as next context.
+- CH193 Amaya decision: preserve the original lunar sheet, refuse to fill the unsupported fourth interval, keep the blank copy separate and location-opaque. Do not reveal captor route, destination, recipient, additional speaker or identifying architecture.
+- CH193 pressure mark beneath blank reveals no complete character; do not infer a message, source or new Stone mechanism. No successful intervention, Stone activation or Bound Witness change.
+- CH191–192 case state carries forward: case remains sealed, outer seal unchanged, inner latch fractionally raised; floor slope only a possible factor; no second katana tick or latch click.
+- Akira remains medically restricted; right-hand tremor and left forearm injury persist. No combat, training, blade handling or repeat TSUKUYOMI.
+- Reina's ankle strain and Kael's drained gauntlet persist.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal or realm crossing.
+- Verify source SHAs, exact character refs and existing locks before visual synchronization. No artwork or publication approval implied.
