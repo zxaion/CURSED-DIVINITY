@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,36 @@ Kael asks whether the party can use the side lane. The keeper says the trial is 
 Shiori accepts the limit. She turns the group toward the public shelter.
 
 ### Panel 43
+The older resident asks the child to show the side lane again, this time without the cart.
+
+### Panel 44
+The child walks ahead and stops before the loose paving stone.
+
+### Panel 45
+The marker-group man crouches and tests the stone with the end of his staff.
+
+### Panel 46
+It shifts under pressure. He calls for a repair wedge.
+
+### Panel 47
+The water-queue woman moves the waiting jars away from the bend.
+
+### Panel 48
+Two residents carry the loose stone to the side of the lane. The cart can pass now, but only slowly.
+
+### Panel 49
+Shiori watches the residents work without offering the party as extra hands.
+
+### Panel 50
+Kael asks whether the one-day trial includes outsiders. The keeper says it does not.
+
+### Panel 51
+Akira glances at the outer path, then turns away from it.
+
+### Panel 52
+The older resident writes the trial hours on a board beside the well.
+
+### Panel 43
 At the shelter entrance, a child runs back to the well and retrieves the empty jar.
 
 ### Panel 44
@@ -143,6 +173,7 @@ The child returns the empty jar to the well rim and watches the two groups separ
 The broken marker plate is still on the rim. No one has claimed responsibility.
 
 ## End-state
+- Expanded chapter length: 55 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
