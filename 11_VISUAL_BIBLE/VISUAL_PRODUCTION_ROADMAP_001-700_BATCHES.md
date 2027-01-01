@@ -134,7 +134,7 @@ The status columns describe the repository snapshot at the date above. “Future
 
 | Work unit | Chapters | Work |
 |---|---|---|
-| A1 | 031–037 | Reconcile seven stale-SHA lock files against the active English masters; verify the panel-by-panel differences before updating |
+| A1 | 031–037 | **COMPLETE 2027-01-01:** all seven lock source SHAs reconciled after confirming metadata-only script changes; 373/373 panels retain exactly 16 fields |
 | A2 | 011–020 | Create missing character visibility matrix |
 | A3 | 021–030 | Create missing character visibility matrix; leave existing locks untouched |
 | A4 | 031–040 | Create missing character visibility matrix; include only verified visible-in-crop characters |
