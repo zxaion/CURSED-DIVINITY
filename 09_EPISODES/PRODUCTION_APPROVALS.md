@@ -455,3 +455,12 @@
 - Both chapters receive REVISI RINGAN. See `13_AI_CONTEXT/CH191_200_STORY_AUDIT.md` for six-question audit and panel-specific findings.
 - Added 16-field visual locks and script-derived visibility matrices for both chapters. This records production specification only.
 - No artwork, lettering/layout, rendered-panel QC, binary archival, completed-chapter or publication/release approval is granted.
+
+
+## Chapters 195–196 — audit and visual-spec synchronization (2027-01-02)
+- Written English-master scripts retained unchanged: CH195 46 panels; CH196 47 panels.
+- Both chapters receive REVISI RINGAN. Six-question audits, three issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH191_200_STORY_AUDIT.md`.
+- Added matching 16-field visual execution locks: CH195 736 fields; CH196 752 fields. Added script-derived visibility matrices: 46 and 47 rows; source blob SHAs embedded in locks.
+- CH195 empty cradle passes before case approach. CH196 case moves onto non-wheeled cradle only a few inches; one unexplained internal rattle stops the move. Outer seal remains closed; inner latch fractionally raised.
+- CH197 needs a visible bridge from CH196's partial move to the alcove position stated at its opening.
+- No artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is granted.
