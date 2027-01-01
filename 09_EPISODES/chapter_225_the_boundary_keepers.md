@@ -157,13 +157,13 @@ Akira asks whether the difference is enough to rule out the same maker. The keep
 ### Panel 50
 The apprentice carries the narrow wedge to the next marker. The party is not asked to follow.
 
-### Panel 43
+### Panel 51
 Shiori folds the map. The party follows the sound without leaving the marked walkway.
 
-### Panel 44
+### Panel 52
 The keeper stays behind to inspect the next damaged base.
 
-### Panel 45
+### Panel 53
 At the yard entrance, the apprentice returns the rejected wide wedge to a separate tray instead of discarding it.
 
 ## End-state
