@@ -2658,3 +2658,5 @@ Last updated: 2027-01-01
 - Story verdict remains REVISI BESAR pending a full scene-expansion / final audit pass. Visual specification is complete as a documentation layer, not artwork.
 - CH221 was not found in the inspected episode directory; no following-chapter continuity has been invented.
 - Artwork generation, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
+
+- Added CH211–220 character voice / performance cards. Corrected all ten visual locks and the shared matrix / continuity lock to use approved Batch 09 Aoi Akane and Shiori Amane sheets; Akira's latest daily outfit spec remains controlling.
