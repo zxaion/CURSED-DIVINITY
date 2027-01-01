@@ -2371,3 +2371,11 @@ Last updated: 2027-01-01
 - Written scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
 - Next production batch: CH155–156, beginning from the bounded Stone Nullification demonstration and its distinct cost; preserve the separation between ordinary Nullification and the later Threefold Offering.
+
+## Visual production checkpoint — CH155–156 (2027-01-02)
+- CH155 “The Eternal Soul Stone”: 46 narrative panels; matching 16-field visual execution lock complete (736 fields); character visibility matrix complete (46 script-derived rows).
+- CH156 “The Memory Keeper”: 48 narrative panels; matching 16-field visual execution lock complete (768 fields); character visibility matrix complete (48 script-derived rows).
+- Shared text-only environment continuity lock added. No approved environment artwork is implied.
+- English-master scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
+- Next production batch: CH157–158. Preserve the distinction between Edmund's chosen mentor memory and the Threefold Offering Memory component; the Bound Witness and Memory participant are separate people. CH158 Amaya's counterphase intervention must retain its established target, anchor, limited duration and phase-precision cost.
