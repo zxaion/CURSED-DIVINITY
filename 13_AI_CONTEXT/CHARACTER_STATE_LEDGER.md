@@ -1101,3 +1101,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 
 ### Amaya cadence additions — CH281 / CH289 / CH297
 - **Amaya:** CH281 records a changing pulse interval in an unidentified room, eight chapters after CH273. CH289 compares the shortened interval and preserves both measurements, eight chapters after CH281. CH297 moves the concealed original to a second hiding fold after the interval shortens, eight chapters after CH289. All actions remain location-opaque; no captor, route, destination or recipient is revealed and no Lunar Authority technique is used.
+
+
+## CH291–300 checkpoint — 2027-01-02
+- **Akira:** crosses with Shiori, Aoi and Kael under an individually verified reference and by his own choice. The reflected-perception limitation persists: reflections produce doubled positions and cannot be used for navigation or route judgment; ordinary direct vision remains usable. Right-hand fine control and left-forearm medical restrictions persist. No further power use occurs.
+- **Kael:** carries the original Cinder evidence case through the crossing. His gauntlet remains drained; the portable frame and flexed lower brace remain in the Abyss. He keeps the unattributed route strip separate and accepts possible personal consequences.
+- **Shiori / Aoi:** cross with their own verified identity references. Aoi leaves only duplicate working notes as a decoy; original records remain with the party.
+- **Miko / Reina Ashford:** receive the four travelers at the Sanctuary Court. The sealed lunar case remains closed and unactivated.
+- **Reina Kurose:** remains in the Quiet Country after refusing the echo broker's copy as debt payment. Her old broker debt remains unsettled; she does not take Tarin's testimony.
+- **Tarin:** remains with family in the Quiet Country. Name and testimony remain protected; only the fact that a witness spoke may be carried.
+- **Unnamed cursed visitor:** remains independent and is not part of the crossing.
+- **Cinder evidence:** source-authenticated where possible, incomplete where not. The faint outer-wrap mark is an unresolved custody or route mark; no active tracking behavior is observed. No inner records are opened.
+- **Political state:** public notices show multiple factions preparing to contest Veil Accord jurisdiction, crossing permissions and archive custody. This does not reveal a hidden individual's identity, appearance or secret role.
+- **Saga IV:** closes at CH300. The party is back in the Human Realm; Amaya's location remains unknown.
