@@ -1,6 +1,6 @@
 # CHAPTER 220 — The Country That Stayed — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_220_the_country_that_stayed.md` (blob `4142e689c44ffeb4ac2cda173f9c63ca70e401ba`)  
+**Source:** `09_EPISODES/chapter_220_the_country_that_stayed.md` (blob `2f758fceefd37cce52a98a906f3f89e073dce012`)
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
@@ -19,19 +19,19 @@
 ### P01
 1. **Beat / purpose:** At first light, party waits beside outer shelter while resident repairs boundary groove; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Short insert, 9:16.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Wide, low-angle view along the boundary groove: the anonymous resident works from the wall's side of the marked line while Akira, Kael, Shiori and Aoi wait together beside the outer shelter on the near side. Keep a clear strip between the party and the resident's work area.
-6. **Identity / references:** resident — anonymous / unnamed; preserve anonymity and show only the source-stated portion.
-7. **Pose / action:** At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line.
+3. **Location / time:** Broad outer shelf beside narrow shelter approach; first light; outside inner settlement.
+4. **POV / camera:** Wide establishing view from shelf, showing frame position, resident and boundary groove.
+5. **Composition / blocking:** Party and frame remain on broad shelf; one anonymous resident works from wall side of marked line.
+6. **Identity / references:** Akira, Kael, Shiori and Aoi present as group; one anonymous resident; preserve approved designs.
+7. **Pose / action:** Resident repairs boundary groove while party waits outside marked line.
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
-9. **Environment / props:** boundary groove; no invented symbols, signs or architecture.
+9. **Environment / props:** Portable frame with flexed lower brace; boundary groove and loose stonework.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained first-light warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: anonymous resident. Show the anonymous resident repairing the boundary groove from the wall's side of the marked line while Akira, Kael, Shiori and Aoi wait beside the outer shelter on the near side, clearly separated from the work area. Use all four approved character references and Akira's controlling daily outfit; keep residents generic and unnamed. No inner-settlement view, extra figures, symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime establishing panel. At first light, show the party and their flexed portable frame waiting on the broad outer shelf beside the narrow shelter approach. An anonymous resident repairs the boundary groove from the wall side of the marked line. Keep the inner settlement screened. No text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry frame's broad-shelf position from CH219 P45; resident remains on wall side of the line.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P02
@@ -739,91 +739,91 @@
 ### P41
 1. **Beat / purpose:** Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated.
+3. **Location / time:** Outer shelf and boundary groove at first light; party outside inner settlement.
+4. **POV / camera:** Medium-wide two-plane view: resident at groove foreground, outer path visible behind.
+5. **Composition / blocking:** Resident points toward outer path, then turns back to groove; no guide joins party.
+6. **Identity / references:** One anonymous resident; preserve anonymity.
+7. **Pose / action:** Resident points only to outer path, then resumes work at boundary groove.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
+9. **Environment / props:** Boundary groove, loose stones and outer path.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Shiori Amane. Depict this exact panel beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated. Visible: Shiori. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show an anonymous resident pointing toward the outer path before turning back to the boundary groove. The party stays outside the marked line in the background. No escort, identity markers, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** The pointed direction leads into P42–45; resident returns to work and does not join the group.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P42
 1. **Beat / purpose:** Aoi notes layered boundary system has no single controlling anchor; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works.
+3. **Location / time:** Broad outer shelf between narrow shelter approach and wider outer path.
+4. **POV / camera:** Medium view from behind Shiori, with both path options visible.
+5. **Composition / blocking:** Shiori looks from the narrow bend where the frame caught toward the wider outer path; group remains behind her.
+6. **Identity / references:** Shiori Amane — approved New character/Shiori Amane.png.
+7. **Pose / action:** Shiori checks the two visible options and keeps the party outside the marked settlement line.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** notes, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
+9. **Environment / props:** Flexed portable frame on broad shelf; narrow shelter path and wider outer path.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Depict this exact panel beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Visible: Aoi. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Shiori on the broad outer shelf looking from the narrow shelter approach toward the wider outer path. The flexed frame remains on the shelf behind the group; everyone stays outside the marked line. No inner settlement view, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep notes, shelf in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry frame position from P01; Shiori's choice sets direction for Kael's movement in P43.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P43
 1. **Beat / purpose:** Kael asks for an escort; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks toward the resident. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael looks toward the resident.
-8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the reaction without adding an emotion.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+3. **Location / time:** Broad outer shelf at first light, adjoining the wider outer path.
+4. **POV / camera:** Low three-quarter view along frame's lower brace and wider path.
+5. **Composition / blocking:** Kael guides frame toward wider path, checking clearance; flexed lower brace remains visible and unchanged.
+6. **Identity / references:** Kael Veyron — approved BATCH_01/Kael Veyron sheet.png.
+7. **Pose / action:** Kael moves portable frame toward the wider outer path and checks that lower brace clears the stones.
+8. **Expression / performance:** Concentrated practical focus; no exertion beyond ordinary handling.
+9. **Environment / props:** Portable frame with flexed lower brace; outer path stones.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Kael Veyron. Depict this exact panel beat: Kael looks toward the resident. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Kael carefully guiding the portable frame from the broad shelf toward the wider outer path, checking that its flexed lower brace clears the stones. He does not turn toward or enter the settlement. No repair, extra tool, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry the frame from broad shelf into wider outer path for P44–45; brace remains flexed.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P44
 1. **Beat / purpose:** resident points only to outer path.; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; preserve anonymity and show only the source-stated portion.
-7. **Pose / action:** The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+3. **Location / time:** Broad outer shelf at entrance to wider outer path; first light.
+4. **POV / camera:** Medium close-up on Akira with outer path visible over his shoulder.
+5. **Composition / blocking:** Akira turns toward outer path; frame and Kael remain behind him in the same direction of travel.
+6. **Identity / references:** Akira Kurogane — approved BATCH_01/Akira.png; daily outfit per 04_CHARACTERS/akira_daily_outfit.md.
+7. **Pose / action:** Akira watches resident return to work, then turns toward outer path and speaks.
+8. **Expression / performance:** Dry, low-key resolve; no broad grin or speechifying.
+9. **Environment / props:** Outer path and portable frame in background.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: anonymous resident. Depict this exact panel beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime close-up. Akira turns from the resident's work toward the wider outer path, speaking with restrained dry resolve. Keep portable frame and group behind him, outside the marked settlement line. Preserve approved daily outfit and injuries. No text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry Akira's chosen direction into group movement in P45; remain outside inner settlement.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P45
 1. **Beat / purpose:** Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.; preserve exact beat without adding interpretation.
 2. **Scroll / format:** Short insert, 9:16.
-3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
-4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. resident — anonymous / unnamed; preserve anonymity and show only the source-stated portion.
-7. **Pose / action:** Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified.
+3. **Location / time:** Wider outer path beyond broad shelf, still outside layered boundary wall.
+4. **POV / camera:** Wide rear three-quarter view following group along outer path.
+5. **Composition / blocking:** Group moves with portable frame along wider outer path; wall stays to one side, inner settlement remains screened.
+6. **Identity / references:** Akira, Kael, Shiori and Aoi; preserve approved references and outfits.
+7. **Pose / action:** The group starts along outer path; Aoi marks only the visible stretch from boundary.
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
-9. **Environment / props:** boundary groove; no invented symbols, signs or architecture.
+9. **Environment / props:** Portable frame with flexed lower brace; outer path; Aoi's existing map / notes only.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Shiori Amane, anonymous resident. Depict this exact panel beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified. Visible: Shiori, resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime wide panel. Show Akira, Kael, Shiori and Aoi beginning along the wider outer path with their flexed portable frame. The layered wall screens the inner settlement. Aoi records only the stretch visible from the boundary. No escort, inward access, safe return route, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry group and frame along outer path; only visible stretch is mapped; no settlement entry or safe route established.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ## End-state lock
