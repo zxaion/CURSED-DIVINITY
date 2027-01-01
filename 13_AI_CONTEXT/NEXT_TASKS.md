@@ -2542,3 +2542,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 3. Give each realm a specific interest and internal disagreement; do not write six monolithic factions.
 4. Keep Akira's medical restrictions, reflected-perception limitation and power progression intact.
 5. Amaya's next independent action is due by CH321–329; preserve all location and recipient boundaries.
+
+## Saga V Arc B — CH321–330 handoff (2027-01-02)
+- [x] Script CH321 “Six Seats, No Unity” as a 50-panel English master; introduce Renji Takamura as an independent ideological rival.
+- [x] Create Renji's text dossier; no visual design approved or invented.
+- [x] Advance Amaya independently at CH321 and CH329, preserving location and recipient opacity.
+- [x] Create CH322–330 scene scaffolds with sequential numbering and varied counts.
+- [ ] Rewrite CH322–330 from scaffold into complete drawable scenes; replace templated repeated beats with distinct actions, reactions, subtext and dialogue before canon promotion or visual production.
+- [ ] Continue Arc B with CH331–340 only after the current draft batch has received its full scene pass. Preserve distinct realm interests and the unresolved Custodian split.
