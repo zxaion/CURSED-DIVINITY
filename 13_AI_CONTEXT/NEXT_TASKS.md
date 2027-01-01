@@ -2284,3 +2284,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH206 relay groove remains physical but function unverified; cadence is not personal signature; scratches' age unknown; second branch unverified.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH207–208. Read CH206 as prior context and CH209 as next context. Preserve CH207's incomplete narrow route marker and possible short interval as unconfirmed; keep it distinct from CH206 relay groove and registry cadence. Akira's SOLARIUS suggestion is refused; no activation, combat or medical clearance. Do not identify the distant shape behind the broken arch. Carry forward the limited Abyss arrival geography, Akira's tremor / visual strain and Kael's drained gauntlet.
+
+## Next production pair — CH209–210
+1. Audit CH209–210 against CH208 ending and CH211 continuation; read canon, approvals, state ledger, character refs and exact scripts.
+2. Preserve three unidentified local watchers and the pale-stone boundary; no faction/species/settlement identity. Group remains outside until the scripted terms are clear.
+3. Keep anchor frame outside the marked line; no unauthorized crossing or route inference.
+4. Continue Amaya's independent agency cadence: CH208 is the last meaningful action; next meaningful decision due by CH214–216, location-opaque.
+5. Maintain Akira's medical restriction, right-hand tremor, visual strain and left forearm injury; Kael's gauntlet remains drained.
+6. Produce six-question audits, 16-field locks, visibility matrices, shared continuity lock and state synchronization. Do not imply artwork or publication approval.
