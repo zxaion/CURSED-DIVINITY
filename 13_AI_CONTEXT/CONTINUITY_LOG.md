@@ -2576,3 +2576,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - No episode master script, approval register, canon premise, power rule or Amaya location detail was changed. Full 450-panel QA remains pending; batch verdict remains REVISI BESAR.
 
 - Continued QA also corrected CH211 P41/P44, CH214 P41 and CH215 P38/P45 so the group actions are visibly staged rather than described in prop-only inserts; the watcher remains anonymous and behind the party. Affected visibility-matrix rows were synchronized.
+## 2027-01-02 — CH213–215 detailed visual-lock sync
+- CH213–215 source scripts and visual locks were rechecked panel by panel (45 panels each). All lock source hashes match their current master scripts.
+- Their Pose / action fields now carry the source-described physical beat without dialogue text; Motion / effects fields distinguish stated movement from static beats.
+- CH213 relay cadence remains infrastructure evidence, not a personal locator. CH214 copied prints remain unattributed and unconnected to the relay cadence. CH215 threshold reuse remains a stability risk only; no recovery interval or safe passage is known.
+- No story script, character state or canon event changed. Remaining visual-lock fields still require detailed QA.
