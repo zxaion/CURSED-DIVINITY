@@ -2509,3 +2509,15 @@ Last updated: 2027-01-01
 - Amaya's next independent action remains CH186; 14 chapters after CH172, exceeding target interval. Preserve location opacity.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
 - **Next pair:** CH183–184. Audit CH183–184 with CH182/185 context. Preserve sealed-case ambiguity, unknown fleck origin, no weapon opening, and no inference that attackers returned absent script evidence.
+
+
+## Latest completed production pair — CH183–184 (2027-01-02)
+- CH183 — The Sealed Case: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- CH184 — The Three Notes: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English-master scripts unchanged; exact source script SHAs embedded.
+- Added shared sanctuary case / residue environment continuity lock. Case shifted less than a handspan; seal remains closed but not certified untouched; no one touches latch. Dark coating crescent, CH182 fleck, CH179 disc fragments and prepared reflective film remain separate.
+- Ordinary notes / taps in CH184 have no effect and do not reproduce prepared three-note resonance. No TSUKUYOMI output.
+- Akira remains restricted; right-hand tremor worsens in CH184; katana sheathed; recovered weapon sealed. Reina ankle strain persists; guardian remains in western alcove.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. Amaya's CH186 decision remains location-opaque, 14 chapters after CH172.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+- **Next pair:** CH185–186. Preserve CH185 false positive as ordinary perception error, not TSUKUYOMI. CH186 is Amaya's next independent action: preserve its location opacity and consequential choice without adding identifying environment or connecting her to the sanctuary case. Track the long agency gap honestly.
