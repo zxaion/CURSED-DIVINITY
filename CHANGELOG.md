@@ -2310,3 +2310,9 @@
 - CH306–308 protect an unnamed municipal worker's private first-hand account; their identity, original carbon copy and testimony are not published. A public-safe summary receives only limited review.
 - CH309–310 separate procedural resemblance, local oversight failure and observed Black Seraphim retrieval; no unified conspiracy, shared operator or faction-wide blame is established. A temporary alternate corridor protects utility workers while the annex remains sealed.
 - Updated Saga V roadmap implementation note, Character State Ledger, Continuity Log, Current State and Next Tasks. No artwork, visual-lock approval, lettering, final visual QC, archival or publication approval added.
+
+## 2027-01-02 — Saga V Chapters 311–320
+- Added English-master scene scripts for CH311–320 with verified sequential panel counts 50, 52, 54, 51, 55, 53, 55, 55, 55 and 55 (535 total).
+- Delivered the Sixfold Notice to six realm offices; preserved distinct jurisdictional objections and no emergency mandate.
+- Advanced Amaya's independent thread at CH313 while preserving location opacity; added a narrow, sealed maintenance account; documented the Human Realm service disruption and evacuation; restored omitted Compulsory Oaths context without resolving source or identities.
+- Updated Saga V roadmap, Current State, Character State Ledger, Continuity Log and Next Tasks. Artwork and visual-lock gates remain separate.
