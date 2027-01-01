@@ -1072,3 +1072,15 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Closed-Gate Edict:** station records show crossing authority withdrawn, local Cinder function bounded and prepared anchors required. Author and full mechanism remain unknown. Local flicker is not proof of a recent Astaroth exertion.
 - **Station archive:** two custody sockets confirm deliberate separation; Black Seraphim removed one fragment, and the second custody path remains unknown. The station door remains credential-locked; no realm crossing occurs.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## CH271–280 checkpoint — 2027-01-02
+- **Akira:** remains medically restricted with delayed right-hand fine control after CH251 NULL TRACE. He does not use further power, fight, train, lift strenuously or handle his blade. CH280 leaves the station but remains in the Abyss.
+- **Amaya:** CH273 advances her independent investigation eight chapters after CH265. In an unidentified room she preserves a deliberately cut statement margin and the shape of its missing line without reconstructing the text. No location, captor, route, destination or recipient is revealed; no Lunar Authority technique is used.
+- **Kael:** preserves an unattributed route strip whose cut pattern resembles a method used by former contacts. He accepts the personal risk but does not identify a person or faction. Gauntlet remains drained; portable anchor frame lower brace remains flexed and unrepaired.
+- **Astaroth / Cinder records:** CH273 a partial statement attributed to Astaroth presents his objection to the Immutable Concordance but omits Compulsory Oaths. CH274 references a missing witness with no identity or condition. CH269's incomplete Fracture Ledger and CH270's Closed-Gate restrictions remain as previously recorded; no sole-cause conclusion about the Celestial Fracture is established.
+- **Black Seraphim:** the limited retrieval unit debates preserving the recovered Cinder fragment intact versus selectively editing it. This is a bounded internal disagreement, not a faction-wide schism. One operative privately retains pieces of a proposed edited copy; the party does not know this.
+- **Lucien Valcrest:** remains off-screen; no current location or valid route into the Abyss is established. CH276's institutional legitimacy beat is carried by Kael's former Shadow Guild experience rather than inserting Lucien without continuity support.
+- **Relay:** one local Cinder relay output is manually isolated; the wider network remains active. No threshold opens and no realm crossing occurs.
+- **Evidence:** the party refuses to publish an incomplete archive as a verdict. It preserves the office, dissent, oath, Fracture Ledger, Edict and route-strip sources separately. The missing witness and second custody path remain unresolved.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
