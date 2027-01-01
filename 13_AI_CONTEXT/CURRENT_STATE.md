@@ -2745,3 +2745,20 @@ Last updated: 2027-01-01
 - Akira's medical restriction, right-hand tremor and left-forearm injury persist; no combat, training, blade handling or power activation. Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 - Visual execution locks, visibility matrix, full six-question audit, and cross-chapter character-state synchronization remain pending; no artwork or visual approval is implied.
+
+
+## Saga IV checkpoint — Chapters 231–240 (2027-01-02)
+- CH231–240 are now complete English-master scene scripts with sequential, varied narrative panel counts: 52, 54, 51, 56, 53, 55, 52, 58, 51 and 57 (539 panels total). Each is at least 50 panels; none shares a count within this batch.
+- CH231 identifies an older inward-turning groove beneath newer damage on the outer marker. Kael describes only a resemblance to a Shadow Guild-style method; no faction or culprit is identified.
+- CH232 the party earns one additional night in the public shelter through practical work. The east drain is temporarily redirected; the marker bed remains unstable.
+- CH233–234 an unnamed cursed visitor requests shelter while carrying medicine for a dependent resident beyond the outer drainage cut. The visitor remains outside and leaves by their own decision; the dependent's identity and exact location remain unknown.
+- CH235 the party discloses only directly observed evidence. The keeper permits one supervised marker comparison; no physical alteration or removal is allowed.
+- CH236 two public notices show conflicting route intervals. A traveler reports loss of cargo after relying on the wider interval. The evidence supports a false or unauthorized interval but does not identify the author or full mechanism.
+- CH237 the settlement votes for a narrow public warning without naming a culprit or revealing the marker location.
+- CH238 residents and party members redirect water during a boundary failure. The marker remains unstable and is roped off. Akira contributes from a seated position; his right-hand tremor worsens briefly. Kael's portable anchor frame lower brace flexes further.
+- CH239 the Quiet Country grants one supervised consultation of one older route record, with no sealed-page copying, escort, alliance or route clearance.
+- CH240 the record beneath the index-room floor contains a historical Cinder Authority trace linked to an old relay notation. It does not identify a current operator or prove who altered the marker. The keeper reseals it after the one permitted inspection.
+- The party remains without a safe deeper route or escort. The Quiet Country remains independent and does not join the wider conflict.
+- Akira's medical restriction persists; no combat, training, strenuous lifting, blade handling or deliberate power activation. Kael's gauntlet remains drained; the portable frame is in worse condition and unrepaired.
+- No Veil clue, statue event, Stone activation, new transformation or new power is introduced. Amaya's location and current circumstances remain unrevealed.
+- Visual execution locks, lettering, artwork and rendered visual QC are separate production stages and are not implied by script completion.
