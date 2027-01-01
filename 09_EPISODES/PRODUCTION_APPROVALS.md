@@ -358,3 +358,11 @@
 - **Visual specification:** Added `CH169_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH170_VISUAL_EXECUTION_LOCKS.md` (47 × 16 = 752 fields), with exact source script blob SHAs. Added individual 46- and 47-row character visibility matrices and shared environment/prop continuity lock.
 - **Continuity:** Recovered weapon remains wrapped/sheathed with unknown provenance and function. CH170's two faint metallic ticks from Akira's own sheathed katana remain proximity observations only; no bond, recognition, awakening or activation. Akira remains medically restricted.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 171–172 — written and visual production synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH171 has 46 narrative panels and CH172 has 50 (96 total).
+- **Audit verdict:** CH171 — REVISI RINGAN; CH172 — REVISI RINGAN. Six-question audits, three principal issues and three strengths are recorded in `13_AI_CONTEXT/CH171_180_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH171_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH172_VISUAL_EXECUTION_LOCKS.md` (50 × 16 = 800 fields), with exact source script blob SHAs. Added individual 46- and 50-row character visibility matrices and shared environment/prop continuity lock.
+- **Continuity:** CH171's correction is gauge-based; no sensory recovery or power. CH172 attackers remain masked and unnamed; the sealed case remains in team custody. Amaya independently rejects the false endpoint and loses her accurate duplicate while preserving the original; location opacity remains intact.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
