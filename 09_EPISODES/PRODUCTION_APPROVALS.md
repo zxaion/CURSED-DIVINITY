@@ -482,3 +482,11 @@
 - CH199 pre-existing crack remains old damage; selected route stays on intact stone; case does not move again. CH200 restores Amaya's location-opaque independent action; mark meaning remains unknown.
 - CH197 alcove transfer gap and CH198 P30 weapon-handling conflict remain unresolved written issues.
 - Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 201–202 — audit and visual-spec synchronization (2027-01-02)
+- Existing assistant-authored CANON English-master scripts retained unchanged: CH201 47 panels; CH202 46 panels.
+- Both receive REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH201_210_STORY_AUDIT.md`.
+- Added 16-field visual locks (752 and 736 fields), script-derived visibility matrices (47 and 46 rows), and shared environment / instrument / route continuity lock; exact source SHAs embedded.
+- CH201 repeated notation is route evidence only, source unknown; no personal signal, identity or destination. CH202's unstable seam is represented only through instrument pulses; no portal or crossing. Old station reference provides a format, not an authenticated signature.
+- Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
