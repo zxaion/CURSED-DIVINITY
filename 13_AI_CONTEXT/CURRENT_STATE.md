@@ -2683,3 +2683,10 @@ Last updated: 2027-01-01
 - Each chapter now has 45 panel-specific composition fields, 45 identity/reference fields and 45 image prompts; all ten retain 720 fields / 45 panel sections.
 - CH220's stale Batch 09 reference wording has been corrected. Shiori and Aoi use approved Batch 09 PNGs.
 - Batch remains REVISI BESAR pending a detailed visual accuracy / continuity review and final story audit. CH221 remains absent from the episode directory.
+
+
+## 2027-01-02 — CH211–220 targeted visual-lock QA
+- Corrected source-to-lock staging and visibility mismatches in CH211 P01/P05/P06, CH212 P22, CH216 P40/P43, CH217 P44, CH219 P01/P06/P31, and CH220 P01/P26.
+- Clarified CH218's damaged lower-shelf marker versus the service slate and the group's written service record.
+- Updated the CH211–220 character visibility matrix for corrected panel staging.
+- CH211–220 remains REVISI BESAR. Full 450-panel visual QA, complete drawability review, artwork, lettering and release gates remain open. See CH211_220_STORY_AUDIT.md.
