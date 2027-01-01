@@ -2204,3 +2204,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapters 209–210 introduce unidentified local boundary watchers. The party repairs a boundary stone and receives only limited permission to approach a sheltered path; no settlement access or alliance is granted.
 - Amaya's Chapter 203 and 208 intercuts advance her independent resistance while preserving location opacity.
 - Akira remains medically restricted and declines SOLARIUS output; no new power activation or clearance occurs.
+
+
+## Chapters 211–220 continuity update — 2027-01-01
+- **211:** Compass points to an obsolete threshold while the paper map still matches the ridge. The compass is covered and no longer used as route authority.
+- **212:** Party uses a temporary boundary shelter. Its roof corner is unstable; water remains untreated pending further inspection. The shelter is not guaranteed protection.
+- **213:** Akira identifies a lunar spacing interval associated with Amaya within relay evidence. The date, exact station, custodian and destination remain unknown; this is not a personal locator.
+- **214:** A copied footprint trail is deliberately patterned; author and motive are unknown. It is separate from the relay cadence.
+- **215:** An unidentified watcher warns through gesture that repeated threshold use risks damaging stability. No recovery interval or safe crossing is inferred.
+- **216:** Party reduces cargo by leaving a damaged tripod and clamp. Amaya removes a false copied correction and conceals her original; her intercut remains location-opaque.
+- **217:** A threshold rejects Akira's first passage attempt. The cause remains unresolved; no injury or identity change occurs, and the party does not force the boundary.
+- **218:** An unnamed custodian lends a temporary anchor in exchange for one recorded future service: repair the lower shelf marker. The anchor is returned after the crossing; Aoi retains a copy of the obligation. No additional debt is implied.
+- **219–220:** Party reaches an inhabited boundary shelf and observes multi-generation maintenance of layered markers. It does not enter the inner settlement, gain an escort or secure a safe return route. Relay cadence continues farther inward.
+- Akira remains medically restricted. No power activation, Veil clue, statue event, Stone activation or new faction identity is introduced.
