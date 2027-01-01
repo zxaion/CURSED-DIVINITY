@@ -215,3 +215,7 @@
 - CH249 defines the Name-Eater's observed Curse effect as temporary misrecognition requiring an exposed false record and spoken false name, within roughly one room's width; each feeding consumes one paper tag. It does not erase identity or alter bodies.
 - CH250 Akira uses established NULL SIGHT once despite medical restriction, identifying trigger, anchor and effect but not cancelling the curse. Sensory overload, doubled afterimages and worsened right-hand tremor carry into CH251.
 - Arc C now has a living witness and a bounded identity curse, while preserving the unresolved Amaya trace and the distinction between historical Cinder Authority evidence and present-day responsibility.
+
+
+### CH249 Amaya agency beat — 2027-01-02
+- Amaya's independent thread advances eight chapters after CH241: she preserves a torn register corner showing two different ink-pressure strokes beneath an erased line. She conceals it with the protected original; no identity, location, captor, route, destination or recipient is revealed.
