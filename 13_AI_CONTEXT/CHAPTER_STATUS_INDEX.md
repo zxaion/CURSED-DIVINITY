@@ -497,3 +497,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Shared continuity file: `CH175-176_ENVIRONMENT_CONTINUITY_LOCK.md`.
 - CH176 P33–37 do not visibly establish removal/disablement of the last viable reflective anchor after the resonance ends. This remains a written-story issue, not something the art prompt may invent.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Verified repository update — Chapters 177–178 (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Audit / release |
+|---:|---|---|---:|---|---|---|
+| 177 | The Moon Awakens | Existing CANON English master; unchanged | 47 | 47 × 16 = 752 fields | 47 rows | REVISI BESAR; artwork/release pending |
+| 178 | The Lunar Awakening | Existing CANON English master; unchanged | 45 | 45 × 16 = 720 fields | 45 rows | REVISI RINGAN; artwork/release pending |
+- Shared continuity file: CH177-178_ENVIRONMENT_CONTINUITY_LOCK.md.
+- Lunar response remains involuntary and unstable; Akira remains medically restricted. CH176 Dream Eater exit-mechanic issue remains unresolved.
+- Amaya has no independent action in CH177–180; meaningful location-opaque decision/consequence is overdue.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
