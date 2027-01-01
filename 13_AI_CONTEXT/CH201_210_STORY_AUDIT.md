@@ -40,7 +40,7 @@
 ## Revision plan
 - REVISI RINGAN: clarify medical supervision in Chapter 204 and the gesture/permission sequence in Chapter 210 during visual execution; no plot outcome needs restructuring.
 - Keep route evidence, personal identity records and Amaya's concealed original separate.
-- No visual locks or artwork approvals are added by this batch.
+- The original batch audit did not add visual locks; the later CH201–202 production synchronization (2027-01-02) adds the corresponding visual locks and matrices. Artwork approval remains separate.
 
 
 ## CH201 — The Signal Below — 2027-01-02
