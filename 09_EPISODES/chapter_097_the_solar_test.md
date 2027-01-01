@@ -87,7 +87,7 @@ Elowen looks at Akira's hand.
 Seraphine marks the time of the reported sensation.
 
 ### Panel 26
-**SERAPHINE:** That's awareness of an onset. It isn't control.
+**SERAPHINE:** You felt it begin. We still don't know if you can stop it.
 
 ### Panel 27
 Akira looks at the monitor.
