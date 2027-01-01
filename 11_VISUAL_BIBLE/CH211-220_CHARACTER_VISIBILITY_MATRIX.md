@@ -1,7 +1,7 @@
 # CH211–220 — CHARACTER VISIBILITY MATRIX
 
 **Basis:** Direct script staging only. A speaker / mention is not automatically visible. Pronoun-only continuation beats are flagged rather than assigned a face.  
-**Reference status:** Akira and Kael have approved sheets. Amaya uses her approved BATCH_01 identity sheet in CH216. Shiori and Aoi remain TEXT-LOCK ONLY because matching sheets were not found in inspected folders. Watchers and residents remain anonymous / generic.
+**Reference status:** Akira and Kael have approved sheets. Amaya uses her approved BATCH_01 identity sheet in CH216. Shiori and Aoi use approved Batch 09 sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`. Watchers and residents remain anonymous / generic.
 
 | Panel | Explicitly visible character(s) | Script beat / visibility basis | Location |
 |---|---|---|---|
