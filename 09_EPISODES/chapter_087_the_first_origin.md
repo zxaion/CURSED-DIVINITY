@@ -137,7 +137,7 @@ The physician reviews the overnight trace.
 
 ### Panel 41
 Elowen looks at the trace, then at Akira.
-**ELOWEN:** We won't name it from one image.
+**ELOWEN:** Let's leave it unnamed for now.
 
 ### Panel 42
 Akira turns toward the window. Morning light reaches the edge of the bed.
