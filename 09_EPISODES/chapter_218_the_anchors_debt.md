@@ -8,139 +8,144 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-Watcher with basket of stone fragments approaches side platform
+The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
 
 ### Panel 02
-it carries a compact anchor stone
+A compact anchor stone rests in the watcher's hands. Its surface is worn, with a thin pale line near the base.
 
 ### Panel 03
-Shiori keeps frame back.
+Shiori keeps the group's frame back from the platform. She does not let its feet cross the separate boundary.
 
 ### Panel 04
-Aoi photographs stone before placement
+Aoi photographs the anchor stone before it is placed. She captures its base and the thin line from two angles.
 
 ### Panel 05
-watcher fits it into shallow socket
+The watcher lowers the stone into the shallow socket. It fits without being forced.
 
 ### Panel 06
-gauge rises below stable window.
+The gauge rises, but remains below the stable window. Aoi watches the reading without calling the platform active.
 
 ### Panel 07
-Kael checks stone for cracks
+Kael examines the stone from the side. He keeps his hands away from the socket.
 
 ### Panel 08
-thin line runs near base
+A thin line runs close to the stone's base. Kael points it out to Shiori.
 
 ### Panel 09
-Akira remains on near side.
+Akira remains on the near side, separated from the platform. He does not approach the boundary.
 
 ### Panel 10
-Watcher points toward damaged marker farther down ridge
+The watcher points toward a damaged marker farther down the ridge. The marker is visible beyond the platform.
 
 ### Panel 11
-Shiori asks whether marker is the price
+Shiori looks from the damaged marker to the watcher.  
+**Shiori:** "Is that the price?"
 
 ### Panel 12
-watcher nods.
+The watcher gives one nod. No further explanation accompanies the gesture.
 
 ### Panel 13
-Watcher places narrow slate on platform
+The watcher places a narrow slate on the platform between the group and the socket. The slate is small enough to be read from the near side.
 
 ### Panel 14
-Aoi reads scratched terms
+Aoi leans forward to read the scratched terms. She does not pick up the slate.
 
 ### Panel 15
-one future repair service at lower shelf marker.
+One line specifies a single future repair service at the lower shelf marker. No second task or deadline is written.
 
 ### Panel 16
-Akira: "One marker. One repair. No open-ended claim."
+Akira studies the slate from where he stands.  
+**Akira:** "One marker. One repair. No open-ended claim."
 
 ### Panel 17
-watcher taps service line
+The watcher taps the service line with one finger. The gesture draws attention to that line alone.
 
 ### Panel 18
-slate remains between them.
+The slate remains between them. The watcher does not take it back or add another term.
 
 ### Panel 19
-Shiori asks if service applies only if anchor is used
+Shiori points to the service line.  
+**Shiori:** "Only if we use the anchor?"
 
 ### Panel 20
-watcher nods
+The watcher nods once. The obligation is tied to using the anchor for passage.
 
 ### Panel 21
-no other term is offered.
+The slate shows no other condition. Aoi checks the remaining lines before looking up.
 
 ### Panel 22
-Kael asks whether they may decline and leave anchor unused
+Kael looks at the stone in the socket, then at the watcher.  
+**Kael:** "We can leave it unused and walk away?"
 
 ### Panel 23
-watcher slides stone halfway from socket.
+The watcher slides the anchor stone halfway out of the socket. The gauge drops as the stone loses contact.
 
 ### Panel 24
-Choice is clear
+The watcher pauses with the stone partly withdrawn. The choice is left visible to the group.
 
 ### Panel 25
-no anchor means no assisted passage
+Without the anchor, the gauge remains below the window. Assisted passage will not be available.
 
 ### Panel 26
-Akira studies the damaged marker.
+Akira looks toward the damaged marker farther down the ridge. He keeps his distance from the platform.
 
 ### Panel 27
-Akira: "We'll take the service. Write the scope exactly."
+Akira turns back to the slate.  
+**Akira:** "We'll take the service. Write the scope exactly."
 
 ### Panel 28
-Aoi copies terms
+Aoi copies the terms into the group's record. She names only the lower shelf marker and the repair service.
 
 ### Panel 29
-Shiori checks the wording.
+Shiori checks Aoi's wording against the slate. She follows each line with her eyes before giving a small nod.
 
 ### Panel 30
-Record names only the lower shelf marker and its repair
+The written entry states one repair at the lower shelf marker. No other location or service is included.
 
 ### Panel 31
-no deadline or additional service appears
+Aoi checks the slate again. No deadline or additional service appears, and she adds neither to the copy.
 
 ### Panel 32
-watcher adds its mark.
+The watcher adds a small mark beside the service line. The slate remains on the platform.
 
 ### Panel 33
-Watcher reseats anchor stone
+The watcher reseats the anchor stone in the socket. It settles into the same shallow position.
 
 ### Panel 34
-gauge rises
+The gauge rises again. The reading approaches the marked range but does not immediately stabilize.
 
 ### Panel 35
-thin crack at its base lengthens
+The thin crack near the stone's base lengthens slightly. Aoi photographs the change without touching the stone.
 
 ### Panel 36
-Kael watches the stone.
+Kael watches the crack and keeps his hands off the anchor. He does not try to brace it.
 
 ### Panel 37
-Shiori waits for stable reading
+Shiori waits for the gauge to settle. The group remains behind the frame until the reading stops fluctuating.
 
 ### Panel 38
-the window forms briefly
+A brief window forms across the separate boundary. Its edge holds long enough for the frame to pass.
 
 ### Panel 39
-Kael braces frame without touching anchor.
+Kael braces the frame from the near side without touching the anchor stone. He keeps its lower foot aligned.
 
 ### Panel 40
-Aoi crosses with evidence
+Aoi crosses with the evidence sleeve held close. She reaches the far side and turns to keep the sleeve clear of the frame.
 
 ### Panel 41
-Shiori follows
+Shiori follows, keeping the route notes secure. She reaches the far side before Akira approaches.
 
 ### Panel 42
-Akira steps through last and is admitted after brief resistance.
+Akira steps through last. The boundary resists briefly, then admits him; no new ability or power effect appears.
 
 ### Panel 43
-Akira lands hard and catches frame with left hand
+He lands hard on the far side and catches the frame with his left hand. His right hand stays open as he regains his balance.
 
 ### Panel 44
-anchor stone shifts
+The anchor stone shifts inside the socket. The gauge drops, and the watcher moves toward the platform.
 
 ### Panel 45
-The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid.
+The watcher lifts the strained anchor stone from the socket and keeps it. Aoi retains the copied service entry; the obligation remains unpaid.
 
 ## End-state
 - The group crosses the brief window using the temporary anchor stone; the stone is strained, removed by its custodian and retained by them. The anchor is not available for reuse.
