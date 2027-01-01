@@ -1,6 +1,6 @@
 # CH095 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_095_the_suns_secret.md` — SHA `b5083fb54015e7f155867648e7514f4c9b832066`
+**Source master:** `09_EPISODES/chapter_095_the_suns_secret.md` — SHA `d6e13b5f1452ff93d91988964f5913654df647e6`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Power boundary:** No full SOLARIUS form, Solar Armor, healing, flight, sustained output or repeat Radiant Edge. Akira's injuries and medical restrictions remain active.
@@ -489,23 +489,23 @@
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; anonymous medical roles; source-accurate props and injury; correct background level; no unapproved power or text.
 
 ### CH095-P25
-1. **Panel ID and story beat:** CH095-P25. **SERAPHINE:** I found a historical term. I haven't found a connection.
+1. **Panel ID and story beat:** CH095-P25. **SERAPHINE:** The index has the word. It doesn't say who it belongs to.
 2. **Scroll function and format:** Short insert/reaction, approx. 5:4. Vary scroll rhythm.
 3. **Location and time:** Arcane Academy medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Objective eye-level medium-wide shot. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named folio, citation, chart, monitor or hand. Midground: Seraphine in source-described relation. Background: one stable archive/medical cue. Background level: **BG-1**. Reason: focus on active document or reaction. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded shelves/equipment.
 6. **Character identity and appearance:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Generic physician and nurse remain anonymous, with no invented identity
 
-7. **Pose and action:** **SERAPHINE:** I found a historical term. I haven't found a connection. One captured instant only; preserve exact hand and document contact.
+7. **Pose and action:** **SERAPHINE:** The index has the word. It doesn't say who it belongs to. One captured instant only; preserve exact hand and document contact.
 8. **Expression and performance:** Exact source subtext; restrained brows, gaze and mouth. Avoid generic awe or triumph.
 9. **Environment and props:** Only source-named index folio, citation, six-path chart, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral archive or medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** SERAPHINE: “I found a historical term. I haven't found a connection.” Lettering separate; no text in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **SERAPHINE:** I found a historical term. I haven't found a connection. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Arcane Academy medical observation room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+12. **Dialogue / narration / SFX:** SERAPHINE: “The index has the word. It doesn't say who it belongs to.” Lettering separate; no text in artwork.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **SERAPHINE:** The index has the word. It doesn't say who it belongs to. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Arcane Academy medical observation room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented archive/medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
-15. **Continuity handoff:** Previous: Chapter 092–096 restrictions and the one-time Chapter 091 output. Current: **SERAPHINE:** I found a historical term. I haven't found a connection. Next: next source panel only. Preserve all injuries, knowledge and document custody; no unshown access or power.
+15. **Continuity handoff:** Previous: Chapter 092–096 restrictions and the one-time Chapter 091 output. Current: **SERAPHINE:** The index has the word. It doesn't say who it belongs to. Next: next source panel only. Preserve all injuries, knowledge and document custody; no unshown access or power.
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; anonymous medical roles; source-accurate props and injury; correct background level; no unapproved power or text.
 
 ### CH095-P26
