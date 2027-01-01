@@ -1,6 +1,6 @@
 # CH086 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_086_the_failing_light.md` — SHA `b07ff083e5b9197c971d5d28a59954276cc92313`
+**Source master:** `09_EPISODES/chapter_086_the_failing_light.md` — SHA `d17b8da95fd35647221cd9aeba93ccd31d58cbff`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
