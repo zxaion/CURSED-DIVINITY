@@ -1,6 +1,6 @@
 # CHAPTER 220 — The Country That Stayed — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_220_the_country_that_stayed.md` (blob `80d166d5543e7224fbb53bcf9f5f09657a49ea46`)  
+**Source:** `09_EPISODES/chapter_220_the_country_that_stayed.md` (blob `4142e689c44ffeb4ac2cda173f9c63ca70e401ba`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
