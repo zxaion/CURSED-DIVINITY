@@ -2228,3 +2228,17 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Maintain Akira's medical restriction, Reina's ankle strain and Kael's drained gauntlet; no power activation or combat.
 - [ ] Amaya's latest independent decision is CH193. Schedule her next meaningful, location-opaque decision with a concrete consequence by CH199–201 (6–8 chapter cadence); do not connect it to the sanctuary case or reveal her location, captor, route, destination or recipient.
 - [ ] Complete six-question audits, 16-field locks, visibility matrices and continuity/state synchronization; no artwork or publication approval implied.
+
+
+## CH199–200 production closeout — 2027-01-02
+- [x] Audited CH199 (45 panels) and CH200 (45 panels); both REVISI RINGAN.
+- [x] Preserved English-master scripts unchanged and embedded exact source blob SHAs in both 16-field visual locks.
+- [x] Added 16-field visual locks: CH199 720 fields; CH200 720 fields.
+- [x] Added script-derived character visibility matrices: 45 rows each.
+- [x] Added shared sanctuary / prop continuity lock and appended six-question audits, three principal issues and three strengths per chapter.
+- [x] Synchronized character-state ledger, continuity log, current state, chapter status index, production approvals and changelog.
+- CH199 crack remains pre-existing; route stays on intact stone; case does not move again.
+- CH200 Amaya action is location-opaque and independent; the new mark's meaning remains unknown and is not visualized as a decipherable code.
+- CH197 transfer gap and CH198 P30 weapon-handling conflict remain unresolved written issues.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** CH201–202. Audit against CH200 ending and CH203 continuation; preserve CH201 route notation as an observed repeated mark only, not a confirmed source, person, destination or portal. Verify CH202 before planning the next pair.
