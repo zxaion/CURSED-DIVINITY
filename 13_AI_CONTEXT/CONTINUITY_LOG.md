@@ -2244,3 +2244,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Three empty slate fields remain distinct and unlabeled. Amaya's sketch preserves only the observed offset line and broken frame scratch, leaving one segment blank; it is not an escape map or ritual blueprint.
 - Holding room, passage and Stone chamber remain separate, geographically unidentified scenes. No route, destination, captor network, new Lunar Authority technique, Stone activation, Threshold Opening, Veil clue or statue event is established.
 - CH151–152 visual locks and visibility matrices are derivative production specifications only; artwork, lettering, final QC and release remain separate gates.
+
+## CH153–154 continuity checkpoint — 2027-01-01
+- CH153 uses a dark-glass window room, an adjoining Stone-chamber doorway and a separate location-opaque holding room. Do not infer that these rooms are adjacent within a known facility or assign an exterior location.
+- Astaroth's Creator/Fracture account remains his perspective. Edmund explicitly labels it interpretation; no objective history is added.
+- Amaya's replacement of “beyond” with “interface” is a private hypothesis only. It does not establish a new Stone mechanic or confirmed technical term.
+- CH153's floor vibration returns with one missing beat; CH154's vibration does not return. Preserve the contrast without assigning cause.
+- CH154's metal band remains on the table with its inner groove open. It is not worn, closed, activated or connected to the Stone by demonstrated mechanism.
+- The sealed identity folio remains away from the Stone and closed. Meridia does not open it. The Bound Witness is not directly shown or identified in CH154.
+- Amaya steps forward before the guards touch her; this movement is explicitly not consent. The test is postponed. No phase-holding, Stone activation, Covenant execution or Threshold Opening occurs.
+- Amaya's sketch remains concealed beneath the loose cot bolt at CH154 P45–47. No new location, route, destination, captor identity or recipient is disclosed.
+- All CH153–154 dialogue and panel beats remain unchanged; visual specifications are separate production documents.
