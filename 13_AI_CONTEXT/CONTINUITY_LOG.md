@@ -2693,3 +2693,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH270 records restrictions consistent with the Closed-Gate Edict: crossing authority withdrawn, local Cinder function bounded, prepared anchors required. A brief local flicker forms no threshold and does not prove recent Astaroth exertion.
 - The archive remains split; one Black Seraphim fragment is removed and the second custody path remains unknown. The station door is locked and no realm crossing occurs.
 - Akira's post-NULL TRACE impairment persists; Kael's gauntlet remains drained and portable frame lower brace remains flexed. No new power, transformation, Veil clue or Stone event.
+
+
+## CH271–280 continuity additions — 2027-01-02
+- CH271 a major Cinder Authority exertion leaves a brief detectable red-gold trace along the station relay. It fades and branches; it does not establish the exact source or Astaroth's location.
+- CH272 the party preserves its known return path rather than pursuing an unverified stair after the trace expires.
+- CH273 a partial Astaroth-attributed statement presents his grievance but omits the later Compulsory Oaths. Amaya preserves a deliberately cut statement margin eight chapters after CH265, without reconstructing the missing text or revealing location.
+- CH274 a witness is referenced in the archive, but identity, testimony, condition and current location are missing. No inference of death, release or Black Seraphim custody is made.
+- CH275 a limited Black Seraphim retrieval unit disagrees over intact preservation versus selective editing; this is not a faction-wide split. One operative privately retains pieces of a proposed edited copy, unknown to the party.
+- CH276 Kael confronts institutional legitimacy versus moral correctness through his former Shadow Guild experience. Lucien is not inserted because his current location and route into the Abyss are not established.
+- CH277 the party refuses to publish the incomplete archive as a final judgment; source references and unknowns remain separate.
+- CH278 one local Cinder relay output is manually isolated; the wider network remains active and the station door stays closed.
+- CH279 Kael preserves an unattributed route strip despite the risk it may implicate former contacts; no person or faction is named.
+- CH280 the party leaves the station but remains in the Abyss, carrying corroborated but incomplete evidence of Astaroth's former office, dissent, Compulsory Oaths, partial fracture link and Closed-Gate restrictions.
+- Akira's post-NULL TRACE impairment and Kael's damaged equipment persist. No realm crossing, Veil clue, Stone activation, new power or transformation occurs.
