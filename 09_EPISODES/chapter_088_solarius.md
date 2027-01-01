@@ -22,7 +22,7 @@ Akira looks at the window.
 **AKIRA:** That circle again.
 
 ### Panel 5
-He closes his eyes. The broken solar ring from his dream returns.
+He closes his eyes. The concentric solar mark from his dream returns.
 
 ### Panel 6
 The ring hangs in darkness. No voice or figure accompanies it.
@@ -73,7 +73,7 @@ His fingers curl involuntarily. The tremor worsens.
 Akira relaxes his hand instead of forcing it closed.
 
 ### Panel 21
-The broken ring appears in his mind. Its center brightens.
+The concentric solar mark appears in his mind. Its four-point center brightens.
 
 ### Panel 22
 He follows the pulse with one slow breath.
