@@ -2363,3 +2363,11 @@ Last updated: 2027-01-01
 - Pair-level audit recorded in CH151_160_STORY_AUDIT.md; both chapters are REVISI RINGAN before artwork. Existing CH151_160_CHARACTER_VOICE_CARDS.md covers Amaya, Edmund and Astaroth.
 - No artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
 - Next visual-spec batch: CH153–154.
+
+## Visual production checkpoint — CH153–154 (2027-01-01)
+- CH153 “The Fallen Seraph”: 47 narrative panels; matching 16-field visual execution lock complete (752 fields); character visibility matrix complete (47 script-derived rows).
+- CH154 “The Moon's Refusal”: 49 narrative panels; matching 16-field visual execution lock complete (784 fields); character visibility matrix complete (49 script-derived rows).
+- Shared text-only environment continuity lock added. No approved environment artwork is implied.
+- Written scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
+- Next production batch: CH155–156, beginning from the bounded Stone Nullification demonstration and its distinct cost; preserve the separation between ordinary Nullification and the later Threefold Offering.
