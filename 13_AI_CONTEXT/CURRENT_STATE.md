@@ -2686,7 +2686,7 @@ Last updated: 2027-01-01
 
 
 ## 2027-01-02 — CH211–220 targeted visual-lock QA
-- Corrected source-to-lock staging and visibility mismatches in CH211 P01/P05/P06, CH212 P22, CH216 P40/P43, CH217 P44, CH219 P01/P06/P31, and CH220 P01/P26.
+- Corrected source-to-lock staging and visibility mismatches in CH211 P01/P05/P06/P41/P44, CH212 P22, CH214 P41, CH215 P38/P45, CH216 P40/P43, CH217 P44, CH219 P01/P06/P31, and CH220 P01/P26.
 - Clarified CH218's damaged lower-shelf marker versus the service slate and the group's written service record.
 - Updated the CH211–220 character visibility matrix for corrected panel staging.
 - CH211–220 remains REVISI BESAR. Full 450-panel visual QA, complete drawability review, artwork, lettering and release gates remain open. See CH211_220_STORY_AUDIT.md.
