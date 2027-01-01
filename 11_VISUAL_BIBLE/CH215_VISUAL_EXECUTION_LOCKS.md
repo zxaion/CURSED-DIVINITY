@@ -32,7 +32,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A lone watcher stands ahead on the ridge, holding a narrow staff with a worn grip. The watcher remains at a distance and does not block the path. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward narrow staff, ridge from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P02
@@ -44,13 +44,13 @@
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him.
 8. **Expression / performance:** Alert, fixed gaze toward the approaching group; brows slightly drawn, shoulders held still.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** anchor frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep anchor frame in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P03
@@ -62,13 +62,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation.
 8. **Expression / performance:** Eyes follow the indicated object or direction; expression held and deliberate, with no theatrical emphasis.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone shelf, staff; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep stone shelf, staff in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P04
@@ -80,13 +80,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P05
@@ -98,13 +98,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P06
@@ -116,13 +116,13 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep shelf in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P07
@@ -134,13 +134,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep staff in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P08
@@ -152,13 +152,13 @@
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** Aoi looks from the crossing scars to the watcher.
 8. **Expression / performance:** Show the eye-line shift named in the beat; keep the mouth relaxed and let the turn carry the reaction.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi looks from the crossing scars to the watcher. **Aoi:** "Did reuse cause the damage?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi looks from the crossing scars to the watcher. Visible characters: Aoi, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P09
@@ -170,13 +170,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P10
@@ -194,7 +194,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks at the staff's base. Its lower end is worn smooth from repeated contact with stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep staff, stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P11
@@ -206,13 +206,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira keeps his distance from the shelf.
 8. **Expression / performance:** Held, cautious attention toward the stated object; restrained posture and no invented emotional display.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** shelf, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira keeps his distance from the shelf. **Akira:** "Was this threshold used again?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira keeps his distance from the shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep shelf, threshold in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P12
@@ -224,13 +224,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom.
 8. **Expression / performance:** A restrained single nod; keep the gaze on the person being acknowledged and avoid a broad smile.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P13
@@ -248,7 +248,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep anchor frame, staff in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P14
@@ -260,13 +260,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks at the scarred shelf and then at the frame.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** Akira "We won't test it." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks at the scarred shelf and then at the frame. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward frame from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P15
@@ -278,13 +278,13 @@
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone.
 8. **Expression / performance:** Held, cautious attention toward the stated object; restrained posture and no invented emotional display.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, frame, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward scarred shelf, frame from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P16
@@ -296,13 +296,13 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** notes, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep notes, threshold in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P17
@@ -320,7 +320,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi checks the gauge while standing on intact ground. She keeps its sensor away from the scarred shelf. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep scarred shelf, gauge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P18
@@ -332,13 +332,13 @@
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep threshold in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P19
@@ -350,13 +350,13 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep shelf in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P20
@@ -368,13 +368,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only.
 8. **Expression / performance:** Eyes follow the indicated object or direction; expression held and deliberate, with no theatrical emphasis.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P21
@@ -386,13 +386,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher remains where they are. No invitation, escort or assurance of a safe passage follows.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher remains where they are. No invitation, escort or assurance of a safe passage follows.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher remains where they are. No invitation, escort or assurance of a safe passage follows. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P22
@@ -410,7 +410,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks along the ridge, then back at the watcher. Visible characters: Kael, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P23
@@ -422,13 +422,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher gives no answer. Their staff remains angled toward the intact ground.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher gives no answer. Their staff remains angled toward the intact ground. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep staff in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P24
@@ -440,13 +440,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, staff, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward staff from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P25
@@ -458,13 +458,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira watches the exchange without stepping forward. He reads the gesture as a warning to avoid the damaged shelf.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches the exchange without stepping forward. He reads the gesture as a warning to avoid the damaged shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward shelf from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P26
@@ -482,7 +482,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep small stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P27
@@ -500,7 +500,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Nothing happens. The stone remains ordinary and still; no light, vibration or other response appears. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P28
@@ -518,7 +518,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi records the stone's position relative to the scar. She does not assign it a function. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P29
@@ -530,13 +530,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Her note contains only the placement and the absence of a response. The stone remains beside the shelf.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Her note contains only the placement and the absence of a response. The stone remains beside the shelf. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P30
@@ -548,13 +548,13 @@
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks from the low gauge reading to the scarred stone.
 8. **Expression / performance:** Show the eye-line shift named in the beat; keep the mouth relaxed and let the turn carry the reaction.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** gauge, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael looks from the low gauge reading to the scarred stone. **Kael:** "How long does it need to settle?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks from the low gauge reading to the scarred stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P31
@@ -566,13 +566,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P32
@@ -584,13 +584,13 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori looks down at the notes and leaves the recovery field blank. She cannot infer a waiting period from the gesture.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori looks down at the notes and leaves the recovery field blank. She cannot infer a waiting period from the gesture. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep notes in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P33
@@ -608,7 +608,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The gauge remains low. Aoi keeps it in view while the group prepares to withdraw. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep gauge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P34
@@ -620,13 +620,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** Akira looks toward the watcher.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks toward the watcher. Visible characters: Akira, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P35
@@ -638,13 +638,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep scarred shelf, ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P36
@@ -656,13 +656,13 @@
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** Kael watches the watcher remain in place.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** Kael "Direction, not an escort." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael watches the watcher remain in place. Visible characters: Kael, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P37
@@ -680,7 +680,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher taps the staff twice against intact stone. The taps are spaced evenly. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep staff, stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P38
@@ -692,13 +692,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. The watcher remains anonymous and unnamed; show no identifying details.
 7. **Pose / action:** A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, staff, stone, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Keep the anonymous watcher's staff tip beside intact stone in the foreground while Akira, Kael, Shiori and Aoi subtly register a faint vibration in the background. Do not reveal the watcher's identity. The shelf remains unchanged; no threshold opens and no magical effect appears. Use all four approved character references and Akira's controlling daily outfit. No extra figures, symbols, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward staff, stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P39
@@ -710,13 +710,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** gauge, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep gauge, threshold in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P40
@@ -728,13 +728,13 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** route notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep route notes in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P41
@@ -746,13 +746,13 @@
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf.
 8. **Expression / performance:** Held, cautious attention toward the stated object; restrained posture and no invented emotional display.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, frame, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep scarred shelf, frame, ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P42
@@ -764,13 +764,13 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep staff in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P43
@@ -782,13 +782,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks back once at the shelf.
 8. **Expression / performance:** Show the eye-line shift named in the beat; keep the mouth relaxed and let the turn carry the reaction.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira looks back once at the shelf. **Akira:** "One crossing got us here. It doesn't buy the next one."
 12. **Dialogue / narration / SFX:** Akira "One crossing got us here. It doesn't buy the next one." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks back once at the shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep shelf in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P44
@@ -800,13 +800,13 @@
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The scars remain untouched. The small stone stays beside the older cut.
 8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement and visible environmental state.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** small stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The scars remain untouched. The small stone stays beside the older cut. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep small stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P45
@@ -818,13 +818,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. The watcher remains anonymous and unnamed.
 7. **Pose / action:** The party continues along the ridge in the direction indicated, without an escort or a confirmed safe route.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat and retain previously established scene props in their continuity positions; add no tools, markers, symbols or equipment.
+9. **Environment / props:** scarred shelf, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show Akira, Kael, Shiori and Aoi continuing along the intact ridge in the direction indicated, viewed from behind. Keep the anonymous watcher distant beside the scarred shelf and clearly not accompanying them. The route ahead remains unverified. Use all four approved character references and Akira's controlling daily outfit. No extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep scarred shelf, ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ## End-state lock
