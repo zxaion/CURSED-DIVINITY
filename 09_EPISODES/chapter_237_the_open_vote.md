@@ -2,180 +2,180 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 52
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The settlement debates whether to expose the route-window scheme publicly.
+A notice is pinned to the meeting wall: the settlement will vote on whether to publish a warning about the false route interval.
 
 ### Panel 02
-The visible consequence forces the group to revise its plan.
+Residents gather in uneven clusters. The keeper stands beside the board, not behind a table.
 
 ### Panel 03
-A close view catches the small physical detail before anyone comments.
+A trader slaps the withdrawn notice with two fingers. **TRADER:** "People lost goods because this stayed up."
 
 ### Panel 04
-One member of the group challenges the assumption behind the last observation.
+A boundary worker answers from the doorway. **WORKER:** "People will lose more if the outer route is exposed."
 
 ### Panel 05
-A local resident interrupts with a practical concern that changes the immediate task.
+**TRADER:** "It's already exposed. The board told them when to go."
 
 ### Panel 06
-The action is tested against the actual material, and the first attempt does not work.
+The keeper raises one hand. The room quiets, but the trader keeps glaring.
 
 ### Panel 07
-A pause exposes a disagreement the group had been avoiding.
+Shiori stands near the back with the route sheet folded. She does not take a place at the front.
 
 ### Panel 08
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "The question is what we tell the settlement. We don't have a culprit."
 
 ### Panel 09
-The result is limited; the group records only what they can directly support.
+A resident points toward Kael. **RESIDENT:** "He said Shadow Guild."
 
 ### Panel 10
-A character makes a small choice that costs time, comfort, or credibility.
+Kael doesn't move. **KAEL:** "I said the cut resembles a method. I didn't name the maker."
 
 ### Panel 11
-The scene shifts to the person most affected by the decision.
+**RESIDENT:** "People will hear the name anyway."
 
 ### Panel 12
-The visible consequence forces the group to revise its plan.
+**KAEL:** "Then don't repeat it as a fact."
 
 ### Panel 13
-A close view catches the small physical detail before anyone comments.
+A trader lifts the broken cargo clasp. **TRADER:** "This is what a wrong notice costs."
 
 ### Panel 14
-One member of the group challenges the assumption behind the last observation.
+The boundary worker looks at the clasp. **WORKER:** "And a public warning could tell whoever did it which marker we found."
 
 ### Panel 15
-A local resident interrupts with a practical concern that changes the immediate task.
+Aoi opens her notes. **AOI:** "We can warn about the interval without giving the marker location."
 
 ### Panel 16
-The action is tested against the actual material, and the first attempt does not work.
+The keeper asks what the warning would say. Aoi reads the wording aloud.
 
 ### Panel 17
-A pause exposes a disagreement the group had been avoiding.
+**AOI:** "The posted interval was inconsistent with the marker's observed condition. Do not rely on it."
 
 ### Panel 18
-The next step is negotiated in front of the people who will bear its consequences.
+The trader frowns. **TRADER:** "That doesn't say someone changed it."
 
 ### Panel 19
-The result is limited; the group records only what they can directly support.
+**AOI:** "We can't name someone we haven't identified."
 
 ### Panel 20
-A character makes a small choice that costs time, comfort, or credibility.
+A resident near the window asks whether the outer lane should close entirely.
 
 ### Panel 21
-The scene shifts to the person most affected by the decision.
+The keeper says the lane remains under review. No one is authorized to use the withdrawn interval.
 
 ### Panel 22
-The visible consequence forces the group to revise its plan.
+The boundary worker objects. **WORKER:** "A warning brings questions. Questions bring strangers."
 
 ### Panel 23
-A close view catches the small physical detail before anyone comments.
+**SHIORI:** "Silence brings travelers to the same bad notice."
 
 ### Panel 24
-One member of the group challenges the assumption behind the last observation.
+The worker turns to her. **WORKER:** "You won't be here when they come asking."
 
 ### Panel 25
-A local resident interrupts with a practical concern that changes the immediate task.
+Shiori folds the route sheet tighter. **SHIORI:** "You're right. You will be."
 
 ### Panel 26
-The action is tested against the actual material, and the first attempt does not work.
+A trader steps forward. **TRADER:** "Then let us answer them with the truth."
 
 ### Panel 27
-A pause exposes a disagreement the group had been avoiding.
+The visitor from outside is absent. Their empty cup remains on the outer stone, visible through the open doorway.
 
 ### Panel 28
-The next step is negotiated in front of the people who will bear its consequences.
+The keeper asks whether the warning should include the traveler's lost cargo.
 
 ### Panel 29
-The result is limited; the group records only what they can directly support.
+The traveler, standing by the wall, shakes their head. **TRAVELER:** "Leave me out of it."
 
 ### Panel 30
-A character makes a small choice that costs time, comfort, or credibility.
+**KEEPER:** "Your loss is part of why we're here."
 
 ### Panel 31
-The scene shifts to the person most affected by the decision.
+**TRAVELER:** "Then say the notice failed. Don't make me the story."
 
 ### Panel 32
-The visible consequence forces the group to revise its plan.
+Aoi closes her notes. **AOI:** "We can leave the traveler unnamed."
 
 ### Panel 33
-A close view catches the small physical detail before anyone comments.
+The boundary worker asks for a second proposal: no public warning, but a private notice to known carriers.
 
 ### Panel 34
-One member of the group challenges the assumption behind the last observation.
+The trader rejects it. **TRADER:** "The last notice was public. The correction should be public."
 
 ### Panel 35
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper places two blank slips on the table: PUBLIC WARNING and NO PUBLIC WARNING.
 
 ### Panel 36
-The action is tested against the actual material, and the first attempt does not work.
+Residents approach one by one. Some hesitate long enough to read both slips again.
 
 ### Panel 37
-A pause exposes a disagreement the group had been avoiding.
+The trader marks the public warning. The boundary worker marks no public warning.
 
 ### Panel 38
-The next step is negotiated in front of the people who will bear its consequences.
+A resident who had opposed the visitor marks the public warning without looking at the trader.
 
 ### Panel 39
-The result is limited; the group records only what they can directly support.
+Another resident marks no public warning, then folds their arms.
 
 ### Panel 40
-A character makes a small choice that costs time, comfort, or credibility.
+The keeper counts the slips in silence. The room waits.
 
 ### Panel 41
-The scene shifts to the person most affected by the decision.
+He places the public-warning slips in one stack and the others beside them.
 
 ### Panel 42
-The visible consequence forces the group to revise its plan.
+**KEEPER:** "The warning passes. The marker location stays private."
 
 ### Panel 43
-A close view catches the small physical detail before anyone comments.
+The boundary worker exhales through the nose. **WORKER:** "Then I'll take the first watch."
 
 ### Panel 44
-One member of the group challenges the assumption behind the last observation.
+The trader picks up the broken clasp. **TRADER:** "I'll tell the carriers the board is wrong."
 
 ### Panel 45
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper writes the approved wording on a clean sheet, leaving out any faction name.
 
 ### Panel 46
-The action is tested against the actual material, and the first attempt does not work.
+Aoi reads it once. She points to the phrase "observed condition." The keeper keeps it.
 
 ### Panel 47
-A pause exposes a disagreement the group had been avoiding.
+Shiori steps away from the table. **SHIORI:** "That's their decision."
 
 ### Panel 48
-The next step is negotiated in front of the people who will bear its consequences.
+Kael watches the residents take positions around the notice board. No one looks satisfied.
 
 ### Panel 49
-The result is limited; the group records only what they can directly support.
+The keeper pins the warning where the removed interval had been.
 
 ### Panel 50
-A character makes a small choice that costs time, comfort, or credibility.
+The paper moves in the draft from the open door. The warning stays legible.
 
 ### Panel 51
-The scene shifts to the person most affected by the decision.
+Outside, the visitor's empty cup is gone. The party does not know whether they returned.
 
 ### Panel 52
-A warning is posted without a culprit's name. Several residents read it; none looks relieved.
+The public warning remains on the board, with no culprit named and no marker location disclosed.
 
 ## End-state
-- The settlement debates whether to expose the route-window scheme publicly.
-- Keepers fear retaliation and further damage; traders fear silence will invite more exploitation.
-- The visitor offers testimony about the false interval but refuses to become the settlement's symbol.
-- Akira argues for publishing the discrepancy without naming an unproven culprit.
-- The vote authorizes a limited public warning, while withholding the full marker location.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- The settlement votes to publish a limited warning about the inconsistent route interval.
+- The warning does not identify a faction, culprit, marker location, traveler, or alleged pursuer.
+- The route remains under review; no safe passage or closure decision is established beyond withdrawal of the false interval.
+- Residents remain divided: traders favor disclosure, while boundary workers fear retaliation and further exposure.
+- The traveler refuses to become the public face of the dispute.
+- The party does not claim ownership over the settlement's decision.
+- Akira remains medically restricted; Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- CH238's boundary emergency occurs after the limited warning is posted; the settlement remains responsible for its own defense.
+- The public warning is deliberately narrow and does not reveal the compromised marker's location.
+- The settlement's vote is a local decision, not an alliance with the party.
+- The false interval and missing original remain unresolved.
