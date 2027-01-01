@@ -2574,3 +2574,5 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Separated the damaged lower-shelf marker from the service slate and written service record in CH218 visual locks; no new identifying mark or service term was added.
 - CH216 P43 visual lock now freezes the working-copy tear as one drawable instant while preserving Amaya's location opacity and concealed original.
 - No episode master script, approval register, canon premise, power rule or Amaya location detail was changed. Full 450-panel QA remains pending; batch verdict remains REVISI BESAR.
+
+- Continued QA also corrected CH211 P41/P44, CH214 P41 and CH215 P38/P45 so the group actions are visibly staged rather than described in prop-only inserts; the watcher remains anonymous and behind the party. Affected visibility-matrix rows were synchronized.
