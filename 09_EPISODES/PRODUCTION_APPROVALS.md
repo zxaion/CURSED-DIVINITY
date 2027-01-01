@@ -284,3 +284,11 @@
 - **Visual specification:** Added 16-field visual locks for all 92 panels, exact source script SHAs, 45- and 47-row character visibility matrices, and a shared text-only environment continuity lock.
 - **Continuity:** Amaya remains location-opaque; the floor vibration is unexplained; the Stone gives no visible response; the three slate fields remain unlabeled; the sketch remains incomplete. No new ability, Stone activation, Threshold Opening, route or destination is established.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+## Chapters 153–154 — visual specification synchronization (2027-01-01)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH153 has 47 panels and CH154 has 49 (96 total).
+- **Audit verdict:** CH153 — REVISI RINGAN; CH154 — REVISI RINGAN before artwork. Panel-level findings are recorded in 13_AI_CONTEXT/CH151_160_STORY_AUDIT.md.
+- **Visual specification:** Added 16-field visual locks for all 96 panels, exact source script blob SHAs, 47- and 49-row character visibility matrices, and a shared text-only environment continuity lock.
+- **Continuity:** Astaroth's history remains personal interpretation; Amaya's “interface” is a private hypothesis; the metal band's groove remains open and unexplained; the CH154 test is postponed; no Stone activation or Threshold Opening occurs.
+- **Voice guidance:** Existing CH151_160_CHARACTER_VOICE_CARDS.md covers Amaya, Astaroth, Edmund, Iseult and Meridia. No new speaking identity or voice card is required.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
