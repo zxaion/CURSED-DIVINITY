@@ -421,3 +421,11 @@
 - **Akira:** medically restricted; right-hand tremor worsens in CH184; katana sheathed; recovered weapon sealed. No power activation, training, combat or medical clearance.
 - **Amaya:** CH186 remains next location-opaque independent action; 14-chapter interval from CH172 exceeds 6–8 target. Preserve CH186's scripted choice and do not invent location details.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+## Chapters 185–186 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH185 has 45 panels and CH186 has 46 (91 total).
+- **Audit verdict:** CH185 — REVISI RINGAN; CH186 — REVISI RINGAN. Six-question audits, three principal issues and three strengths recorded in `13_AI_CONTEXT/CH181_190_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH185_VISUAL_EXECUTION_LOCKS.md` (45 × 16 = 720 fields) and `CH186_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script blob SHAs. Added individual 45- and 46-row visibility matrices and shared environment / prop continuity lock.
+- **Continuity:** CH185 false positive remains ordinary perception error; no TSUKUYOMI response. Akira remains seated and medically restricted. CH186 preserves Amaya's independent location-opaque decision: reject inaccurate interval, retain original, separate rejected strip and leave final stroke blank. No link to sanctuary case.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+- **Next pair:** CH187–188. Preserve CH187 metallic ticks as unexplained, with no weapon bond or activation; preserve CH188 instrument/subject mismatch as unexplained and unlinked.
