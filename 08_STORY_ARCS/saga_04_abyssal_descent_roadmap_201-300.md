@@ -205,3 +205,13 @@
 - CH237 the settlement chooses a narrow public warning. CH238 residents and party members hold a failing boundary together, but the marker remains roped off and the portable anchor frame is further damaged.
 - CH239–240 the community grants one supervised consultation. The sealed floor record contains an old Cinder Authority trace associated with relay notation, predating the current marker damage; it does not identify a current operator or prove responsibility for the present alteration.
 - Arc B ends without a settlement alliance, escort, safe deeper route, current culprit, or Amaya location reveal. The Quiet Country remains an independent community.
+
+
+### CH241–250 continuity implementation note — 2027-01-02
+- CH241 preserves the CH240 one-time sealed-record limit by using only permitted notes and public index material; Amaya independently removes an added continuation from a working copy while protecting the concealed original, without revealing location.
+- CH242–246 turn the record discrepancy into a personal stake through Tarin, who stays with family and gives only a bounded first-hand account. The echo broker's copied recollections are not treated as testimony without provenance.
+- CH244's pale-haired figure only resembles Amaya; CH245 and CH248 prevent that resemblance from becoming a locator or a basis for pursuit. Akira chooses Tarin's immediate safety over the unverified impression.
+- CH247 the public-side service passage collapses under local strain before anyone crosses; it is closed. No realm-crossing condition is satisfied.
+- CH249 defines the Name-Eater's observed Curse effect as temporary misrecognition requiring an exposed false record and spoken false name, within roughly one room's width; each feeding consumes one paper tag. It does not erase identity or alter bodies.
+- CH250 Akira uses established NULL SIGHT once despite medical restriction, identifying trigger, anchor and effect but not cancelling the curse. Sensory overload, doubled afterimages and worsened right-hand tremor carry into CH251.
+- Arc C now has a living witness and a bounded identity curse, while preserving the unresolved Amaya trace and the distinction between historical Cinder Authority evidence and present-day responsibility.
