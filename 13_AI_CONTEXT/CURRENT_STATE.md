@@ -2355,3 +2355,11 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; no power activation, training or combat clearance. Reina, Miko and the sealed lunar case remain in the Human Realm.
 - Story audit verdict: REVISI RINGAN. Visual locks, visibility matrices, artwork, lettering, final QC, archival and release remain pending.
 - Pre-existing roadmap/script conflict: Saga IV roadmap describes SOLARIUS-assisted marker stabilization in Chapter 207, while active Chapter 207 records no SOLARIUS output and a brace-based stabilization. Active episode script followed; reconcile at publisher level.
+
+
+## Chapters 151–152 — visual specification closeout (2027-01-01)
+- CH151 and CH152 written English-master scripts remain unchanged at 45 and 47 panels (92 total); assistant-authored CANON status is retained under delegated authority.
+- Added 16-field visual execution locks for every panel (720 and 752 fields), exact approved Amaya / Edmund / Astaroth reference mappings, panel-level visibility matrices, and a text-only environment continuity lock.
+- Pair-level audit recorded in CH151_160_STORY_AUDIT.md; both chapters are REVISI RINGAN before artwork. Existing CH151_160_CHARACTER_VOICE_CARDS.md covers Amaya, Edmund and Astaroth.
+- No artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+- Next visual-spec batch: CH153–154.
