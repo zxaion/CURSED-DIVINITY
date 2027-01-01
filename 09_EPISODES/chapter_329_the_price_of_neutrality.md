@@ -113,7 +113,7 @@ Kael says, “And it would leave the next traveller outside the agreement.”
 Renji doesn't soften it. “If you refuse, you lose the passage. If you accept, you help bury the closures.”
 
 ### Panel 36
-Akira folds the agreement along its existing crease. The corridor line disappears inside the fold.
+Akira keeps his hands clear of the page. Shiori folds the agreement along its existing crease; the corridor line disappears inside it.
 
 ### Panel 37
 The courier puts a hand out. “I need an answer.”
@@ -155,13 +155,13 @@ Shiori takes the public route map and traces the longer corridor with one finger
 The detour crosses a marked inspection point. Its status is still pending.
 
 ### Panel 50
-Akira takes the map, then stops before touching the sealed case beside it. “We'll need the inspection result.”
+Shiori holds the map open. Akira studies the marked inspection point without reaching for the sealed case. “We'll need the inspection result.”
 
 ### Panel 51
 Renji looks at the unsigned agreement. “You gave up a safe passage for people who may never know.”
 
 ### Panel 52
-Akira folds the map and hands it back to Shiori. “They don't need to know who refused.”
+Shiori folds the map and tucks it away. Akira says, “They don't need to know who refused.”
 
 ### Panel 53
 Kael checks the sleeve label. It records only the envelope's arrival and the absence of an issuer.
