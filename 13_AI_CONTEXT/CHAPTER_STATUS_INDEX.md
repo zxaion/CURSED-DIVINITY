@@ -564,3 +564,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | 197 | A Watch Divided | 45 | REVISI RINGAN | 16-field visual lock + 45-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
 | 198 | No Second Answer | 45 | REVISI RINGAN | 16-field visual lock + 45-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
+
+
+## Latest production checkpoint — CH199–200 (2027-01-02)
+| Chapter | Title | Panels | Audit | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---:|---|---|---|---|
+| 199 | The Space Between | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+| 200 | What the Seal Cannot Tell | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+- English-master scripts unchanged; exact source SHAs embedded in locks.
+- CH199 pre-existing floor crack is not new damage; route change stays on intact stone; case remains stationary.
+- CH200 Amaya independently adds a short mark and leaves the line incomplete; location and mark meaning remain unknown.
+- CH197 transfer gap and CH198 P30 restriction conflict remain open. No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval.
