@@ -24,11 +24,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael wedges staff beneath loose ceiling stone;
+7. **Pose / action:** At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** worn staff, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -42,11 +42,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** stone shifts;
+7. **Pose / action:** The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Natural physical motion only.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -60,11 +60,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori points toward the opposite side of the shelter, away from the unstable ceiling. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori: "No one sleeps under that side.";
+7. **Pose / action:** Shiori points toward the opposite side of the shelter, away from the unstable ceiling.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori points toward the opposite side of the shelter, away from the unstable ceiling.
 12. **Dialogue / narration / SFX:** Shiori "No one sleeps under that side." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori points toward the opposite side of the shelter, away from the unstable ceiling. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -78,11 +78,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Three low ledges ring cold hearth;
+7. **Pose / action:** Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -96,11 +96,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** one ledge cracked;
+7. **Pose / action:** One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -114,11 +114,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori keeps entrance clear.;
+7. **Pose / action:** Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -132,11 +132,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi finds shallow bowls;
+7. **Pose / action:** Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -150,11 +150,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** one split base;
+7. **Pose / action:** The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -168,11 +168,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael clears grit from drainage groove.;
+7. **Pose / action:** Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -186,11 +186,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Thin water thread emerges;
+7. **Pose / action:** A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -204,11 +204,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** mineral dust clouds it;
+7. **Pose / action:** Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -222,11 +222,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi checks nearly spent charcoal filter.;
+7. **Pose / action:** Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -240,11 +240,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael breaks charcoal;
+7. **Pose / action:** Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -258,11 +258,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira holds cloth with left hand;
+7. **Pose / action:** Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -276,11 +276,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** right hand trembles.;
+7. **Pose / action:** The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left.
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -294,11 +294,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori moves heavy basket away;
+7. **Pose / action:** Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove. Visible characters: Akira, Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -312,11 +312,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira watches Kael sort the charcoal pieces. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Akira: "I can supervise charcoal.";
+7. **Pose / action:** Akira watches Kael sort the charcoal pieces.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira watches Kael sort the charcoal pieces.
 12. **Dialogue / narration / SFX:** Akira "I can supervise charcoal." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches Kael sort the charcoal pieces. Visible characters: Akira, Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -330,11 +330,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael glances over without stopping his work. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael: "A prestigious post.";
+7. **Pose / action:** Kael glances over without stopping his work.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** Kael "A prestigious post." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael glances over without stopping his work. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -348,11 +348,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Filter rigged above channel;
+7. **Pose / action:** The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -366,11 +366,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi collects first run;
+7. **Pose / action:** Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -384,11 +384,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori marks water untreated.;
+7. **Pose / action:** Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -402,11 +402,11 @@
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** The trembling bowl occupies the lower foreground while Akira, Kael, Shiori and Aoi turn their attention toward the shelter wall in the same instant. Keep the vibration readable through the bowl's disturbed surface and the group's coordinated eyelines; do not show a source or cause.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Low vibration crosses wall;
+7. **Pose / action:** A low vibration travels through the shelter wall. The bowl's surface trembles, and everyone looks toward the stone.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Subtle physical vibration only.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: A low vibration travels through the shelter wall. The bowl's surface trembles, and everyone looks toward the stone.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show the water in a shallow bowl trembling in the foreground as Akira, Kael, Shiori and Aoi all turn toward the shelter wall. Keep the source of the vibration unseen and unexplained. Use all four approved character references and Akira's controlling daily outfit. No extra characters, supernatural effects, symbols, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -420,11 +420,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** dust falls from ceiling seam;
+7. **Pose / action:** Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Natural dust fall only.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -438,11 +438,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** entrance marker stays fixed.;
+7. **Pose / action:** The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -456,11 +456,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael braces loose stone with wood wedge;
+7. **Pose / action:** Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -474,11 +474,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** wedge holds under pressure;
+7. **Pose / action:** The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -492,11 +492,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori raises a hand toward the group and keeps everyone back from the braced section. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori warns nobody to lean.;
+7. **Pose / action:** Shiori raises a hand toward the group and keeps everyone back from the braced section.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori raises a hand toward the group and keeps everyone back from the braced section.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori raises a hand toward the group and keeps everyone back from the braced section. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -510,11 +510,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira moves map and evidence sleeve;
+7. **Pose / action:** Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** ridge map; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -528,11 +528,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi checks grooves;
+7. **Pose / action:** Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -546,11 +546,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** drainage cuts, not symbols.;
+7. **Pose / action:** The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -564,11 +564,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael points to narrow ledge;
+7. **Pose / action:** Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -582,11 +582,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks from the ledge to the anchor frame waiting outside. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael: "That might hold a person. Not the frame.";
+7. **Pose / action:** Kael looks from the ledge to the anchor frame waiting outside.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael looks from the ledge to the anchor frame waiting outside.
 12. **Dialogue / narration / SFX:** Kael "That might hold a person. Not the frame." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks from the ledge to the anchor frame waiting outside. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -600,11 +600,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori assigns places.;
+7. **Pose / action:** Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -618,11 +618,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Akira sits near wall;
+7. **Pose / action:** Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him. Visible characters: Akira, Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -636,11 +636,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** covered compass beside him;
+7. **Pose / action:** The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -654,11 +654,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** he leaves it wrapped.;
+7. **Pose / action:** Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -672,11 +672,11 @@
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** Pale light crosses ridge outside;
+7. **Pose / action:** Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -690,11 +690,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael moves to entrance;
+7. **Pose / action:** Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -708,11 +708,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori stops him.;
+7. **Pose / action:** Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out.
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out. Visible characters: Kael, Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -726,11 +726,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps her gaze on the pale light beyond the entrance. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori: "We don't know what made it.";
+7. **Pose / action:** Shiori keeps her gaze on the pale light beyond the entrance.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori keeps her gaze on the pale light beyond the entrance.
 12. **Dialogue / narration / SFX:** Shiori "We don't know what made it." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori keeps her gaze on the pale light beyond the entrance. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -744,11 +744,11 @@
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** group waits;
+7. **Pose / action:** The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl.
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl. Visible characters: Kael, Shiori, Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -762,11 +762,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The dust settles along the floor and the ledge. No further vibration follows. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** dust settles.;
+7. **Pose / action:** The dust settles along the floor and the ledge. No further vibration follows.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The dust settles along the floor and the ledge. No further vibration follows.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The dust settles along the floor and the ledge. No further vibration follows. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -780,11 +780,11 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi rechecks entrance marker;
+7. **Pose / action:** Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -798,11 +798,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** position unchanged;
+7. **Pose / action:** The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -816,11 +816,11 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** she records temporary stability only.;
+7. **Pose / action:** Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
