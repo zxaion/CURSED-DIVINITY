@@ -2611,3 +2611,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH217 P43–45's unidentified figure and CH218 P01's basket-carrying watcher require visual continuity clarification; identity and affiliation remain unknown.
 - Amaya's CH216 P43–45 action follows CH208 by eight chapters, remains location-opaque and costs her the working measurements. Akira's medical restrictions and all separate evidence categories persist.
 - No direct canon conflict found. No master script, dialogue, production approval, character state or power rule changed. Stage 2 restructuring remains pending publisher authorization.
+
+## 2027-01-02 — CH217–220 Stage 2 revision
+- CH217 P43–44 now shows a distant anonymous basket carrier; CH218 P01 continues the same basket carrier approaching the platform. Identity and affiliation remain unknown.
+- CH219 P41–42 establishes the narrow shelter approach and raised stone lip; the flexed frame catches without new breakage. P43 Shiori stops Kael before he lifts / twists it; P44 Akira's dry formal line; P45 group backs the frame to the broad shelf and gives up the shelter approach for now.
+- CH220 opens at the same broad shelf at first light. Resident points only to the wider outer path; Shiori chooses it, Kael guides the frame carefully, Akira accepts the direction, and the group begins along the visible stretch.
+- The frame remains flexed; no repair, settlement entry, escort, alliance, safe return route or verified inward route. Akira's medical restrictions and Kael's drained gauntlet persist.
+- The one CH218 lower-shelf repair service remains unpaid and unchanged. Amaya remains location-opaque; relay cadence is not a personal locator.
+- Updated 15 rows in the 450-row visibility matrix and synced affected lock fields; CH217–220 locks retain 45 panels / 720 fields and current source hashes.
+- Stage 2 batch verdict: REVISI RINGAN. No approved chapter/dialogue, production approval entry, power rule, Veil restriction or canon foundation changed.
