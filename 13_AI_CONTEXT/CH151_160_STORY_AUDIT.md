@@ -152,3 +152,58 @@
 - Astaroth's history remains his personal account. No objective Creator history, new Stone mechanic, Veil clue, statue event, special-character clue, route or Amaya location is revealed.
 - **Amaya thread cadence:** CH151–154 provides continuous independent captivity progression; the next major Amaya decision must continue to be tracked against the 6–8 chapter interval.
 - **No story or dialogue changes made.**
+
+## Pair-level review — CH155–156 (2027-01-02)
+
+### CH155 — The Eternal Soul Stone
+**Verdict: REVISI RINGAN.** The chapter finally demonstrates ordinary Nullification with a clear target, interval and surviving protections, and makes Edmund pay a personal price; the remaining work is visual clarification, not a change to the mechanism.
+
+1. **What does the chapter's active lead want?** Edmund wants to test whether the Stone can suspend one constructed ward-rejection condition along one marked line, without widening the test (P01–15).
+2. **What or who blocks him?** The old threshold ward continues to reject unauthorized passage, while the Stone's test is deliberately limited and its other protections remain active (P02, P11–18).
+3. **What choice does he make, and what does it cost?** Edmund offers a chosen memory of a mentor's correction to the Stone, and permanently loses conscious access to its sound (P06–10, P45–46).
+4. **What changes by the end?** One ward condition is confirmed suspended for eight heartbeats, then returns; Edmund cannot retrieve the offered memory, and Amaya recognizes the boundary's rhythm as uneven after the pause (P13–19, P29–33, P45–46).
+5. **What moment will readers remember?** Edmund tries once more to recover the mentor memory and his hand stops over the slate when nothing returns (P45–46).
+6. **Why continue to the next chapter?** The sealed records, the unidentified trembling participant and the next operation raise the human stakes, while Amaya has begun to read the ward's rhythm (P34–44; CH156 P01 onward).
+
+**Three largest issues**
+- **P06–10:** The memory cost is emotionally important but the sound of a mentor's correction has no established visual form. **Impact:** an image generator may invent a flashback or supernatural memory scene. **Fix:** keep the offering on Edmund's present-day face, hand and token; show the subjective loss only through his interruption and silence. No mentor flashback or new character.
+- **P13–18:** Eight heartbeats are clear in the script, but the visual count is not specified. **Impact:** the interval may look arbitrary or be mistaken for permanent ward failure. **Fix:** show the bounded pulse and ward condition returning at the eighth beat; do not add numerical UI, extra glyphs or effects beyond the marked line.
+- **P37–41:** The second participant is introduced only through lowered head and trembling hands behind a partition. **Impact:** a visual design may accidentally identify them as the Bound Witness or as the later Memory component participant. **Fix:** crop to the hands and partition; keep face, identity, gender, age and relationship unknown.
+
+**Three strengths to preserve**
+- **P04–18:** The test is unusually precise: one condition, one line, eight heartbeats, other protections active, and Edmund does not cross.
+- **P06–10 / P45–46:** The chosen memory makes the Stone's cost intimate and irreversible without using a generic injury or spectacle.
+- **P23–33:** Amaya enters after the test, asks what it took, and interprets the uneven returning rhythm without claiming the pause remains.
+
+### CH156 — The Memory Keeper
+**Verdict: REVISI RINGAN.** Amaya's investigation advances through a concrete comparison and a deliberate omission, but the practical meaning of the copied spacing remains unresolved by design.
+
+1. **What does Amaya want?** She wants to inspect one surviving lunar-record section and determine whether its spacing relates to the Stone's floor marks (P04–13, P20–29).
+2. **What or who blocks her?** The page is damaged and incomplete, Edmund restricts her to one section and warns her not to touch the pages, and a guard shifts behind her while she copies (P04–07, P13, P30–35).
+3. **What choice does she make, and what does it cost?** She copies only visible spacing rather than the marginal mark, folds the sheet before the guard can see it, and hides the copy separately from her earlier sketch (P24–35, P43–48); the cost is continued secrecy and an incomplete record, not a confirmed punishment.
+4. **What changes by the end?** Amaya has a private copy of the spacing and identifies one interval as longer than the others, marking it with a notch without knowing its meaning (P43–48).
+5. **What moment will readers remember?** She recognizes a marginal mark resembling the incomplete phase notation from her pendant, then deliberately does not tell Edmund (P24–29).
+6. **Why continue to the next chapter?** Her concealed comparison and the incomplete record lead into the next operation, where the story tests the relationship between the lunar notation and the Stone's registered components (CH157 P01–22).
+
+**Three largest issues**
+- **P08–10:** The three-part arc and matching ink gap need to be visually legible without making the page fully readable. **Impact:** readers may miss what Amaya actually compares. **Fix:** isolate the repeated arc and one ink gap, then cut to the corresponding floor mark; keep all other writing illegible.
+- **P14–18:** The sensory echo is described as pressure, then a pause, and Amaya explicitly says it is not a message. **Impact:** an over-literal visual could imply a voice, memory, communication or new ability. **Fix:** show only a faint subjective interruption through her hand and expression; no image, voice, aura or external source.
+- **P24–35:** The marginal mark is withheld while the copied spacing is folded away from the guard. **Impact:** the distinction between what Amaya sees and what she copies could become unclear. **Fix:** show the marginal mark once as a page detail, then show the blank corresponding area on her copy; do not reproduce the mark.
+
+**Three strengths to preserve**
+- **P07–13:** Amaya selects the least damaged page and immediately identifies the record's incompleteness instead of pretending to read it all.
+- **P24–35:** Her silence about the pendant-like mark is an active choice, and her reply to Edmund turns the page's omission into a pointed answer.
+- **P43–48:** The longer interval and small notch give the chapter a tangible private result without falsely solving the notation.
+
+### Shared continuity / production check
+- CH155 contains 46 sequential narrative panels; CH156 contains 48. Both meet the 45–70-panel requirement.
+- English-master scripts remain unchanged. CH155 visual lock has 46 × 16 = 736 fields; CH156 has 48 × 16 = 768 fields. Visibility matrices contain 46 and 48 script-derived rows.
+- CH155 ordinary Nullification suspends one constructed ward-rejection condition along one marked line for eight heartbeats. Other protections remain active; Edmund does not cross; the ward returns at the eighth beat. This is not ward destruction, general law rewriting or the Threefold Offering.
+- Edmund's offered memory is his own chosen mentor's correction. It is inaccessible afterward and remains distinct from the later Threefold Offering Memory component. No mentor identity, flashback or recovered sound is established.
+- CH155's second participant remains unidentified behind the partition. Do not merge this person with the CH157 Bound Witness or the later Memory component participant.
+- CH156's marginal mark only resembles incomplete phase notation from Amaya's pendant. The pendant is not shown, handled or activated. The copied sheet contains spacing only, not the mark.
+- The sensory echo is pressure then pause, not a message or communication. No new Amaya technique, power activation, Stone response or Threshold Opening occurs in CH156.
+- Amaya's copied spacing and earlier sketch are hidden separately. Her location and the facility's geography remain undisclosed.
+- CH157 is the next operation, but no ritual outcome or consent is pre-confirmed by CH155–156.
+- No Veil clue, statue event, special-character clue, new identity, route, destination or Amaya location is introduced.
+- **No story/dialogue changes made.** Verdicts reflect visual execution risks; source scripts remain CANON and unchanged.
