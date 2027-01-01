@@ -134,17 +134,17 @@ no one claims the route is cleared
 next marker remains ahead.
 
 ### Panel 43
-Amaya overlays Astaroth's copied mark on her concealed original
+Amaya compares the working copy with the concealed original, then tears the working copy across the altered interval.
 
 ### Panel 44
-the copied line drifts from the source.
+She drops the pieces into separate water cups; the ink loosens and the measurements become unreadable.
 
 ### Panel 45
-Astaroth waits for the corrected interval; Amaya gives him none, folds the original inward, and hides it beneath the table board.
+Astaroth waits for the corrected interval; Amaya keeps the original hidden, but destroys her own comparison record and loses the measurements she had made.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
-- Amaya preserves her original and withholds a corrected interval from Astaroth; her location, captor, route, destination and recipient remain unknown.
+- Amaya destroys her own working comparison record rather than return a usable interval to Astaroth; she preserves the concealed original but loses the measurements she had made. Her location, captor, route, destination and recipient remain unknown.
 - The copied footprint trail remains unattributed and separate from the relay cadence.
 - The party accepts one specific future service: repair of the lower shelf marker. The obligation is recorded and outstanding; no additional debt is implied.
 - Akira remains medically restricted; the threshold rejects his first attempt, and the temporary anchor later admits him. No power activation, training clearance or combat clearance occurs.
