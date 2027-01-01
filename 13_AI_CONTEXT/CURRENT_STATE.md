@@ -2845,3 +2845,19 @@ Last updated: 2027-01-01
 - The Cinder evidence remains with the party on the Abyss side, still incomplete and source-separated. The portable anchor frame remains in the Abyss; its lower brace is still flexed. Kael's gauntlet remains drained.
 - Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened and unactivated. The four-person party remains in the Abyss until the controlled crossing in CH294.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
+
+
+## Saga IV completion — Chapters 291–300 (2027-01-02)
+- CH291–300 are scene-level English-master scripts with sequential panel counts 51, 58, 54, 60, 51, 58, 53, 59, 55 and 57 (556 total; all at least 50 and varied).
+- CH291 confirms every traveler has an individual identity reference, informed choice and ability to withdraw; Akira chooses to cross on his own feet with a handline for balance, not as cargo.
+- CH292 a limited Black Seraphim team attempts to seize the party's remaining Cinder archive during the final approach. CH293 the party escapes without defeating the unit, leaving only duplicate working notes while preserving sealed originals. CH294 completes the controlled crossing.
+- CH295 confirms arrival in the Human Realm at the Sanctuary Court with no time displacement. The route closes and cannot be reused without new verification.
+- CH296 checks the archive's seals and source references. A faint outer-wrap mark could be custody or route indexing, but no active tracking behavior is observed; it is isolated and unresolved.
+- CH297 acknowledges the costs: Akira's injuries and reflected-perception limitation, Kael's drained gauntlet and frame left in the Abyss, Reina Kurose's unsettled broker debt, and Tarin's protected testimony. Amaya independently moves her concealed original to a second hiding fold eight chapters after CH289.
+- CH298 the party submits a sealed source-authentication summary to one Sanctuary Court archive custodian; no public verdict or faction-wide accusation is issued.
+- CH299 public notices show multiple factions preparing for a confrontation over the Veil Accord's jurisdiction, crossing permissions and archive custody. No hidden individual's identity, appearance or secret clue is introduced.
+- CH300 closes Saga IV with the party changed by the descent, still without Amaya's location, and facing a credible political conflict over authority.
+- The four-person party is back in the Human Realm. The Cinder evidence remains incomplete and source-separated. The sealed lunar case remains unopened and unactivated.
+- Akira's reflected-perception limitation persists: reflections are unreliable for navigation and route judgment; ordinary direct vision remains usable. Medical restrictions and right-hand impairment persist.
+- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. The route is spent.
+- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
