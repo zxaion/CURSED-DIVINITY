@@ -2369,3 +2369,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya's image is fabricated sensory content only. Her exact smile and childhood nickname remain unavailable; no communication, current location or condition is established.
 - Akira's medical restrictions persist; Reina's ankle strain persists. No new injury or recovery. Sealed weapon case remains sealed beside the plinth after the return.
 - **Unresolved mechanic:** CH176 P34's hum cuts out, but P36 shows the basin cover on the ground and no final reflective-anchor removal/disablement is staged. The established Dream Eater collapse condition is therefore not fully shown. Keep the visual specification provisional; do not invent a new cause or actor.
+
+
+## Chapters 177–178 continuity checkpoint — 2027-01-02
+- CH177 silver reflection follows the stone seam, not Akira's fingers. Lifting his hand fades the reflection and worsens his right-hand tremor; no controlled activation.
+- CH177 broken channel circle retains one dark segment. It fills for one heartbeat, then returns dim. Three-note hum arrives in the wrong order; no visible source or mechanism established.
+- CH178 silver line is peripheral / attention-dependent: disappears under direct gaze, returns at edge of vision, then vanishes when Akira releases the stone. No warmth, added strength, healing or transformation.
+- Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. No medical clearance, training, combat, blade handling or deliberate power activation.
+- Akira's katana remains sheathed; recovered blade remains sealed in its case. Basin remains covered and is not tested. Survey sheets unchanged; no added pigment or residue.
+- Reina's ankle strain persists. Guardian stays in western alcove; CH177 head turn is not emergence.
+- CH176 Dream Eater exit defect remains unresolved: resonance ends at P34, but final viable reflective anchor disablement is not shown; CH177–178 do not retroactively satisfy or explain it.
+- Amaya has no independent action in CH177–180; CH179–180 memory references are not agency. CH172 P47–50 remains her last independent decision. New location-opaque decision/consequence is overdue.
