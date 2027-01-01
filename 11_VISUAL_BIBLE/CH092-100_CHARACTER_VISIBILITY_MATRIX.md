@@ -1,6 +1,6 @@
 # CHARACTER VISIBILITY MATRIX — CHAPTERS 092–100
 
-**Scope:** 405 narrative panels. This matrix lists characters physically visible in each panel. Dialogue mentions of an absent character do not count as a visual appearance. Anonymous staff are separated from named recurring cast.
+**Scope:** 405 narrative panels. This matrix lists physically visible characters in each panel. Dialogue mentions of an absent character do not count as visual appearances. Anonymous staff are separated from named recurring cast.
 
 | Panel | Visible character(s) / anonymous role(s) | Dialogue / SFX |
 |---|---|---|
@@ -9,13 +9,13 @@
 | CH092-P03 | No named recurring character; Nurse (unnamed) | Dialogue: NONE |
 | CH092-P04 | No named recurring character; Nurse (unnamed) | Dialogue: NONE |
 | CH092-P05 | Akira Kurogane | Dialogue: NONE |
-| CH092-P06 | No named recurring character; Nurse (unnamed), Physician (unnamed) | Dialogue: NONE |
-| CH092-P07 | Elowen Calder; Physician (unnamed) | Dialogue: NONE |
+| CH092-P06 | No named recurring character; Nurse (unnamed) | Dialogue: NONE |
+| CH092-P07 | Elowen Calder | Dialogue: NONE |
 | CH092-P08 | Elowen Calder | Dialogue: NONE |
 | CH092-P09 | Akira Kurogane | Dialogue: NONE |
 | CH092-P10 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
 | CH092-P11 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
-| CH092-P12 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
+| CH092-P12 | Akira Kurogane | Dialogue: NONE |
 | CH092-P13 | Akira Kurogane | Dialogue: NONE |
 | CH092-P14 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH092-P15 | Akira Kurogane; Nurse (unnamed) | Dialogue: NONE |
@@ -31,24 +31,24 @@
 | CH092-P25 | Akira Kurogane | Dialogue: NONE |
 | CH092-P26 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH092-P27 | Seraphine Noctis | Dialogue: NONE |
-| CH092-P28 | Elowen Calder; Physician (unnamed) | Dialogue: NONE |
+| CH092-P28 | Elowen Calder | Dialogue: NONE |
 | CH092-P29 | Seraphine Noctis | Dialogue: NONE |
 | CH092-P30 | Seraphine Noctis | Dialogue: NONE |
 | CH092-P31 | Akira Kurogane | Dialogue: NONE |
 | CH092-P32 | Akira Kurogane | Dialogue: NONE |
 | CH092-P33 | Seraphine Noctis | Dialogue: NONE |
 | CH092-P34 | Seraphine Noctis | Dialogue: NONE |
-| CH092-P35 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
+| CH092-P35 | No named recurring character | Dialogue: NONE |
 | CH092-P36 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH092-P37 | Seraphine Noctis | Dialogue: NONE |
 | CH092-P38 | Akira Kurogane, Elowen Calder | Dialogue: NONE |
 | CH092-P39 | Elowen Calder | Dialogue: NONE |
-| CH092-P40 | Seraphine Noctis; Physician (unnamed) | Dialogue: NONE |
+| CH092-P40 | Seraphine Noctis | Dialogue: NONE |
 | CH092-P41 | Akira Kurogane | Dialogue: NONE |
 | CH092-P42 | No named recurring character | Dialogue: NONE |
 | CH092-P43 | No named recurring character | Dialogue: NONE |
 | CH092-P44 | Akira Kurogane | Dialogue: NONE |
-| CH092-P45 | No named recurring character; Nurse (unnamed) | Dialogue: NONE |
+| CH092-P45 | No named recurring character | Dialogue: NONE |
 | CH093-P01 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
 | CH093-P02 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH093-P03 | Elowen Calder | Dialogue: NONE |
@@ -92,7 +92,7 @@
 | CH093-P41 | Akira Kurogane | Dialogue: NONE |
 | CH093-P42 | Maren Whitlock | Dialogue: NONE |
 | CH093-P43 | Reina Ashford | Dialogue: NONE |
-| CH093-P44 | Akira Kurogane, Elowen Calder; Physician (unnamed) | Dialogue: NONE |
+| CH093-P44 | Akira Kurogane, Elowen Calder | Dialogue: NONE |
 | CH093-P45 | Akira Kurogane | Dialogue: NONE |
 | CH094-P01 | Akira Kurogane | Dialogue: NONE |
 | CH094-P02 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
@@ -122,7 +122,7 @@
 | CH094-P26 | Akira Kurogane | Dialogue: NONE |
 | CH094-P27 | No named recurring character | Dialogue: NONE |
 | CH094-P28 | No named recurring character | Dialogue: NONE |
-| CH094-P29 | No named recurring character; Nurse (unnamed) | Dialogue: NONE |
+| CH094-P29 | No named recurring character | Dialogue: NONE |
 | CH094-P30 | Akira Kurogane | Dialogue: NONE |
 | CH094-P31 | Akira Kurogane | Dialogue: NONE |
 | CH094-P32 | Elowen Calder | Dialogue: NONE |
@@ -130,7 +130,7 @@
 | CH094-P34 | Akira Kurogane | Dialogue: NONE |
 | CH094-P35 | Akira Kurogane | Dialogue: NONE |
 | CH094-P36 | Elowen Calder | Dialogue: NONE |
-| CH094-P37 | No named recurring character | Dialogue: NONE |
+| CH094-P37 | Akira Kurogane, Elowen Calder | Dialogue: NONE |
 | CH094-P38 | Amaya Kurogane | Dialogue: NONE |
 | CH094-P39 | Amaya Kurogane | Dialogue: NONE |
 | CH094-P40 | Amaya Kurogane | Dialogue: NONE |
@@ -185,7 +185,7 @@
 | CH095-P44 | Yuto Takamine | Dialogue: NONE |
 | CH095-P45 | Seraphine Noctis | Dialogue: NONE |
 | CH096-P01 | No named recurring character | Dialogue: NONE |
-| CH096-P02 | Elowen Calder, Yuto Takamine; Physician (unnamed) | Dialogue: NONE |
+| CH096-P02 | Elowen Calder, Yuto Takamine | Dialogue: NONE |
 | CH096-P03 | Seraphine Noctis | Dialogue: NONE |
 | CH096-P04 | Seraphine Noctis | Dialogue: NONE |
 | CH096-P05 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
@@ -292,7 +292,7 @@
 | CH098-P16 | Seraphine Noctis | Dialogue: NONE |
 | CH098-P17 | Yuto Takamine | Dialogue: NONE |
 | CH098-P18 | Yuto Takamine | Dialogue: NONE |
-| CH098-P19 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
+| CH098-P19 | No named recurring character | Dialogue: NONE |
 | CH098-P20 | No named recurring character; Physician (unnamed) | Dialogue: NONE |
 | CH098-P21 | Seraphine Noctis | Dialogue: NONE |
 | CH098-P22 | Akira Kurogane | Dialogue: NONE |
@@ -324,7 +324,7 @@
 | CH099-P03 | Yuto Takamine | Dialogue: NONE |
 | CH099-P04 | Yuto Takamine | Dialogue: NONE |
 | CH099-P05 | Seraphine Noctis | Dialogue: NONE |
-| CH099-P06 | No named recurring character | Dialogue: NONE |
+| CH099-P06 | Seraphine Noctis | Dialogue: NONE |
 | CH099-P07 | No named recurring character | Dialogue: NONE |
 | CH099-P08 | No named recurring character | Dialogue: NONE |
 | CH099-P09 | Seraphine Noctis | Dialogue: NONE |
@@ -364,7 +364,7 @@
 | CH099-P43 | Amaya Kurogane | Dialogue: NONE |
 | CH099-P44 | Amaya Kurogane | Dialogue: NONE |
 | CH099-P45 | No named recurring character | Dialogue: NONE |
-| CH100-P01 | Akira Kurogane; Nurse (unnamed) | Dialogue: NONE |
+| CH100-P01 | Akira Kurogane | Dialogue: NONE |
 | CH100-P02 | No named recurring character | Dialogue: NONE |
 | CH100-P03 | Akira Kurogane | Dialogue: NONE |
 | CH100-P04 | Seraphine Noctis | Dialogue: NONE |
@@ -387,7 +387,7 @@
 | CH100-P21 | Elowen Calder | Dialogue: NONE |
 | CH100-P22 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
 | CH100-P23 | No named recurring character | Dialogue: NONE |
-| CH100-P24 | Akira Kurogane; Physician (unnamed) | Dialogue: NONE |
+| CH100-P24 | Akira Kurogane | Dialogue: NONE |
 | CH100-P25 | Akira Kurogane | Dialogue: NONE |
 | CH100-P26 | Elowen Calder | Dialogue: NONE |
 | CH100-P27 | Elowen Calder | Dialogue: NONE |
@@ -423,4 +423,4 @@
 ## Production restrictions
 - Anonymous physician/nurse roles receive no invented personal identity or character-sheet assignment.
 - Medical, archive, strategy-room and Amaya-room environments remain TEXT-LOCK ONLY until an approved environment reference is verified.
-- Amaya is visible in the private intercuts in Chapter 094 P38–P43 and P45, and Chapter 099 P38–P44. No other person or voice is added to those scenes.
+- Amaya is visible in Chapter 094 P38–P43 and P45, and Chapter 099 P38–P44. No other person or voice is added to those intercuts.
