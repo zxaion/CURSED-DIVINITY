@@ -2067,3 +2067,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Tightened selected medical-scene dialogue in Chapters 086–091 to remove repeated formulaic uncertainty statements and bureaucratic phrasing.
 - Chapter 086's physician now records the sensation while leaving the cause unknown; Chapter 087 Elowen leaves the symbol unnamed; Chapter 088 asks what Akira asked before the flare; Chapter 090 distinguishes observed trigger from intent; Chapter 091 uses direct output and stop language.
 - Updated matching Field 12 dialogue and source SHA in all six visual-lock files. No story beat, power mechanic, injury cost, medical restriction or character knowledge changed.
+
+## 2027-01-01 — Chapters 092–100 written canon and visual execution
+- Created Chapters 092–100 as assistant-authored CANON under delegated authority, 45 narrative panels each (405 total).
+- Preserved Chapter 091's single Radiant Edge observation. Chapter 092 adds a heat-risk event without visible output; Chapter 097 is a passive recognition check only and does not repeat the output.
+- Chapter 093's first victory is a seated, non-contact team strategy simulation. Akira's first assumption is corrected by Maren, Lucien and Reina; the team wins through shared decisions. No physical participation or clearance.
+- Chapter 094 adds Amaya's private SEEN / NOT SEEN index; Chapter 099 adds her objective to find the complete source. Neither beat identifies her location, captor, route, destination or recipient.
+- Chapters 095–099 keep historical accessions incomplete and separate. SOLARIUS and CLASSIC RADIANCE are historical terms; the possible Solar Armor reading remains tentative. No formal path or ability class is assigned.
+- Chapter 100 ends with Akira choosing to pursue safe control only after medical review. No new ability, form or clearance.
+- Created nine matching 16-field visual-lock files (405/405 panels, 6,480 fields), a 405-row character visibility matrix and Chapter 092–100 voice cards. Exact approved character-sheet paths are used for visible recurring cast; anonymous medical roles and unavailable environments remain text-locked.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
