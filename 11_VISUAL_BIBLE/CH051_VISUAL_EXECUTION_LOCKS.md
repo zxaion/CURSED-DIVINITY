@@ -1922,6 +1922,9 @@ No separate visual execution contract; derive only from the exact panel descript
 
  Current panel: The leader signals the team to hold at the corridor's defensible point. Dialogue: LEADER: “Nobody advances. Prepare to move on my signal.” Next panel: Final vertical panel: the third utility light flashes; a thin angular mark appears beneath the floor's surface and the corridor's far wall shifts out of alignment. Akira's eyes widen, but he does not move. Cliffhanger: the retreat corridor begins to distort as the curse anchor activates again. SFX: KLIK.
 
+16. **QC acceptance criteria:** (1) The leader's hold signal and the team's halted state are immediately readable. (2) The leader remains an unnamed role-only figure; do not invent a recurring identity or distinctive insignia. (3) The BG-1 crop retains one clear corridor cue and does not obscure the observer boundary. (4) Akira remains behind the marked line; no character advances. (5) The dialogue remains exact in separate lettering, never embedded in artwork. (6) Preserve the exact handoff into P51: third utility light, subsurface angular mark and localized wall misalignment; do not add a new cause, power, identity or effect.
+
+
 ## End-state and next-chapter handoff
 
 - ** Preserve costume, screen direction, object custody, equipment condition, injuries, observer boundary, character knowledge and unresolved evidence. Akira remains Stage 0; Chapter 053 is his only NULL SIGHT manifestation and the cost remains separate from the unresolved shoulder injury. Lucien's lost anchor remains lost after Chapter 051. Reina's Chapter 051 displacement remains a consequence. The Cursed Spirit and local curse structure remain unresolved until the exact scripted change in Chapter 055.
