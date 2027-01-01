@@ -2190,3 +2190,10 @@
 - Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
 - Preserved sealed-case ambiguity, distinct residue samples, no prepared resonance reproduction, Akira's medical restrictions, unresolved CH176 exit mechanic and Amaya's CH186 location-opaque decision.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication approval added.
+
+## 2027-01-02 — CH185–186 visual specification
+- Added 16-field visual execution locks for CH185 (45 panels / 720 fields) and CH186 (46 panels / 736 fields), with source script SHAs embedded.
+- Added script-derived character visibility matrices (45 and 46 rows) and shared environment / prop continuity lock.
+- Appended six-question audits, three principal issues and three strengths per chapter to the CH181–190 story audit.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
+- English master scripts unchanged. No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
