@@ -1,6 +1,6 @@
 # CHAPTER 216 — The Cost of Carrying — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_216_the_cost_of_carrying.md` (blob `70695e56e00fdc2d3e37ad96fd4a6fe00450949d`)  
+**Source:** `09_EPISODES/chapter_216_the_cost_of_carrying.md` (blob `2038557a98f09b1a95cb78db0b1f1db95182820d`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
