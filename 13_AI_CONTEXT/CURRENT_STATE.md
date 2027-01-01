@@ -2379,3 +2379,11 @@ Last updated: 2027-01-01
 - English-master scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
 - Next production batch: CH157–158. Preserve the distinction between Edmund's chosen mentor memory and the Threefold Offering Memory component; the Bound Witness and Memory participant are separate people. CH158 Amaya's counterphase intervention must retain its established target, anchor, limited duration and phase-precision cost.
+
+## Visual production checkpoint — CH157–158 (2027-01-02)
+- CH157 “The Bloodline's Secret”: 49 narrative panels; matching 16-field visual execution lock complete (784 fields); character visibility matrix complete (49 script-derived rows).
+- CH158 “A Voice from the Past”: 45 narrative panels; matching 16-field visual execution lock complete (720 fields); character visibility matrix complete (45 script-derived rows).
+- Shared text-only environment continuity lock added. No approved environment artwork is implied.
+- English-master scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
+- Next batch: CH159–160. Keep Akira's memory gap and Seraphine's soul-response discontinuity unlinked until a later test supports a cause; Akira remains medically restricted.
