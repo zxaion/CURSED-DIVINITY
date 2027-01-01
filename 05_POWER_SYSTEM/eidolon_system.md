@@ -101,3 +101,7 @@ This entry records only the single event in Chapter 110. It does not establish a
 - **Counterplay / failure states:** Protection is limited to the observed partial arc and short instant; impacts outside that covered area are not shown to be protected. The plates can fracture under the observed impact. Loss of balance and fatigue leave Akira vulnerable immediately after manifestation. Multi-direction defence, sustained protection and exact output ceiling remain untested.
 - **Continuity:** Chapter 091's one-time Radiant Edge remains a separate prior event and is not repeated in Chapters 101–110. Chapter 108's Classic Radiance flare is also separate from the Chapter 110 plates.
 - All later Solar Armor activation conditions, duration, energy cost, coverage, progression, counters and mastery remain OPEN until earned and demonstrated.
+
+## TSUKUYOMI — first manifestation cross-reference
+
+The authoritative operating limits for Akira's first TSUKUYOMI manifestation in Chapter 180 are recorded in 13_AI_CONTEXT/TSUKUYOMI_FIRST_AWAKENING_OPERATING_LIMITS.md. It is distinct from Amaya's Lunar Authority and does not establish later-stage mastery.
