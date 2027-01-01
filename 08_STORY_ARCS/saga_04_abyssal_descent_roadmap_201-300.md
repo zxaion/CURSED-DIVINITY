@@ -255,3 +255,7 @@
 - CH287 Kael protects the marker and helps the independent visitor without making them a traveler. CH288 verifies four individual identity references; Tarin's record is not used.
 - CH289 a Boundary Storm triggers a second involuntary recurrence of Akira's narrow first TSUKUYOMI reflected-continuity manifestation. He tries to sustain it beyond one breath, causing persistent doubled reflected positions and a lasting navigation limitation. This is not a new technique or threshold repair.
 - CH290 the route is stable enough for one cycle, but the party remains on the Abyss side for the final approach; the controlled crossing is deferred to CH294. Akira's reflected-perception limitation carries forward; ordinary direct vision remains usable. The portable frame remains in the Abyss.
+
+
+### Amaya independent thread cadence — CH281–297
+- CH281 records a changing pulse interval; CH289 preserves the shortened measurement; CH297 moves the concealed original to a second hiding fold. Each action is eight chapters after the previous one, with no location or captor reveal and no Lunar Authority technique.
