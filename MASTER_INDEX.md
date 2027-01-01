@@ -610,3 +610,27 @@
 - [Story audit 111–120](13_AI_CONTEXT/CH111_120_STORY_AUDIT.md)
 - [Character voice cards 111–120](13_AI_CONTEXT/CH111_120_CHARACTER_VOICE_CARDS.md)
 - Next: Chapters 121–130.
+
+
+## Saga IV — Chapters 201–220
+- [Chapter 201 — The Signal Below](09_EPISODES/chapter_201_the_signal_below.md) — 47 panels
+- [Chapter 202 — No Safe Threshold](09_EPISODES/chapter_202_no_safe_threshold.md) — 46 panels
+- [Chapter 203 — Three Conditions](09_EPISODES/chapter_203_three_conditions.md) — 45 panels
+- [Chapter 204 — The First Lost Step](09_EPISODES/chapter_204_the_first_lost_step.md) — 45 panels
+- [Chapter 205 — Air That Remembers](09_EPISODES/chapter_205_air_that_remembers.md) — 45 panels
+- [Chapter 206 — A Mark in the Dark](09_EPISODES/chapter_206_a_mark_in_the_dark.md) — 45 panels
+- [Chapter 207 — The Price of Light](09_EPISODES/chapter_207_the_price_of_light.md) — 46 panels
+- [Chapter 208 — A Name Misplaced](09_EPISODES/chapter_208_a_name_misplaced.md) — 45 panels
+- [Chapter 209 — Watchers at the Margin](09_EPISODES/chapter_209_watchers_at_the_margin.md) — 45 panels
+- [Chapter 210 — Terms of Passage](09_EPISODES/chapter_210_terms_of_passage.md) — 47 panels
+- [Chapter 211 — The Broken Compass](09_EPISODES/chapter_211_the_broken_compass.md) — 45 panels
+- [Chapter 212 — The Narrow Shelter](09_EPISODES/chapter_212_the_narrow_shelter.md) — 45 panels
+- [Chapter 213 — A Familiar Trace](09_EPISODES/chapter_213_a_familiar_trace.md) — 45 panels
+- [Chapter 214 — The Wrong Footprint](09_EPISODES/chapter_214_the_wrong_footprint.md) — 45 panels
+- [Chapter 215 — The Quiet Warning](09_EPISODES/chapter_215_the_quiet_warning.md) — 45 panels
+- [Chapter 216 — The Cost of Carrying](09_EPISODES/chapter_216_the_cost_of_carrying.md) — 45 panels
+- [Chapter 217 — A Door That Refuses](09_EPISODES/chapter_217_a_door_that_refuses.md) — 45 panels
+- [Chapter 218 — The Anchor's Debt](09_EPISODES/chapter_218_the_anchors_debt.md) — 45 panels
+- [Chapter 219 — Beyond the First Boundary](09_EPISODES/chapter_219_beyond_the_first_boundary.md) — 45 panels
+- [Chapter 220 — The Country That Stayed](09_EPISODES/chapter_220_the_country_that_stayed.md) — 45 panels
+- Story audit 211–220 and character voice cards 211–220 are indexed in 13_AI_CONTEXT.
