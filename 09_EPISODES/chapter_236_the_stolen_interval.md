@@ -2,189 +2,189 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
 ### Panel 01
-A route-window schedule appears to contradict the physical marker wear.
+The keeper lays two public notices on a bench. Both carry the same marker number.
 
 ### Panel 02
-The scene shifts to the person most affected by the decision.
+Aoi compares the printed opening intervals. The first notice lists a short window; the second lists a longer one.
 
 ### Panel 03
-The visible consequence forces the group to revise its plan.
+**AOI:** "Same marker. Different hours."
 
 ### Panel 04
-A close view catches the small physical detail before anyone comments.
+**KEEPER:** "Both were posted. Only one could be right."
 
 ### Panel 05
-One member of the group challenges the assumption behind the last observation.
+Shiori traces the route line with one finger, stopping before the outer marker.
 
 ### Panel 06
-A local resident interrupts with a practical concern that changes the immediate task.
+**SHIORI:** "Which notice came first?"
 
 ### Panel 07
-The action is tested against the actual material, and the first attempt does not work.
+The keeper points to a pinhole in the older sheet. **KEEPER:** "This one was on the board first."
 
 ### Panel 08
-A pause exposes a disagreement the group had been avoiding.
+Kael studies the paper edges. One has been trimmed after the ink dried.
 
 ### Panel 09
-The next step is negotiated in front of the people who will bear its consequences.
+**KAEL:** "Someone cut the margin off."
 
 ### Panel 10
-The result is limited; the group records only what they can directly support.
+**KEEPER:** "That doesn't tell us who."
 
 ### Panel 11
-A character makes a small choice that costs time, comfort, or credibility.
+Aoi checks the public posting dates. The longer interval appears on the later notice.
 
 ### Panel 12
-The scene shifts to the person most affected by the decision.
+**AOI:** "The second notice widened the window."
 
 ### Panel 13
-The visible consequence forces the group to revise its plan.
+**SHIORI:** "Could the marker have changed?"
 
 ### Panel 14
-A close view catches the small physical detail before anyone comments.
+The keeper shakes his head. **KEEPER:** "No repair was logged between these notices."
 
 ### Panel 15
-One member of the group challenges the assumption behind the last observation.
+Kael points to the marker rubbing from the previous inspection. The surface wear is inconsistent with the wider interval.
 
 ### Panel 16
-A local resident interrupts with a practical concern that changes the immediate task.
+**KAEL:** "The physical wear doesn't support the extra time."
 
 ### Panel 17
-The action is tested against the actual material, and the first attempt does not work.
+The keeper places the notices side by side. **KEEPER:** "Then we have a false interval."
 
 ### Panel 18
-A pause exposes a disagreement the group had been avoiding.
+Aoi stops writing. **AOI:** "We have a mismatch. We need a traveler who used it."
 
 ### Panel 19
-The next step is negotiated in front of the people who will bear its consequences.
+The keeper calls for the resident who reported a damaged cargo strap last week.
 
 ### Panel 20
-The result is limited; the group records only what they can directly support.
+A traveler arrives with a repaired pack. They keep one hand on the buckle.
 
 ### Panel 21
-A character makes a small choice that costs time, comfort, or credibility.
+**TRAVELER:** "I came when the second notice said the route was open."
 
 ### Panel 22
-The scene shifts to the person most affected by the decision.
+Shiori asks what happened. The traveler looks at the floor before answering.
 
 ### Panel 23
-The visible consequence forces the group to revise its plan.
+**TRAVELER:** "The marker light failed before I reached the far side."
 
 ### Panel 24
-A close view catches the small physical detail before anyone comments.
+Kael asks whether the traveler saw anyone at the marker. **TRAVELER:** "No. I saw the light go out."
 
 ### Panel 25
-One member of the group challenges the assumption behind the last observation.
+The traveler opens the pack. A broken clasp and empty cargo sleeve remain inside.
 
 ### Panel 26
-A local resident interrupts with a practical concern that changes the immediate task.
+**TRAVELER:** "I left the load to get back across."
 
 ### Panel 27
-The action is tested against the actual material, and the first attempt does not work.
+The keeper studies the clasp. **KEEPER:** "You lost the whole shipment?"
 
 ### Panel 28
-A pause exposes a disagreement the group had been avoiding.
+**TRAVELER:** "Most of it. I got the pack back."
 
 ### Panel 29
-The next step is negotiated in front of the people who will bear its consequences.
+A resident mutters that the traveler should have known better.
 
 ### Panel 30
-The result is limited; the group records only what they can directly support.
+The traveler turns sharply. **TRAVELER:** "I read the board. That's what the board is for."
 
 ### Panel 31
-A character makes a small choice that costs time, comfort, or credibility.
+Silence. The keeper doesn't defend the notice.
 
 ### Panel 32
-The scene shifts to the person most affected by the decision.
+Aoi asks whether the traveler kept a copy. The traveler produces a folded scrap with the wider interval written on it.
 
 ### Panel 33
-The visible consequence forces the group to revise its plan.
+The handwriting matches the public notice, but the scrap has no date or signature.
 
 ### Panel 34
-A close view catches the small physical detail before anyone comments.
+**AOI:** "It confirms what you read. It doesn't tell us who wrote it."
 
 ### Panel 35
-One member of the group challenges the assumption behind the last observation.
+The traveler closes their fist around the scrap. **TRAVELER:** "I didn't bring it here to solve your mystery."
 
 ### Panel 36
-A local resident interrupts with a practical concern that changes the immediate task.
+**SHIORI:** "What do you want?"
 
 ### Panel 37
-The action is tested against the actual material, and the first attempt does not work.
+**TRAVELER:** "I want the board to stop sending people into a closed route."
 
 ### Panel 38
-A pause exposes a disagreement the group had been avoiding.
+The keeper takes the wider notice and pins it face down.
 
 ### Panel 39
-The next step is negotiated in front of the people who will bear its consequences.
+Kael looks at the old interval. **KAEL:** "The shorter window fits the wear better."
 
 ### Panel 40
-The result is limited; the group records only what they can directly support.
+**KEEPER:** "Fits. Doesn't prove it was safe."
 
 ### Panel 41
-A character makes a small choice that costs time, comfort, or credibility.
+Shiori asks whether the physical marker can be checked again. The keeper refuses another inspection today.
 
 ### Panel 42
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "One comparison was agreed. We finished it."
 
 ### Panel 43
-The visible consequence forces the group to revise its plan.
+Aoi makes a separate note: public interval widened; no repair logged; traveler reports marker light failure.
 
 ### Panel 44
-A close view catches the small physical detail before anyone comments.
+The traveler watches her write. **TRAVELER:** "Don't write that I saw the person who changed it."
 
 ### Panel 45
-One member of the group challenges the assumption behind the last observation.
+**AOI:** "You didn't say you did."
 
 ### Panel 46
-A local resident interrupts with a practical concern that changes the immediate task.
+The traveler hands over the folded scrap, then immediately regrets it.
 
 ### Panel 47
-The action is tested against the actual material, and the first attempt does not work.
+**TRAVELER:** "I want it back if you copy the wrong thing."
 
 ### Panel 48
-A pause exposes a disagreement the group had been avoiding.
+Aoi gives the scrap to the keeper without copying it. **AOI:** "Keep it with the notices."
 
 ### Panel 49
-The next step is negotiated in front of the people who will bear its consequences.
+The keeper places the scrap in a separate sleeve, apart from both public sheets.
 
 ### Panel 50
-The result is limited; the group records only what they can directly support.
+Shiori asks whether the route is now closed. **KEEPER:** "The notice is withdrawn. The route status is still under review."
 
 ### Panel 51
-A character makes a small choice that costs time, comfort, or credibility.
+The traveler shoulders the empty pack. **TRAVELER:** "That won't bring my cargo back."
 
 ### Panel 52
-The scene shifts to the person most affected by the decision.
+The keeper offers no excuse. He only moves the withdrawn notice farther from the public board.
 
 ### Panel 53
-The visible consequence forces the group to revise its plan.
+Outside, the marker light remains dark. No one approaches it.
 
 ### Panel 54
-A close view catches the small physical detail before anyone comments.
+Aoi looks at the three separate items: the first notice, the second notice, and the undated scrap.
 
 ### Panel 55
-The two schedules are sealed in separate sleeves. The missing original remains missing.
+The keeper shuts the sleeve drawer. The missing original and the person who widened the interval remain unknown.
 
 ## End-state
-- A route-window schedule appears to contradict the physical marker wear.
-- Aoi finds two public notices reporting different opening intervals for the same boundary.
-- The party reconstructs that one interval was deliberately misreported, but cannot identify who altered it.
-- A traveler describes arriving during the false interval and losing their cargo while escaping the unstable threshold.
-- The group preserves a partial comparison and accepts that the missing original prevents full attribution.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- Two public notices show different opening intervals for the same marker; the later notice widens the window without a logged repair.
+- A traveler reports relying on the wider notice, losing most of a cargo load, and escaping after the marker light failed.
+- The evidence supports deliberate or unauthorized misreporting of the interval, but does not identify who altered it or prove the full mechanism.
+- The undated handwritten scrap is preserved separately; Aoi does not copy it or claim it identifies an author.
+- The keeper withdraws the wider notice. The route's actual status remains under review and is not declared safe or open.
+- The marker is not reinspected beyond the one comparison granted in CH235.
+- Akira remains medically restricted; Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- CH237's public debate concerns whether to disclose the discrepancy and warn residents, not whether a culprit has been identified.
+- The traveler has not named or seen the person who changed the notice.
+- The public route notice is withdrawn, but the physical route remains unverified.
+- The keeper's one-inspection limit remains in force.
