@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 53
+**Narrative panel count:** 58
 
 ## Panel-by-panel production script
 
@@ -166,6 +166,21 @@ Shiori answers, **SHIORI:** "We still don't know the man."
 ### Panel 53
 The station disappears behind the outcrop. Its history remains incomplete.
 
+### Panel 54
+Cut to an unidentified room. Amaya lays the torn register corner beside another fragment; the second ink-pressure stroke matches.
+
+### Panel 55
+A faint custody mark sits beneath the damaged line. Its words are incomplete, but the mark is different from the first.
+
+### Panel 56
+Amaya folds the page along the custody mark, keeping the two fragments separate.
+
+### Panel 57
+She hides the original fragment beneath the cloth and leaves the working copy where it can be found.
+
+### Panel 58
+Amaya checks the concealed edge once, then turns away. The second custody path remains unidentified.
+
 ## End-state
 - A damaged station plate confirms the former office title "Seraph of Divergence" and surviving name fragments consistent with Astaroth.
 - The record establishes Astaroth's former office at the station but does not explain his later choices, grievance, coercive methods or current command.
@@ -177,6 +192,6 @@ The station disappears behind the outcrop. Its history remains incomplete.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH266 introduces a partial Immutable Concordance proposal from a separate surviving record; the party must distinguish the proposal from Astaroth's later actions.
+- CH266 introduces a partial Immutable Concordance proposal from a separate surviving record; the party must distinguish the proposal from Astaroth's later actions. Amaya's CH265 intercut advances her independent thread eight chapters after CH257 without revealing her location.
 - The former office title is confirmed, but Astaroth's later motive and responsibility remain to be examined.
 - The station's archive remains split; the Black Seraphim fragment has not been recovered.
