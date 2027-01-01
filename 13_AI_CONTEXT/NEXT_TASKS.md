@@ -2323,3 +2323,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run the final reader-facing audit for all ten chapters: six one-sentence story answers with panel evidence, continuity, drawability, repetition, Amaya cadence, three strongest elements, three largest remaining weaknesses and three weakest revised panels.
 - [ ] Check CH210 → CH211 continuity and inspect actual CH221 / one following chapter before asserting the batch handoff; CH221 was not found in the earlier inspected directory.
 - [ ] Keep REVISI BESAR until the final audit supports a lower verdict. Artwork, lettering, rendered QC, archive, chapter completion and publication remain separate gates.
+
+
+## CH211–220 next QA actions — 2027-01-02
+- [ ] Replace generic placeholder identity / composition wording in the ten 16-field visual locks with panel-specific instructions; confirm every image prompt reflects the exact staged source beat, approved character reference, outfit, prop and BG level.
+- [ ] Reconcile Akira references against `04_CHARACTERS/akira_daily_outfit.md`; do not rely on older generic character-sheet labels where the text outfit lock is controlling.
+- [ ] Run the final reader-facing audit across CH211–220, including CH210 → CH211 continuity, panel drawability, voice distinction, repeated beats, Amaya's independent progression and three weakest revised panels per chapter.
+- [ ] CH221 is not present in the current episode directory; stop the handoff at CH220 unless the creator adds / identifies the next master script. Do not invent a continuation.
+- Keep REVISI BESAR until the final audit and visual-lock QA justify a lower verdict. Artwork, lettering, rendered QC, archival, chapter completion and publication remain separate gates.
