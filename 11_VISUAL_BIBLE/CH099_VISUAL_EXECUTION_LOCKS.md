@@ -112,7 +112,7 @@
 3. **Location and time:** Archive reading room / medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Over-shoulder or medium reaction shot. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named diagram, citation, sleeve, hand or medical prop. Midground: no named recurring character in source-described relation. Background: one stable location cue. Background level: **BG-1**. Reason: emphasize a reaction or archival detail. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded shelves and equipment.
-6. **Character identity and appearance:** No named recurring character visible; no invented figure. Amaya appears only in the source-described unidentified room and approved cardigan.
+6. **Character identity and appearance:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Preserve the source-described pose and outfit.
 
 7. **Pose and action:** She lays the two reproductions side by side without aligning their damaged edges. One captured instant only; preserve exact prop contact and hand use.
 8. **Expression and performance:** Source-accurate subtext; specific gaze, brows and mouth. No wonder-struck or heroic pose unless explicitly stated.
@@ -120,7 +120,7 @@
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: She lays the two reproductions side by side without aligning their damaged edges. Visible cast: none. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:**Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: She lays the two reproductions side by side without aligning their damaged edges. Visible cast: Seraphine Noctis. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
 15. **Continuity handoff:** Previous: Chapter 091 one-time output; Chapters 092–097 establish heat risk, historical references and no control. Current: She lays the two reproductions side by side without aligning their damaged edges. Next: next source panel only. Preserve injuries, record custody and knowledge boundaries.
