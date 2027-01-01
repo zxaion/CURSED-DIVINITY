@@ -2235,3 +2235,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 ## 2027-01-01 — Chapter 002–003 visual-lock synchronization
 - Updated the affected 16-field locks to match the panel script: Chapter 002 P24–P26 door/helper continuity and P52 neutral sleeve; Chapter 003 P01/P19 shopping-list and refrigerator-note continuity, P36 food-container placement, and P46 observer sleeve.
 - Narrative panel counts and dialogue remain unchanged; Chapter 002 P01–P02 remain untouched.
+
+
+## 2027-01-01 — Chapters 151–152
+- Amaya's captivity thread resumes with location-opaque room testing and a refusal to provide Edmund an unsupported threshold reading.
+- The torn tray cloth is retained and used to test the groove beneath the sealed door; the uneven floor vibration has no identified source or mechanism.
+- CH152 introduces the Eternal Soul Stone chamber through its layered support frame, marked line and offset line. Amaya does not touch the Stone; it gives no visible response.
+- Three empty slate fields remain distinct and unlabeled. Amaya's sketch preserves only the observed offset line and broken frame scratch, leaving one segment blank; it is not an escape map or ritual blueprint.
+- Holding room, passage and Stone chamber remain separate, geographically unidentified scenes. No route, destination, captor network, new Lunar Authority technique, Stone activation, Threshold Opening, Veil clue or statue event is established.
+- CH151–152 visual locks and visibility matrices are derivative production specifications only; artwork, lettering, final QC and release remain separate gates.
