@@ -2071,3 +2071,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH170's two faint metallic ticks from Akira's sheathed katana remain proximity observations only; no bond, recognition or awakening conclusion.
 - Akira remains medically restricted; no handling/drawing of either blade, power activation or combat clearance.
 - Amaya's next meaningful independent decision/consequence remains due by CH172–174, location-opaque.
+
+
+## CH169–170 visual production closeout — 2027-01-02
+- [x] Read canon rules, story overview, continuation guide, CH168–171 scripts, current character-state ledger, production approvals and CH161–170 voice cards.
+- [x] Preserve CH169 (46 panels) and CH170 (47 panels) English-master scripts unchanged.
+- [x] Add 16-field visual locks: CH169 46 × 16 = 736 fields; CH170 47 × 16 = 752 fields; exact source script blob SHAs embedded.
+- [x] Add script-derived character visibility matrices with 46 and 47 rows.
+- [x] Add shared environment/prop continuity lock for the cabinet, recovered blade, padded case and Akira's sheathed katana.
+- [x] Append six-question audits, three principal issues and three strengths per chapter.
+- [x] Update character-state ledger, continuity log, current state, status index and production approvals.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH171–172. Read CH171 and CH172 with CH170/173 context, current canon and ledger. Preserve CH171's non-mystical practical balance exercise and do not treat it as TSUKUYOMI activation. Amaya's next meaningful independent decision/consequence remains due by CH172–174; preserve location opacity and do not link her scene to Akira's sanctuary anomalies.
