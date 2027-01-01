@@ -143,11 +143,10 @@ Residents return to carrying water while the group approaches the outer shelter 
 The cadence marker remains farther inward; no resident promises help finding Amaya.
 
 ## End-state
-- The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
-- Amaya preserves her original and withholds a corrected interval from Astaroth; her location, captor, route, destination and recipient remain unknown.
-- The copied footprint trail remains unattributed and separate from the relay cadence.
-- The party accepts one specific future service: repair of the lower shelf marker. The obligation is recorded and outstanding; no additional debt is implied.
-- Akira remains medically restricted; the threshold rejects his first attempt, and the temporary anchor later admits him. No power activation, training clearance or combat clearance occurs.
-- The party reaches an inhabited boundary shelf but does not enter the inner settlement or gain an escort. No safe return route is established.
-- No faction identity, Veil clue, statue event, Stone activation or new power is introduced.
+- The group reaches the outer boundary of an inhabited region and receives limited permission to approach its outer shelter; no settlement entry or escort is granted.
+- A further cadence marker is visible beyond the wall, but its final stroke is obscured. It indicates a continuing route lead, not Amaya's location.
+- The one-marker repair obligation from CH218 remains outstanding. The temporary anchor stone was retained by its custodian and is not available for reuse.
+- The relay cadence remains infrastructure evidence, not a personal locator; the copied footprint trail remains separate and unattributed.
+- Akira remains medically restricted. No power activation, training or combat clearance occurs.
+- No safe return route, faction identity, Veil clue, statue event or artifact transfer is established.
 - Visual locks, visibility matrices, artwork, lettering, final visual QC, archival and publication remain separate pending gates.
