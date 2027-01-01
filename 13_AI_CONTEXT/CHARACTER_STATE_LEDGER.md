@@ -637,3 +637,12 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Crossing:** Chapter 204 confirms a Human Realm-to-Abyss crossing using an Origin Anchor, authenticated Destination Signature and brief Threshold Window. Travelers arrive separated within a limited zone. No time displacement, safe return route or automatic return is established.
 - **Abyss:** Environmental pressure causes temporary spatial and sensory uncertainty, not identity erasure. The relay groove is physically observed but its active function and source remain unverified. Three local boundary watchers remain unidentified and do not grant settlement access.
 - **Reina / Miko:** Remain in the sanctuary court with the sealed lunar case; Reina's ankle strain remains unresolved. Kael's drained gauntlet remains without recharge.
+
+
+## Chapters 211–220 character-state update — 2027-01-01
+- **Akira Kurogane:** Remains medically restricted with right-hand tremor and episodic visual strain. No deliberate SOLARIUS, TSUKUYOMI or NULL GENESIS activation, training clearance or combat clearance occurs. The Chapter 217 threshold rejects his first attempt for an unresolved compatibility condition; Chapter 218's temporary anchor admits him, without diagnosing the cause or changing his power state.
+- **Amaya Kurogane:** Chapter 216 compares Astaroth's copied mark against her concealed original, removes the false correction and withholds the corrected interval. The intercut remains location-opaque; no captor, route, destination, recipient, date or additional speaker is revealed.
+- **Aoi / Shiori / Kael:** Continue the Abyss route investigation. Aoi retains copies of the relay cadence and the one-service obligation. Shiori maintains route and threshold caution. Kael's gauntlet remains drained; no gauntlet output is used.
+- **Reina Ashford / Miko:** Remain in the Human Realm with the sealed lunar case; Reina's ankle strain remains unresolved.
+- **Quiet Country:** An inhabited boundary shelf is observed; its residents maintain layered markers. No settlement entry, escort or alliance is granted.
+- **Anchor obligation:** The unnamed custodian lends a temporary anchor in exchange for one future repair service at the lower shelf marker. The obligation is recorded and unpaid; no additional debt is implied.
