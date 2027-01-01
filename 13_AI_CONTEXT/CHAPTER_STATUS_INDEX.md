@@ -520,3 +520,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Akira remains medically restricted; CH176 Dream Eater exit-mechanic defect remains unresolved.
 - Amaya's next independent action is in CH186, 14 chapters after CH172 P47–50; arc interval exceeds the 6–8 chapter target.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+| 181 | The Afterimage | 45 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
+| 182 | The Broken Surface | 45 | REVISI RINGAN | 16-field visual lock + visibility matrix | Pending artwork / lettering / visual QC / release gates |
