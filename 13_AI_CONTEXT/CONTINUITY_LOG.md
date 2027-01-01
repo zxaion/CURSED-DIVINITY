@@ -2447,3 +2447,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Photo shadows cannot establish movement because lamp position changes between shots.
 - Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist.
 - Amaya's CH193 action follows CH186 by seven chapters and remains location-opaque; no link to sanctuary, case or attackers.
+
+
+## CH193–194 — 2027-01-02
+- CH193: Amaya refuses to complete the fourth ritual interval. Original lunar sheet stays concealed and untouched; copy remains with Astaroth. Pressure mark remains incomplete and unreadable. Guard is unnamed and only partially visible. Location / route / destination / recipient remain unknown.
+- CH194: Court map establishes a proposed local relocation route to a wider alcove inside the same sanctuary court. Case does not move; empty cradle must be built and tested first. Loose flagstone is bridged by a board in the plan. Reina rests; no lift begins.
+- Preserve Akira's medical restrictions, Reina's ankle strain, Kael's drained gauntlet, closed outer seal and fractionally raised inner latch. No new sound, power, Stone event, realm crossing, Veil clue or statue event.
