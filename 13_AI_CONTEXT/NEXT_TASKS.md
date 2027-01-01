@@ -1769,7 +1769,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Correct Chapter 086 voice-card contradiction; Amaya's line is self-directed.
 - [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
 
-**Next working batch:** Chapters 092–100. Chapter 092 onward is not currently present as active script files; develop sequentially from the roadmap and Chapter 091 end-state. Preserve the one-off Radiant Edge event, Akira's injury/NULL TRACE costs, and the next Amaya agency beat due within 6–8 chapters.
+**Completed:** Chapters 092–100 are now active assistant-authored CANON scripts with matching 16-field locks and visibility matrix. The next working batch is Chapters 101–109; follow the updated task list below.
 
 ## Chapters 092–100 closeout — 2027-01-01
 - [x] Create Chapters 092–100 as sequential 45-panel English master scripts under delegated creative authority.
