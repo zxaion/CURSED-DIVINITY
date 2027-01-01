@@ -190,3 +190,9 @@
 - The Quiet Country remains an independent community with its own policy, not a new subordinate faction.
 - The party's route debts, injuries, and evidence custody carry into Chapter 301.
 - The Veil Accord crisis has a traceable operational cause; it is not triggered by a random declaration of war.
+
+### CH221–230 continuity implementation note — 2027-01-02
+- The written scripts implement Arc B's community customs, record disputes, market scarcity, boundary maintenance, well disagreement, witness protection and broker contract pressure.
+- CH228's immediate witness-protection action is assigned to Aoi rather than Reina Ashford because Reina Ashford remains in the Human Realm with Miko and the sealed lunar case; Reina Kurose is reserved for her distinct debut in CH229. This is a continuity-preserving implementation of the roadmap beat, not a new Reina identity or faction connection.
+- CH224's Miko beat is a separate Human Realm intercut; Amaya's parallel action remains location-opaque.
+- CH230's party–broker consultation agreement is separate from the broker's pre-existing Reina Kurose service debt; the party does not assume that debt.
