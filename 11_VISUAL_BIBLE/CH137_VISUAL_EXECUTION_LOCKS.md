@@ -766,7 +766,7 @@
 
 **5. Composition / blocking:** Frame only the person/object required by the beat. Keep hands, relevant prop and action contact visible; preserve screen direction and clear silhouette. Use a cropped environmental cue or restrained negative space; do not lose the action's context.
 
-**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
+**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
 
 **7. Pose / action:** Capture only the instant stated in the script: Cut to Amaya's separate, unsynchronized work surface.. Specify correct hand and contact point from the described action; do not add gestures or simultaneous actions.
 
@@ -780,7 +780,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
-**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Cut to Amaya's separate, unsynchronized work surface. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
+**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Cut to Amaya's separate, unsynchronized work surface. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
 **14. Negative prompt / prohibitions:** No identity/outfit drift, extra characters, extra fingers, missing fingers, fused hands, altered props, unapproved symbols, text, lettering, speech balloons, logos, watermarks, decorative effects, new powers, or unsupported story information.
 
@@ -800,7 +800,7 @@
 
 **5. Composition / blocking:** Frame only the person/object required by the beat. Keep hands, relevant prop and action contact visible; preserve screen direction and clear silhouette. Use a cropped environmental cue or restrained negative space; do not lose the action's context.
 
-**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
+**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
 
 **7. Pose / action:** Capture only the instant stated in the script: Amaya lays the original lunar drawing beside a copied notation strip.. Specify correct hand and contact point from the described action; do not add gestures or simultaneous actions.
 
@@ -814,7 +814,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
-**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya lays the original lunar drawing beside a copied notation strip. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
+**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya lays the original lunar drawing beside a copied notation strip. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
 **14. Negative prompt / prohibitions:** No identity/outfit drift, extra characters, extra fingers, missing fingers, fused hands, altered props, unapproved symbols, text, lettering, speech balloons, logos, watermarks, decorative effects, new powers, or unsupported story information.
 
@@ -902,7 +902,7 @@
 
 **5. Composition / blocking:** Frame only the person/object required by the beat. Keep hands, relevant prop and action contact visible; preserve screen direction and clear silhouette. Use a cropped environmental cue or restrained negative space; do not lose the action's context.
 
-**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
+**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
 
 **7. Pose / action:** Capture only the instant stated in the script: Amaya removes the strip and places it with the rejected copies.. Specify correct hand and contact point from the described action; do not add gestures or simultaneous actions.
 
@@ -916,7 +916,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
-**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya removes the strip and places it with the rejected copies. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
+**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya removes the strip and places it with the rejected copies. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
 **14. Negative prompt / prohibitions:** No identity/outfit drift, extra characters, extra fingers, missing fingers, fused hands, altered props, unapproved symbols, text, lettering, speech balloons, logos, watermarks, decorative effects, new powers, or unsupported story information.
 
@@ -970,7 +970,7 @@
 
 **5. Composition / blocking:** Frame only the person/object required by the beat. Keep hands, relevant prop and action contact visible; preserve screen direction and clear silhouette. Use a cropped environmental cue or restrained negative space; do not lose the action's context.
 
-**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
+**6. Character identity / approved refs:** Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
 
 **7. Pose / action:** Capture only the instant stated in the script: Amaya folds the original drawing into its protective sleeve.. Specify correct hand and contact point from the described action; do not add gestures or simultaneous actions.
 
@@ -984,7 +984,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
-**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya folds the original drawing into its protective sleeve. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
+**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Amaya folds the original drawing into its protective sleeve. Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
 **14. Negative prompt / prohibitions:** No identity/outfit drift, extra characters, extra fingers, missing fingers, fused hands, altered props, unapproved symbols, text, lettering, speech balloons, logos, watermarks, decorative effects, new powers, or unsupported story information.
 
@@ -1548,7 +1548,7 @@
 
 **5. Composition / blocking:** Frame only the person/object required by the beat. Keep hands, relevant prop and action contact visible; preserve screen direction and clear silhouette. Show enough wall/floor landmarks to retain passage geography.
 
-**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`; Shiori: `New character/Shiori Amane.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
+**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; Shiori: `New character/Shiori Amane.png`. Match approved face, hair, eyes, proportions and canonical outfit exactly; no redesign. For Akira, use current black zip hoodie, white tee, black cargo joggers with narrow blue straps, black-white-blue high-tops.
 
 **7. Pose / action:** Capture only the instant stated in the script: Akira looks back once, then turns toward the route Shiori marked. ## End-state - The group escapes the immediate pursuit but loses its safe shelter and some supplies; Akira's attempted SOLARIUS response is stopped before output, while Amaya independently rejects a copied lunar notation that would compromise her original work. - No artwork approval, medical clearance, realm crossing or publication/release approval is implied. ## Production boundary The matching 16-field visual execution lock is stored separately under `11_VISUAL_BIBLE/CH137_VISUAL_EXECUTION_LOCKS.md`. Its presence does not imply artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval.. Specify correct hand and contact point from the described action; do not add gestures or simultaneous actions.
 
@@ -1562,7 +1562,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
-**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Akira looks back once, then turns toward the route Shiori marked. ## End-state - The group escapes the immediate pursuit but loses its safe shelter and some supplies; Akira's attempted SOLARIUS response is stopped before output, while Amaya independently rejects a copied lunar notation that would compromise her original work. - No artwork approval, medical clearance, realm crossing or publication/release approval is implied. ## Production boundary The matching 16-field visual execution lock is stored separately under `11_VISUAL_BIBLE/CH137_VISUAL_EXECUTION_LOCKS.md`. Its presence does not imply artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval. Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png`; Shiori: `New character/Shiori Amane.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
+**13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Akira looks back once, then turns toward the route Shiori marked. ## End-state - The group escapes the immediate pursuit but loses its safe shelter and some supplies; Akira's attempted SOLARIUS response is stopped before output, while Amaya independently rejects a copied lunar notation that would compromise her original work. - No artwork approval, medical clearance, realm crossing or publication/release approval is implied. ## Production boundary The matching 16-field visual execution lock is stored separately under `11_VISUAL_BIBLE/CH137_VISUAL_EXECUTION_LOCKS.md`. Its presence does not imply artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval. Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; Shiori: `New character/Shiori Amane.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
 **14. Negative prompt / prohibitions:** No identity/outfit drift, extra characters, extra fingers, missing fingers, fused hands, altered props, unapproved symbols, text, lettering, speech balloons, logos, watermarks, decorative effects, new powers, or unsupported story information.
 
