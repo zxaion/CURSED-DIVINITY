@@ -2165,3 +2165,12 @@
 ## 2027-01-01 — Chapter 002–003 visual-lock synchronization
 - Updated the affected 16-field locks to match the panel script: Chapter 002 P24–P26 door/helper continuity and P52 neutral sleeve; Chapter 003 P01/P19 shopping-list and refrigerator-note continuity, P36 food-container placement, and P46 observer sleeve.
 - Narrative panel counts and dialogue remain unchanged; Chapter 002 P01–P02 remain untouched.
+
+
+## 2027-01-02 — Chapters 179–180 visual production and TSUKUYOMI boundary
+- Preserved the 47-panel CH179 and 45-panel CH180 English-master scripts unchanged.
+- Added 16-field visual execution locks (752 and 720 fields), character visibility matrices (47 and 45 rows), and shared environment/effect continuity lock.
+- Audited both chapters: REVISI RINGAN for each; detailed six-question answers, three issues and three strengths recorded in CH171_180_STORY_AUDIT.md.
+- Added the first limited TSUKUYOMI manifestation boundaries to 05_POWER_SYSTEM/eidolon_system.md. The deeper source / inheritance mechanism and later mastery remain OPEN.
+- Recorded Amaya's next independent action in CH186 and flagged the 14-chapter gap from CH172 as longer than the 6–8 chapter target.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
