@@ -128,19 +128,19 @@ Kael looks toward deeper ridge
 smoke hides next marker.
 
 ### Panel 41
-Party approaches outer shelter under limited permission
+Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line.
 
 ### Panel 42
-no resident offers escort
+One resident resumes carrying water; the other watches the frame rather than the travelers.
 
 ### Panel 43
-no one promises help finding Amaya.
+Kael looks back toward them, waiting. Neither resident moves to join the group.
 
 ### Panel 44
-Residents return to carrying water while the group approaches the outer shelter under limited permission.
+Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable.
 
 ### Panel 45
-The cadence marker remains farther inward; no resident promises help finding Amaya.
+The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
 
 ## End-state
 - The group reaches the outer boundary of an inhabited region and receives limited permission to approach its outer shelter; no settlement entry or escort is granted.
