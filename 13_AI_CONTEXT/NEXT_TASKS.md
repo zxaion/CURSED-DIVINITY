@@ -2200,3 +2200,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Reina's ankle strain and Kael's drained gauntlet persist.
 - CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal or realm crossing.
 - Verify source SHAs, exact character refs and existing locks before visual synchronization. No artwork or publication approval implied.
+
+
+## Immediate next batch — CH195–196
+- [ ] Audit CH195 — The Empty Cradle and CH196 — The First Lift against CH194 setup and CH197 continuation.
+- [ ] Preserve the empty cradle test before case approach; verify each assigned corner, seal observer, route caller and stop condition.
+- [ ] No case lift / movement before the scripted test passes; preserve the sealed outer seal and fractionally raised inner latch.
+- [ ] Maintain Akira's medical restriction, Reina's ankle strain, Kael's drained gauntlet and CH176 Dream Eater exit-mechanic defect.
+- [ ] Produce six-question audits, 16-field visual locks, visibility matrices and synchronized continuity / state records.
