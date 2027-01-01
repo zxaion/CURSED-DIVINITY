@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 56
+**Narrative panel count:** 53
 
 ## Panel-by-panel production script
 
@@ -164,15 +164,6 @@ The group moves away from the panel. No one tries to retrieve the page.
 Aoi keeps the reference number separate from the Cinder office heading.
 
 ### Panel 53
-Akira looks once at the phrase "Variation is not corruption."
-
-### Panel 54
-He turns away before the page disappears behind the panel.
-
-### Panel 55
-The bent hinge settles into place. The hidden objection remains inside.
-
-### Panel 56
 The party leaves the station's public hall with a reason for Astaroth's opposition, but not an excuse for his later coercion.
 
 ## End-state
