@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -14,7 +14,7 @@ The owner delegated story creation and all remaining development phases to the a
 - [ ] Keep adaptation-only titles, characters/roles, scene structures, and screenplay material outside the main `09_EPISODES/` chapter sequence and outside the 700-chapter count.
 
 ## Fixed series requirement
-- Episode length: **45–70 narrative panels inclusive**. Select each chapter's exact count based on story and pacing; 50 is not a target or quota. Never pad scenes to reach a number or compress a chapter below what its dramatic structure needs.
+- Episode length: **at least 50 narrative panels**; current operating range is 50–70. Exact counts must vary chapter to chapter and follow story pacing. Never pad scenes to reach a number; every panel must add a distinct visual, emotional, informational, or causal beat.
 - Existing 50-panel chapters remain valid; do not revise them solely to alter panel count. Count story panels separately from visual-execution entries and prompts.
 
 - Main narrative target: **700 numbered chapters (001–700)**.
@@ -2410,3 +2410,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 2. Build and verify matching 16-field visual execution locks and a 450-row character visibility matrix for CH221–230, using the approved Batch 09 sheets for Aoi Akane and Shiori Amane and existing exact references for recurring cast.
 3. Synchronize the character-state ledger, continuity log, current state, chapter status index and production records.
 4. Continue with CH231–240 in Arc B, preserving the Quiet Country's internal disagreement and the limits established by CH221–230.
+
+
+## Saga IV — detailed scripting continuation (2027-01-02)
+- [x] Verify CH221–230 narrative panel counts: 52, 54, 51, 56, 53, 55, 52, 58, 51, 57 (all sequential; variable and at least 50).
+- [x] Create CH231–240 script files against the Saga IV roadmap beats.
+- [ ] Replace any placeholder-level panel beats in CH231–240 with fully staged, character-specific drawable scenes before marking the batch production-ready.
+- [ ] Run a full continuity and character-voice pass across CH231–240, including the Quiet Country's limited permissions and the Shadow Guild-style attribution boundary.
+- [ ] Continue with CH241–250 only after CH231–240's scene-level pass is complete.
