@@ -207,3 +207,58 @@
 - CH157 is the next operation, but no ritual outcome or consent is pre-confirmed by CH155–156.
 - No Veil clue, statue event, special-character clue, new identity, route, destination or Amaya location is introduced.
 - **No story/dialogue changes made.** Verdicts reflect visual execution risks; source scripts remain CANON and unchanged.
+
+## Pair-level review — CH157–158 (2027-01-02)
+
+### CH157 — The Bloodline's Secret
+**Verdict: REVISI RINGAN.** The operation's three components are distinguishable and the Bound Witness's resistance is visible, but the reader needs clean visual separation between registration, coercion and Amaya's observation.
+
+1. **What does Amaya want?** Amaya wants to identify which part of the threshold relation is unstable before deciding whether to intervene (P14–18, P28–30, P41–49).
+2. **What or who blocks her?** Astaroth orders her to observe without interference, while Iseult enforces the Covenant clause against the resisting Bound Witness (P10–17, P25–35).
+3. **What choice does she make, and what does it cost?** She chooses to wait rather than intervene prematurely, accepting the risk that the forced operation will advance while she measures the moving boundary (P41–49); no immediate physical cost is confirmed in this chapter.
+4. **What changes by the end?** All three components are recognized, but the Covenant phase remains unstable; Amaya identifies a narrow opening and the next pulse's early arrival, without intervening yet (P19–29, P41–49).
+5. **What moment will readers remember?** The Bound Witness finally raises their eyes while still resisting, and the third mark flickers (P32–36).
+6. **Why continue to the next chapter?** Amaya has isolated a narrow opening and a phase boundary to target, while the operation remains poised to continue (P41–49; CH158 P01–13).
+
+**Three largest issues**
+- **P05–09:** The detained participant, supplied lived Memory and True Name reference are introduced close together. **Impact:** readers may assume they are the same person or that the participant supplies all three components. **Fix:** preserve separate visual cues and avoid showing a readable name or implying that the detained participant is automatically the Bound Witness or Memory source.
+- **P19–23:** Three registered components could look like three interchangeable marks. **Impact:** the ritual's logic becomes decorative rather than legible. **Fix:** differentiate the three registration intervals and keep the Memory, True Name reference and Soul Covenant conceptually separate; do not invent three physical tokens.
+- **P32–35:** The Witness's frightened but deliberate expression and physical resistance are crucial. **Impact:** a neutral or compliant pose could imply consent. **Fix:** maintain a rigid stance, fixed gaze shifting upward, and movement against Iseult's instruction; no voluntary gesture.
+
+**Three strengths to preserve**
+- **P14–18:** Amaya reads the spacing and identifies the misalignment before acting.
+- **P23–27:** Meridia distinguishes identity verification from consent, and the Witness resists the forced action.
+- **P41–49:** Amaya chooses observation over a premature intervention and finds the narrow opening through pulse timing.
+
+### CH158 — A Voice from the Past
+**Verdict: REVISI RINGAN.** Amaya makes a consequential intervention with a bounded target and immediate cost; the separate voice-like impression adds mystery but must remain causally unresolved.
+
+1. **What does Amaya want?** Amaya wants to constrain the threshold boundary phase without targeting or severing the Covenant itself (P05–13).
+2. **What or who blocks her?** Astaroth orders her to stabilize the alignment, Iseult's repeated clause keeps pressuring the resisting Witness, and Amaya's own lunar precision degrades after the intervention (P11–24).
+3. **What choice does she make, and what does it cost?** She refuses Astaroth's instruction and uses Lunar Authority to constrain the threshold boundary phase; her lunar perception blurs and she cannot repeat the intervention during the confrontation (P11–18, P24, P45).
+4. **What changes by the end?** The sequence stalls before Threshold Opening, but all three components remain registered and the Bound Witness remains bound; Amaya returns to her room with disrupted precision and an unidentified impression (P19–29, P30–45).
+5. **What moment will readers remember?** The three marks remain present while the Covenant phase can no longer pass as stable alignment, followed by the sharp pulse and Amaya's blurred perception (P13–19).
+6. **Why continue to the next chapter?** The operation is unfinished, the Witness's fate is unresolved, and the faint voice-like impression has no identifiable words or source (P34–45; CH159 P01 onward).
+
+**Three largest issues**
+- **P13–19:** The phase intervention is conceptually dense. **Impact:** readers may mistake it for destroying a component or rewriting the Covenant. **Fix:** show all three marks still present while only their alignment relation changes; the sequence stalls before the threshold opens.
+- **P30–39:** The voice-like impression passes through a separate lunar relic, but the relic is not visually defined. **Impact:** the image may accidentally turn it into the Moonveil Pendant or reveal an identifiable speaker. **Fix:** use a minimal, non-identifying prop cue; no visible message, voice text, playback interface or source reveal.
+- **P40–45:** The returning vibration and final statement can be read as a second intervention or an established ability cooldown. **Impact:** the reader may infer a universal duration or permanent incapacity. **Fix:** frame the limit as inability to repeat the intervention during this confrontation only; do not assign a recovery period or general cooldown.
+
+**Three strengths to preserve**
+- **P05–13:** Amaya identifies the correct target—the threshold boundary rather than the Covenant—and acts against Astaroth's order.
+- **P14–24:** The intervention stalls progression without freeing the Witness or erasing registered components; the precision cost is immediate and concrete.
+- **P30–45:** The aftermath returns to Amaya's private investigation and ends with uncertainty rather than a convenient answer.
+
+### Shared continuity / production check
+- CH157 has 49 narrative panels; CH158 has 45. Both satisfy the 45–70-panel chapter requirement.
+- Matching visual locks contain 49 × 16 = 784 fields and 45 × 16 = 720 fields; visibility matrices contain 49 and 45 script-derived rows.
+- The three ritual components remain separate: supplied lived Memory, True Name reference and Soul Covenant. A recognized reference is not consent.
+- The CH155 unidentified partition participant is not the CH157 Bound Witness and is not the Memory component participant. Edmund's CH155 mentor-memory offering is also distinct from CH157's supplied lived Memory.
+- The Bound Witness resists Iseult's forced Covenant action. The face remains withheld; no name, protected person's identity, age, gender, faction or relationship is revealed.
+- CH157 does not open the threshold or produce a manifestation. Amaya observes and measures; she does not intervene yet.
+- CH158's Lunar Authority intervention targets the threshold boundary phase only. All three marks remain; progression stalls before Threshold Opening; no manifestation occurs; the Witness remains bound. The Covenant is not severed and no component is removed.
+- Amaya's precision is disrupted and she cannot intervene a second time during this confrontation. No universal cooldown or recovery period is established.
+- The CH158 voice-like impression passes through a separate lunar relic, not Moonveil Pendant playback. No clear words, identifiable speaker, source or location are established.
+- No new ability beyond the already established Lunar Authority intervention is added. No Veil clue, statue event, special-character clue, Amaya location, facility route or captor identity is revealed.
+- English-master scripts remain unchanged. No artwork or publication approval is implied.
