@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** E — The Cost of Return  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 51
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
@@ -160,17 +160,30 @@ Akira looks at the blank destination signature field.
 ### Panel 51
 The ridge marker goes dark. The next window is uncertain.
 
+### Panel 52
+Cut to an unidentified room. A narrow pulse crosses the wall and fades before reaching the corner.
+
+### Panel 53
+Amaya counts the interval against the marks on her folded register fragment.
+
+### Panel 54
+She writes the interval on a loose strip, then hides it with the concealed original.
+
+### Panel 55
+The next pulse comes sooner. Amaya turns the working copy face down and waits.
+
 ## End-state
 - A natural Threshold Window appears above the ridge marker but narrows rapidly; its next opening and duration are unknown.
 - The old temporary anchor signature is no longer stable, and the portable frame's flexed lower brace cannot serve as a replacement.
 - The party has the original sanctuary destination reference, but it needs live confirmation; no complete route is assembled.
 - A fixed stone base is identified as a candidate origin anchor, not yet verified.
+- Amaya independently records a changing pulse interval in an unidentified room, eight chapters after CH273. She conceals the note with her original; no location, captor, route, destination or recipient is revealed.
 - No realm crossing occurs and no one attempts to force the narrowing window.
 - Akira remains medically restricted with delayed right-hand fine control; no power use occurs.
 - Kael's gauntlet remains drained and the portable frame remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH282 weighs a safer, evidence-poor return route against a dangerous attempt to reach the missing archive custody path.
+- CH282 weighs a safer, evidence-poor return route against a dangerous attempt to reach the missing archive custody path. Amaya's CH281 intercut advances her independent thread eight chapters after CH273 without identifying her location.
 - The candidate fixed stone base requires verification before it can be used as an Origin Anchor.
 - The destination signature and Threshold Window remain incomplete.
