@@ -1,6 +1,6 @@
 # CH097 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_097_the_solar_test.md` — SHA `504009d11b11480fd4c2dbb52906c068804b8bef`
+**Source master:** `09_EPISODES/chapter_097_the_solar_test.md` — SHA `0644a5e373704236343d345303946f5a0dd3e66f`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Power boundary:** No visible output, no repeat Radiant Edge, no Solar Armor, healing, flight or combat. Akira's injuries remain unresolved.
@@ -507,23 +507,23 @@
 16. **QC acceptance criteria:** Exact beat/dialogue; correct sheet paths; anonymous medical roles; correct injury and prop continuity; justified BG; no visible output or text.
 
 ### CH097-P26
-1. **Panel ID and story beat:** CH097-P26. **SERAPHINE:** That's awareness of an onset. It isn't control.
+1. **Panel ID and story beat:** CH097-P26. **SERAPHINE:** You felt it begin. We still don't know if you can stop it.
 2. **Scroll function and format:** Tall anchor, approx. 4:5.
 3. **Location and time:** Arcane Academy medical observation room; time not specified. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Close-up/insert on hand, sensor or face. Preserve axis.
 5. **Composition and blocking:** Foreground: passive sensor, sheet or hand only where named. Midground: Seraphine in source-described positions. Background: one stable medical cue. Background level: **BG-1**. Reason: emphasize reaction or instrument. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded equipment.
 6. **Character identity and appearance:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Physician and nurse remain anonymous
 
-7. **Pose and action:** **SERAPHINE:** That's awareness of an onset. It isn't control. One instant only; no added movement or contact.
+7. **Pose and action:** **SERAPHINE:** You felt it begin. We still don't know if you can stop it. One instant only; no added movement or contact.
 8. **Expression and performance:** Source-accurate; specific gaze and hand tension, no triumph or dramatic power pose.
 9. **Environment and props:** Passive thermal sensor, monitor, sheet, bed and restriction sheet only when named.
 10. **Lighting and palette:** Neutral medical practical lighting; no visible gold glow.
 11. **Motion and effects:** NONE except source-described tremor or passive thermal trace.
-12. **Dialogue / narration / SFX:** SERAPHINE: “That's awareness of an onset. It isn't control.” Lettering added separately; no text in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language, vertical Webtoon paneling, strong lineart and controlled painterly shading. Depict exactly: **SERAPHINE:** That's awareness of an onset. It isn't control. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Medical room text-locked. Background BG-1. Preserve injury, props, pose and acting. No lettering, balloons, readable incidental text, logos or watermark.
+12. **Dialogue / narration / SFX:** SERAPHINE: “You felt it begin. We still don't know if you can stop it.” Lettering added separately; no text in artwork.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language, vertical Webtoon paneling, strong lineart and controlled painterly shading. Depict exactly: **SERAPHINE:** You felt it begin. We still don't know if you can stop it. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Medical room text-locked. Background BG-1. Preserve injury, props, pose and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, extra staff identity, visible power output, Radiant Edge, armor, weapon, healing, flight, combat or text.
-15. **Continuity handoff:** Previous: Chapter 091 single output; Chapter 092 heat risk; Chapter 096 unclassified status. Current: **SERAPHINE:** That's awareness of an onset. It isn't control. Next: next source panel only. Preserve injuries, no repeat output.
+15. **Continuity handoff:** Previous: Chapter 091 single output; Chapter 092 heat risk; Chapter 096 unclassified status. Current: **SERAPHINE:** You felt it begin. We still don't know if you can stop it. Next: next source panel only. Preserve injuries, no repeat output.
 16. **QC acceptance criteria:** Exact beat/dialogue; correct sheet paths; anonymous medical roles; correct injury and prop continuity; justified BG; no visible output or text.
 
 ### CH097-P27
