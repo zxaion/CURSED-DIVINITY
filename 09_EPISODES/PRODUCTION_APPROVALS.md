@@ -118,7 +118,7 @@
 - **Story scope:** Black Seraphim pursuit; Varkesh's bounded energy-drain demonstration; Akira's consequential route error; Reina and Kael's defensive retreat; Amaya's separate rejection of an unreliable lunar copy; collapse of the lower archive route; partial lunar notation and bounded Tsukuyomi family-line confirmation.
 - **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS output, new transformation, realm crossing or deeper-chamber breach. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Kaito is not confirmed as the attackers' informant.
 - **Visual specification:** CH131–136 each have 46 sequential narrative panels and matching 16-field locks (736 fields each). Character visibility matrices cover CH131–132, CH133–134 and CH135–136 (92 panel rows per pair). CH133–136 environment continuity is text-locked only; no approved environment artwork is available.
-- **Voice guidance:** Voice-card files exist for CH131–132, CH133–134 and CH135–136. CH137–138 now have 46-panel sequential scripts, matching 16-field locks (736 fields each), and individual visibility matrices (46 rows each). CH139–140 visual locks and matrices remain pending; CH139 contains duplicate P45 metadata that is scheduled for normalization.
+- **Voice guidance:** Voice-card files exist for CH131–132, CH133–134 and CH135–136. CH137–138 now have 46-panel sequential scripts, matching 16-field locks (736 fields each), and individual visibility matrices (46 rows each). CH139 and CH140 now have sequential scripts, matching 16-field visual locks and individual visibility matrices. CH139's duplicate P45 heading was normalized to P46.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
 
 
@@ -221,3 +221,11 @@
 - **Supporting assets:** `CH137-138_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment art is available. `CH137-138_CHARACTER_VOICE_CARDS.md` confirms existing character voice guidance; no new speaking identity.
 - **Approval boundary:** No artwork, lettering/layout, rendered visual QC, archival, chapter completion or publication/release approval is implied.
 - **Range count correction:** CH131–139 each currently contain 46 narrative panel blocks; CH140 contains 47. Total = 461. CH139's duplicate P45 label remains a metadata defect to normalize in its own batch.
+
+
+## Chapters 139–140 — visual production synchronization (2027-01-01)
+- **Written status:** CH139 remains assistant-authored CANON; its duplicate final P45 heading was normalized to P46 and its narrative panel count header corrected to 46. CH140 remains 47 sequential narrative panels. No story beat, dialogue, narration or SFX was changed.
+- **Range count:** CH131–139 each contain 46 narrative panel blocks; CH140 contains 47. Verified total: 461 panels.
+- **Visual specification:** `11_VISUAL_BIBLE/CH139_VISUAL_EXECUTION_LOCKS.md` contains 46 × 16 = 736 fields; `CH140_VISUAL_EXECUTION_LOCKS.md` contains 47 × 16 = 752 fields. Both record the exact source script blob SHA. Individual visibility matrices contain 46 and 47 panel rows respectively.
+- **Supporting assets:** `CH139-140_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment art is available. `CH139-140_CHARACTER_VOICE_CARDS.md` confirms existing character voice guidance remains sufficient.
+- **Approval boundary:** No artwork, lettering/layout, rendered visual QC, binary archival, chapter completion or publication/release approval is implied. Visibility matrices remain script-derived crop candidates pending visual verification.
