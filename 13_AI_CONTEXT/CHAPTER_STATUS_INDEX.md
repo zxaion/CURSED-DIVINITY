@@ -599,3 +599,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH204 crossing requires three separate conditions; arrival zone separates travelers but no one vanishes; no return route or time displacement.
 - Akira's permission is noncombat-only, not medical clearance. Reina remains behind with Miko and sealed case.
 - Artwork / lettering / final QC / archival / chapter completion / publication pending.
+
+
+## Latest production checkpoint — CH205–206 (2027-01-02)
+| Chapter | Title | Panels | Audit | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---:|---|---|---|---|
+| 205 | Air That Remembers | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+| 206 | A Mark In The Dark | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+- English-master scripts unchanged; exact source SHAs embedded in locks.
+- CH205 haze and brief perception effects remain local observations; no new power or cause.
+- CH206 relay mark is physical but function unverified; no personal signature, source identity or reliable destination.
+- Akira remains medically restricted; Kael's gauntlet remains drained. Aoi / Shiori / Abyss environment references are text-lock only.
+- Artwork / lettering / final QC / archival / chapter completion / publication pending.
