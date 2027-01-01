@@ -2,177 +2,177 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
 ### Panel 01
-A cursed entity arrives at the settlement boundary and asks for protection from pursuers.
+A bell rings once at the outer gate. A figure stands beyond the boundary stones, one hand raised.
 
 ### Panel 02
-The next step is negotiated in front of the people who will bear its consequences.
+The keeper steps out of the shelter. **KEEPER:** "State your request from there."
 
 ### Panel 03
-The result is limited; the group records only what they can directly support.
+The figure lowers its hand. Its coat is torn at the hem, and dark dust clings to one sleeve.
 
 ### Panel 04
-A character makes a small choice that costs time, comfort, or credibility.
+**VISITOR:** "I need shelter until the road clears."
 
 ### Panel 05
-The scene shifts to the person most affected by the decision.
+A resident behind the keeper recognizes the figure's cursed mark and backs away.
 
 ### Panel 06
-The visible consequence forces the group to revise its plan.
+**RESIDENT:** "Close the gate."
 
 ### Panel 07
-A close view catches the small physical detail before anyone comments.
+The visitor doesn't move closer. **VISITOR:** "I haven't crossed."
 
 ### Panel 08
-One member of the group challenges the assumption behind the last observation.
+The keeper looks at the resident. **KEEPER:** "I can see that."
 
 ### Panel 09
-A local resident interrupts with a practical concern that changes the immediate task.
+Shiori and Aoi arrive from the work yard. Kael stays near the shelter door.
 
 ### Panel 10
-The action is tested against the actual material, and the first attempt does not work.
+Akira watches from inside, seated with his forearm supported. He cannot see the visitor's face clearly.
 
 ### Panel 11
-A pause exposes a disagreement the group had been avoiding.
+**SHIORI:** "What happened on the road?"
 
 ### Panel 12
-The next step is negotiated in front of the people who will bear its consequences.
+**VISITOR:** "Someone followed me. I lost them at the dry channel."
 
 ### Panel 13
-The result is limited; the group records only what they can directly support.
+The resident points at the visitor's sleeve. **RESIDENT:** "That mark brings trouble."
 
 ### Panel 14
-A character makes a small choice that costs time, comfort, or credibility.
+The visitor glances down. **VISITOR:** "It was there before I came."
 
 ### Panel 15
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "That doesn't answer whether you brought anyone here."
 
 ### Panel 16
-The visible consequence forces the group to revise its plan.
+**VISITOR:** "I don't know if they saw the gate."
 
 ### Panel 17
-A close view catches the small physical detail before anyone comments.
+The keeper signals for the outer bell to remain silent. No second warning is sent.
 
 ### Panel 18
-One member of the group challenges the assumption behind the last observation.
+Aoi asks whether the visitor will accept a boundary check. **AOI:** "No weapons drawn. No crossing until it's done."
 
 ### Panel 19
-A local resident interrupts with a practical concern that changes the immediate task.
+**VISITOR:** "Do it."
 
 ### Panel 20
-The action is tested against the actual material, and the first attempt does not work.
+The keeper places a shallow tray between the stones. A line of pale grit marks its center.
 
 ### Panel 21
-A pause exposes a disagreement the group had been avoiding.
+The visitor steps only to the outer edge and holds both hands open.
 
 ### Panel 22
-The next step is negotiated in front of the people who will bear its consequences.
+The grit remains still. The keeper watches the visitor's shadow rather than the mark on the sleeve.
 
 ### Panel 23
-The result is limited; the group records only what they can directly support.
+Kael leans toward Shiori. **KAEL:** "That check tells us what it tells us. Nothing more."
 
 ### Panel 24
-A character makes a small choice that costs time, comfort, or credibility.
+Shiori nods. **SHIORI:** "Then we don't pretend it answered the rest."
 
 ### Panel 25
-The scene shifts to the person most affected by the decision.
+The resident shakes their head. **RESIDENT:** "We've sheltered strangers before."
 
 ### Panel 26
-The visible consequence forces the group to revise its plan.
+**KEEPER:** "And we've refused them. Both choices cost us."
 
 ### Panel 27
-A close view catches the small physical detail before anyone comments.
+The visitor looks past the gate toward the settlement roofs. **VISITOR:** "I can leave if you say no."
 
 ### Panel 28
-One member of the group challenges the assumption behind the last observation.
+**RESIDENT:** "You say that now."
 
 ### Panel 29
-A local resident interrupts with a practical concern that changes the immediate task.
+The visitor lowers their hands. **VISITOR:** "Then keep the gate shut."
 
 ### Panel 30
-The action is tested against the actual material, and the first attempt does not work.
+Aoi notices a small wrapped parcel tucked inside the visitor's coat. The visitor shields it at once.
 
 ### Panel 31
-A pause exposes a disagreement the group had been avoiding.
+**AOI:** "What's in the wrapping?"
 
 ### Panel 32
-The next step is negotiated in front of the people who will bear its consequences.
+**VISITOR:** "Mine."
 
 ### Panel 33
-The result is limited; the group records only what they can directly support.
+**AOI:** "I didn't ask to take it."
 
 ### Panel 34
-A character makes a small choice that costs time, comfort, or credibility.
+The visitor's grip loosens, but the parcel stays hidden.
 
 ### Panel 35
-The scene shifts to the person most affected by the decision.
+The keeper asks whether the pursuers know the visitor's name. **VISITOR:** "They know my face."
 
 ### Panel 36
-The visible consequence forces the group to revise its plan.
+**KEEPER:** "Then a roof here puts every resident in their path."
 
 ### Panel 37
-A close view catches the small physical detail before anyone comments.
+The resident steps beside the keeper. **RESIDENT:** "No roof. Send them on."
 
 ### Panel 38
-One member of the group challenges the assumption behind the last observation.
+Another resident, carrying a water jug, stops at the gate. **SECOND RESIDENT:** "The outer lane is unsafe after dark."
 
 ### Panel 39
-A local resident interrupts with a practical concern that changes the immediate task.
+**RESIDENT:** "So is letting that thing in."
 
 ### Panel 40
-The action is tested against the actual material, and the first attempt does not work.
+The visitor turns away from the argument and faces the road. **VISITOR:** "I can wait outside."
 
 ### Panel 41
-A pause exposes a disagreement the group had been avoiding.
+Kael studies the boundary stones. **KAEL:** "If they followed the channel, the gate isn't the only approach."
 
 ### Panel 42
-The next step is negotiated in front of the people who will bear its consequences.
+The keeper looks sharply at him. **KEEPER:** "You saw someone?"
 
 ### Panel 43
-The result is limited; the group records only what they can directly support.
+**KAEL:** "No. I saw a route they could use. That's all."
 
 ### Panel 44
-A character makes a small choice that costs time, comfort, or credibility.
+The keeper orders two residents to watch the channel from inside the boundary. Nobody is sent after the pursuers.
 
 ### Panel 45
-The scene shifts to the person most affected by the decision.
+Shiori asks the visitor to remain beyond the line and keep the parcel concealed. The visitor agrees.
 
 ### Panel 46
-The visible consequence forces the group to revise its plan.
+Aoi places a covered cup of water on the outer stone, then withdraws her hand.
 
 ### Panel 47
-A close view catches the small physical detail before anyone comments.
+The visitor waits until she steps back before taking it.
 
 ### Panel 48
-One member of the group challenges the assumption behind the last observation.
+The resident watches the cup change hands, jaw clenched. **RESIDENT:** "This is how it starts."
 
 ### Panel 49
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper doesn't answer. He moves one lantern to illuminate the outside stones.
 
 ### Panel 50
-The action is tested against the actual material, and the first attempt does not work.
+The gate closes. The visitor remains beyond the boundary, holding the cup and the wrapped parcel.
 
 ### Panel 51
-The visitor stays beyond the boundary line as the gate closes.
+From the shelter, Akira watches the lantern's light stop at the visitor's feet. No one has agreed to let them in.
 
 ## End-state
-- A cursed entity arrives at the settlement boundary and asks for protection from pursuers.
-- Residents split between immediate refusal and temporary shelter; fear is grounded in past harm, not irrational prejudice.
-- The entity submits to a visible boundary check and accepts restrictions.
-- Akira notices the entity protects a small wrapped object but does not assume its meaning.
-- The chapter ends with the entity choosing to remain outside the gate until the vote.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- An unnamed cursed entity requests temporary protection from unknown pursuers and remains outside the Quiet Country boundary.
+- The entity accepts a limited visible boundary check and does not attempt to cross.
+- The check is not treated as proof of harmlessness, truthfulness, identity, or absence of pursuers.
+- Residents disagree about shelter; the keeper has not authorized entry or made a final decision.
+- The visitor keeps a small wrapped parcel concealed; its contents and purpose remain unknown.
+- The party does not pursue the alleged pursuers or claim that they have been confirmed nearby.
+- Akira remains medically restricted; Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- CH234 follows the visitor's continued presence outside the gate and begins to reveal their immediate personal objective without resolving the settlement's trust dispute.
+- The boundary check is a local procedure with limited meaning; it does not become a universal supernatural detector.
+- The wrapped parcel remains in the visitor's possession.
+- The settlement's disagreement remains active; no unanimous welcome or expulsion has occurred.
