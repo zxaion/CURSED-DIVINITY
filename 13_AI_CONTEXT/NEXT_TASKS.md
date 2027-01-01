@@ -2249,7 +2249,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Preserved English-master scripts unchanged and embedded exact source blob SHAs in both 16-field visual locks.
 - [x] Added 16-field visual locks: CH201 752 fields; CH202 736 fields.
 - [x] Added script-derived visibility matrices: 47 and 46 rows.
-- [x] Added shared environment / instrument / route continuity lock; no verified sanctuary image reference was available, so statue-place imagery is explicitly excluded.
+- [x] Added shared environment / instrument / route continuity lock; no verified approved sanctuary-court image reference was identified in the inspected environment folders, so statue-place imagery is explicitly excluded.
 - [x] Appended six-question audits, three principal issues and three strengths per chapter to CH201_210_STORY_AUDIT.md.
 - [x] Synchronized character-state ledger, continuity log, current state, next tasks, chapter status index, production approvals and changelog.
 - CH201 repeated notation remains route evidence only; source unknown; no personal signal or locator.
