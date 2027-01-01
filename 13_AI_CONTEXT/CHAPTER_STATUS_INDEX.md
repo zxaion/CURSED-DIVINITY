@@ -476,3 +476,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Akira remains medically restricted; Reina's ankle strain persists. No power activation, medical clearance or combat.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
 - **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
+
+
+## Verified repository update — Chapters 173–174 (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 173 | The Dream Eater | Existing assistant-authored CANON; unchanged | 48 | Complete — 48 × 16 = 768 fields | Complete — 48 rows | Pending |
+| 174 | The False Reality | Existing assistant-authored CANON; unchanged | 46 | Complete — 46 × 16 = 736 fields | Complete — 46 rows | Pending |
+- Pair audit: REVISI RINGAN for both; see `CH171_180_STORY_AUDIT.md`.
+- Shared environment/effect lock: `CH173-174_ENVIRONMENT_CONTINUITY_LOCK.md`.
+- Avelune's Dream Eater remains a bounded sensory overlay with reflective sightline + three-note resonance; faction OPEN. CH174 scenes are not physical travel or reality changes.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
