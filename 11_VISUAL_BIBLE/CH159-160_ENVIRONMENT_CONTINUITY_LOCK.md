@@ -26,3 +26,6 @@
 - No NULL GENESIS, SOLARIUS, TSUKUYOMI, awakening, healing or medical clearance.
 - No Veil, statue, special-character clue, new faction, named facility or realm crossing.
 - No embedded text in generated art; all lettering is separate.
+
+## CH159 exterior transition
+- CH159 P49–P50 move immediately outside the temporary staging point as the route team prepares to move. Treat this as an exterior edge only; do not design a named facility facade, street, city landmark or destination. Preserve the team's established screen direction from the interior. P51 is an emotional closing beat and does not establish a new location.
