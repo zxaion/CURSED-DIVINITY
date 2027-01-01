@@ -116,7 +116,7 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. Two residents remain anonymous and unnamed.
 7. **Pose / action:** they stop when they see the party and portable frame.;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
+9. **Environment / props:** portable anchor frame and the residents' water containers; keep both sides of the marked line distinct.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -566,7 +566,7 @@
 6. **Identity / references:** Two anonymous residents; preserve generic, unnamed designs and do not assign faction, species, rank or motive.
 7. **Pose / action:** residents return to carrying water.;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
+9. **Environment / props:** the two residents' water containers and the established outer-wall work area; no new tools or objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
