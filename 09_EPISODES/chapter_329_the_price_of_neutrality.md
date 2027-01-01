@@ -158,19 +158,24 @@ The clerk or keeper brings the relevant page forward: The party loses private pa
 The exchange changes the terms of the discussion: The party loses private passage; the local closure review remains open.
 
 ### Panel 51
-The courier's receipt is attached to the refusal, but the seal's issuer remains unverified.
+Elsewhere, in an unidentified room, Amaya receives a narrow strip slipped beneath a door.
+
 
 ### Panel 52
-Akira asks Reina to continue the resident review without using his name as leverage.
+She compares its pulse interval with the working scrap she hid separately; the new mark does not align.
+
 
 ### Panel 53
-Renji asks the clerk to preserve the exact silence clause.
+Amaya folds the strip inward, keeping the two measurements apart instead of correcting either one.
+
 
 ### Panel 54
-The clerk confirms the clause will be attached to the minutes.
+She moves the working scrap to a third seam and leaves the new strip where it can be found.
+
 
 ### Panel 55
-The courier does not return.
+Before returning to her task, she checks that the older original remains concealed and untouched.
+
 
 ## End-state
 - The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
