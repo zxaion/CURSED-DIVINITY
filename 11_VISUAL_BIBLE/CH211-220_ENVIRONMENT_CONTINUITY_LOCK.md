@@ -30,7 +30,7 @@
 - Akira uses his left hand for the CH212 cloth, CH216 writing attempt and CH218 landing / frame catch where specified. Do not swap hands.
 - Kael's gauntlet remains drained; all frame / stone work is ordinary leverage and handling.
 - Amaya's CH216 P43–45 intercut: working comparison copy is torn and dissolved in separate water cups; the measurements are lost. The concealed original remains. No location, captor, route, destination or recipient is revealed. Astaroth is referenced as waiting; do not invent a visible Astaroth staging or location.
-- Shiori and Aoi: text-lock only; no matching sheets found in inspected BATCH_01–08 folders. Do not fabricate face / outfit references.
+- Shiori Amane and Aoi Akane use their approved Batch 09 character sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`. Preserve those supplied identities and outfits; do not substitute generic or invented designs.
 - CH215 watcher, CH217 far-side figure, CH218 anchor custodian, CH219–220 residents remain unnamed and unidentified. Do not give them shared faction symbols, matching uniforms or invented social hierarchy.
 - CH219 child replaces one loose pebble in the boundary groove. This is ordinary maintenance, not activation.
 - CH220 Kael catches a loose stone and waits for the resident's gesture before returning it. Resident adjusts the base; Kael replaces the stone; the small repair is accepted. Do not turn this into an invitation or alliance.
