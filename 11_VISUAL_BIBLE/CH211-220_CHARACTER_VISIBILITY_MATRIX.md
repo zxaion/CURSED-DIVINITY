@@ -269,7 +269,7 @@
 | CH216 P37 | Akira | Akira: "We leave the tripod. We don't leave the record." | Abyss ridge / Amaya intercut |
 | CH216 P38 | Aoi | Aoi seals the evidence | Abyss ridge / Amaya intercut |
 | CH216 P39 | Kael | Kael sets aside scrap. | Abyss ridge / Amaya intercut |
-| CH216 P40 | Object / action insert; character visibility not explicit | Group takes lighter frame and evidence | Abyss ridge / Amaya intercut |
+| CH216 P40 | Akira, Kael, Shiori, Aoi | The four-person group gathers the lighter frame, route map and sealed evidence; the tripod is left behind | Abyss ridge |
 | CH216 P41 | Object / action insert; character visibility not explicit | no one claims the route is cleared | Abyss ridge / Amaya intercut |
 | CH216 P42 | Object / action insert; character visibility not explicit | next marker remains ahead. | Abyss ridge / Amaya intercut |
 | CH216 P43 | Amaya | Amaya compares the working copy with the concealed original, then tears the working copy across the altered interval. | Abyss ridge / Amaya intercut |
