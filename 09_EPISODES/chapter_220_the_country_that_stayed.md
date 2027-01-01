@@ -8,7 +8,7 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line.
+At first light, the party waits on the broad outer shelf beside the shelter approach. A resident repairs the boundary groove from the wall's side of the marked line.
 
 ### Panel 02
 Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall.
@@ -131,20 +131,19 @@ Akira watches the residents return to their work.
 **Akira:** "They keep this place standing one stone at a time."
 
 ### Panel 41
-Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated.
+The resident points only to the outer path, then returns to the boundary groove. No guide is offered for the inner settlement.
 
 ### Panel 42
-Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works.
+Shiori looks from the outer path to the narrow shelter approach where the frame caught the previous day. She keeps the group on the permitted side of the marked line.
 
 ### Panel 43
-Kael looks toward the resident.  
-**Kael:** "Can someone walk us to the next marker?"
+Kael shifts the portable frame toward the wider outer path, checking that its flexed lower brace clears the stones. He does not turn toward the inner settlement.
 
 ### Panel 44
-The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
+Akira watches the resident resume the repair, then turns toward the outer path. **Akira:** "Fine. We'll take the road they actually pointed at."
 
 ### Panel 45
-Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified.
+The group starts along the outer path with the frame. Aoi marks only the stretch visible from the boundary; the inner route and a safe return remain unverified.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
@@ -152,6 +151,6 @@ Shiori accepts the limit. The resident returns to the boundary groove, and the p
 - The copied footprint trail remains unattributed and separate from the relay cadence.
 - The party accepts one specific future service: repair of the lower shelf marker. The obligation is recorded and outstanding; no additional debt is implied.
 - Akira remains medically restricted; the threshold rejects his first attempt, and the temporary anchor later admits him. No power activation, training clearance or combat clearance occurs.
-- The party reaches an inhabited boundary shelf but does not enter the inner settlement or gain an escort. No safe return route is established.
+- The party remains outside the inner settlement. After the narrow shelter approach proves unsuitable for the damaged frame, they choose the wider outer path and begin following only the section visible from the boundary. No escort, inward route or safe return route is established.
 - No faction identity, Veil clue, statue event, Stone activation or new power is introduced.
 - Visual locks, visibility matrices, artwork, lettering, final visual QC, archival and publication remain separate pending gates.
