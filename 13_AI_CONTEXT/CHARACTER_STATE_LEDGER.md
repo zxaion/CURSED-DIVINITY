@@ -905,3 +905,10 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - CH192 photographs have different lamp positions; darker shadow is inconclusive. Case remains sealed, unmoved and unadjusted.
 - Reina's ankle strain persists; Kael takes her watch position. Kael's gauntlet remains drained.
 - Amaya's next independent decision is CH193, seven chapters after CH186; preserve location opacity and no connection to sanctuary events.
+
+
+## CH193–194 checkpoint — 2027-01-02
+- **Amaya (CH193):** Refuses to fill the unsupported fourth ritual interval; preserves the original lunar sheet concealed in its lining; ritual copy remains with Astaroth. Pressure mark reveals no complete character or message. Her location remains opaque; no route, destination, recipient or additional speaker established. Next independent decision cadence resets at CH193.
+- **Akira (CH194):** Remains seated and medically restricted; contributes using left index finger on map only. No lifting, weapon handling, training, combat or power activation. Right-hand tremor and left forearm injury remain unresolved.
+- **Reina / Kael:** Reina's ankle strain persists; she rests before the proposed lift and volunteers only to guide. Kael's gauntlet remains drained.
+- **Case:** Still sealed and unmoved at established court position; outer seal closed, inner latch fractionally raised. No new click/tick; katana and case sounds remain unconnected. Rear-floor slope remains a possible factor only.
