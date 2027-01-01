@@ -105,7 +105,7 @@ The five chapters form a readable transition from the restricted-record mystery 
 
 ### Metadata / ledger issue
 - CH057–061 scripts are all marked **development draft**. The Production Approvals log contains no creator script approval for this range. Do not label these scripts creator-approved CANON.
-- The Character State Ledger's visible checkpoint section does not provide a clear CH057–061 state update, while the scripts and locks contain later events. This is a continuity-maintenance gap, not permission to infer a new state. Add a compact checkpoint only after reviewing the current full ledger and confirming its latest tail; this audit does not overwrite it.
+- The Character State Ledger fetch returned a truncated response during this audit, so the complete latest tail could not be verified. No claim is made that CH057–061 checkpoints are absent, and the ledger was not edited. Recheck the complete ledger before any continuity-state update.
 - The five visual locks' source-master SHAs match the current five scripts.
 
 ### Drawability and visual lock validation
