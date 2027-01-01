@@ -2549,3 +2549,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH219–220 party remains outside inner settlement. Only outer-shelter approach is permitted; no escort, alliance, settlement entry or safe return route. Residents / watcher remain unidentified. Layered repairs have no established age or founding name.
 - Added ten 16-field visual locks, 450-row visibility matrix and shared environment / prop continuity lock. Shiori / Aoi sheets and Abyss environment imagery were not verified in inspected folders; text-only fallback used.
 - CH221 was not found in inspected episode directory. No next-chapter plot or continuity invented.
+
+
+## Visual reference correction — 2027-01-02
+- The Batch 09 directory `New character/` was inspected after the first CH211–220 visual-lock pass. Its README maps `Shiori Amane.png` to Shiori Amane and `Akane aoi.png` to Aoi Akane; both are creator-approved main-series sheets.
+- The earlier text-only fallback for Shiori / Aoi in CH211–220 visual locks is superseded. All ten locks now reference these exact approved sheets. The 450-row matrix and shared continuity lock have been corrected accordingly.
+- Akira's controlling daily outfit remains the 2026-12-24 approved black zip-front hoodie / white T-shirt / black cargo joggers / blue straps / black-white-blue high-top sneakers specification in `04_CHARACTERS/akira_daily_outfit.md`.
