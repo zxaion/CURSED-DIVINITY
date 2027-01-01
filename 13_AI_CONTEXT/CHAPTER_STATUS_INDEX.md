@@ -403,3 +403,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Pair-level audit: REVISI RINGAN for each chapter; see CH151_160_STORY_AUDIT.md.
 - Environment continuity: text-only; temporary staging room, separate custody extract/notebook/readings, measuring thread and equipment-glass reflection are locked without approved artwork.
 - No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Chapters 161–162 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 161 | The Second Origin | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
+| 162 | The Moonlit Sanctuary | Assistant-authored CANON; unchanged | 46 | Complete — 46 × 16 fields | Complete — 46 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter; see CH151_160_STORY_AUDIT.md.
+- Environment continuity: text-only; sloped lunar ruin, survey objects, cracked plate, sanctuary wall, low arch, dry moon-shaped channels and untouched plinth are locked.
+- Shiori voice card added in CH161_170_CHARACTER_VOICE_CARDS.md.
+- No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
