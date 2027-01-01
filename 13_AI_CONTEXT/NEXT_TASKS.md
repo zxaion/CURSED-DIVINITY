@@ -1907,3 +1907,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Matching 16-field visual locks and panel-by-panel character visibility matrices remain pending.
 - [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate pending gates.
 - **Next writing batch:** Chapters 191–200. Follow the inner-latch change and the team's decision about the sealed case; do not infer a weapon bond, Stone activation, realm crossing, attacker identity or a broader TSUKUYOMI technique without a demonstrated source, condition, cost, limit and counterplay.
+
+
+## Chapters 191–200 closeout — 2027-01-01
+- [x] Write ten sequential English-master scripts (Chapters 191–200; 455 narrative panels, all within 45–70).
+- [x] Add the CH191–200 story audit and character voice cards.
+- [x] Follow the Chapter 190 inner-latch change without asserting a link to Akira's sheathed katana; the click cannot be reproduced and the case remains sealed.
+- [x] Relocate the sealed lunar case within the same sanctuary court using a tested padded cradle; no seal breach or realm crossing.
+- [x] Advance Amaya's independent thread in Chapter 193: she refuses to supply an unsupported fourth ritual interval and keeps her original lunar sheet concealed.
+- [ ] Matching 16-field visual locks and panel-by-panel character visibility matrices remain pending.
+- [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate pending gates.
+- **Next writing batch:** Chapters 201–210. Begin Saga IV — The Shattered Covenant, with the team returning to the archive approach and pursuing the Stone evidence path; preserve all unresolved identities and avoid opening the sealed case without earned cause.

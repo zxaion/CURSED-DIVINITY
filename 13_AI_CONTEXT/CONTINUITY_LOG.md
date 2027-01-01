@@ -2184,3 +2184,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 180 records the first limited TSUKUYOMI manifestation: one nearby false continuity in a reflected surface, brief and anchor-dependent. It causes visual doubling, fatigue and worsened tremor. No memory restoration, mind-reading, soul manipulation, domain or combat clearance.
 - The recovered weapon remains sealed and unidentified; no realm crossing, Veil clue, statue event or special-character identity clue.
 
+
+
+## 2027-01-01 — Chapters 191–200
+- Chapter 191 records the unexplained inner-latch position and the prior metallic tick as separate observations; no link is established.
+- Chapters 192–196 document the court floor/support issue and a tested padded cradle. The sealed lunar case is moved only within the same sanctuary court; its outer seal remains intact and an internal rattle causes the team to stop and recheck.
+- Chapter 193 advances Amaya's independent resistance: she refuses Astaroth's demand to fill an unsupported fourth ritual interval, conceals her original lunar sheet and leaves the line blank. Chapter 200 adds one incomplete private mark without completing the interval.
+- Chapter 198's separated observation cannot reproduce the earlier metallic tick or case click. No causal relationship or new ability is established.
+- Akira remains medically restricted; TSUKUYOMI is not repeatable on command. Reina's ankle strain and Kael's drained gauntlet remain unresolved.
+- No Stone activation, Threshold Opening, realm crossing, attacker identity, Avelune faction, Veil clue, statue event or special-character identity clue.
+- Next objective: return toward the archive records while maintaining the case's seal and the separate evidence tracks.

@@ -159,3 +159,11 @@
 - **Continuity:** Akira remains medically restricted; no repeatable TSUKUYOMI, SOLARIUS, NULL GENESIS, training or combat clearance. The recovered lunar weapon remains sealed; attacker identities and source remain unknown. Amaya's location and recipient remain undisclosed.
 - **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 191–200 — written script record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON English-master scripts under delegated creative authority; 455 narrative panels.
+- **Story scope:** The inner latch remains unexplained and unlinked to Akira's sheathed katana; the sealed case is relocated within the same sanctuary court. Amaya refuses an unsupported fourth ritual interval and preserves her concealed original. The team turns its next objective toward the archive records.
+- **Continuity:** Akira remains medically restricted; no repeatable TSUKUYOMI, SOLARIUS, NULL GENESIS, training or combat clearance. Case remains sealed and unidentified. Amaya's location and recipient remain undisclosed. Reina's ankle strain and Kael's drained gauntlet remain unresolved.
+- **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
+- **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.

@@ -620,3 +620,12 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Kael Veyron:** Gauntlet charge remains drained; he relies on positioning, leverage and cord control.
 - **Avelune / attackers:** No new appearance or faction assignment for Avelune. Sanctuary attackers remain unidentified; their intelligence source and route are unknown. Prepared reflective disc is covered and separately contained.
 - **Recovered lunar katana:** Remains sealed with unknown provenance, owner and function. Akira's own katana remains sheathed. No activation or confirmed relationship between the weapons.
+
+
+## Chapters 191–200 character-state update — 2027-01-01
+- **Akira Kurogane:** Remains medically restricted with unresolved Chapter 085 injury, right-hand fine-motor tremor and prior strain. No training, combat clearance, deliberate/repeatable TSUKUYOMI, SOLARIUS or NULL GENESIS activation. His sheathed katana's earlier metallic tick does not recur during Chapter 198's separated observation; no causal link to the case latch is established.
+- **Amaya Kurogane:** Chapter 193 refuses to supply an unsupported fourth ritual interval under Astaroth's pressure. She preserves the concealed original lunar sheet and leaves the ritual interval blank. Chapter 200 shows her adding one incomplete private mark beside the empty interval. Her intercut remains location-opaque; no captor, route, destination, recipient or additional speaker.
+- **Astaroth:** In Chapter 193 presses Amaya to supply a missing interval but does not provide the source page or disclose further Stone-plan details.
+- **Reina Ashford:** Ankle strain remains unresolved; she guides the relocation only within her limits and does not pursue or lift beyond her stated capacity.
+- **Kael Veyron:** Gauntlet charge remains drained; he uses leverage and physical support during the case relocation.
+- **Recovered lunar weapon/case:** Remains sealed, with unknown provenance, owner and function. Inner latch remains slightly raised. The click and Akira's earlier metallic tick remain unlinked and unreproduced. Case is moved within the same sanctuary court to a level padded cradle in the inner alcove.

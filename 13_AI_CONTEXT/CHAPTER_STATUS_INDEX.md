@@ -281,3 +281,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 190 | The Boundary We Keep | Assistant-authored CANON | 46 | Pending | Pending |
 
 - Total: **456 narrative panels**. Story audit: CH181_190_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
+
+
+## Chapters 191–200 — written canon record (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 191 | A Click Without a Cause | Assistant-authored CANON | 45 | Pending | Pending |
+| 192 | The Weight of the Seal | Assistant-authored CANON | 46 | Pending | Pending |
+| 193 | The Line She Withheld | Assistant-authored CANON | 46 | Pending | Pending |
+| 194 | A Safer Position | Assistant-authored CANON | 45 | Pending | Pending |
+| 195 | The Empty Cradle | Assistant-authored CANON | 46 | Pending | Pending |
+| 196 | The First Lift | Assistant-authored CANON | 47 | Pending | Pending |
+| 197 | A Watch Divided | Assistant-authored CANON | 45 | Pending | Pending |
+| 198 | No Second Answer | Assistant-authored CANON | 45 | Pending | Pending |
+| 199 | The Space Between | Assistant-authored CANON | 45 | Pending | Pending |
+| 200 | What the Seal Cannot Tell | Assistant-authored CANON | 45 | Pending | Pending |
+
+- Total: **455 narrative panels**. Story audit: CH191_200_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
