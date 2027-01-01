@@ -2606,3 +2606,15 @@ Last updated: 2027-01-01
 - Akira remains seated and medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. Amaya has no intercut in CH201–202; next scripted location-opaque beat is CH203 P30–38.
 - CH197 transfer gap and CH198 P30 weapon-handling conflict remain unresolved.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
+
+
+## Chapters 203–204 — 2027-01-02 production synchronization
+- CH203 — Three Conditions: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH204 — The First Lost Step: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- English-master scripts unchanged; exact source blob SHAs embedded in locks.
+- Added CH203–204 shared environment / prop / continuity lock and six-question audits with three issues and three strengths per chapter.
+- CH203 Amaya independently withholds a false route mark; location remains opaque. Authentic stone impression appears only at P40; copied format and outline remain separate.
+- CH204 first confirmed crossing in this sequence uses distinct Origin Anchor, authenticated Destination Signature and brief Threshold Window. Arrival separates four travelers within a limited zone; no return route/time displacement.
+- Akira remains medically restricted and noncombat-only; tremor worsens after arrival. Reina stays in Human Realm with Miko and sealed case; ankle strain persists. Kael's gauntlet remains drained.
+- Aoi/Shiori sheets and matching environment references not verified in inspected folders; locks use TEXT-LOCK ONLY.
+- CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
