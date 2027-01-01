@@ -229,3 +229,13 @@
 - **Visual specification:** `11_VISUAL_BIBLE/CH139_VISUAL_EXECUTION_LOCKS.md` contains 46 × 16 = 736 fields; `CH140_VISUAL_EXECUTION_LOCKS.md` contains 47 × 16 = 752 fields. Both record the exact source script blob SHA. Individual visibility matrices contain 46 and 47 panel rows respectively.
 - **Supporting assets:** `CH139-140_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment art is available. `CH139-140_CHARACTER_VOICE_CARDS.md` confirms existing character voice guidance remains sufficient.
 - **Approval boundary:** No artwork, lettering/layout, rendered visual QC, binary archival, chapter completion or publication/release approval is implied. Visibility matrices remain script-derived crop candidates pending visual verification.
+
+
+## Chapters 141–142 — visual production synchronization (2027-01-01)
+- **Written status:** CH141 and CH142 remain CANON English-master scripts; 45 and 46 sequential narrative panels respectively (91 total). No story, dialogue, panel order or count changed.
+- **Visual specification:** `CH141_VISUAL_EXECUTION_LOCKS.md` covers 45 × 16 = 720 fields; `CH142_VISUAL_EXECUTION_LOCKS.md` covers 46 × 16 = 736 fields. Both record exact source script blob SHAs.
+- **Visibility:** Individual character visibility matrices contain 45 and 46 script-derived crop candidates. Actual crop visibility must still be confirmed during artwork layout.
+- **Environment:** `CH141-142_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only; no approved field-station environment artwork is recorded.
+- **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers all speaking characters; no new speaking identity or voice revision required.
+- **Audit:** Existing `CH141_150_STORY_AUDIT.md` already records the ten-chapter audit and 458-panel range. This update does not alter its story verdict.
+- **Artwork approval:** NONE ADDED. These are written production specifications only; lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
