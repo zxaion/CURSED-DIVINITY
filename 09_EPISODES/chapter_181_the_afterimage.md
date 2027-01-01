@@ -140,6 +140,9 @@ Akira looks once toward the arch, then away.
 ### Panel 44
 The court remains quiet; the afterimage does not return.
 
+### Panel 45
+Aoi adds one final note: the first afterimage did not return under the covered surface.
+
 ## End-state
 - Akira remains medically restricted; the Chapter 180 TSUKUYOMI manifestation is not repeatable on command and no combat clearance is granted.
 - The first TSUKUYOMI output remains one nearby reflected false-continuity perception, anchored by present tactile contact, lasting one brief observation and causing visual doubling, fatigue and worsened tremor.
