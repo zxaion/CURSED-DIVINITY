@@ -247,3 +247,11 @@
 - CH274 the missing witness remains unidentified and their condition unknown. CH275 the Black Seraphim retrieval unit has a limited internal dispute over intact preservation versus selective editing; no faction-wide schism.
 - CH276 adapts the planned institutional legitimacy beat to Kael because Lucien's current location and a valid route into the Abyss are not established. Do not insert Lucien without a continuity-supported arrival.
 - CH277 the party refuses to publish an incomplete archive as a final verdict. CH278 disables one local relay output only; the wider network remains active. CH279 Kael preserves an unattributed strip despite personal risk. CH280 consolidates incomplete evidence and leaves the station while remaining in the Abyss.
+
+
+### CH281–290 continuity implementation note — 2027-01-02
+- CH281–285 the old temporary anchor signature from CH218 fails; the physical stone remains with its custodian. The party chooses a safer return route over the missing custody path and honors Tarin's privacy terms. Reina Kurose refuses the echo broker's copy as debt payment, fulfilling her promise without settling the old debt.
+- CH286 adapts the planned Seraphine/Miko route assembly: Miko and Reina Ashford, whose Human Realm presence with the sealed lunar case is established, verify the Sanctuary Court destination signature; the party verifies a new fixed Origin Anchor in the Abyss. Seraphine is not inserted without a current location or established arrival route.
+- CH287 Kael protects the marker and helps the independent visitor without making them a traveler. CH288 verifies four individual identity references; Tarin's record is not used.
+- CH289 a Boundary Storm triggers a second involuntary recurrence of Akira's narrow first TSUKUYOMI reflected-continuity manifestation. He tries to sustain it beyond one breath, causing persistent doubled reflected positions and a lasting navigation limitation. This is not a new technique or threshold repair.
+- CH290 the route crosses once and closes. Akira's reflected-perception limitation carries forward; ordinary direct vision remains usable. The portable frame remains in the Abyss.
