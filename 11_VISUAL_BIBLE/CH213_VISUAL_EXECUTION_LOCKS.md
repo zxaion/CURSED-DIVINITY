@@ -78,7 +78,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira points to the gap between the marks, keeping his finger above the paper. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira points to the gap between the marks, keeping his finger above the paper. **Akira:** "That one. The gap between strokes."
+7. **Pose / action:** Akira points to the gap between the marks, keeping his finger above the paper.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -294,7 +294,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori watches his face, then looks down at the two sheets. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori watches his face, then looks down at the two sheets. **Shiori:** "What does it tell us?"
+7. **Pose / action:** Shiori watches his face, then looks down at the two sheets.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -312,7 +312,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira keeps his eyes on the crescent mark. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira keeps his eyes on the crescent mark. **Akira:** "Amaya's lunar cadence passed through this network. We don't know when."
+7. **Pose / action:** Akira keeps his eyes on the crescent mark.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -348,7 +348,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael returns his attention to the sheets. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael returns his attention to the sheets. **Kael:** "A trace. Not a trail."
+7. **Pose / action:** Kael returns his attention to the sheets.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -384,7 +384,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the registry copy. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira looks at the registry copy. **Akira:** "Does it identify the station?"
+7. **Pose / action:** Akira looks at the registry copy.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -492,7 +492,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira glances at the ink layers again. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira glances at the ink layers again. **Akira:** "Can we tell if it's recent?"
+7. **Pose / action:** Akira glances at the ink layers again.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -546,7 +546,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi looks from the rubbing to the registry copy. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi looks from the rubbing to the registry copy. **Aoi:** "Could be old. Could be copied later."
+7. **Pose / action:** Aoi looks from the rubbing to the registry copy.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -636,7 +636,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael studies the plate's edge and the absent stroke. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael studies the plate's edge and the absent stroke. **Kael:** "Could've been damaged."
+7. **Pose / action:** Kael studies the plate's edge and the absent stroke.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -762,7 +762,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira rises only after shifting his weight carefully and keeping his hands clear of the evidence. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira rises only after shifting his weight carefully and keeping his hands clear of the evidence. **Akira:** "We keep moving. We don't pretend we found her."
+7. **Pose / action:** Akira rises only after shifting his weight carefully and keeping his hands clear of the evidence.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
