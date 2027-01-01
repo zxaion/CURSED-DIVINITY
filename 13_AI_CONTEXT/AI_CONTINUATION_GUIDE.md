@@ -132,3 +132,11 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Akira's reflected-perception limitation and medical restrictions persist. Kael's gauntlet remains drained; portable frame and flexed brace remain in the Abyss. The prior route is spent.
 - The sealed lunar case remains closed. No Veil identity or personal clue, statue event, Stone activation, new power or transformation is introduced.
 - Next batch CH311–320 begins with the Sixfold Notice. Preserve six distinct realm interests, bounded testimony and the Human Realm cost. Amaya's next independent beat is due by CH313 at the latest.
+
+## 12. Saga V current checkpoint — Chapters 311–320 (2027-01-02)
+- CH311–320 are written English-master scene scripts with verified varied sequential counts: 50, 52, 54, 51, 55, 53, 55, 55, 55 and 55.
+- Sixfold Notice delivered; six realm offices retain distinct interests. CH320 assembly recesses without emergency authority or coalition vote. Arc B begins CH321.
+- CH313 advances Amaya's location-opaque independent thread eight chapters after CH305. No location, captor, route, destination, recipient or new Lunar Authority technique is revealed.
+- CH313's maintenance account remains voluntary, narrow, sealed and identity-protected. CH314 does not prove a crossing. CH315–316 evacuate affected Human Realm residents without confirming supernatural causation.
+- CH317–318 restore the refusal context omitted from a Compulsory Oaths excerpt while retaining the record of coercive binding. Source/editor and affected identities remain unknown.
+- Before CH321–330, preserve the six realm interests, introduce Renji Takamura as an independent order-first ideological rival (not a delegate or presumed Astaroth loyalist), and advance Amaya again by CH321–329.
