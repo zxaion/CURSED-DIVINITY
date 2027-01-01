@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,21 @@ Miko leaves the broadcast frame in the disputed-claims folder.
 
 ### Panel 50
 The counterclaim has widened the argument without settling a fact.
+
+### Panel 51
+Aoi saves the broadcast frame with its capture time and relay source.
+
+### Panel 52
+The source field identifies a public relay, not the person who supplied the clip.
+
+### Panel 53
+Kael asks that the original case remain closed during the response.
+
+### Panel 54
+Reina sends the narrow privacy statement to the Human liaison.
+
+### Panel 55
+The liaison agrees not to mention a witness.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
