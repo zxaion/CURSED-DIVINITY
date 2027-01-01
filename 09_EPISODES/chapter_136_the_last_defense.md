@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** Reina and Kael hold the retreat while their incompatible methods create friction; they protect the group by combining physical discipline and improvised terrain, not by defeating Varkesh.
 
 ## Continuity
@@ -149,10 +149,10 @@ KAEL: "Then stop making me prove it."
 ### Panel 44
 Behind them, Varkesh remains at the channel mouth.
 
-### Panel 44
+### Panel 45
 Reina tests her ankle once more and decides not to lead the next crossing.
 
-### Panel 45
+### Panel 46
 Kael walks behind her without commenting.
 
 ## End-state
