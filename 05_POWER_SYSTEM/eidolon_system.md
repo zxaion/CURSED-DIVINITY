@@ -86,3 +86,4 @@ This entry governs Akira's first awakening in Chapters 088–091 only. It does n
 - **Safety boundary:** The Chapter 091 event is one medically supervised, seated, non-contact observation. It does not grant physical-training or combat clearance.
 
 Later SOLARIUS abilities, costs, counters, forms, and mastery remain OPEN until earned and documented.
+- **Visual reference boundary:** `Seven transform/Solaris.png` depicts the fuller black-and-gold armoured SOLARIUS design with a changed hair presentation. It is a later-form reference only and must not be applied to Chapters 086–091. The first-awakening Classic Radiance retains Akira's base face, black hair and patient-gown/daily clothing, with only the limited amber/gold output described above. `Seven origin weapon/SOLARIUS — REGALIA.png` is a separate weapon reference and does not appear in Chapters 088–091.
