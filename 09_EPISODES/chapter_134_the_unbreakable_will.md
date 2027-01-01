@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** Akira insists on contributing despite his restrictions and makes a bad call from the transport board; the team pays for his overconfidence while he learns that observation cannot replace a cleared body.
 
 ## Continuity
@@ -152,7 +152,7 @@ Reina does not look back at him.
 ### Panel 45
 Akira folds the failed route sketch and keeps it.
 
-### Panel 45
+### Panel 46
 Akira keeps the failed route sketch instead of discarding it.
 
 ## End-state
