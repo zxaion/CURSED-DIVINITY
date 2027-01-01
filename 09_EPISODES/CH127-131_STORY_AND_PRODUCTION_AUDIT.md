@@ -5,7 +5,7 @@
 **Master language:** English
 **Audit language:** Indonesian
 **Sources reviewed:** CANON_RULES.md; 01_STORY_BIBLE/overview.md; AI_CONTINUATION_GUIDE.md; CHARACTER_STATE_LEDGER.md; PRODUCTION_APPROVALS.md; CH126; CH127–131; CH132; CH121–130 voice cards; CH121–130 story audit; CH131–140 story audit; CH126–130 visibility matrix; visual locks CH127–130.
-**Source limitation:** No CH131 visual execution lock or CH131–135 visibility matrix exists in the repository tree. Character-sheet image binaries were not independently opened; identity was checked against repository references and text locks. Artwork itself was not inspected.
+**Source limitation:** At the time of the initial audit, no CH131 visual execution lock or CH131–135 visibility matrix existed. CH131–132 locks and a two-chapter visibility matrix have since been created in a separate production synchronization. Character-sheet image binaries were not independently opened; identity was checked against repository references and text locks. Artwork itself was not inspected.
 
 ## 1. Verdict overview
 
@@ -108,8 +108,8 @@
   - CH129 script SHA: `646b15b85850d39c3bee6e91c2689d6310fcc51f`; lock SHA: `ab9039d6f46ae295fe39959128f48f96700bd1ce`.
   - CH130 script SHA: `91a3cd50c9847deaf723ac71788dc55e687f1725`; lock SHA: `a7c3722287132d9d8b554626be0d9ca31a5d9d78`.
 - CH126–130 visibility matrix has 225 rows and ends at CH130-P45. No CH131–135 matrix exists in the tree. This is a production gap, not proof that CH131 cast visibility has been validated.
-- CH131 has 46 narrative panels, not 45. No matching lock was found, so 736 field coverage is not established.
-- CH132, the next chapter, also contains a duplicated “Panel 45” heading: it has a second distinct closing beat under the same number. Its header remains 45. This is outside the target range but should be queued for the next audit/revision; do not assume one of the two beats is disposable.
+- CH131 initially had 46 narrative panels while its header declared 45. The header is now synchronized to 46; `CH131_VISUAL_EXECUTION_LOCKS.md` contains 46 sequential panels × 16 fields = 736, with source SHA verified.
+- CH132 initially contained a duplicate “Panel 45” heading for two distinct closing beats. The second heading is now numbered P46 and the declared count is 46; its matching 16-field lock contains 736 fields. Both story beats are preserved.
 - CH127 P18–21 needs a visual distinction between marker and sheen so the panel does not imply chalk containment.
 - CH128 P14–15 should show what visible entries are being compared; otherwise “the sequence matches” risks looking like a conclusion without a drawable reference.
 - CH129 P21–31 can be drawn as a bounded perception transition, but do not depict the memory as Akira's own recollection or as an entity entering his body.
@@ -124,6 +124,6 @@
 3. CH129: preserve one bounded viewing, no possession, no new Akira power and no revealed king identity.
 4. CH130: correct end-state terminology from “archive rubbing” to “copied disposition fragment”; preserve Kaito's personal motive and the trust cost.
 5. CH131: resolve 45-vs-46 panel metadata through authorized master revision; clarify route geometry, division of responsibilities and attackers' withdrawal; then create matching 16-field visual locks and visibility matrix.
-6. Queue CH132's duplicate P45 for the next audit; do not alter it as part of this report.
+6. CH132 duplicate P45 is resolved as a numbering-only correction: the second beat is P46. Both beats remain unchanged.
 
-**Change boundary:** This report does not edit master scripts, visual locks, approval log, character sheets, voice cards or character-state ledger. All five scripts remain CANON. Revisions to CANON scripts require an explicit revision scope. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate approval gates.
+**Change boundary:** This report remains an editorial audit. A separate production synchronization has corrected only CH131/132 panel-count metadata and CH132's duplicate panel ID; no narrative beat or dialogue changed. Matching locks, visibility matrix, environment continuity lock and voice cards were created for CH131–132. All five scripts remain CANON. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate approval gates.
