@@ -2490,7 +2490,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Respect Tarin's witness terms and Reina Kurose's limited promise; old debt remains unsettled.
 - [x] Verify four individual traveler references; the unnamed visitor does not join without consent.
 - [x] Record CH289's second involuntary TSUKUYOMI reflected-continuity manifestation and lasting reflected-perception limitation in both the power system and operating-limits file.
-- [x] CH290 returns Akira, Shiori, Aoi and Kael to the Sanctuary Court; route closes behind them. Portable frame remains in the Abyss.
+- [x] CH290 makes the route stable enough for one cycle; Akira, Shiori, Aoi and Kael remain on the Abyss side for the final approach. Crossing is deferred to CH294; portable frame remains in the Abyss.
 - [ ] Run scene-level continuity and character-voice pass across CH281–290, especially anchor failure, Miko/Reina destination preparation, the visitor's autonomy and Akira's lasting TSUKUYOMI limitation.
-- [ ] Begin Saga V / CH301–310 with the party back in the Human Realm, carrying incomplete Cinder evidence and lasting consequences. Do not assume Akira has recovered or that the route can be reused.
+- [ ] Complete CH291–300's final approach and controlled crossing first; Saga V / CH301–310 begins after the party reaches the Human Realm. Do not assume Akira has recovered or that the route can be reused.
 - [ ] Maintain varied 50–70 narrative panel counts; no padding.
