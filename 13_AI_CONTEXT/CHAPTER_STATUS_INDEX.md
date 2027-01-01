@@ -136,3 +136,9 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Character visibility: `11_VISUAL_BIBLE/CH083-091_CHARACTER_VISIBILITY_MATRIX.md` contains 405 panel rows and exact recurring-character sheet references.
 - Continuity: Akira's Chapter 085 serious injury remains unresolved; SOLARIUS first awakens in Chapter 088 and remains unstable through Chapter 091; Radiant Edge is observed once only. Amaya preserves her original drawing in Chapter 086. Nao remains unaccounted for.
 - Production boundary: No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
+
+## Visual-lock and visibility-matrix verification addendum — Chapters 083–091 (2027-01-01)
+- Rebuilt the panel-specific visual instructions in all nine chapter locks. Exact story beat and full panel ID are present; Field 3 uses a single valid location; Field 5 distinguishes visible cast, anonymous roles and prop-only inserts; Field 12 carries exact source dialogue, display text and SFX.
+- The 405-row visibility matrix now has separate columns for recurring cast, exact approved sheet paths, other visible roles and location. Chapter 084 P32–P33 correctly identify speakers as off-panel only.
+- The Chapter 086 voice-card note now agrees with the script: Amaya's line is self-directed and there is no unseen speaker.
+- Technical verification: 405/405 panels, 405/405 matching locks, 6,480 numbered fields, sequential panel IDs, exact source SHAs, dialogue/SFX coverage and Field 6/13 reference agreement.
