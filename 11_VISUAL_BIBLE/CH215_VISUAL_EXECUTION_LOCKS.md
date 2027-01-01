@@ -28,7 +28,7 @@
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** worn staff; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A lone watcher stands ahead on the ridge, holding a narrow staff with a worn grip. The watcher remains at a distance and does not block the path. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -46,7 +46,7 @@
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael raises his hand and stops the group before they approach. He keeps the anchor frame behind him. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -64,7 +64,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -82,7 +82,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The two scars cross at different angles. Their edges catch the light differently, making the overlap visible. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -100,7 +100,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A newer cut passes through the older scar. The newer line is sharper; the older one has softened edges. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -118,7 +118,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori crouches beside the shelf but does not touch it. She studies the crossing point from the side. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -136,7 +136,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -154,7 +154,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi looks from the crossing scars to the watcher. **Aoi:** "Did reuse cause the damage?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi looks from the crossing scars to the watcher. Visible characters: Aoi, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -172,7 +172,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -190,7 +190,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** worn staff; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks at the staff's base. Its lower end is worn smooth from repeated contact with stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -208,7 +208,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira keeps his distance from the shelf. **Akira:** "Was this threshold used again?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira keeps his distance from the shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -226,7 +226,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -244,7 +244,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -262,7 +262,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** Akira "We won't test it." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks at the scarred shelf and then at the frame. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -280,7 +280,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -298,7 +298,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -316,7 +316,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi checks the gauge while standing on intact ground. She keeps its sensor away from the scarred shelf.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi checks the gauge while standing on intact ground. She keeps its sensor away from the scarred shelf. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -334,7 +334,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -352,7 +352,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori marks the shelf unsafe for testing. She does not write a recovery time beside the warning. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -370,7 +370,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -388,7 +388,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher remains where they are. No invitation, escort or assurance of a safe passage follows.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher remains where they are. No invitation, escort or assurance of a safe passage follows. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -406,7 +406,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks along the ridge, then back at the watcher. Visible characters: Kael, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -424,7 +424,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher gives no answer. Their staff remains angled toward the intact ground. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -442,7 +442,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The staff tip settles beside the unbroken section of stone. The scarred shelf remains behind the group. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -460,7 +460,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches the exchange without stepping forward. He reads the gesture as a warning to avoid the damaged shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -478,7 +478,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -496,7 +496,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Nothing happens. The stone remains ordinary and still; no light, vibration or other response appears. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -514,7 +514,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi records the stone's position relative to the scar. She does not assign it a function. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -532,7 +532,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Her note contains only the placement and the absence of a response. The stone remains beside the shelf. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -550,7 +550,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael looks from the low gauge reading to the scarred stone. **Kael:** "How long does it need to settle?"
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks from the low gauge reading to the scarred stone. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -568,7 +568,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -586,7 +586,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori looks down at the notes and leaves the recovery field blank. She cannot infer a waiting period from the gesture. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -604,7 +604,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The gauge remains low. Aoi keeps it in view while the group prepares to withdraw.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The gauge remains low. Aoi keeps it in view while the group prepares to withdraw. Visible characters: Aoi. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -622,7 +622,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks toward the watcher. Visible characters: Akira, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -640,7 +640,7 @@
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -658,7 +658,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** Kael "Direction, not an escort." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael watches the watcher remain in place. Visible characters: Kael, watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -676,7 +676,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** worn staff, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher taps the staff twice against intact stone. The taps are spaced evenly.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher taps the staff twice against intact stone. The taps are spaced evenly. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -694,7 +694,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Subtle physical vibration only.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Keep the anonymous watcher's staff tip beside intact stone in the foreground while Akira, Kael, Shiori and Aoi subtly register a faint vibration in the background. Do not reveal the watcher's identity. The shelf remains unchanged; no threshold opens and no magical effect appears. Use all four approved character references and Akira's controlling daily outfit. No extra figures, symbols, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -712,7 +712,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No threshold opens. The scarred lines remain unchanged, and the gauge does not rise. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -730,7 +730,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori adds the repeated-use warning to the route notes as a stability risk. She leaves the cause and recovery interval unresolved. Visible characters: Shiori. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -748,7 +748,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf. Visible characters: Kael. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -766,7 +766,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side. Visible characters: watcher. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -784,7 +784,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira looks back once at the shelf. **Akira:** "One crossing got us here. It doesn't buy the next one."
 12. **Dialogue / narration / SFX:** Akira "One crossing got us here. It doesn't buy the next one." Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks back once at the shelf. Visible characters: Akira. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -802,7 +802,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The scars remain untouched. The small stone stays beside the older cut. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
@@ -820,7 +820,7 @@
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** NONE unless source explicitly states movement.
+11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show Akira, Kael, Shiori and Aoi continuing along the intact ridge in the direction indicated, viewed from behind. Keep the anonymous watcher distant beside the scarred shelf and clearly not accompanying them. The route ahead remains unverified. Use all four approved character references and Akira's controlling daily outfit. No extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
