@@ -259,7 +259,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. Akira's first choice is wrong; the correction comes from checking the instrument. Do not depict restored perception.
 
@@ -361,7 +361,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. Akira's first choice is wrong; the correction comes from checking the instrument. Do not depict restored perception.
 
@@ -463,7 +463,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Akira's first choice is wrong; the correction comes from checking the instrument. Do not depict restored perception.
 
@@ -497,7 +497,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. Akira's first choice is wrong; the correction comes from checking the instrument. Do not depict restored perception.
 
@@ -905,7 +905,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -1007,7 +1007,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. 
 
@@ -1211,7 +1211,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. The tremor/stop is a bounded practical reaction; do not imply new damage, supernatural influence or awakening.
 
@@ -1449,7 +1449,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. The tremor/stop is a bounded practical reaction; do not imply new damage, supernatural influence or awakening.
 
@@ -1483,7 +1483,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. The tremor/stop is a bounded practical reaction; do not imply new damage, supernatural influence or awakening.
 
