@@ -1,6 +1,6 @@
 # CH096 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_096_a_new_classification.md` — SHA `6703d392f7b9f84dba1c5adbd958877c6dc5aef0`
+**Source master:** `09_EPISODES/chapter_096_a_new_classification.md` — SHA `9aee3ed66b95f666e6426e6dd465fd4eab38dd9f`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Power boundary:** No full SOLARIUS form, Solar Armor, healing, flight, sustained output or repeat Radiant Edge. Akira's injuries and medical restrictions remain active.
@@ -408,23 +408,23 @@
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; anonymous medical roles; source-accurate props and injury; correct background level; no unapproved power or text.
 
 ### CH096-P21
-1. **Panel ID and story beat:** CH096-P21. **YUTO:** It stops the academy from pretending the chart has an answer.
+1. **Panel ID and story beat:** CH096-P21. **YUTO:** It keeps us from assigning you a path we can't support.
 2. **Scroll function and format:** Tall anchor, approx. 4:5. Vary scroll rhythm.
 3. **Location and time:** Arcane Academy medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Over-shoulder or medium reaction shot. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named citation, chart, monitor or hand. Midground: Yuto in source-described relation. Background: one stable medical cue. Background level: **BG-1**. Reason: focus on active document or reaction. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded equipment.
 6. **Character identity and appearance:** Yuto: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Generic physician and nurse remain anonymous, with no invented identity
 
-7. **Pose and action:** **YUTO:** It stops the academy from pretending the chart has an answer. One captured instant only; preserve exact hand and document contact.
+7. **Pose and action:** **YUTO:** It keeps us from assigning you a path we can't support. One captured instant only; preserve exact hand and document contact.
 8. **Expression and performance:** Exact source subtext; restrained brows, gaze and mouth. Avoid generic awe or triumph.
 9. **Environment and props:** Only source-named chart, citation, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** YUTO: “It stops the academy from pretending the chart has an answer.” Lettering separate; no text in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **YUTO:** It stops the academy from pretending the chart has an answer. Visible cast: Yuto. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Location text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+12. **Dialogue / narration / SFX:** YUTO: “It keeps us from assigning you a path we can't support.” Lettering separate; no text in artwork.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **YUTO:** It keeps us from assigning you a path we can't support. Visible cast: Yuto. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Location text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
-15. **Continuity handoff:** Previous: Chapter 091 one-time output and Chapter 092–096 medical restrictions. Current: **YUTO:** It stops the academy from pretending the chart has an answer. Next: next source panel only. Preserve injuries, knowledge and document custody; no unshown access or power.
+15. **Continuity handoff:** Previous: Chapter 091 one-time output and Chapter 092–096 medical restrictions. Current: **YUTO:** It keeps us from assigning you a path we can't support. Next: next source panel only. Preserve injuries, knowledge and document custody; no unshown access or power.
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; anonymous medical roles; source-accurate props and injury; correct background level; no unapproved power or text.
 
 ### CH096-P22
