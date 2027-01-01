@@ -2515,3 +2515,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH207 narrow route marker / relay photograph remain distinct from CH206 relay groove / registry cadence. No personal mark, faction, destination or Amaya connection.
 - Kael's gauntlet remains drained. Aoi / Shiori approved sheets and Abyss environment image not verified in inspected assets; use TEXT-LOCK ONLY.
 - No Amaya intercut, new identity, Veil clue, statue event, portal, return route, new power, combat or case transfer.
+
+## CH207–208 continuity lock — 2027-01-02
+- CH207 narrow route marker is incomplete and physically distinct from CH206 relay groove; CH206 relay photograph and copied registry cadence remain separate. Anchor frame stabilizes marker position briefly only. One short interval alignment is possible, not a confirmed safe Threshold Window.
+- Marker base hairline crack; Kael changes brace position; marker steadies without power output. Akira suggests SOLARIUS; Shiori refuses. No activation, transformation, medical clearance or combat.
+- Distant shape crosses behind broken arch and disappears before identification. No species, faction, Veil, motive, route or identity inference.
+- Akira right-hand tremor, visual strain and left forearm injury persist; Kael's gauntlet remains drained.
+- CH208 first registry line and second correction line remain separate and in different hands. Displaced final stroke appears on original impression; correction supplies no full name. Do not infer identity, living status, current condition or destination signature.
+- CH208 Amaya scene remains locationless. Original lunar sheet stays concealed; copied mark lacks lower hook and is set aside. Astaroth receives no explanation. No link to ridge marker, relay groove or Akira's group.
+- Amaya's meaningful decision at CH208 follows CH203 by five chapters; next meaningful decision should land by CH214–216.
+- Aoi / Shiori and Abyss environment refs remain TEXT-LOCK ONLY where matching approved assets were not found in inspected folders. No new faction, Veil, statue, portal, case transfer, Stone activation or power.
