@@ -105,3 +105,19 @@ This entry records only the single event in Chapter 110. It does not establish a
 ## TSUKUYOMI — first manifestation cross-reference
 
 The authoritative operating limits for Akira's first TSUKUYOMI manifestation in Chapter 180 are recorded in 13_AI_CONTEXT/TSUKUYOMI_FIRST_AWAKENING_OPERATING_LIMITS.md. It is distinct from Amaya's Lunar Authority and does not establish later-stage mastery.
+
+
+## TSUKUYOMI — first limited manifestation (assistant-authored canon under delegated authority, 2027-01-02)
+
+This entry records only Akira's first unstable manifestation in Chapter 180 and its immediate follow-through in Chapters 181–182. It does not define a mastered form or the complete TSUKUYOMI transformation.
+
+- **Classification / source:** First observed output of Akira's TSUKUYOMI form, one of the seven transformation states in the approved roster. The deeper source, inheritance mechanism and relationship to the Tsukuyomi Origin remain OPEN. Do not infer that the manifestation is directly caused by Amaya, the Eternal Soul Stone, the recovered lunar weapon or the sanctuary.
+- **Observed activation conditions:** Akira's present tactile contact with the stone step coincides with a nearby reflected false continuity. The manifestation is involuntary; no deliberate command, reliable initiation method or repeatable activation is established.
+- **Observed output:** A brief perception of one nearby reflected false continuity separating from the real stone / arch. Akira can identify that one local image as out of place. It does not let him see through walls, read minds, recover memories, perceive souls, detect every illusion or affect physical reality.
+- **Range and duration:** One nearby reflection within the same small sanctuary court; one brief observation only. No exact distance, sustained duration, remote target or multi-target scope is established.
+- **Cost:** Visual doubling, dimming of the violet iris rings, uneven breathing, fatigue and worsened right-hand tremor. The pre-existing left-forearm injury and other medical restrictions remain; TSUKUYOMI does not heal or grant combat clearance.
+- **Limits:** Akira cannot reproduce the output on command. No armor, full-body transformation, weapon manifestation, aura, projectile, domain, memory restoration, mind-reading, soul manipulation or broad illusion immunity is established. The first event is a limited manifestation, not a mastered combat form.
+- **Failure / practical prevention:** The observed output ends when Akira withdraws tactile contact. Covering the reflective surface or blocking its sightline prevents the same reflected image from remaining available for observation in the follow-through checks; these are practical scene conditions, not proof of a universal supernatural counter.
+- **Continuity:** Akira's own katana remains sheathed; the recovered lunar weapon remains sealed and unlinked. The violet iris ring is transient and does not change his normal deep-black eye color.
+
+All later TSUKUYOMI forms, techniques, activation methods, costs, counters, combinations and mastery remain OPEN until separately earned and documented.
