@@ -897,3 +897,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - Akira remains seated in CH189 and medically restricted in CH190; no TSUKUYOMI response, training, combat or blade handling. Right-hand tremor and left forearm injury persist.
 - CH190 case inner latch is slightly raised; outer seal remains closed. Akira's sheathed katana gives one soft tick; case latch gives one click. No causal connection or repeat.
 - Amaya CH186 decision remains independent/location-opaque. CH193 remains the next meaningful independent decision per CH191 end-state.
+
+## CH191–192 carry-forward — 2027-01-02
+- Akira remains medically restricted; left forearm injury and right-hand tremor persist. In CH191 he moves away from the case to the opposite wall and keeps his left hand on the wall, away from his sheathed katana. No blade handling, combat, training, repeat TSUKUYOMI, NULL GENESIS or SOLARIUS.
+- CH191 case remains in its established sanctuary position. Outer seal is closed and unchanged; inner latch remains fractionally raised. No second click or latch movement. The gauge remains baseline. The katana gives no second tick.
+- CH192 identifies uneven pressure across four supports and a slight rear-floor slope. The slope predates the click and is only a possible factor, not the cause. Scale plate slides under one support without lifting the case; wedge is withdrawn before contact.
+- CH192 photographs have different lamp positions; darker shadow is inconclusive. Case remains sealed, unmoved and unadjusted.
+- Reina's ankle strain persists; Kael takes her watch position. Kael's gauntlet remains drained.
+- Amaya's next independent decision is CH193, seven chapters after CH186; preserve location opacity and no connection to sanctuary events.
