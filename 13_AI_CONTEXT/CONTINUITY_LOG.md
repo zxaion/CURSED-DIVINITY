@@ -2462,3 +2462,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH196 P40 one faint internal rattle; all stop; sound does not repeat. No cause inferred and no link to Akira's katana tick or prior latch click.
 - Reina's ankle strain persists; team stops when it tightens. Akira remains seated and medically restricted; Kael's gauntlet remains drained.
 - CH197 opens with case in inner alcove despite CH196 showing only a few inches of movement. This is a continuity bridge to address in CH197; no unseen movement is to be implied as a shown event.
+
+
+## CH197–198 continuity lock — 2027-01-02
+- CH197 case begins inside inner court alcove, but CH196 ends with cradle only a few inches past first floor seam. Missing transfer interval is a written continuity gap; no visual prompt may invent the move.
+- CH197 wedges secure cradle rails; Shiori checks level; Aoi compares seal photos; outer seal unchanged; inner latch fractionally raised. Reina seated with ankle supported; Miko stays with her; Shiori/Aoi next shift; Kael outer arch; Akira seated; Seraphine enforces medical boundary.
+- CH198 personal katana remains sheathed on padded stand, separated from sealed case across court. Gauge baseline; no sound; no second tick. No bond, recognition, awakening or activation.
+- CH198 P28–30 returns katana to Akira; P30 says he secures sheath at side, conflicting with standing no-blade-handling restriction. Flag for written reconciliation before artwork approval; no silent master edit.
+- CH196 one-time internal rattle remains distinct, unexplained and non-repeating. Case seal remains unchanged; inner latch fractionally raised.
+- Reina ankle strain and Kael drained gauntlet persist. Amaya absent; no link to sanctuary.
