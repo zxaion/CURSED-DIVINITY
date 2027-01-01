@@ -154,13 +154,13 @@ One board is set down across a narrow passage. The residents measure the gap wit
 ### Panel 49
 Akira watches the blocked passage open by less than a shoulder's width. The party is still not invited through.
 
-### Panel 43
+### Panel 50
 A bell sounds somewhere deeper in the settlement. Several residents stop and look toward the same covered lane.
 
-### Panel 44
+### Panel 51
 The resident leaves the shelter without explanation. The party stays where it was told.
 
-### Panel 45
+### Panel 52
 Across the courtyard, two residents carry a long board toward the covered lane. A third person blocks their way and points to a missing marker.
 
 ## End-state
