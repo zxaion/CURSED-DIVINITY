@@ -2723,3 +2723,12 @@ Last updated: 2027-01-01
 - Three largest issues: repeated outer-approach / no-escort beats in CH219 P26–31 and P41–45; CH220's repeated access limitation and weak forward turn; anonymous figure continuity between CH217 P43–45 and CH218 P01.
 - Three strengths to preserve: Akira's practical medical limitations, Amaya's independent costly CH216 action (eight chapters after CH208), and distinct evidence categories / resident agency.
 - No direct canon conflict found. No master script, dialogue or production approval entry was changed. Stage 2 restructuring has not started; report is awaiting publisher authorization.
+
+## 2027-01-02 — CH217–220 Stage 2 revision completed
+- Applied the publisher's “Usulan” response as local scene-level proposals: Akira uses restrained dry formal sarcasm; Kael's attempt to help the caught frame is stopped by Shiori, then he guides it carefully along the wider outer path.
+- CH217 P43–44 now establishes a distant anonymous basket carrier; CH218 P01 continues the same figure visually without revealing identity.
+- CH219 P41–45 now has a concrete obstacle and cost: the flexed frame catches at a raised lip; the group backs it to the broad shelf and gives up the shelter approach for now.
+- CH220 P01 and P41–45 carry forward the shelf position and move the group onto the wider outer path without escort or settlement entry.
+- Updated 15 visibility-matrix rows and corresponding visual-lock fields; all four locks still contain 45 panels / 720 fields and their source SHA matches the revised master.
+- Batch verdict downgraded from REVISI BESAR to **REVISI RINGAN**. Story audit contains revised six-question answers for CH219–220, before/after, three weakest revised panels and canon-impact notes.
+- No direct canon conflict found. No production approval entry, approved chapter, power rule, Veil restriction or Amaya location information changed. Text-level QC only; artwork and rendered QC remain separate.
