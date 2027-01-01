@@ -23,7 +23,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Wide establishing view from behind and slightly to the side of the four-person party as they reach the ridge edge and pause. Their silhouettes and distinct approved designs anchor the foreground; the inhabited pale shelf and layered wall open ahead. Keep the inner settlement screened by the wall.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** The ridge opens onto a broad shelf of pale stone. The group reaches the edge and pauses to take in the inhabited area ahead.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** stone, ridge, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -41,7 +41,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Low buildings cluster behind a layered boundary wall. Their roofs and upper walls are visible, but the inner settlement remains screened by the wall. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Low buildings cluster behind a layered boundary wall. Their roofs and upper walls are visible, but the inner settlement remains screened by the wall.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
@@ -59,7 +59,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A thin column of smoke rises from one roof. No source or activity is visible from the group's position. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A thin column of smoke rises from one roof. No source or activity is visible from the group's position.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -95,7 +95,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Two residents carry water along the outer side of the wall. Their containers swing slightly as they walk. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** Two residents carry water along the outer side of the wall. Their containers swing slightly as they walk.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
@@ -113,7 +113,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** The two anonymous residents stop on the outer side of the wall as they notice the party and portable frame. Keep the four-person group visible beyond the marked line, with Shiori and Aoi nearer the front and Akira held farther back as established in the preceding panels. Neither side approaches or crosses the line.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. Two residents remain anonymous and unnamed.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi; two residents (anonymous) — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The residents stop when they notice the party and the portable frame. They do not approach.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame and the residents' water containers; keep both sides of the marked line distinct.
@@ -167,7 +167,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: One resident points toward the sleeve. The other keeps hold of the water containers. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** One resident points toward the sleeve. The other keeps hold of the water containers.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** sleeve; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -185,7 +185,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira remains several steps behind Shiori and Aoi. He does not move closer to the wall. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira remains several steps behind Shiori and Aoi. He does not move closer to the wall.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -203,7 +203,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand rests close to his side, fingers slightly open. He keeps it away from the frame. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** His right hand rests close to his side, fingers slightly open. He keeps it away from the frame.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -221,7 +221,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents.
 8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the change without adding an emotion.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
@@ -239,7 +239,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
@@ -257,7 +257,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The child presses the pebble into the groove. It fits between two larger stones. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The child presses the pebble into the groove. It fits between two larger stones.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -275,7 +275,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The child checks the next stone along the groove and brushes grit from its edge. The repair continues without ceremony. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The child checks the next stone along the groove and brushes grit from its edge. The repair continues without ceremony.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -311,7 +311,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Each repair layer uses a different stone. Kael follows the changes in material along the wall without touching it. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Each repair layer uses a different stone. Kael follows the changes in material along the wall without touching it.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -347,7 +347,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -365,7 +365,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident asks where the group came from. The question is brief, and the resident waits for an answer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The resident asks where the group came from. The question is brief, and the resident waits for an answer.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -419,7 +419,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline on the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident looks at the portable frame and asks about the anchor. Their gaze stays on the frame's lower brace. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The resident looks at the portable frame and asks about the anchor. Their gaze stays on the frame's lower brace.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
@@ -455,7 +455,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident studies the frame, especially its flexed lower brace. Kael keeps the frame still. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The resident studies the frame, especially its flexed lower brace. Kael keeps the frame still.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -473,7 +473,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident points toward a sheltered path beyond the outer wall. The gesture stops short of the inner settlement. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The resident points toward a sheltered path beyond the outer wall. The gesture stops short of the inner settlement.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
@@ -491,7 +491,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident does not invite the group through the wall. The marked line remains between them. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The resident does not invite the group through the wall. The marked line remains between them.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -527,7 +527,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach.
 8. **Expression / performance:** A restrained nod with the gaze held on the addressee; no broad smile or extra reaction.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
@@ -545,7 +545,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -563,7 +563,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
 5. **Composition / blocking:** The two anonymous residents resume carrying their water containers along the outer side of the wall. Keep their movement within the established work area; no escort or approach toward the group is implied.
-6. **Identity / references:** Two anonymous residents; preserve generic, unnamed designs and do not assign faction, species, rank or motive.
+6. **Identity / references:** Two residents (anonymous) — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The residents return to carrying water. Neither offers to guide the group or join them.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** the two residents' water containers and the established outer-wall work area; no new tools or objects.
@@ -635,7 +635,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A faint cadence is visible on a marker farther inside the shelf. Its final portion is difficult to distinguish from the worn surface. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A faint cadence is visible on a marker farther inside the shelf. Its final portion is difficult to distinguish from the worn surface.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -671,7 +671,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The final stroke on the marker is obscured by wear and distance. The match cannot be completed. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The final stroke on the marker is obscured by wear and distance. The match cannot be completed.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -725,7 +725,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Smoke drifts across the next marker and hides its lower edge. No further route detail can be read. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Smoke drifts across the next marker and hides its lower edge. No further route detail can be read.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -761,7 +761,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** One resident resumes carrying water. The other watches the frame rather than the travelers.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame, water cups/channel; no invented signs, symbols or equipment.
@@ -779,7 +779,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. resident — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Resident — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group.
 8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the change without adding an emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -815,7 +815,7 @@
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Amaya Kurogane — approved character sheet; keep this intercut location-opaque.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
