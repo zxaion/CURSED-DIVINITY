@@ -437,3 +437,8 @@
 - **Continuity:** CH187 ticks remain unexplained, from Akira's own sheathed katana; no repeat, gauge response, bond, recognition or activation. Recovered lunar katana remains sealed. CH188 instrument detects a trace Akira cannot visually locate; cap returns gauge to baseline; no diagnosis or TSUKUYOMI link.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
 - **Next pair:** CH189–190. Preserve unknown attacker identities / route, Akira's medical restriction, Reina's ankle strain and covered reflective disc.
+
+## CH189–190 — production-spec synchronization (2027-01-02)
+- CH189 (45 panels) and CH190 (46 panels) audited; both receive REVISI RINGAN.
+- English master scripts remain unchanged. Assistant-authored 16-field visual locks and script-derived visibility matrices are synchronized to source blob SHAs.
+- Shared sanctuary / prop continuity lock added. This records production constraints only and does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
