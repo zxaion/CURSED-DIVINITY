@@ -1,184 +1,183 @@
 # CHAPTER 330 — The Custodians' Split
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: Accord Custodians gather with the old central seal and separate local route ledgers.
+The Accord chamber is ringed by seven Custodian seats. The central seal rests on a low stand; local route ledgers lie before each seat.
 
 ### Panel 02
-A delegate points to the practical consequence: Accord Custodians gather with the old central seal and separate local route ledgers.
+A clerk reads the motion: restore a central emergency authority for cross-realm closures.
 
 ### Panel 03
-A second voice challenges the first account: Accord Custodians gather with the old central seal and separate local route ledgers.
+The first Custodian rises. “When records conflict, someone must be able to act before the dispute spreads.”
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: Accord Custodians gather with the old central seal and separate local route ledgers.
+A second Custodian keeps one hand on a local ledger. “Acting is not the same as taking every key.”
 
 ### Panel 05
-The exchange changes the terms of the discussion: Accord Custodians gather with the old central seal and separate local route ledgers.
+The clerk places the conflicting closure notices beside the central seal.
 
 ### Panel 06
-The room settles around the matter: One group argues that central authority must direct closures when records conflict.
+The first Custodian points to them. “Two offices issued incompatible directions. Neither could compel the other to respond.”
 
 ### Panel 07
-A delegate points to the practical consequence: One group argues that central authority must direct closures when records conflict.
+The second answers, “And a central office could compel both without seeing either route.”
 
 ### Panel 08
-A second voice challenges the first account: One group argues that central authority must direct closures when records conflict.
+A third Custodian turns the notices face down. “We are deciding authority, not assigning blame.”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: One group argues that central authority must direct closures when records conflict.
+Seraphine stands beside the witness table. “The missing witness chain doesn't establish who caused the breach.”
 
 ### Panel 10
-The exchange changes the terms of the discussion: One group argues that central authority must direct closures when records conflict.
+The first Custodian says, “It establishes that our current process failed.”
 
 ### Panel 11
-The room settles around the matter: The other insists that local keepers retain physical control of their anchors.
+The second replies, “It establishes that the process couldn't reconstruct the handoff.”
 
 ### Panel 12
-A delegate points to the practical consequence: The other insists that local keepers retain physical control of their anchors.
+Renji steps to the speaking mark. “Then every emergency order needs an issuer, scope, expiry and appeal contact.”
 
 ### Panel 13
-A second voice challenges the first account: The other insists that local keepers retain physical control of their anchors.
+A Custodian asks, “Would that stop a false order?”
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The other insists that local keepers retain physical control of their anchors.
+“No,” Renji says. “It would tell people who must answer for one.”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The other insists that local keepers retain physical control of their anchors.
+The clerk writes the four fields on the board.
 
 ### Panel 16
-The room settles around the matter: Seraphine states that the missing witness chain does not prove who caused the breach.
+The first Custodian points at **EXPIRY**. “A confirmed hazard may outlast a deadline.”
 
 ### Panel 17
-A delegate points to the practical consequence: Seraphine states that the missing witness chain does not prove who caused the breach.
+The second says, “Then a review renews it. The order doesn't renew itself.”
 
 ### Panel 18
-A second voice challenges the first account: Seraphine states that the missing witness chain does not prove who caused the breach.
+The first Custodian turns toward the central seal. “A coordinator needs authority to extend a closure.”
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: Seraphine states that the missing witness chain does not prove who caused the breach.
+The route keeper from the Abyssal delegation answers, “A coordinator can request review. The local custodian holds the gate.”
 
 ### Panel 20
-The exchange changes the terms of the discussion: Seraphine states that the missing witness chain does not prove who caused the breach.
+The first Custodian asks, “Even if the local custodian is compromised?”
 
 ### Panel 21
-The room settles around the matter: Renji proposes issuer, scope, expiry and appeal fields for emergency orders.
+“Then an independent examiner reports the finding,” the keeper says. “The report doesn't hand over the key.”
 
 ### Panel 22
-A delegate points to the practical consequence: Renji proposes issuer, scope, expiry and appeal fields for emergency orders.
+A fourth Custodian rises. “We have no time for two offices to argue while a breach grows.”
 
 ### Panel 23
-A second voice challenges the first account: Renji proposes issuer, scope, expiry and appeal fields for emergency orders.
+The Spirit delegate replies, “Then let the nearest office act first. Keep the action narrow and review it after.”
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: Renji proposes issuer, scope, expiry and appeal fields for emergency orders.
+The fourth Custodian says, “A local office may hide the scale of the danger.”
 
 ### Panel 25
-The exchange changes the terms of the discussion: Renji proposes issuer, scope, expiry and appeal fields for emergency orders.
+Miko answers, “A central office may hide the cost of its order.”
 
 ### Panel 26
-The room settles around the matter: Both groups identify past orders they could not enforce or appeal.
+The clerk places two draft motions side by side: **CENTRAL COMMAND** and **LOCAL CUSTODY WITH JOINT REVIEW**.
 
 ### Panel 27
-A delegate points to the practical consequence: Both groups identify past orders they could not enforce or appeal.
+A fifth Custodian asks whether the archive gaps justify central control.
 
 ### Panel 28
-A second voice challenges the first account: Both groups identify past orders they could not enforce or appeal.
+The Lost Dimension delegate shakes their head. “The gaps justify restoring records. They don't prove who removed them or why.”
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: Both groups identify past orders they could not enforce or appeal.
+The first Custodian taps the central seal. “Without shared command, we repeat this failure.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: Both groups identify past orders they could not enforce or appeal.
+The second taps the local ledger. “With unchecked command, we make the failure permanent.”
 
 ### Panel 31
-The room settles around the matter: A clerk cannot find either appeal in the shared register.
+The chair asks for amendments.
 
 ### Panel 32
-A delegate points to the practical consequence: A clerk cannot find either appeal in the shared register.
+The Human delegate proposes a shared alert channel with named issuers and local review contacts.
 
 ### Panel 33
-A second voice challenges the first account: A clerk cannot find either appeal in the shared register.
+The Divine delegate proposes a coordinator who can set cross-realm priorities during confirmed emergencies.
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: A clerk cannot find either appeal in the shared register.
+The Cursed representative insists that closures carry a public start time and inspection status.
 
 ### Panel 35
-The exchange changes the terms of the discussion: A clerk cannot find either appeal in the shared register.
+The Spirit custodian bars private memory content and identity references from emergency credentials.
 
 ### Panel 36
-The room settles around the matter: The Custodians split four to three, with two abstentions and one vacant seat.
+The Abyssal representative keeps local route custody outside the coordinator's powers.
 
 ### Panel 37
-A delegate points to the practical consequence: The Custodians split four to three, with two abstentions and one vacant seat.
+The Lost Dimension delegate requests restoration of unresolved catalog entries without merging uncertain records.
 
 ### Panel 38
-A second voice challenges the first account: The Custodians split four to three, with two abstentions and one vacant seat.
+The amendments are read aloud. Their terms overlap on notice and review, but not on command.
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: The Custodians split four to three, with two abstentions and one vacant seat.
+The chair asks whether a compromise motion can be drafted.
 
 ### Panel 40
-The exchange changes the terms of the discussion: The Custodians split four to three, with two abstentions and one vacant seat.
+The first Custodian offers a limited central coordinator with power to issue temporary closures.
 
 ### Panel 41
-The room settles around the matter: Neither side accepts a shared command, but both consider a limited pilot.
+The second rejects the power to close local routes. “A coordinator can call the keepers together. It cannot take their authority.”
 
 ### Panel 42
-A delegate points to the practical consequence: Neither side accepts a shared command, but both consider a limited pilot.
+The first Custodian asks for a recorded dissent rather than another delay.
 
 ### Panel 43
-A second voice challenges the first account: Neither side accepts a shared command, but both consider a limited pilot.
+The chair orders a vote on the central-command motion as written.
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: Neither side accepts a shared command, but both consider a limited pilot.
+The clerk calls each occupied seat. Four Custodians vote in favour.
 
 ### Panel 45
-The exchange changes the terms of the discussion: Neither side accepts a shared command, but both consider a limited pilot.
+Three vote against. Two abstain. One seat remains vacant.
 
 ### Panel 46
-The room settles around the matter: The session ends with public minutes and no restoration of the old central authority.
+The clerk checks the count and reads it again. The motion has not secured the required agreement.
 
 ### Panel 47
-A delegate points to the practical consequence: The session ends with public minutes and no restoration of the old central authority.
+The first Custodian withdraws their hand from the central seal. “Then no one can act for all of us.”
 
 ### Panel 48
-A second voice challenges the first account: The session ends with public minutes and no restoration of the old central authority.
+The second replies, “No one can act for all of us without our consent.”
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The session ends with public minutes and no restoration of the old central authority.
+The chair rules that the existing local authorities remain in place. No central emergency command is restored.
 
 ### Panel 50
-The exchange changes the terms of the discussion: The session ends with public minutes and no restoration of the old central authority.
+The clerk records the split and attaches the competing amendments to the minutes.
 
 ### Panel 51
-The Custodians agree to publish the split vote with the absent seat marked vacant.
+The Human delegate asks whether the alert trial can proceed separately.
 
 ### Panel 52
-The Human delegate requests a resident appeal contact in the pilot.
+The chair says it may return as a narrow pilot proposal. It is not approved by this vote.
 
 ### Panel 53
-Renji leaves his accountability clauses with the clerk, unsigned.
+Renji looks at the empty seat. “Who fills that one?”
 
 ### Panel 54
-A local keeper asks for the signed minutes before leaving.
+The chair closes the ledger. “That appointment is outside today's motion.”
 
 ### Panel 55
-The clerk hands over the minutes, not the central seal.
+The central seal remains on its stand. Around it, each Custodian gathers their own ledger and leaves by a different door.
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The chapter's decision is limited to the visible terms and outcomes recorded in the scene; no unstated agreement or operating authority is implied.
+- Akira remains physically inactive; no combat, training, power use or injury change occurs.
+- Renji remains an independent advocate with no realm seat or voting authority.
+- Kael's route strip remains sealed and separate from the Cinder case; the Quiet Country offer is not merged with either.
+- No new ability, faction allegiance, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH331 continues from the political and personal state established here.
+- Existing local authorities remain in place. The competing proposals and the Custodian vote remain unresolved beyond the recorded result.
