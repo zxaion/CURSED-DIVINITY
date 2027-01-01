@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 52
+**Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
