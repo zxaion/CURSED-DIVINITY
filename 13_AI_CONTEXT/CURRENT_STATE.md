@@ -2732,3 +2732,16 @@ Last updated: 2027-01-01
 - Updated 15 visibility-matrix rows and corresponding visual-lock fields; all four locks still contain 45 panels / 720 fields and their source SHA matches the revised master.
 - Batch verdict downgraded from REVISI BESAR to **REVISI RINGAN**. Story audit contains revised six-question answers for CH219–220, before/after, three weakest revised panels and canon-impact notes.
 - No direct canon conflict found. No production approval entry, approved chapter, power rule, Veil restriction or Amaya location information changed. Text-level QC only; artwork and rendered QC remain separate.
+
+
+
+## Saga IV checkpoint — Chapters 221–230 (2027-01-02)
+- Ten English-master scripts have been created: CH221–230, each with 45 sequential narrative panels (450 total).
+- Arc B — The Quiet Country begins with limited supervised settlement entry. Local customs, public name-witness strips, repair-yard practices, a well dispute, a disputed blank resident entry, and a witness's refusal to be reduced to a copied record are introduced.
+- The party remains inside the Quiet Country under limited local supervision. No unrestricted archive access, settlement alliance, escort, safe return route, or verified deeper route is established.
+- CH224 includes an Amaya intercut eight chapters after CH216. It preserves location opacity and adds no captor, route, destination, recipient, or new speaker. Miko remains with Reina and the sealed lunar case in the Human Realm; her brief supply-sorting beat is separate from the Quiet Country scene.
+- CH228 assigns the immediate witness-protection scene to Aoi because Reina Ashford remains in the Human Realm. Reina Kurose debuts separately in CH229 as an independent contract manipulator, unaffiliated and distinct from Reina Ashford.
+- CH229–230 establish a broker's pre-existing voluntary service agreement with exploitable wording, then a separate limited mutual consultation agreement with an exit clause. The party does not assume the broker's old debt.
+- Akira's medical restriction, right-hand tremor and left-forearm injury persist; no combat, training, blade handling or power activation. Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced.
+- Visual execution locks, visibility matrix, full six-question audit, and cross-chapter character-state synchronization remain pending; no artwork or visual approval is implied.
