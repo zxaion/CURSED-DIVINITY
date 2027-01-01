@@ -2278,3 +2278,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya's lunar perception blurs and precision is disrupted. She cannot repeat the intervention during this confrontation. No universal cooldown or recovery duration is defined.
 - The separate lunar relic in CH158 is not the Moonveil Pendant. Its voice-like impression has no clear words, identifiable speaker, source or location. It is unresolved whether it is a memory trace or external echo.
 - The room vibration returns uneven and distant; no source or facility geography is identified.
+
+
+## CH159–160 continuity checkpoint — 2027-01-02
+- CH159's memory is a remembered breakfast scene with one missing sensory detail: Amaya's childhood-nickname cadence. Akira remembers the fact and context but cannot hear the sound. No audio, objective flashback, external voice, memory extraction or verified cause.
+- Akira's forced recollection produces a sharp headache; he stops. The gap is written on a separate page and labeled unverified cause.
+- The dated custody extract supports only the date-specific entry. It does not prove Amaya's present condition, location, route or captor.
+- CH160's measuring thread is an examination aid beside Akira's wrist. Uneven reaction/catch/slip are the only observed behavior; no full tool mechanism or power source is established.
+- The first and second readings remain separate: unstable and partial. Seraphine stops before intensification and refuses another test until comparison.
+- CH159's missing cadence and CH160's soul-response discontinuity are not linked. Do not use matching imagery, a shared glow, a common sound, Amaya's image or Stone imagery to imply causation.
+- Akira's medical restrictions persist: left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain. No training, combat, power activation, healing or clearance.
+- The equipment-glass lunar reflection passes when the angle changes and is not treated as a signal. No message or source is established.
+- Amaya's last independent captivity beat remains CH158; next meaningful independent action should fall within the CH164–166 window. Her location and any relation to Akira's anomalies remain unknown.
