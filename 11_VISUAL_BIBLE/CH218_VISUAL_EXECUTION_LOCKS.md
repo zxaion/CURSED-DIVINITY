@@ -8,7 +8,7 @@
 - Geography: Side platform and shallow anchor socket. Establish the master axis before inserts; never imply unshown travel, crossing or permission.
 - Akira medically restricted; right-hand tremor, episodic visual strain and left-forearm injury persist. No combat, training, blade handling, strenuous repair or deliberate power activation.
 - Kael's gauntlet remains drained; ordinary leverage only.
-- Shiori / Aoi are text-lock only; no facial or costume specifics may be invented.
+- Shiori and Aoi use approved Batch 09 sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`; preserve their supplied identities and outfits exactly.
 - Amaya appears only CH216 P43–45; setting remains opaque, original concealed; no captor, route, destination or recipient reveal.
 - Watchers / residents anonymous; no faction, species, rank, allegiance or motive inference.
 - No Veil clue, statue, portal, new power, Stone activation, Amaya locator, safe return route or settlement-entry permission.
@@ -59,7 +59,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori keeps frame back.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -77,7 +77,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Aoi: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
 7. **Pose / action:** Aoi photographs stone before placement; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -203,7 +203,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori asks whether marker is the price; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -257,7 +257,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
 7. **Pose / action:** Aoi reads scratched terms; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -347,7 +347,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori asks if service applies only if anchor is used; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
@@ -509,7 +509,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
 7. **Pose / action:** Aoi copies terms; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -527,7 +527,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori checks the wording.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -671,7 +671,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori waits for stable reading; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -725,7 +725,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Aoi; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Aoi: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst
 7. **Pose / action:** Aoi crosses with evidence; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -743,7 +743,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Shiori; principal action and contact point readable. BG-2 scene; use BG-3 only for geography.
-6. **Identity / references:** Shiori: TEXT-LOCK ONLY; no matching sheet found in inspected folders
+6. **Identity / references:** Shiori: approved Batch 09 sheet `New character/Shiori Amane.png`; dimensional cartographer / route researcher
 7. **Pose / action:** Shiori follows; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
@@ -815,7 +815,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Aoi / Watcher; principal action and contact point readable. BG-1 insert; use BG-3 only for geography.
-6. **Identity / references:** Aoi: TEXT-LOCK ONLY; no matching sheet found in inspected folders; Watcher: anonymous watcher; generic only
+6. **Identity / references:** Aoi: approved Batch 09 sheet `New character/Akane aoi.png`; independent investigator / evidence analyst; Watcher: anonymous watcher; generic only
 7. **Pose / action:** The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid.; one instant only, no multi-action pose; show hand/contact only when source states it.
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
