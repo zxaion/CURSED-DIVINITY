@@ -169,3 +169,29 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - [x] Confirmed all ten visual locks contain exactly 45 panel sections and 720 numbered fields each (450 panels / 7,200 fields total); visibility matrix contains 450 rows.
 - **Remaining story-writing work:** several master-script panel beats remain shorthand. The 16-field locks now specify visual execution, but the source scripts still need a separate scene-writing pass to strengthen action / reaction / subtext where required. Do not mark the story batch SIAP PANEL until that pass and final audit are complete.
 - **Akira outfit:** all locks must follow the 2026-12-24 controlling specification in 04_CHARACTERS/akira_daily_outfit.md; older outfit PNG variants are not default permission.
+
+
+## Stage 2 — scene-level expansion completed (2027-01-02)
+
+- [x] Expanded all 450 master-script panels across CH211–220 into staged, drawable action / reaction / prop / spatial beats while preserving 45 panels per chapter.
+- [x] Preserved all existing dialogue wording in this pass; no new dialogue balloons were added.
+- [x] Preserved the unresolved CH217 rejection cause; the lower-foot realignment remains a separate observation and does not explain the rejection.
+- [x] Preserved CH218's single bounded service obligation and the anchor custodian's retention of the strained stone.
+- [x] Preserved CH219–220 outer-shelter-only permission; no settlement entry, escort or safe return route.
+- [x] Preserved Amaya's CH216 decision as location-opaque; she destroys her working copy and loses its measurements while retaining the concealed original.
+- [x] Refreshed the embedded source blob SHA in all ten visual-lock files after master-script expansion.
+- [ ] Final reader-facing audit remains required: verify six story questions per chapter, continuity against CH210 and any available CH221, voice distinction, repeated beats and three weakest panels per chapter. Do not promote the batch to SIAP PANEL before this pass.
+
+### Expansion quality self-check
+- **CH211 P06:** the needle's backward direction may read as a new clue if drawn too dramatically; keep it as a plain compass reading with an empty track.
+- **CH212 P37:** the pale light remains source-unknown; avoid giving it a supernatural silhouette or implying a visitor.
+- **CH213 P17:** Akira's inference that the cadence is Amaya-associated must remain a cautious pattern comparison, not proof of her location.
+- **CH214 P15:** the conclusion is only that natural pressure does not account for uniform depth; do not depict a supernatural mechanism.
+- **CH215 P09:** the watcher's two-finger gesture remains uninterpreted; do not assign a number of crossings.
+- **CH216 P43–45:** Amaya's working copy and concealed original must remain visually distinct; no location clue may appear in the background.
+- **CH217 P43–45:** the far-side figure remains unidentified; do not reveal species, faction, face detail or motive.
+- **CH218 P42–45:** Akira's passage resistance is brief and unexplained; the hard landing is not a new injury diagnosis or power activation.
+- **CH219 P26–30:** the permission applies only to approaching the outer shelter; keep the inner settlement visibly separated.
+- **CH220 P43–45:** the resident's refusal of an escort is conveyed by the limited gesture; do not stage it as hostility or a formal alliance negotiation.
+
+**Batch status remains REVISI BESAR pending final audit.** The scene expansion is complete, but completion of the writing pass does not itself establish that all six story questions are strong or that every chapter is ready for panel production.
