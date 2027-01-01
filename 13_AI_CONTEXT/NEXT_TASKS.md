@@ -2130,3 +2130,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - **Priority story issue:** Amaya has no independent action in CH177–180. CH172 P47–50 remains her last meaningful decision. A new location-opaque decision with a concrete consequence is overdue. Do not treat Akira's memory of her as agency or invent location, captor, route, destination or recipient. Do not alter any approved master without the required authorization; log a proposed continuity repair if needed.
 - Preserve unresolved CH176 P33–37 Dream Eater exit mechanic; do not assign a cause or actor.
 - Verify existing lock/matrix files before creating. No artwork or publication approval implied.
+
+
+## Next visual-spec pair — CH181–182 (2027-01-02)
+- Audit CH181–182 against canon, approvals, ledger and continuity; read CH180 as previous context and CH183 as next context.
+- Preserve CH180's first limited TSUKUYOMI output: one nearby reflected false continuity, present tactile contact anchor, one brief observation, no repeat on command; costs include visual doubling, fatigue and worsened tremor. No memory recovery, mind-reading, soul manipulation, domain, wall vision or broad illusion immunity.
+- Preserve CH181's afterimage as a symptom, not a second manifestation. CH182 physical cross-checks show that blocking / covering the reflective surface interrupts the visible line; do not generalize beyond the observed scene.
+- Akira remains medically restricted; katana sheathed, recovered weapon sealed. Guardian remains in western alcove. CH176 Dream Eater exit defect remains open.
+- **Amaya arc:** CH186 contains the next location-opaque decision, but it falls 14 chapters after CH172 P47–50. This exceeds the 6–8 chapter target. Preserve CH186's existing choice and do not invent location, captor, route, destination, recipient or speaker. Track meaningful agency after CH186 at a tighter interval.
+- Verify exact character references and source SHAs before creating 16-field locks and visibility matrices. No artwork or publication approval implied.
