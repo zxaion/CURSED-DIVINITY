@@ -219,3 +219,12 @@
 
 ### CH249 Amaya agency beat — 2027-01-02
 - Amaya's independent thread advances eight chapters after CH241: she preserves a torn register corner showing two different ink-pressure strokes beneath an erased line. She conceals it with the protected original; no identity, location, captor, route, destination or recipient is revealed.
+
+
+### CH251–260 continuity implementation note — 2027-01-02
+- CH251 uses NULL TRACE only to interrupt one narrow connection from the copied witness mark to the Name-Eater's effect. The interruption is brief; the entity and anchor remain. Akira pays substantial strain and worsening fine-motor control.
+- CH252 confirms that copied impressions cannot restore the missing original name record or its witness intent. CH253 Reina Kurose makes a limited personal commitment not to profit from Tarin's testimony; this does not settle her old broker debt.
+- CH254–255 establish only a shared filing code between the old broker service slip and one Ash Register fragment, not common authorship or a faction order.
+- CH256's rescue notice is staged, reuses the withdrawn false interval and has no reliable source or destination. CH257 the unnamed cursed visitor refuses the echo broker's voluntary offer to carry it; their cooperation remains limited to one medicine delivery. Amaya's independent thread advances in a location-opaque intercut seven chapters after CH250.
+- CH258 the original register becomes inaccessible; a partial public relay index is retained. CH259 Akira chooses partial, supportable evidence over the unverified pale-haired impression. CH260 identifies a candidate path toward an unnamed abandoned Cinder-era transit station, not a verified route.
+- Arc C ends without Amaya's location, a safe crossing, a current culprit or a faction-wide attribution. Akira's post-NULL TRACE impairment and Kael's damaged equipment carry forward.
