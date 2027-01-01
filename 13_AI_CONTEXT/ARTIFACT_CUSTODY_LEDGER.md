@@ -93,3 +93,15 @@ The original tablets and scripture fragment remain in the ruin. The team has pho
 | King memory panel | Remains fixed in the archive wall; Akira views one brief imprint. | Full memory, king identity and final decision |
 | Kaito's disposition copy | Kaito reveals and briefly holds a copy; he returns it to the table. It is not an original tablet. | Named person, source page, prior custody and current ownership claim |
 The original Genesis Scripture fragment and all original tablets remain in the ruin. No original archive material is removed by the team.
+
+
+## Chapters 211–220 custody update — 2027-01-01
+| Object / record | Confirmed custody and state | Unresolved |
+|---|---|---|
+| Compass | Carried by the Abyss party; found to point toward an obsolete threshold; wrapped and not used as route authority. | Cause of obsolete bearing and whether it can be recalibrated |
+| Relay rubbing / cadence record | Original rubbing and later copy are kept in separate evidence sleeves; Aoi retains copied measurements and source caveats. | Date, original author, custodian, exact station and destination |
+| Copied footprint photographs | Aoi records the trail and turned marker; the party does not disturb the impressions. | Author, motive and intended target |
+| Damaged tripod and clamp | Left behind at the Chapter 216 ledge, tied together as discarded equipment rather than a cache. | Whether the items remain recoverable |
+| Temporary anchor stone | Lent by an unnamed local custodian in Chapter 218; removed from socket and retained by custodian after crossing. | Custodian identity and anchor's prior history |
+| Anchor service obligation | Aoi keeps a copy of slate entry and custodian impression; one future repair at the lower shelf marker is accepted and remains unpaid. | Exact future service date and visual identifier for marker |
+| Quiet Country cadence copy | Aoi leaves a clearly marked copy with an outer-shelter resident in Chapter 220; original rubbing remains with the party. | Whether residents will consult or preserve the copy |
