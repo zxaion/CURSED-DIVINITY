@@ -89,7 +89,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Kael; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png (exact approved Kael Veyron character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png; Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png; Shiori: New character/Shiori Amane.png; Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png; Aoi: New character/Akane aoi.png; Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Kael; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -123,7 +123,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Reina; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png (exact approved Reina Ashford character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Reina; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -157,7 +157,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -497,7 +497,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKER: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -599,7 +599,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKER: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -871,7 +871,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKER: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -905,7 +905,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ESTABLISHED STONE GUARDIAN: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -939,7 +939,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKER: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1075,7 +1075,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKER: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1109,7 +1109,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Seraphine; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png (exact approved Seraphine Noctis character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Seraphine; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1211,7 +1211,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Reina; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png (exact approved Reina Ashford character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Reina; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1245,7 +1245,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Kael; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png (exact approved Kael Veyron character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png; Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Kael; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1279,7 +1279,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png (approved black zip-front hooded jacket, narrow light stripe only on upper back, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers)
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Aoi: New character/Akane aoi.png; Akira outfit: approved black zip-front hooded jacket with narrow light stripe upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Akira; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1313,7 +1313,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN: undefined (undefined)
+**6. Character identity / exact approved references:** ANONYMOUS MASKED ATTACKERS: anonymous / no individual approved reference; ESTABLISHED STONE GUARDIAN: anonymous / no individual approved reference
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Guardian response is spatial and defensive; no strike. The pressure pulse is brief and limited; preserve Reina's strained ankle and the one-step support only.
 
@@ -1415,7 +1415,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Seraphine; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-2 simplified established sanctuary geometry. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png (exact approved Seraphine Noctis character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Seraphine; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -1551,7 +1551,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Aoi; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png (exact approved Aoi Akane character-sheet outfit and proportions)
+**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Aoi; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. 
 
@@ -1585,7 +1585,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Amaya; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png (approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; silver-lavender hair and violet eyes)
+**6. Character identity / exact approved references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; Amaya outfit: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; silver-lavender hair, violet eyes.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Amaya; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Keep Amaya's working surface, original record and duplicate/tracing distinct. The unsupported endpoint exists only on the duplicate; she refuses to copy it and scrapes away her own tracing, leaving the original untouched. No location clues.
 
@@ -1653,7 +1653,7 @@
 
 **5. Composition / blocking / background:** Stage only the action explicitly described for Amaya; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Background level: BG-0 manga negative space, with no loss of spatial meaning. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png (approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; silver-lavender hair and violet eyes)
+**6. Character identity / exact approved references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; Amaya outfit: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; silver-lavender hair, violet eyes.
 
 **7. Pose / action / hands / contact / weight:** Stage only the action explicitly described for Amaya; specify contact only where the script states it. Keep hands anatomically readable and do not invent weapon handling. Capture one instant, not a sequence. Keep Amaya's working surface, original record and duplicate/tracing distinct. The unsupported endpoint exists only on the duplicate; she refuses to copy it and scrapes away her own tracing, leaving the original untouched. No location clues.
 
@@ -1687,7 +1687,7 @@
 
 **5. Composition / blocking / background:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Background level: BG-1 minimal architectural cue. Keep faces, hands and story-critical props clear; reserve lettering-safe space.
 
-**6. Character identity / exact approved references:** No approved character reference required for this panel.
+**6. Character identity / exact approved references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; Amaya outfit: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; silver-lavender hair, violet eyes.
 
 **7. Pose / action / hands / contact / weight:** No recurring named character is explicitly staged in this beat; use an environment, object or anonymous figure crop as scripted. Capture one instant, not a sequence. Keep Amaya's working surface, original record and duplicate/tracing distinct. The unsupported endpoint exists only on the duplicate; she refuses to copy it and scrapes away her own tracing, leaving the original untouched. No location clues.
 
