@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori lays the anchor frame, tools and evidence sleeves on a flat section of ridge. She arranges them in separate groups so the damaged parts can be checked without disturbing the records. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori lays out frame, tools and evidence;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -43,7 +43,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The lower brace is visibly bent inward. Its edge no longer sits flush with the frame. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** lower brace is bent;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael grips the frame at its solid upper rail and tests the brace with light pressure. He does not try to straighten it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael tests it.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The frame shifts under that pressure. Kael releases it at once and watches the bent section settle. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Frame shifts under light pressure;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Natural physical motion only.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori opens the route notes and checks the next threshold's recorded limits. Her finger stops at the cargo restriction. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks route notes;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The next threshold has a lower cargo tolerance than the previous one. Shiori turns the page so the others can read the note. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** next threshold has lower cargo tolerance.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -133,7 +133,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi moves the registry copies away from the tools and places them inside a clear work area. The evidence remains separate from the damaged equipment. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi separates registry copies from tools;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** registry copy; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -151,7 +151,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira sits beside the supplies and counts the remaining items aloud, using the list rather than lifting anything. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira counts supplies seated;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -187,7 +187,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael sets the damaged tripod beside the frame. One leg does not sit evenly on the stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael sets damaged tripod beside frame;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame, damaged tripod/clamp; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -205,7 +205,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael presses the tripod's upper joint and watches the leg shift. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael: "This won't survive another crossing.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the cracked clamp where it joins the tripod. She turns the joint only far enough to see the split. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks clamp.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -241,7 +241,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi keeps the waterproof evidence sleeve close to her notes. She checks its seal before the equipment is moved again. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi keeps waterproof evidence sleeve;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks two spare stakes as nonessential on the load list. She leaves the anchor pin's line unchanged. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori marks two spare stakes nonessential;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -277,7 +277,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael points to the spare anchor pin. He objects to leaving it behind and keeps one hand near the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael objects to losing spare anchor pin.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -295,7 +295,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the bent brace and the worn pin from his seated position. He compares their condition without reaching for either. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira studies bent brace and worn pin;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -313,7 +313,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at Kael. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Akira: "Keep the pin. Lose the thing that can't hold it.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -331,7 +331,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael returns to the cracked clamp and tests its catch with one finger. The joint gives slightly under almost no pressure. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael tests clamp.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -349,7 +349,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The clamp slips without catching the tripod leg. Kael stops before the leg can fall against the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Clamp slips without catching;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Natural physical motion only.
@@ -367,7 +367,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The tripod leans to one side. Its cracked clamp cannot hold the joint in place. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** tripod is unusable;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** damaged tripod/clamp; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -385,7 +385,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori writes the tripod down for discard. She does not list it as a usable spare. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori records it for discard.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -403,7 +403,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi ties the damaged tripod pieces together with a short length of cord. She keeps the bundle separate from the supplies. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi ties damaged pieces together;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -421,7 +421,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The tied pieces are visibly broken equipment, not a cache of spare parts. Aoi leaves the bundle beside the discard point. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** they won't be mistaken for a supply cache;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -439,7 +439,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael shifts the remaining load toward the frame's stronger side. He moves only the equipment that has been retained. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael shifts remaining weight.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Natural physical motion only.
@@ -457,7 +457,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The frame rests level for one brief moment. Shiori watches the lower brace rather than calling the adjustment successful. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Frame sits level for one breath;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -475,7 +475,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The brace remains bent. When Kael eases his hold, the frame's slight flex is still visible. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** brace remains bent;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -511,7 +511,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira changes the load list with his left hand. He keeps the paper supported against his knee. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira changes the load list to his left hand;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand trembles more sharply while he writes. The pen line breaks across the item he is recording. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** tremor interrupts his writing;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael removes the cracked clamp from the tripod joint. He keeps the broken piece away from the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael removes the cracked clamp;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -583,7 +583,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The clamp's split edge opens under its own tension. Kael sets it with the discarded tripod parts; it cannot be reused. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** it cannot be reused;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The anchor frame remains flexed without the tripod attached. Its lower brace is still bent. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** the frame remains flexed.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -619,7 +619,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the route-window notes again. She compares the reduced load with the listed tolerance. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks the route window notes;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -637,7 +637,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The lighter cargo may help the frame's stability at the next threshold. Shiori marks it as a possible improvement, not a guarantee. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** reduced cargo may help stability;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -655,7 +655,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She leaves the passage status blank. The notes do not certify that the frame can cross. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** it does not guarantee passage.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -673,7 +673,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the evidence sleeves, then at the discarded tripod. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "We leave the tripod. We don't leave the record.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** damaged tripod/clamp; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -691,7 +691,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi closes the waterproof sleeve around the evidence and checks its seal. The registry copies remain protected. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi seals the evidence;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -709,7 +709,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael sets the tied tripod and cracked clamp with the other scrap. He does not carry them back to the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael sets aside scrap.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Group takes lighter frame and evidence;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -745,7 +745,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: No one calls the route cleared. Shiori keeps the crossing status open on the notes. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** no one claims the route is cleared;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The next marker remains visible farther along the ridge. The group has not reached it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** next marker remains ahead.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -781,7 +781,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: In an unseen room, Amaya compares the working copy with the concealed original. She aligns the altered interval, then tears the working copy across that section. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
 7. **Pose / action:** Amaya compares the working copy with the concealed original, then tears the working copy across the altered interval.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -799,7 +799,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: She drops the pieces into separate water cups. The ink loosens and her handwritten measurements become unreadable; the concealed original stays out of sight. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
 7. **Pose / action:** She drops the pieces into separate water cups; the ink loosens and the measurements become unreadable.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
