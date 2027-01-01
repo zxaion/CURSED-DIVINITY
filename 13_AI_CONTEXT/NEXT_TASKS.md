@@ -2139,3 +2139,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Akira remains medically restricted; katana sheathed, recovered weapon sealed. Guardian remains in western alcove. CH176 Dream Eater exit defect remains open.
 - **Amaya arc:** CH186 contains the next location-opaque decision, but it falls 14 chapters after CH172 P47–50. This exceeds the 6–8 chapter target. Preserve CH186's existing choice and do not invent location, captor, route, destination, recipient or speaker. Track meaningful agency after CH186 at a tighter interval.
 - Verify exact character references and source SHAs before creating 16-field locks and visibility matrices. No artwork or publication approval implied.
+
+
+## CH181–182 visual production closeout — 2027-01-02
+- [x] Read active CH181–182 scripts with CH180/183 context and current canon / continuity boundaries.
+- [x] Preserve CH181 (45 panels) and CH182 (45 panels) English-master scripts unchanged.
+- [x] Add 16-field visual locks: CH181 45 × 16 = 720; CH182 45 × 16 = 720; exact source script SHAs embedded.
+- [x] Add script-derived character visibility matrices: 45 rows each.
+- [x] Add shared sanctuary environment continuity lock.
+- [x] Append six-question audits, three principal issues and three strengths for both chapters.
+- [x] Update character-state ledger, continuity log and current state.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** CH183–184. Preserve sealed-case ambiguity, unknown fleck origin, no weapon opening, and no unsupported attacker attribution. Keep Amaya's CH186 action location-opaque; do not invent an earlier scene to disguise the 14-chapter interval.
