@@ -2182,3 +2182,11 @@
 - Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
 - Preserved TSUKUYOMI first-manifestation boundary, Akira's medical restrictions, prop custody, guardian position, unknown fleck origin, unresolved CH176 exit mechanic and Amaya's CH186 location-opaque action.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication approval added.
+
+
+## 2027-01-02 — CH183–184 production synchronization
+- Added CH183 / CH184 16-field visual execution locks and script-derived character visibility matrices; English master scripts unchanged.
+- Added shared sanctuary case / residue environment continuity lock and pair audit entries.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
+- Preserved sealed-case ambiguity, distinct residue samples, no prepared resonance reproduction, Akira's medical restrictions, unresolved CH176 exit mechanic and Amaya's CH186 location-opaque decision.
+- No artwork, lettering, rendered-panel QC, archival, chapter completion or publication approval added.
