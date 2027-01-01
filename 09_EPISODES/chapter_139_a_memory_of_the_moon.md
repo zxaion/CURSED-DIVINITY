@@ -149,10 +149,10 @@ Akira closes the evidence case.
 ### Panel 44
 Shiori marks the next safe route.
 
-### Panel 46
+### Panel 45
 The team prepares to move.
 
-### Panel 45
+### Panel 46
 The group leaves the overhang with the lunar rubbing sealed separately.
 
 ## End-state
