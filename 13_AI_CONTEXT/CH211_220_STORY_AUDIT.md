@@ -269,3 +269,10 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - No master episode script, dialogue, approval register or visibility-matrix row changed.
 - This is a 450-panel action / motion synchronization pass, not a complete approval of all 16 fields. Expression, environment / prop detail, camera axis, injury / outfit continuity, panel handoffs and prompt accuracy remain open.
 - Verdict remains **REVISI BESAR**.
+### CH211–212 expression / prop fallback QA — 2027-01-02
+- Reviewed the expression / performance and props / environment fields across CH211–212 (90 panels).
+- Replaced 80 repeated neutral-face fallback lines with task-focused performance instructions that direct eyeline toward the scripted action without inventing an emotional beat.
+- Replaced 59 generic “only props stated in source” fallbacks with an explicit continuity rule: no new prop is introduced; retain established scene props in their continuity positions.
+- Corrected CH212 P01, P02 and P25 prop naming from “boundary stone” to the source-described “loose ceiling stone”; retained the worn staff where applicable.
+- Re-fetched both locks: each still has 45 panel sections and 720 numbered fields; each embedded source SHA matches the current master script. No master script or dialogue changed.
+- This targeted pass does not certify every expression, prop, camera, injury / outfit, handoff or image-prompt field. Continue detailed QA across the remaining chapters; batch verdict remains REVISI BESAR.
