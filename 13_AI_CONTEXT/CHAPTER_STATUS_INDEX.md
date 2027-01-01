@@ -587,3 +587,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH202 plate pulses do not establish a visible seam, portal or crossing; old station reference is a format only, not an authenticated signature.
 - Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. No Amaya intercut in CH201–202; next scripted location-opaque scene is CH203 P30–38.
 - CH197 transfer gap and CH198 P30 restriction conflict remain open. Artwork / lettering / final QC / archival / publication pending.
+
+
+## Latest production checkpoint — CH203–204 (2027-01-02)
+| Chapter | Title | Panels | Audit | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---:|---|---|---|---|
+| 203 | Three Conditions | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+| 204 | The First Lost Step | 45 | REVISI RINGAN | 45 × 16 = 720 fields | 45 rows | Pending |
+- English-master scripts unchanged; exact source SHAs embedded in locks.
+- CH203 Amaya's location-opaque refusal is preserved; copied format, copied outline and authentic impression remain distinct.
+- CH204 crossing requires three separate conditions; arrival zone separates travelers but no one vanishes; no return route or time displacement.
+- Akira's permission is noncombat-only, not medical clearance. Reina remains behind with Miko and sealed case.
+- Artwork / lettering / final QC / archival / chapter completion / publication pending.
