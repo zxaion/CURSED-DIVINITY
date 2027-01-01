@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,24 @@ The broker nods, then looks at Reina. He does not seem certain he can refuse her
 Akira tells him to decide without her standing over the booth. Reina steps away but stays within sight.
 
 ### Panel 43
+The broker turns the service slip over. The reverse side carries a second signature.
+
+### Panel 44
+Shiori asks whether the second signer is a witness or a guarantor.
+
+### Panel 45
+The broker says he was told it was a witness signature. Reina says the printed line identifies a guarantor.
+
+### Panel 46
+Aoi checks the wording. The label is visible, but the broker's copy is smudged.
+
+### Panel 47
+Akira asks for the clean original. Reina keeps one finger on it and says the broker may request it himself.
+
+### Panel 48
+The broker looks at the slip again instead of asking.
+
+### Panel 43
 Shiori takes the party toward the public shelter. No agreement is signed.
 
 ### Panel 44
@@ -143,6 +161,7 @@ Reina watches them leave. She turns the original slip so the cancellation clause
 Akira glances back once. The broker is still reading.
 
 ## End-state
+- Expanded chapter length: 51 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
