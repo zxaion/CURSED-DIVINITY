@@ -6,7 +6,7 @@
 
 ## Repository coverage snapshot
 - **Chapter script files present in `09_EPISODES/`:** Chapters 001–091.
-- **Chapter script files not currently present in that directory:** Chapters 085–700.
+- **Chapter script files not currently present in that directory:** Chapters 092–700.
 - **Archive:** `09_EPISODES/ARCHIVE/` contains superseded/archived production material; archived files do not replace the active chapter source unless explicitly designated.
 - **Main chapter length rule:** 45–70 narrative panels inclusive. Do not infer that every file has been re-counted in this index.
 - **Artwork evidence:** `ARTWORK_PANEL_TRACKER.md` and `09_EPISODES/PRODUCTION_APPROVALS.md` are the detailed evidence sources. Their entries are not generalized to other chapters.
@@ -16,7 +16,7 @@
 |---|---|---|---|
 | 001–060 | Saga I — The Broken Moon | Files 001–060 present | Per-chapter status must be checked in source, tracker, and approval log. |
 | 061–091 | Saga II — Arcane Academy | Files 061–091 present | Chapters 083–091 assistant-authored CANON; artwork and release gates separate. |
-| 085–100 | Saga II — Arcane Academy | No active script file found in `09_EPISODES/` at index date | Not started / status unverified; do not infer. |
+| 092–100 | Saga II — Arcane Academy | No active script file found in `09_EPISODES/` at index date | Next development range; roadmap continues toward the first SOLARIUS aftermath and recovery beats. |
 | 101–200 | Saga III — The Lost Kingdom | No active script file found in `09_EPISODES/` at index date | Not started / status unverified; roadmap and architecture may exist separately. |
 | 201–300 | Saga IV — Abyssal Descent | No active script file found in `09_EPISODES/` at index date | Roadmap/architecture is separate from episode scripts. |
 | 301–420 | Saga V — The Divine War | No active script file found in `09_EPISODES/` at index date | Roadmap/architecture is separate from episode scripts. |
