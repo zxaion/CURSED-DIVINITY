@@ -142,3 +142,12 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The 405-row visibility matrix now has separate columns for recurring cast, exact approved sheet paths, other visible roles and location. Chapter 084 P32–P33 correctly identify speakers as off-panel only.
 - The Chapter 086 voice-card note now agrees with the script: Amaya's line is self-directed and there is no unseen speaker.
 - Technical verification: 405/405 panels, 405/405 matching locks, 6,480 numbered fields, sequential panel IDs, exact source SHAs, dialogue/SFX coverage and Field 6/13 reference agreement.
+
+## Chapters 092–100 — written canon and visual closeout (2027-01-01)
+- **Active scripts:** Chapters 092–100 are present in `09_EPISODES/`.
+- **Written status:** Assistant-authored CANON under delegated story-development authority; not artwork or publisher approval.
+- **Narrative panels:** 45 each; 405 sequential panels total.
+- **Visual specifications:** Nine matching 16-field execution-lock files cover 405/405 panels (6,480 fields).
+- **Character visibility:** `11_VISUAL_BIBLE/CH092-100_CHARACTER_VISIBILITY_MATRIX.md` contains 405 panel rows; voice cards are in `13_AI_CONTEXT/CH092_100_CHARACTER_VOICE_CARDS.md`.
+- **Continuity:** Akira's injuries and medical restrictions remain unresolved; Radiant Edge is a one-time Chapter 091 output. Chapter 097 is awareness-only and produces no output. Solar Armor remains a tentative historical interpretation, not an achieved form. Amaya's private index and complete-source objective are recorded without location or recipient disclosure.
+- **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
