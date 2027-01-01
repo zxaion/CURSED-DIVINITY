@@ -2581,3 +2581,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Their Pose / action fields now carry the source-described physical beat without dialogue text; Motion / effects fields distinguish stated movement from static beats.
 - CH213 relay cadence remains infrastructure evidence, not a personal locator. CH214 copied prints remain unattributed and unconnected to the relay cadence. CH215 threshold reuse remains a stability risk only; no recovery interval or safe passage is known.
 - No story script, character state or canon event changed. Remaining visual-lock fields still require detailed QA.
+## 2027-01-02 — CH211–220 action / motion lock synchronization
+- All 450 visual-lock action fields were synchronized to the physical action described in the matching source panel; dialogue text was excluded from those fields.
+- All 450 motion / effects fields now state source-described motion or a static observational beat. No additional supernatural effect or ability was added.
+- Verified all ten current script / lock source hashes and structural counts (45 panels / 720 fields per chapter).
+- No episode script, dialogue, approval, character state or canon event changed. The remaining visual-lock QA dimensions are still open.
