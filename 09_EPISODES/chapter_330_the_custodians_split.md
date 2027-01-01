@@ -8,7 +8,7 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-The Accord chamber is ringed by seven Custodian seats. The central seal rests on a low stand; local route ledgers lie before each seat.
+The Accord chamber is ringed by ten Custodian seats; nine are occupied and one remains vacant. The central seal rests on a low stand; local route ledgers lie before each seat.
 
 ### Panel 02
 A clerk reads the motion: restore a central emergency authority for cross-realm closures.
