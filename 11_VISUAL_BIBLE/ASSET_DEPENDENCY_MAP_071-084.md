@@ -593,7 +593,7 @@ Source: `09_EPISODES/chapter_080_the_intruder.md` · Blob SHA: `72995f92fe1b24d0
 
 ### chapter 081 the false student
 
-Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `2592c5307d9cb392a48e3b4cb258be463e037e68` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `51c46242e1382bd79c542522e5859b1c3352fec0` · Unique panel IDs: **54**
 
 | Panel | Beat label | Character dependency (visible cast only) | Location | Visual cue |
 |---|---|---|---|---|
@@ -646,7 +646,12 @@ Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `2592c5307d9
 | P47 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Elowen confirms Akira's report is closed as a public-schedule discrepancy. His medical review and restrictions are unaffected. |
 | P48 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Akira asks whether the false student had been watching the tournament. Elowen says there is no verified evidence of that. |
 | P49 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A sealed evidence envelope contains the false student card, the contractor credential record, and the token's custody reference—three exhibits with separate labels. |
-| P50 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved. **END CHAPTER 081.** |
+
+| P50 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved. |
+| P51 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | TEXT-LOCK ONLY | In an unidentified room, Amaya lays the original drawing beside a blank sheet. |
+| P52 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | TEXT-LOCK ONLY | Amaya aligns the two edges while her left palm covers one section of the original. |
+| P53 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | TEXT-LOCK ONLY | Amaya begins a second copy, then stops before filling the covered section. |
+| P54 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | TEXT-LOCK ONLY | Amaya folds the incomplete copy separately from the original and slips both out of sight. **END CHAPTER 081.** |
 
 ### chapter 082 emergency bell
 
