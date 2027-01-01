@@ -2042,5 +2042,5 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH163 guardian first emergence is P04; do not foreshadow the exact forms in earlier panels. Preserve CH162 sanctuary geometry and untouched plinth.
 - CH161–162 carry-forward: Second Origin remains an unverified possibility; no TSUKUYOMI awakening or new power. Sanctuary is local Human Realm ruin with no active passage or stable threshold.
 - Akira remains medically restricted. Preserve right-hand tremor and Reina taking his notebook; no training, healing or clearance.
-- Amaya's next meaningful independent action is due within CH164–166 after last action CH158. CH164 is Akira-focused; inspect CH165–166 for the next Amaya beat and maintain location opacity.
+- Amaya's last independent action is CH158. CH164–170 scripts have no Amaya scene, creating a 12-chapter gap. Before locking CH165–166, restore a meaningful independent Amaya decision/consequence in CH166 at the latest. Keep her location, captor route and destination opaque; do not link her to Akira's Second Origin or anomalies.
 - Verify existing lock/matrix files before creating; no artwork or publication approval implied.
