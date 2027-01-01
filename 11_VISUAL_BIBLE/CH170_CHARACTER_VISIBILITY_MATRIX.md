@@ -4,7 +4,7 @@
 **Source blob SHA:** `5475524eafce148a7241b9d216a67fb9e6996594`  
 **Rows:** 47 (one per narrative panel)
 
-| Panel | Primary visible/action subject | Other visible characters | Dialogue / off-panel handling | Approved reference paths |
+| Panel | Primary visible/action subject | Other named in text (visibility not implied) | Dialogue / off-panel handling | Approved reference paths |
 |---|---|---|---|---|
 | P01 | No recurring character explicitly staged | None confirmed | No dialogue | No character sheet |
 | P02 | Shiori | None confirmed | No dialogue | New character/Shiori Amane.png |
