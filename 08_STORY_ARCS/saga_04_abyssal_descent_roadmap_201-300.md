@@ -239,3 +239,11 @@
 - CH269 links the counter-operation to a later fracture onset but lacks the missing causal sequence. Do not claim Astaroth alone caused the Celestial Fracture.
 - CH270 records restrictions consistent with the Closed-Gate Edict: crossing authority withdrawn, local Cinder function bounded and prepared anchors required. The local flicker is not proof of recent Astaroth exertion.
 - The station archive remains split, one Black Seraphim fragment is removed, and the second custody path is unknown. The station is not a verified realm crossing or safe route.
+
+
+### CH271–280 continuity implementation note — 2027-01-02
+- CH271 a major Cinder Authority exertion leaves a brief detectable relay trace; its source and Astaroth's exact location remain unconfirmed. CH272 the party preserves the known return path instead of pursuing an unverified stair.
+- CH273 Astaroth's partial account presents his grievance but omits Compulsory Oaths. Amaya's location-opaque independent thread advances eight chapters after CH265 by preserving a deliberately cut statement margin.
+- CH274 the missing witness remains unidentified and their condition unknown. CH275 the Black Seraphim retrieval unit has a limited internal dispute over intact preservation versus selective editing; no faction-wide schism.
+- CH276 adapts the planned institutional legitimacy beat to Kael because Lucien's current location and a valid route into the Abyss are not established. Do not insert Lucien without a continuity-supported arrival.
+- CH277 the party refuses to publish an incomplete archive as a final verdict. CH278 disables one local relay output only; the wider network remains active. CH279 Kael preserves an unattributed strip despite personal risk. CH280 consolidates incomplete evidence and leaves the station while remaining in the Abyss.
