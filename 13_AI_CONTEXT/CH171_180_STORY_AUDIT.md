@@ -93,3 +93,55 @@
 - Akira remains medically restricted; no training, combat clearance, weapon handling, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - No Avelune appearance or faction assignment in CH171–172; no Veil clue, special-character clue, statue event, portal or realm crossing.
 - **Per-chapter verdict:** CH171 — REVISI RINGAN; CH172 — REVISI RINGAN. Existing CANON English-master scripts remain unchanged; visual specifications are assistant-authored under delegated authority.
+
+
+## Verified pair audit — Chapters 173–174 (2027-01-02)
+
+### CH173 — The Dream Eater
+**Verdict: REVISI RINGAN.** The chapter has a clear intrusion and countermeasure sequence, but production must keep the reflective trigger and bounded sensory effect explicit; the English-master script remains unchanged.
+
+1. Akira wants to understand and resist the delayed reflection and false kitchen image without trusting the reflected scene (P10–12, P25–34).
+2. Avelune's three-note resonance and prepared reflective surfaces create the sensory overlay, while the team's incomplete understanding leaves them vulnerable (P09–20, P23–30).
+3. Akira closes his eyes and the team covers the basin and buckle, sacrificing visual orientation to remove the overlay's reflective anchors (P31–34); Avelune's own orientation destabilizes as her outline doubles (P36, P48).
+4. The court moves from a suspicious reflection to a demonstrated, bounded sensory overlay with visible counterplay, but Avelune remains beyond the marked line and her faction remains unknown (P11–16, P25–37, P47–48).
+5. The moonlit kitchen persists in the polished buckle after the basin is covered (P27–30), making the reflective-anchor rule memorable.
+6. Avelune's final taunt and the team's shared shadow discrepancy leave the group exposed to a deeper false-scene sequence (P43–48), leading into CH174.
+
+**Three largest issues / production fixes**
+- P09–P11 — “A faint three-note hum passes through the court” before Akira notices the delayed reflection; readers may not yet understand the prepared reflective surface as the visual half of the trigger. Keep the black disc's film and basin cover visible in the establishing continuity and show Akira looking at a reflective surface while hearing the hum; do not imply sound-only activation.
+- P25–P34 — The kitchen image migrates from basin to buckle. Without clear surface framing, it may read as physical reality alteration. Make the image visibly confined to polished surfaces and show the cloth covering the buckle before it vanishes.
+- P43–P48 — Shadow-direction discrepancy and doubled outline could be mistaken for physical environmental change. Keep these as target-side sensory overlays and Avelune's self-orientation cost; no physical shadow physics or reality rewrite.
+
+**Three strengths to preserve**
+- P11–P12 gives Akira a small, character-specific observation rather than generic exposition.
+- P25–P34 demonstrates counterplay through the basin and buckle, not a lecture.
+- P36–P48 shows Avelune's technique has a cost to its user while preserving her composure and unknown allegiance.
+
+### CH174 — The False Reality
+**Verdict: REVISI RINGAN.** The chapter personalizes the overlay across the ensemble and gives Akira a meaningful restraint beat, but false images require visual separation from actual geography and memory.
+
+1. Akira wants to find a way through the false hallway and recover the sound associated with Amaya without accepting a fabricated answer (P01–20, P39–45).
+2. The Dream Eater overlays desire-shaped scenes and distorts direction through false reflections, impossible details and the three-note hum (P05–17, P21–38).
+3. Akira stops forcing the missing sound and tests the rough seam by touch (P39–45); the cost is continuing without the childhood nickname or certainty that the silver line is real.
+4. The group moves from one shared sanctuary intrusion to separate personalized false scenes; Akira gains a tactile discrepancy but no verified exit or real clue (P01–46).
+5. Akira recognizes that the perfect Amaya voice/image cannot supply the missing childhood nickname and stops forcing it (P39–40).
+6. The louder hum and uncertain silver line leave the group still inside the overlay, compelling the next chapter's continuation (P41–46).
+
+**Three largest issues / production fixes**
+- P01–P08 — The apartment hallway appears abruptly. Keep the bandage/reflection mismatch and false setting readable as sensory overlay, not an actual return home or medical recovery.
+- P21–P38 — Seven personalized scenes arrive in quick succession. Keep each visually distinct, but do not imply characters physically separated or imagined objects have real mass; P30's hand passing through the plate is the clearest tactile cross-check.
+- P39–P45 — Amaya's voice and the moon-silver line risk reading as a real message or confirmed clue. Preserve the missing nickname, no formed words, and Akira's uncertainty; the line remains unverified and is not a route or escape mechanism.
+
+**Three strengths to preserve**
+- P21–P38 gives supporting characters individual vulnerabilities and reactions instead of making the sequence Akira-only.
+- P27–P38 includes concrete mismatches (ankle, plate, blank pages, impossible route, needleless gauge) that let readers question the overlay.
+- P39–P45 lets Akira choose not to force a memory, then shifts to tactile testing without granting a power or easy escape.
+
+### Cross-chapter continuity and production checks
+- CH172's sealed case remains in the sanctuary and is not physically moved into the apartment overlay. CH173's disc fragments remain distinct from the basin cover and buckle.
+- Avelune's exact approved character sheet is `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_03/Avelune.png`; faction remains OPEN.
+- Akira remains medically restricted with unresolved left-forearm injury/blunt trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain. No combat, training, weapon handling, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- Reina's ankle strain persists in CH174's false reflection; no actual recovery.
+- Amaya is not physically present in CH174. Her voice-like impression is not verified communication, presence or memory restoration. Her last independent decision remains CH172 P47–50; check the 178–180 arc plan for the next scheduled independent beat.
+- No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
+- **Script status:** both existing assistant-authored CANON English-master scripts remain unchanged. Visual locks and matrices are production specifications, not story rewrites or artwork approval.
