@@ -2242,3 +2242,11 @@
 - Added CH197–198 environment / prop continuity lock; recorded the CH196-to-CH197 alcove transfer gap and CH198 P30 sheath-handling restriction conflict.
 - Preserved case seal/latch state, passive katana test with no second tick or gauge response, Reina ankle strain and Kael drained gauntlet.
 - Updated story audit, character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval implied.
+
+
+## 2027-01-02 — CH199–200 audit and visual synchronization
+- Audited CH199 (45 panels) and CH200 (45 panels); both REVISI RINGAN. English-master scripts unchanged.
+- Added 16-field visual execution locks (720 fields each) with exact source SHAs and script-derived visibility matrices (45 rows each).
+- Added CH199–200 environment / prop continuity lock and appended six-question audits, three principal issues and three strengths per chapter.
+- Preserved pre-existing floor crack, intact-stone route and stationary sealed case; restored Amaya's independent location-opaque action in CH200 without inventing the mark's meaning.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval added.
