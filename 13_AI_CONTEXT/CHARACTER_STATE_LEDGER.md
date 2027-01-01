@@ -862,3 +862,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Amaya:** no new independent action in CH181–182. CH186 remains next location-opaque decision; 14-chapter gap from CH172 remains an overdue cadence issue.
 - **TSUKUYOMI:** CH180 first limited manifestation remains sole activation. CH181 afterimage is symptom, not repeat. CH182 blocking/covering interrupts visible reflection in this observed scene only; not a universal counter.
 - **Props:** Akira's katana sheathed; recovered lunar weapon sealed; CH181 basin cloth stays in place; CH182 black fleck remains caught in crack, inert and origin-unknown.
+
+
+## CH183–184 checkpoint — 2027-01-02
+- **Akira:** remains seated and medically restricted. CH183 stops himself before leaning toward the case and asks Shiori to describe the marks. CH184 right-hand tremor is worse than the previous morning; he cannot close the right hand fully and takes the cup with his left. No healing, clearance, training, combat, blade handling or power activation.
+- **Seraphine:** keeps Akira seated, distinguishes no visible opening from proof of untouched seal, refuses to imitate hostile resonance without source conditions, and assigns rest.
+- **Kael:** observes case displacement / scrape, checks outer approach, resets cord, and volunteers for watch. No new ability.
+- **Aoi:** photographs coating crescent without lifting; records unknown cause / provenance. In CH184, similar surface sheen is not treated as common source.
+- **Shiori:** compares case position sketch, measures scrape, diagrams the court crack and earlier prepared disc separately.
+- **Miko:** finds the dark coating crescent; covers it with glass. Her random hum and three ordinary table taps produce no effect.
+- **Reina:** watches court / arch, challenges unsupported attacker attribution, and gives Akira practical instruction to use left hand. Ankle strain persists.
+- **Case / evidence:** case shifted less than a handspan; strap angle changed; seal remains closed but is not certified untouched; scrape ends before cabinet base; latch plate pressure line is not a broken lock. Coating crescent is separate from CH182 fleck, CH179 disc fragments / dried film and prepared reflective film.
+- **Power boundary:** no TSUKUYOMI output in CH183–184. Ordinary notes do not reproduce Avelune's prepared three-note resonance / Dream Eater. No faction attribution or new power rule.
+- **Amaya:** no independent action CH183–185; CH186 remains next location-opaque decision, 14 chapters after CH172.
