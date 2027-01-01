@@ -510,3 +510,11 @@
 - CH206 relay mark remains a physical groove with unverified function; cadence is not personal signature; scratches' age unknown; second branch unverified.
 - Akira remains medically restricted; Kael's gauntlet remains drained. Aoi / Shiori / Abyss environment references remain TEXT-LOCK ONLY.
 - Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+## Chapters 207–208 — audit and visual-spec synchronization (2027-01-02)
+- Existing assistant-authored CANON English-master scripts retained unchanged: CH207 has 46 narrative panels; CH208 has 45.
+- Both receive REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH201_210_STORY_AUDIT.md`.
+- Added 16-field visual locks: CH207 736 fields; CH208 720 fields. Added script-derived visibility matrices with 46 and 45 rows; exact source blob SHAs embedded.
+- Added shared CH207–208 environment / prop continuity lock. CH207 marker remains distinct from CH206 relay groove / cadence / photograph; possible short interval is unconfirmed and no SOLARIUS output occurs. Distant shape behind broken arch remains unidentified.
+- CH208 preserves two separate registry lines and Amaya's independent location-opaque refusal; P41 is treated as metaphor, not proof of a person's identity or condition.
+- Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
