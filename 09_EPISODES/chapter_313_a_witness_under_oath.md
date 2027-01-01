@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 54
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,18 @@ Shiori asks whether the testimony changes the breach finding.
 
 ### Panel 50
 Seraphine answers, “It narrows one morning. That's all.”
+
+### Panel 51
+The clerk offers the worker a copy of the sealed statement's access conditions.
+
+### Panel 52
+The worker checks the envelope number against the receipt and keeps the receipt.
+
+### Panel 53
+After the worker leaves, Reina asks that no one call the statement a breakthrough.
+
+### Panel 54
+Seraphine removes the word “testimony” from the session summary.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
