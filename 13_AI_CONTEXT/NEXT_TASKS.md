@@ -2380,3 +2380,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Reconcile CH207 roadmap / active-script SOLARIUS discrepancy separately.
 - [ ] CH221 is absent from the inspected episode directory; do not invent a continuation.
 - Keep REVISI BESAR until the story audit supports a change. Artwork, lettering, rendered QC, archival and publication remain separate gates.
+
+### Boundary verification — 2027-01-02
+- Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
+- Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
