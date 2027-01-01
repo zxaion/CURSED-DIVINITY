@@ -150,7 +150,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi looks from the crossing scars to the watcher. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
-7. **Pose / action:** Aoi looks from the crossing scars to the watcher. **Aoi:** "Did reuse cause the damage?"
+7. **Pose / action:** Aoi looks from the crossing scars to the watcher.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -204,7 +204,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira keeps his distance from the shelf. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira keeps his distance from the shelf. **Akira:** "Was this threshold used again?"
+7. **Pose / action:** Akira keeps his distance from the shelf.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -258,7 +258,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the scarred shelf and then at the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira looks at the scarred shelf and then at the frame. **Akira:** "We won't test it."
+7. **Pose / action:** Akira looks at the scarred shelf and then at the frame.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -402,7 +402,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks along the ridge, then back at the watcher. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
-7. **Pose / action:** Kael looks along the ridge, then back at the watcher. **Kael:** "Is the next marker the route?"
+7. **Pose / action:** Kael looks along the ridge, then back at the watcher.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -546,7 +546,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks from the low gauge reading to the scarred stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael looks from the low gauge reading to the scarred stone. **Kael:** "How long does it need to settle?"
+7. **Pose / action:** Kael looks from the low gauge reading to the scarred stone.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -618,7 +618,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks toward the watcher. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
-7. **Pose / action:** Akira looks toward the watcher. **Akira:** "Will you escort us?"
+7. **Pose / action:** Akira looks toward the watcher.
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -654,7 +654,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael watches the watcher remain in place. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
-7. **Pose / action:** Kael watches the watcher remain in place. **Kael:** "Direction, not an escort."
+7. **Pose / action:** Kael watches the watcher remain in place.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -780,7 +780,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks back once at the shelf. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira looks back once at the shelf. **Akira:** "One crossing got us here. It doesn't buy the next one."
+7. **Pose / action:** Akira looks back once at the shelf.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
