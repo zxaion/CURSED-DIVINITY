@@ -2843,5 +2843,5 @@ Last updated: 2027-01-01
 - CH289 a Boundary Storm destabilizes the route. Akira's first TSUKUYOMI reflected-continuity manifestation recurs involuntarily for one breath; he tries to hold it longer, causing doubled reflected positions, persistent afterimages and worsened right-hand tremor. TSUKUYOMI does not repair the threshold.
 - CH290 the four travelers cross to the Sanctuary Court using the new verified route. The route closes behind them. Akira's lasting limitation is now active: reflected surfaces are unreliable for navigation and route judgment; ordinary direct vision remains usable. No further TSUKUYOMI use until a separately earned recovery/training phase establishes safe limits.
 - The Cinder evidence returns with the party, still incomplete and source-separated. The portable anchor frame remains in the Abyss; its lower brace is still flexed. Kael's gauntlet remains drained.
-- Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened and unactivated. The four-person party returns to the Human Realm.
+- Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened and unactivated. The four-person party remains in the Abyss until the controlled crossing in CH294.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
