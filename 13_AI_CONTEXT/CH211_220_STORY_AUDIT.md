@@ -129,3 +129,22 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 ## Updated verdict and revision plan
 
 **REVISI BESAR.** The core arc is coherent, but CH217's rejection needs legible staging without an invented cause, CH219 repeats the permission beat, CH220 overstates the community's history, and multiple panels remain shorthand rather than fully drawable scenes. The next pass should revise these issues, then create 16-field locks, visibility matrices and the shared continuity lock for all ten chapters. No artwork, lettering, final visual QC, archive or publication approval is implied.
+
+
+## Stage 2 implementation log — 2027-01-02
+
+**Creator authorization:** The creator authorized proceeding with the CH211–220 revision pass.
+
+### Applied script corrections
+- **CH217 P38–P40:** The frame-foot misalignment is now shown clearly in close-up, then Shiori guides it back into the worn groove. The gauge rises slightly, but the threshold stays closed. This preserves the rejection's cause as unresolved; the adjustment is not presented as an explanation.
+- **CH219 P41–P45:** Replaced repeated approach / no-help beats with distinct staging: Shiori leads the group to the outer-shelter approach while keeping the frame outside the line; a resident resumes carrying water; Kael waits for an escort response that never comes; Akira checks the obscured cadence marker; the group reaches the approach without an escort or promise of help.
+- **CH220 P41:** Replaced the unsupported phrase “multi-generation maintenance evidence” with a record of visible layered repairs and an explicitly undated wall.
+
+### Still pending in this batch
+- Scene-level expansion of shorthand panels across CH211–220.
+- Panel-specific 16-field visual execution locks for all 450 panels.
+- Character visibility matrices for all 450 panels.
+- Shared environment / prop continuity lock.
+- Synchronization of the chapter status index, current state, next tasks, and continuity ledger after the complete revision and lock pass.
+
+**Scope:** These three corrections do not add a new power, faction, identity, location, route, settlement-entry permission, Amaya locator, Veil clue, statue event, or additional service obligation. No artwork, lettering, final visual QC, archival, chapter completion, or publication approval is implied.
