@@ -1,0 +1,59 @@
+# CHAPTER 157 — CHARACTER VISIBILITY MATRIX
+
+**Source script:** `09_EPISODES/chapter_157_the_bloodlines_secret.md`
+**Source blob SHA:** `85a59a6d4db10866c14ad8af691a973c21f385d8`
+**Visual lock:** `11_VISUAL_BIBLE/CH157_VISUAL_EXECUTION_LOCKS.md`
+**Narrative panels / matrix rows:** 49
+**Method:** Script-derived visibility candidates. A dialogue label alone does not establish that the speaker's body is visible. Final in-frame confirmation remains a rendered-art QC task.
+
+| Panel | Script beat | Character / crop candidate | Approved reference | Visibility / identity note |
+|---|---|---|---|---|
+| P01 | The Stone chamber is prepared for a second operation. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P02 | Amaya is placed outside the marked threshold line. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P03 | Astaroth watches from the raised edge of the floor. | Astaroth | Astaroth: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Astaroth.png` | Candidate only where the described action is staged; no extra character implied. |
+| P04 | Meridia opens the sealed folio but keeps its contents turned away. | Meridia | Meridia: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Meridia Vask.png` | Candidate only where the described action is staged; no extra character implied. |
+| P05 | A detained participant is brought forward under guard. | Bound Witness; Unnamed guard | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. Guard remains anonymous and visually generic. |
+| P06 | Their face is kept outside Amaya's direct line of sight. | Amaya; Bound Witness | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P07 | Edmund explains that a lived memory has been supplied. | Edmund | Edmund: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Edmund Kalt.png` | Candidate only where the described action is staged; no extra character implied. |
+| P08 | Amaya watches the participant's hands clench. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P09 | Meridia verifies a True Name reference without speaking it aloud. | Meridia | Meridia: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Meridia Vask.png` | Candidate only where the described action is staged; no extra character implied. |
+| P10 | Iseult approaches the Bound Witness. | Iseult; Bound Witness | Iseult: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Iseult Draven.png` | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P11 | The Witness stands rigid, eyes fixed on the floor. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P12 | ISEULT: "You know the condition." | Iseult; Bound Witness | Iseult: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Iseult Draven.png` | Dialogue speaker identified; do not infer a visible body or crop. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P13 | The Witness does not answer. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. Preserve the stated absence, refusal or limitation. |
+| P14 | Amaya looks at the Covenant register. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P15 | Its three marks appear at different intervals. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P16 | AMAYA: "They're not aligned." | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Dialogue speaker identified; do not infer a visible body or crop. |
+| P17 | Astaroth tells her to observe, not interfere. | Astaroth | Astaroth: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Astaroth.png` | Candidate only where the described action is staged; no extra character implied. |
+| P18 | She studies the gap between the Memory and Covenant phases. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P19 | Edmund signals that all three components are recognized. | Edmund | Edmund: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Edmund Kalt.png` | Candidate only where the described action is staged; no extra character implied. |
+| P20 | The Stone registers the Memory. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P21 | The True Name reference locks into the second register. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P22 | The Soul Covenant leaves a third, unstable trace. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P23 | Meridia confirms the identity reference, not the Witness's consent. | Meridia | Meridia: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Meridia Vask.png` | Candidate only where the described action is staged; no extra character implied. |
+| P24 | The Witness's fingers curl tighter. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P25 | Iseult activates the defined Covenant clause. | Iseult; Bound Witness | Iseult: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Iseult Draven.png` | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P26 | The Witness resists the forced action. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P27 | A thin tremor crosses the marked line. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P28 | Amaya sees the Covenant phase slip behind the other two. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P29 | EDMUND: "The registration is complete." | Edmund | Edmund: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Edmund Kalt.png` | Dialogue speaker identified; do not infer a visible body or crop. |
+| P30 | AMAYA: "The relation isn't stable." | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Dialogue speaker identified; do not infer a visible body or crop. |
+| P31 | Astaroth orders the operation to continue. | Astaroth | Astaroth: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Astaroth.png` | Candidate only where the described action is staged; no extra character implied. |
+| P32 | Amaya looks at the Witness, who finally raises their eyes. | Amaya; Bound Witness | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P33 | The Witness's expression is frightened but deliberate. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P34 | Iseult repeats the command. | Iseult; Bound Witness | Iseult: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Iseult Draven.png` | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P35 | The Witness's stance shifts against the instruction. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P36 | The Stone's third mark flickers. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P37 | Edmund records the flicker without interpretation. | Edmund | Edmund: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Edmund Kalt.png` | Candidate only where the described action is staged; no extra character implied. |
+| P38 | Meridia closes the folio. | Meridia | Meridia: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/Meridia Vask.png` | Candidate only where the described action is staged; no extra character implied. |
+| P39 | The Stone does not open a threshold. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. Preserve the stated absence, refusal or limitation. |
+| P40 | Astaroth orders the next state to begin. | Astaroth | Astaroth: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Astaroth.png` | Candidate only where the described action is staged; no extra character implied. |
+| P41 | Amaya realizes the phase is being forced to hold a false stillness. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P42 | She measures the interval between two pulses. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P43 | The next pulse arrives early. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P44 | The Witness remains standing, resisting. | Bound Witness | None | Candidate only where the described action is staged; no extra character implied. Witness remains anonymous; face is withheld where specified; no identity sheet or extra traits. |
+| P45 | Amaya's hand tightens at her side. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
+| P46 | She chooses not to intervene yet. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P47 | She needs to know which boundary is actually moving. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P48 | The next pulse strikes the floor line. | No named character explicitly staged | None | Candidate only where the described action is staged; no extra character implied. |
+| P49 | Amaya sees the narrow opening. | Amaya | Amaya: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Candidate only where the described action is staged; no extra character implied. |
