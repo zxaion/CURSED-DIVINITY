@@ -166,13 +166,13 @@ Akira accepts the smaller jar. He does not argue over the measure.
 ### Panel 53
 The group leaves the stall with water, but no verified route information.
 
-### Panel 43
+### Panel 54
 Elsewhere, Amaya sits beyond the reader's identifiable view. She separates a fresh working copy from a concealed original.
 
-### Panel 44
+### Panel 55
 She places the working copy beside a cup, studies one line, then turns the page face down.
 
-### Panel 45
+### Panel 56
 Amaya slides the concealed original deeper beneath the folded cloth and leaves the working copy untouched for now.
 
 ## End-state
