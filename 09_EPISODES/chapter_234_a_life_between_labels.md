@@ -2,192 +2,192 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 56
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The visitor's daily objective emerges: retrieve a medicine parcel for a dependent resident beyond the outer lane.
+Morning light reaches the outer stones. The visitor is still outside, sitting with the empty cup beside one boot.
 
 ### Panel 02
-The result is limited; the group records only what they can directly support.
+Aoi approaches with a fresh cup but stops several steps short. **AOI:** "You stayed."
 
 ### Panel 03
-A character makes a small choice that costs time, comfort, or credibility.
+**VISITOR:** "You told me to."
 
 ### Panel 04
-The scene shifts to the person most affected by the decision.
+Aoi sets the cup on the stone. The visitor waits until she retreats before taking it.
 
 ### Panel 05
-The visible consequence forces the group to revise its plan.
+The keeper arrives carrying a folded cloth. **KEEPER:** "You said the parcel was yours."
 
 ### Panel 06
-A close view catches the small physical detail before anyone comments.
+**VISITOR:** "I said it was mine to carry."
 
 ### Panel 07
-One member of the group challenges the assumption behind the last observation.
+The keeper holds out the cloth. **KEEPER:** "Show me what you're protecting."
 
 ### Panel 08
-A local resident interrupts with a practical concern that changes the immediate task.
+The visitor hesitates, then places the wrapped parcel on the cloth without opening it.
 
 ### Panel 09
-The action is tested against the actual material, and the first attempt does not work.
+Aoi notices the seal: a simple paper strip with a handwritten dosage schedule.
 
 ### Panel 10
-A pause exposes a disagreement the group had been avoiding.
+**AOI:** "That's medicine."
 
 ### Panel 11
-The next step is negotiated in front of the people who will bear its consequences.
+**VISITOR:** "For someone who can't come here."
 
 ### Panel 12
-The result is limited; the group records only what they can directly support.
+The keeper looks toward the outer lane. **KEEPER:** "Who?"
 
 ### Panel 13
-A character makes a small choice that costs time, comfort, or credibility.
+**VISITOR:** "A resident beyond the drainage cut. They can't cross the marker."
 
 ### Panel 14
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "Why not?"
 
 ### Panel 15
-The visible consequence forces the group to revise its plan.
+**VISITOR:** "Their legs won't carry them that far. That's all you need."
 
 ### Panel 16
-A close view catches the small physical detail before anyone comments.
+A resident who opposed shelter steps closer. **RESIDENT:** "You expect us to believe you carried medicine for one of ours?"
 
 ### Panel 17
-One member of the group challenges the assumption behind the last observation.
+**VISITOR:** "Believe what you want. I still have to deliver it."
 
 ### Panel 18
-A local resident interrupts with a practical concern that changes the immediate task.
+Shiori comes to the gate with the route sheet. **SHIORI:** "Which drainage cut?"
 
 ### Panel 19
-The action is tested against the actual material, and the first attempt does not work.
+The visitor points to a narrow channel beyond the outer marker, not to a route on the public map.
 
 ### Panel 20
-A pause exposes a disagreement the group had been avoiding.
+Shiori keeps the sheet folded. **SHIORI:** "That stretch isn't confirmed."
 
 ### Panel 21
-The next step is negotiated in front of the people who will bear its consequences.
+**VISITOR:** "I didn't ask you to confirm it."
 
 ### Panel 22
-The result is limited; the group records only what they can directly support.
+Kael steps beside the gate. **KAEL:** "Then why tell us?"
 
 ### Panel 23
-A character makes a small choice that costs time, comfort, or credibility.
+The visitor looks at the medicine seal. **VISITOR:** "Because you asked what I was carrying."
 
 ### Panel 24
-The scene shifts to the person most affected by the decision.
+The resident folds their arms. **RESIDENT:** "That mark on your sleeve still means trouble."
 
 ### Panel 25
-The visible consequence forces the group to revise its plan.
+**VISITOR:** "It means I have a curse. It doesn't tell you what I do with my day."
 
 ### Panel 26
-A close view catches the small physical detail before anyone comments.
+Aoi studies the dosage schedule without touching it. **AOI:** "The ink's running. It needs to stay dry."
 
 ### Panel 27
-One member of the group challenges the assumption behind the last observation.
+The visitor pulls the parcel closer. **VISITOR:** "I know."
 
 ### Panel 28
-A local resident interrupts with a practical concern that changes the immediate task.
+Aoi offers a second cloth. **AOI:** "Wrap it twice. The first one is damp."
 
 ### Panel 29
-The action is tested against the actual material, and the first attempt does not work.
+The visitor takes the cloth. Their fingers pause before accepting it.
 
 ### Panel 30
-A pause exposes a disagreement the group had been avoiding.
+**VISITOR:** "You don't have to help."
 
 ### Panel 31
-The next step is negotiated in front of the people who will bear its consequences.
+**AOI:** "I know. The medicine still shouldn't get wet."
 
 ### Panel 32
-The result is limited; the group records only what they can directly support.
+The keeper asks whether the pursuers want the parcel. The visitor shakes their head.
 
 ### Panel 33
-A character makes a small choice that costs time, comfort, or credibility.
+**VISITOR:** "They want me. They don't care who takes the medicine."
 
 ### Panel 34
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "Then why not leave it here and run?"
 
 ### Panel 35
-The visible consequence forces the group to revise its plan.
+The visitor looks at the folded dosage strip. **VISITOR:** "Because the person waiting can't run."
 
 ### Panel 36
-A close view catches the small physical detail before anyone comments.
+A silence settles over the gate. The resident looks away first.
 
 ### Panel 37
-One member of the group challenges the assumption behind the last observation.
+Shiori asks how long the medicine can remain outside. The visitor says the parcel must reach its recipient before the next dose.
 
 ### Panel 38
-A local resident interrupts with a practical concern that changes the immediate task.
+**SHIORI:** "How long?"
 
 ### Panel 39
-The action is tested against the actual material, and the first attempt does not work.
+**VISITOR:** "Before dusk."
 
 ### Panel 40
-A pause exposes a disagreement the group had been avoiding.
+Kael glances toward the drainage cut. **KAEL:** "The channel's narrow. A watcher could block it."
 
 ### Panel 41
-The next step is negotiated in front of the people who will bear its consequences.
+**VISITOR:** "Then I'll find another way."
 
 ### Panel 42
-The result is limited; the group records only what they can directly support.
+The keeper refuses to open the gate. **KEEPER:** "You won't use our boundary as cover."
 
 ### Panel 43
-A character makes a small choice that costs time, comfort, or credibility.
+**VISITOR:** "I didn't ask to."
 
 ### Panel 44
-The scene shifts to the person most affected by the decision.
+The resident steps forward, anger thinning into worry. **RESIDENT:** "Who is waiting?"
 
 ### Panel 45
-The visible consequence forces the group to revise its plan.
+The visitor does not answer with a name. **VISITOR:** "Someone who needs the next dose."
 
 ### Panel 46
-A close view catches the small physical detail before anyone comments.
+Aoi holds out a small dry pouch. **AOI:** "Use this for the schedule. Keep the parcel closed."
 
 ### Panel 47
-One member of the group challenges the assumption behind the last observation.
+The visitor transfers the folded paper into the pouch. The medicine remains wrapped.
 
 ### Panel 48
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper watches the exchange. **KEEPER:** "You still stay outside."
 
 ### Panel 49
-The action is tested against the actual material, and the first attempt does not work.
+**VISITOR:** "Until I can leave without bringing them here."
 
 ### Panel 50
-A pause exposes a disagreement the group had been avoiding.
+Shiori points out the visible drainage channel from the safe side of the gate. She does not mark it on the party's map.
 
 ### Panel 51
-The next step is negotiated in front of the people who will bear its consequences.
+**SHIORI:** "That channel is exposed. Don't mistake it for a safe route."
 
 ### Panel 52
-The result is limited; the group records only what they can directly support.
+The visitor studies the slope and nods. **VISITOR:** "I won't."
 
 ### Panel 53
-A character makes a small choice that costs time, comfort, or credibility.
+The resident picks up the empty cup, then sets it back down within reach of the visitor.
 
 ### Panel 54
-The scene shifts to the person most affected by the decision.
+The visitor notices but says nothing. They secure the parcel beneath the coat.
 
 ### Panel 55
-The visible consequence forces the group to revise its plan.
+The keeper steps away from the gate without opening it. The dispute over shelter remains unresolved.
 
 ### Panel 56
-The visitor sets the medicine parcel down outside the gate and walks away before anyone can thank them.
+The visitor rises and walks toward the drainage cut, carrying the medicine for someone who cannot come to them.
 
 ## End-state
-- The visitor's daily objective emerges: retrieve a medicine parcel for a dependent resident beyond the outer lane.
-- The settlement's label for the entity conflicts with its demonstrated restraint and obligations.
-- Akira asks what the visitor wants, not what it is; the answer is practical and limited.
-- A resident recognizes the parcel wrapping but refuses to vouch for the visitor.
-- The entity completes a nonviolent act that costs it shelter and leaves the question of trust unresolved.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- The visitor's immediate objective is to deliver a medicine parcel to a dependent resident beyond the outer drainage cut before the next dose.
+- The visitor's curse remains real, but the chapter establishes a practical personal obligation that cannot be inferred from the curse label.
+- The visitor does not reveal the dependent resident's name, exact location, condition, or relationship.
+- The settlement does not admit the visitor or grant a route; the visitor leaves by their own decision.
+- Aoi provides a dry pouch for the dosage schedule; the medicine parcel remains wrapped and in the visitor's possession.
+- Shiori explicitly warns that the visible drainage channel is not a confirmed safe route.
+- Akira remains medically restricted; Kael's gauntlet remains drained and the portable frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- The visitor's action in CH233 is reframed by a concrete obligation, not by a sudden claim of innocence or a demand for trust.
+- The settlement's disagreement over shelter remains unresolved.
+- The medicine parcel and dosage schedule stay with the visitor; no character in the party takes custody.
+- The drainage cut is a visible landmark, not an approved route or confirmed safe passage.
