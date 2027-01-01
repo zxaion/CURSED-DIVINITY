@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** registry copy, rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy.
@@ -206,7 +206,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Two different copying passes are visible in the interval. Their strokes overlap at one point but do not identify either hand. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Two different copying passes are visible in the interval. Their strokes overlap at one point but do not identify either hand.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Two different copying passes are visible in the interval. Their strokes overlap at one point but do not identify either hand.
@@ -260,7 +260,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand begins to shake beside his knee. He notices the movement before reaching toward the documents. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His right hand begins to shake beside his knee. He notices the movement before reaching toward the documents.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** documents; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -476,7 +476,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She compares the shelter grooves with the same category marks. Their spacing and direction do not match. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She compares the shelter grooves with the same category marks. Their spacing and direction do not match.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -530,7 +530,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She points out the overlapping ink layers. Their order can be observed, but it does not establish when either copy was made. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She points out the overlapping ink layers. Their order can be observed, but it does not establish when either copy was made.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: She points out the overlapping ink layers. Their order can be observed, but it does not establish when either copy was made.
@@ -674,7 +674,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She moves the sheets apart again and draws a short divider between the notes. No shared source is assigned. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She moves the sheets apart again and draws a short divider between the notes. No shared source is assigned.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: She moves the sheets apart again and draws a short divider between the notes. No shared source is assigned.
@@ -710,7 +710,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Beyond the shelter, the visible path continues inward along the ridge. No sign or marker identifies where it leads. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Beyond the shelter, the visible path continues inward along the ridge. No sign or marker identifies where it leads.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Beyond the shelter, the visible path continues inward along the ridge. No sign or marker identifies where it leads.
@@ -746,7 +746,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The wrapped compass remains beside the folded map. No one reaches for it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The wrapped compass remains beside the folded map. No one reaches for it.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The wrapped compass remains beside the folded map. No one reaches for it.
