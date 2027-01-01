@@ -2438,3 +2438,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira stays seated in CH189, medically restricted in CH190; no TSUKUYOMI, NULL GENESIS, SOLARIUS, combat, training or blade handling.
 - Case stays sealed. CH190 inner latch sits fractionally higher; outer seal remains closed. Katana tick and latch click are separate unexplained events.
 - Amaya's CH186 decision remains location-opaque and unrelated to sanctuary events. CH193 is the next scheduled independent action.
+
+## CH191–192 continuity lock — 2027-01-02
+- CH191 case remains fixed in the sanctuary court; outer seal unchanged and closed; inner latch fractionally raised. No second click, no latch movement, no opening.
+- Akira's sheathed katana gives no second tick. The CH190 tick and latch click remain causally unlinked.
+- CH191 gauge baseline; ruler beside case without contact; mirror on long handle checks cabinet gap; measurement sheet is sleeved; cord doubled around case perimeter.
+- CH192 uneven pressure across four supports; slight rear-floor slope predates click and remains only a possible factor. Scale plate under support does not lift case; wedge withdrawn before contact. No adjustment.
+- Photo shadows cannot establish movement because lamp position changes between shots.
+- Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist.
+- Amaya's CH193 action follows CH186 by seven chapters and remains location-opaque; no link to sanctuary, case or attackers.
