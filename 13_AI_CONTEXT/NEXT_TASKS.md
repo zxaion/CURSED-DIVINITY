@@ -2368,3 +2368,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Correct CH212 P01 / P02 / P25 loose-ceiling-stone prop wording.
 - [ ] Continue source-to-lock QA for expression, props, camera axis, injury / outfit and handoffs across CH213–220.
 - [ ] Complete final reader-facing six-question audit and three weakest-panel review per chapter; retain REVISI BESAR until evidence supports a change.
+
+### CH211–220 visual-lock text QA — 2027-01-02
+- [x] Reconcile all 450 identity / reference fields and image-prompt visibility lines to source-staged actors; correct the 450-row visibility matrix.
+- [x] Refine all 450 expression / performance fields and remove generic neutral-face fallbacks.
+- [x] Refine 285 camera / POV fields; remove generic camera defaults while preserving established scene axes.
+- [x] Ground CH213–220 prop fields and replace generic prop fallbacks; preserve the no-new-prop rule in CH211–212.
+- [x] Rewrite all 450 continuity handoffs with source-named props, location, screen axis, character side, outfit and injury carryover.
+- [x] Verify 10/10 source hashes, 45 panels / 720 fields, and all 450 action / motion fields.
+- [ ] Perform the final reader-facing audit: six one-sentence story answers with panel evidence, continuity, drawability, repetition, Amaya cadence, three strongest elements and three weakest panels per chapter.
+- [ ] Reconcile CH207 roadmap / active-script SOLARIUS discrepancy separately.
+- [ ] CH221 is absent from the inspected episode directory; do not invent a continuation.
+- Keep REVISI BESAR until the story audit supports a change. Artwork, lettering, rendered QC, archival and publication remain separate gates.
