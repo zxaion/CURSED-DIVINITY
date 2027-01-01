@@ -2476,3 +2476,13 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; Reina's ankle strain persists. No new injury, recovery, power activation or transformation.
 - English-master scripts unchanged. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
 - **Next production pair:** CH177–178. Before marking CH176 panel-ready, repair or explicitly reconcile the missing reflective-anchor counterplay at CH176 P33–37. Check Amaya's independent arc: no independent action is present in CH173–179; schedule a meaningful location-opaque decision with a concrete consequence by CH180 at latest.
+
+
+## 2027-01-02 — CH177–178 visual production synchronization
+- CH177 “The Moon Awakens” and CH178 “The Lunar Awakening” remain unchanged CANON English-master scripts; 47 and 45 narrative panels respectively.
+- Audit verdicts: CH177 — REVISI BESAR; CH178 — REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are appended to CH171_180_STORY_AUDIT.md.
+- Added 16-field visual locks: CH177 47 × 16 = 752 fields; CH178 45 × 16 = 720 fields. Added 47- and 45-row character visibility matrices and shared CH177–178 environment/effect continuity lock.
+- Lunar response remains involuntary, localized and unstable; Akira's injury and tremor persist. No controlled transformation, medical clearance, weapon activation or power progression beyond the scripted phenomena.
+- CH176 Dream Eater exit-mechanic defect remains open. CH177–178 do not resolve it.
+- Amaya has no independent action in CH177–180; the next location-opaque decision with concrete consequence is overdue and must be prioritized in the next story-authoring pass.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
