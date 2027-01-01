@@ -119,3 +119,16 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Akira remains medically restricted; no power activation, training or combat clearance. Reina, Miko and the sealed lunar case remain in the Human Realm.
 - Pre-existing conflict: the Saga IV roadmap's Chapter 207 SOLARIUS-assisted marker beat conflicts with the active Chapter 207 script, which records no output. Do not alter Chapter 207 without publisher direction.
 - Next writing batch: Chapters 221–230, Arc B — The Quiet Country. Preserve the community's independence and internal disagreements; introduce Reina Kurose as a separate character in Chapter 229 only, following the roadmap and character dossier.
+
+
+## Saga V checkpoint — Chapters 301–310 (2027-01-02)
+- CH301–310 are scene-level English-master scripts with varied sequential panel counts 56, 53, 59, 51, 57, 54, 52, 58, 55 and 60 (555 total; every chapter 50–70).
+- The Cinder case is in restricted custody. Three entries are independently matched; one altered page and missing custody signature prevent full chain-of-custody authentication. Missing ledger line, removed route leaf and unidentified witness remain separate gaps.
+- CH302's Human Realm municipal utility annex marker responds but opens no threshold. The annex remains sealed and the maintenance log is pending.
+- CH304 confirms one local route seal renewal without a required witness chain; operator and cause remain unknown.
+- CH305 public messaging blames Abyss inhabitants collectively, but is unverified. Amaya's independent action occurs eight chapters after CH297 and remains location-opaque.
+- CH306–308 protect an unnamed municipal worker's private account; no name, home/workplace or original carbon copy is disclosed. Public-safe summary is limited to registered-custodian review.
+- CH309–310 distinguish local oversight failure, brokerable procedural reuse and observed Black Seraphim retrieval. Do not combine them into one conspiracy or assign faction-wide guilt.
+- Akira's reflected-perception limitation and medical restrictions persist. Kael's gauntlet remains drained; portable frame and flexed brace remain in the Abyss. The prior route is spent.
+- The sealed lunar case remains closed. No Veil identity or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- Next batch CH311–320 begins with the Sixfold Notice. Preserve six distinct realm interests, bounded testimony and the Human Realm cost. Amaya's next independent beat is due by CH313 at the latest.
