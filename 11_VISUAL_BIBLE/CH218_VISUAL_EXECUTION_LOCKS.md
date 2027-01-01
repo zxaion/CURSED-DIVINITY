@@ -1,6 +1,6 @@
 # CHAPTER 218 — The Anchor's Debt — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_218_the_anchors_debt.md` (blob `cc9d7399d9a6b2990cda0273711244cc2e7bedc6`)  
+**Source:** `09_EPISODES/chapter_218_the_anchors_debt.md` (blob `7f1f60b8b1bddf52aadd4a24075db18a40d0bb5c`)
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
@@ -20,19 +20,19 @@
 ### P01
 1. **Beat / purpose:** Watcher with basket of stone fragments approaches side platform; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
-3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
-7. **Pose / action:** The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
+3. **Location / time:** Side platform and shallow socket; direct continuation of the far platform shown in CH217 P43–45.
+4. **POV / camera:** Medium-wide view from the established platform axis; include approach path and boundary line.
+5. **Composition / blocking:** The same basket carrier enters the platform and stops outside the separate boundary; basket clearly visible.
+6. **Identity / references:** Same anonymous basket-carrying watcher from CH217 P43–44; no identity or affiliation.
+7. **Pose / action:** The watcher approaches and stops outside the separate boundary line.
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
-9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
+9. **Environment / props:** Basket of stone fragments; shallow socket and separate boundary line.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: anonymous watcher. Depict this exact panel beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line. Visible: watcher. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Continue directly from CH217: the same anonymous basket carrier approaches the side platform and stops outside its separate boundary line. Keep basket silhouette consistent and face unreadable. Socket remains unused. No extra people, symbols, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
+15. **Continuity handoff:** Direct continuation of CH217 P43–45: preserve the same basket carrier, basket shape, platform and boundary orientation. Do not introduce a new watcher.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P02
