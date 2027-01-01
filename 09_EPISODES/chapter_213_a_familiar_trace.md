@@ -140,7 +140,7 @@ Aoi seals rubbing
 group follows ridge.
 
 ### Panel 45
-The group holds position while the route reading settles; no new passage opens; the unresolved condition remains marked.
+The rubbing is sealed in a separate sleeve; Akira keeps the map folded; the group follows the ridge without a destination.
 
 ## End-state
 - The compass bearing is obsolete; the map still describes the ridge accurately. The compass is covered and not used as route authority.
