@@ -44,3 +44,56 @@
 - Establish the sanctuary's court map before the cradle movement and keep the case's position consistent.
 - Keep the three unresolved tracks separate: case latch, Akira's sheathed katana, and Amaya's ritual interval.
 - No visual locks or artwork approvals are added by this batch.
+
+## CH191–192 focused audit — 2027-01-02
+
+### CH191 — A Click Without a Cause
+**Verdict: REVISI RINGAN.** The chapter turns the unexplained click into a disciplined containment choice, with a character-led joke and a clear physical investigation; the middle inspection run needs more visual variation.
+
+1. **Akira wants:** He wants to establish whether the case's click came from inside while keeping his own katana separate from the suspicion (P05–08, P20–23).
+2. **Obstacle:** The sound's direction is unclear, the inner latch remains raised, and the outer seal shows no visible break (P10–16, P20–25).
+3. **Choice and cost:** The team refuses to open the case, keeps Akira away from it, and accepts an unresolved mechanism and no immediate answer (P20–23, P34–45).
+4. **Change:** The group moves from a frozen reaction to measured containment: the latch is measured, the gap inspected without reaching, the cord doubled, and the seal left untouched (P01–05, P10–19, P26–45).
+5. **Memorable moment:** Akira says, “I'm not accusing my sword,” and Reina immediately points out that he was staring at it (P05–08).
+6. **Next-chapter pull:** The raised latch and its unexplained click remain; CH192 tests whether the case's support and floor position can account for the change without opening it (P39–45; CH192 P06–25).
+
+**Three largest issues**
+- **P10–19:** Seal inspection, latch comparison, ruler measurement, sheet recording, gauge check and floor inspection arrive as a procedural chain. **Impact:** the scroll risks feeling like an inventory report. **Fix:** alternate object inserts with character reactions and one spatially clear floor shot; don't add new dialogue or evidence.
+- **P22–30:** The sound direction, fixed landmarks, cabinet gap and mirror check are four related but visually similar checks. **Impact:** readers may lose the distinction between case interior and cabinet underside. **Fix:** establish the case / screen relationship in one wider composition, then isolate the mirror view as a single clean insert.
+- **P34–45:** The sheath, no-repeat observation, sheet sleeve, latch redraw, perimeter cord and final photograph are multiple closure beats. **Impact:** ending may feel over-confirmed. **Fix:** keep P36–37 as a silent paired absence, then let P44–45 carry the unresolved state without another explanation.
+
+**Three strengths**
+- **P05–08:** The Akira / Reina exchange is character-specific, light, and breaks the procedural tension.
+- **P20–23:** The refusal to open the case is motivated by an unknown seal function, not arbitrary delay.
+- **P31–37:** Reina's pain changes the watch position; the second click/tick does not occur, keeping both sounds unresolved.
+
+### CH192 — The Weight of the Seal
+**Verdict: REVISI RINGAN.** The chapter uses a plausible physical variable to test the latch mystery without pretending to solve it; the measurement sequence needs clear geometry and selective emphasis.
+
+1. **Akira wants:** He wants to know whether the case's support position and floor slope can explain its altered latch (P15–17, P26–33).
+2. **Obstacle:** The case rests unevenly, but the slope predates the click and the photograph shadows are compromised by a moved lamp (P09–14, P28–32).
+3. **Choice and cost:** The team does not adjust the support or test the latch; Miko withdraws the wedge, and the possible factor remains unproven (P18–25, P38–45).
+4. **Change:** The team identifies a measurable rear-floor slope as a possible factor, adds it to the map, and leaves the case sealed and untouched (P09–25, P39–46).
+5. **Memorable moment:** Reina calls the investigation “a very expensive way to learn about a floor” (P34–37).
+6. **Next-chapter pull:** The case remains sealed and unevenly supported, while CH193 cuts to Amaya refusing to invent the missing fourth ritual interval under Astaroth's pressure (P40–46; CH193 P01–18).
+
+**Three largest issues**
+- **P06–13:** Scale plate, four support readings, level and floor slope need a clear physical relationship. **Impact:** the reader may not understand which foot is measured or how the floor is sloped. **Fix:** use one overhead / floor-level establishing image that identifies the rear support, then repeat its orientation in inserts.
+- **P14–25:** The slope predates the click, wedge is withdrawn, two-direction readings agree, and Aoi marks only a possible factor. **Impact:** several caution beats can feel repetitive. **Fix:** make the wedge withdrawal the decisive visual action; let Aoi's “possible factor” distinction carry the rest.
+- **P26–33:** Photo sleeve, darker shadow, lamp position comparison and return of the sleeve are a compact chain. **Impact:** a dark shadow could be mistaken for evidence of case movement. **Fix:** show the changed lamp position in a simple matched photo pair; keep the shadow inconclusive.
+
+**Three strengths**
+- **P18–21:** Seraphine stops Miko before she touches the case; safety has an immediate action and cost.
+- **P24–25:** Aoi marks the slope as a possible factor, not a cause; uncertainty is handled honestly.
+- **P34–37:** Reina's dry remark gives the chapter a human release without dismissing the stakes.
+
+### Cross-chapter continuity
+- CH191–192 preserve the CH190 state: case remains in the same sanctuary position; outer seal closed; inner latch fractionally raised. No second click or movement.
+- Akira's sheathed katana produces no second tick. The CH190 tick and latch click remain unconnected.
+- CH191's gauge remains baseline; ruler, mirror, measurement sheet and cord do not touch or open the case.
+- CH192's thin scale plate slides beneath one support edge without lifting the case; wedge is withdrawn before contact. Rear floor slope predates the click and is only a possible factor.
+- CH192's photograph shadow is inconclusive because lamp position changed between shots.
+- Akira remains medically restricted; right-hand tremor and left forearm injury persist. Reina's ankle strain and Kael's drained gauntlet persist.
+- CH193 is Amaya's next independent scene, seven chapters after CH186. This restores the 6–8 chapter cadence without inventing an intervening scene. Her scene remains location-opaque; no sanctuary, case, attacker, route, captor or destination link.
+- No Dream Eater resolution, Avelune attribution, Stone activation, portal, realm crossing, Veil clue, statue event or special-character clue.
+- Master scripts unchanged. Visual locks / matrices are script-derived and do not constitute artwork, lettering, final visual QC, archival, chapter completion or publication approval.
