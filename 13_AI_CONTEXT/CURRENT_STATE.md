@@ -2466,3 +2466,13 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; Reina's ankle strain persists. No power activation, medical clearance or combat.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
 - **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
+
+
+## Latest production checkpoint — CH175–176 (2027-01-02)
+- CH175 — The Forgotten Face: 46 panels; audit verdict REVISI RINGAN; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- CH176 — The Last Memory: 46 panels; audit verdict REVISI BESAR; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows. Visual spec is provisional because P33–37 do not visibly satisfy the established Dream Eater exit condition.
+- Added shared environment/prop/effect continuity lock. CH175's personal scenes and CH176 P01–34 are sensory overlays; CH176 P35 is the explicit return to the real sanctuary court.
+- Amaya's face and voice-like image are false sensory content only; no physical presence, communication or memory restoration. Her last independent action remains CH172 P47–50.
+- Akira remains medically restricted; Reina's ankle strain persists. No new injury, recovery, power activation or transformation.
+- English-master scripts unchanged. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+- **Next production pair:** CH177–178. Before marking CH176 panel-ready, repair or explicitly reconcile the missing reflective-anchor counterplay at CH176 P33–37. Check Amaya's independent arc: no independent action is present in CH173–179; schedule a meaningful location-opaque decision with a concrete consequence by CH180 at latest.
