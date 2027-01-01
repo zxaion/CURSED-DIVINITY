@@ -84,7 +84,7 @@ Elowen enters the reading room and checks the access slip.
 Seraphine keeps the folio open.
 
 ### Panel 25
-**SERAPHINE:** I found a historical term. I haven't found a connection.
+**SERAPHINE:** The index has the word. It doesn't say who it belongs to.
 
 ### Panel 26
 Elowen asks for the exact wording.
