@@ -968,3 +968,9 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Relay mark:** Physical groove in movable stone; cadence resembles registry notation but is not a personal signature. Current function unverified; no calibrated instrument. Single air pulse / needle turn are observations only; needle returns to frame. Two scratches' age unknown. Second groove ends at broken lip and remains an unverified branch.
 - **Amaya:** No appearance / new information in CH205–206. CH203 remains latest independent action; no link to relay mark or Abyss route.
 - **Case:** Remains sealed in sanctuary court; no transfer, opening or Stone activation.
+
+## CH207–208 — 2027-01-02 checkpoint
+- CH207: Akira proposes brief SOLARIUS output; Shiori refuses. No activation or medical clearance. Marker remains incomplete but braced; one possible interval is not a confirmed safe Threshold Window. Akira's right-hand tremor, visual strain and left forearm injury persist; Kael's gauntlet remains drained.
+- CH207 distant shape behind broken arch remains unidentified; no faction, species, Veil, motive or route inference.
+- CH208: Aoi keeps two registry lines separate; displaced final stroke and correction do not establish full identity or current condition. Akira withdraws hand when tremor appears and team rejects entry as destination signature.
+- CH208 Amaya independently compares defective copy with concealed original lunar sheet, sets copy aside and refuses Astaroth's request for explanation. Location, captor, route, destination and recipient remain unknown. Next meaningful agency beat after CH208 should occur by CH214–216 at latest (6–8 chapter cadence).
