@@ -91,7 +91,7 @@
 | CH093-P40 | Lucien Valcrest | LUCIEN: “Your opening call would've lost the cache.” Add lettering separately; no text rendered in artwork. |
 | CH093-P41 | Akira Kurogane | AKIRA: “I know.” Add lettering separately; no text rendered in artwork. |
 | CH093-P42 | Maren Whitlock | MAREN: “We changed it before the turn closed.” Add lettering separately; no text rendered in artwork. |
-| CH093-P43 | Reina Ashford | REINA: “That's the win. Not one person's call.” Add lettering separately; no text rendered in artwork. |
+| CH093-P43 | Reina Ashford | REINA: “We changed course before it cost us the cache.” Add lettering separately; no text rendered in artwork. |
 | CH093-P44 | Akira Kurogane, Elowen Calder | Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork. |
 | CH093-P45 | Akira Kurogane | Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork. |
 | CH094-P01 | Akira Kurogane | Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork. |
