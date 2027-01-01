@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** C — Names Under Pressure  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 53
+**Narrative panel count:** 52
 
 ## Panel-by-panel production script
 
@@ -161,10 +161,7 @@ Aoi looks toward the drainage cut. **AOI:** "The visitor won't."
 The keeper returns the false rescue sleeve to the locked drawer.
 
 ### Panel 52
-The outer lane is quiet. The visitor's medicine pouch is gone with them.
-
-### Panel 53
-The gate remains closed. The visitor has refused the broker's terms and left by their own route.
+The outer lane quiets; the visitor's medicine pouch is gone with them. The gate remains closed. The visitor has refused the broker's terms and left by their own route.
 
 ## End-state
 - The unnamed cursed visitor from CH233–234 returns after delivering medicine to the dependent resident.
