@@ -360,3 +360,12 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 220 | The Country That Stayed | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
 - Total: **450 narrative panels**. See CH211_220_STORY_AUDIT.md and CH211_220_CHARACTER_VOICE_CARDS.md.
 - Publisher approval, visual locks, character visibility matrices, artwork, lettering, rendered-image QC, archival and release remain pending.
+
+
+## Chapters 151–152 — visual specification record (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 151 | The Captive Princess | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
+| 152 | The Prison of Stars | Assistant-authored CANON; unchanged | 47 | Complete — 47 × 16 fields | Complete — 47 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
+- Environment continuity: text-only; holding room, passage and Stone chamber remain location-opaque. No artwork approval added.
