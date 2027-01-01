@@ -2331,3 +2331,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run the final reader-facing audit across CH211–220, including CH210 → CH211 continuity, panel drawability, voice distinction, repeated beats, Amaya's independent progression and three weakest revised panels per chapter.
 - [ ] CH221 is not present in the current episode directory; stop the handoff at CH220 unless the creator adds / identifies the next master script. Do not invent a continuation.
 - Keep REVISI BESAR until the final audit and visual-lock QA justify a lower verdict. Artwork, lettering, rendered QC, archival, chapter completion and publication remain separate gates.
+
+
+## CH211–220 follow-through after specificity pass — 2027-01-02
+- [x] Replace generic composition / identity / prompt fields with source-beat-specific instructions across all 450 panels.
+- [x] Correct all Shiori / Aoi reference wording to approved Batch 09 sheets.
+- [ ] Review all 450 revised prompts for source fidelity, injury / outfit / prop continuity, anonymous-character limits and camera-axis consistency; repair any false inferences introduced by concise prompt extraction.
+- [ ] Complete final story audit and three weakest panels per chapter. Keep REVISI BESAR until supported by the audit.
+- [ ] Do not invent CH221; it is absent from `09_EPISODES`.
