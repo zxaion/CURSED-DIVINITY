@@ -137,7 +137,7 @@ Shiori accepts the limit. She turns the group toward the public shelter.
 At the shelter entrance, a child runs back to the well and retrieves the empty jar.
 
 ### Panel 44
-The group holds position while the resident finishes the task. No one claims the missing information or extends the agreement beyond its written terms.
+The child returns the empty jar to the well rim and watches the two groups separate without agreeing on the outer path.
 
 ### Panel 45
 The broken marker plate is still on the rim. No one has claimed responsibility.
