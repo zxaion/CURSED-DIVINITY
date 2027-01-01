@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** Varkesh demonstrates that his drain requires exposed active output and a sustained line, allowing the team to identify a narrow interruption without discovering a universal weakness.
 
 ## Continuity
@@ -152,7 +152,7 @@ Kael's gauntlet remains drained and unusable.
 ### Panel 45
 Kaito refuses to explain the name.
 
-### Panel 45
+### Panel 46
 Aoi seals the marker reading separately from the token photograph.
 
 ## End-state
