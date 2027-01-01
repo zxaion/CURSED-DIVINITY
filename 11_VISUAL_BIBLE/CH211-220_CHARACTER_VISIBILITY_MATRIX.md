@@ -45,10 +45,10 @@
 | CH211 P38 | Kael | Kael tests floor | Abyss ridge / shelter |
 | CH211 P39 | Object / action insert; character visibility not explicit | hollow sound answers. | Abyss ridge / shelter |
 | CH211 P40 | Object / action insert; character visibility not explicit | Dust falls from ceiling crack | Abyss ridge / shelter |
-| CH211 P41 | Object / action insert; character visibility not explicit | everyone stops | Abyss ridge / shelter |
+| CH211 P41 | Akira, Kael, Shiori, Aoi | Group stops; Shiori raises a hand, Kael withdraws staff, Aoi keeps map clear of falling dust | Abyss ridge / shelter |
 | CH211 P42 | Akira | Akira backs away. | Abyss ridge / shelter |
 | CH211 P43 | Akira | Akira: "We found the roof's opinion of us." | Abyss ridge / shelter |
-| CH211 P44 | Shiori | Shiori moves group to solid wall | Abyss ridge / shelter |
+| CH211 P44 | Akira, Kael, Shiori, Aoi | Shiori leads the group along the solid wall section; Kael moves last with the frame | Abyss ridge / shelter |
 | CH211 P45 | Object / action insert; character visibility not explicit | compass stays wrapped. | Abyss ridge / shelter |
 | CH212 P01 | Kael | Kael wedges staff beneath loose ceiling stone | Abyss ridge / shelter |
 | CH212 P02 | Object / action insert; character visibility not explicit | stone shifts | Abyss ridge / shelter |
