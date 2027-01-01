@@ -21,7 +21,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Wide, low-angle view along the boundary groove: the anonymous resident works from the wall's side of the marked line while Akira, Kael, Shiori and Aoi wait together beside the outer shelter on the near side. Keep a clear strip between the party and the resident's work area.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** At first light, party waits beside outer shelter while resident repairs boundary groove; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -29,7 +29,7 @@
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Natural physical motion only.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained first-light warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show the anonymous resident repairing the boundary groove from the wall's side of the marked line while Akira, Kael, Shiori and Aoi wait beside the outer shelter on the near side, clearly separated from the work area. Use all four approved character references and Akira's controlling daily outfit; keep residents generic and unnamed. No inner-settlement view, extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Preserve first-light direction, outside-wall position, Akira restrictions and the still-unverified inward path.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
