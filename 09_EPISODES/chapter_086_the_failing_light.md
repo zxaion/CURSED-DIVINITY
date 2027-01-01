@@ -126,7 +126,7 @@ Akira stares at his own chest.
 
 ### Panel 35
 The physician looks at him.
-**PHYSICIAN:** That tells me where you felt it. It doesn't tell me what it is.
+**PHYSICIAN:** I can note what you felt. The cause is still unknown.
 
 ### Panel 36
 The lights remain steady. No further glow appears.
