@@ -27,7 +27,7 @@ A distant circular shape hangs in the darkness, its center dim.
 Akira takes one step toward it.
 
 ### Panel 7
-The circle brightens at its outer edge. A few broken rays appear.
+A thin outer ring brightens; short radial marks appear at even intervals.
 
 ### Panel 8
 Akira squints.
@@ -40,7 +40,7 @@ No voice answers.
 The circle expands, filling more of his view.
 
 ### Panel 11
-A pattern forms inside it: a central disc surrounded by uneven radial marks.
+A small four-point star appears at the center, framed by two concentric rings and fine radial marks.
 
 ### Panel 12
 Akira raises his right hand. The fingers shake.
@@ -70,7 +70,7 @@ He catches his balance with his right hand.
 The circle returns, now clearly visible as a solar symbol.
 
 ### Panel 21
-Akira studies its broken outer ring.
+Akira studies the two concentric rings and the four-point center.
 **AKIRA:** I've never seen you before.
 
 ### Panel 22
