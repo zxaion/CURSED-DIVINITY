@@ -575,3 +575,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH199 pre-existing floor crack is not new damage; route change stays on intact stone; case remains stationary.
 - CH200 Amaya independently adds a short mark and leaves the line incomplete; location and mark meaning remain unknown.
 - CH197 transfer gap and CH198 P30 restriction conflict remain open. No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval.
+
+
+## Latest production checkpoint — CH201–202 (2027-01-02)
+| Chapter | Title | Panels | Audit | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---:|---|---|---|---|
+| 201 | The Signal Below | 47 | REVISI RINGAN | 47 × 16 = 752 fields | 47 rows | Pending |
+| 202 | No Safe Threshold | 46 | REVISI RINGAN | 46 × 16 = 736 fields | 46 rows | Pending |
+- English-master scripts unchanged; exact source SHAs embedded in locks.
+- CH201 repeated notation is route evidence only, source unknown; no personal signal, identity or destination locator.
+- CH202 plate pulses do not establish a visible seam, portal or crossing; old station reference is a format only, not an authenticated signature.
+- Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. No Amaya intercut in CH201–202; next scripted location-opaque scene is CH203 P30–38.
+- CH197 transfer gap and CH198 P30 restriction conflict remain open. Artwork / lettering / final QC / archival / publication pending.
