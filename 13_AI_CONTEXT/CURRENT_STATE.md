@@ -2796,3 +2796,20 @@ Last updated: 2027-01-01
 - Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use, combat, training, strenuous lifting or blade handling. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
 - Tarin and family remain in the Quiet Country. The Name-Eater remains unresolved; its copied slip stays under keeper control. The Quiet Country remains independent.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## Saga IV checkpoint — Chapters 261–270 (2027-01-02)
+- CH261–270 are scene-level English-master scripts with varied sequential panel counts: 55, 52, 58, 56, 60, 57, 53, 51, 59 and 54 (555 total; all at least 50 and all counts distinct within the batch).
+- CH261 the party reaches the abandoned Cinder-era transit station by following visible local markers within the Abyss; no realm crossing occurs. The station's inner door remains closed.
+- CH262 the door rejects titles and requires a verifiable route credential with origin and destination witness information. The party has only a partial metal tag and does not force the door.
+- CH263 a limited three-person Black Seraphim retrieval unit arrives for one Cinder route leaf, uses the missing credential half, removes one sealed fragment and leaves. It is not a general assault or conquest.
+- CH264 the party finds two empty custody sockets, establishing deliberate archive separation. Miko, still in the Human Realm with Reina Ashford and the sealed lunar case, independently recognizes a two-path custody mark on the case wrapper; she does not open the case or communicate with the Abyss party.
+- CH265 a damaged station plate confirms Astaroth's former office title, Seraph of Divergence, with surviving name fragments. Amaya independently separates an original fragment from its working copy after recognizing a second custody mark; the intercut remains location-opaque.
+- CH266 a partial Immutable Concordance draft proposes fixed interpretation of Origin principles. It remains a proposal; its author, full text and implementation are unknown.
+- CH267 a preserved dissent record confirms Astaroth objected to the Concordance before the later counter-operation authorization. It does not excuse later coercion.
+- CH268 a later Compulsory Oath record documents refusals while binding continued. It links forced oaths to the counter-operation under Astaroth's former office but lacks individual orders and names.
+- CH269 a damaged Fracture Ledger links the counter-operation to a later fracture onset, but missing lines and pages prevent a complete causal reconstruction.
+- CH270 a station record contains restrictions consistent with the Closed-Gate Edict: crossing authority withdrawn, local Cinder function bounded, prepared anchors required. A brief local flicker does not form a threshold or prove recent Astaroth exertion.
+- The station archive remains split; the Black Seraphim fragment and second custody path remain unresolved. No safe route or realm crossing is established.
+- Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
