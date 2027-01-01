@@ -415,3 +415,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Shiori voice card added in CH161_170_CHARACTER_VOICE_CARDS.md.
 - **Arc pacing warning:** CH164–170 currently contain no independent Amaya scene; next meaningful Amaya decision/consequence must be restored by CH166 at the latest.
 - No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Chapters 163–164 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 163 | The Lunar Guardians | Assistant-authored CANON; unchanged | 48 | Complete — 48 × 16 fields | Complete — 48 rows | Pending |
+| 164 | The Trial of Memory | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter; see CH159_170_STORY_AUDIT.md.
+- Environment continuity: text-only; sanctuary court, seven-recess wall, arch, dry channels, guardian alcoves, plinth and shallow basin are spatially locked.
+- CH163 guardians first appear at P04; CH164 basin displays silent personal scenes with source and selection rule unknown.
+- Amaya has no independent action in this pair; meaningful independent decision/consequence due by CH166 at latest.
+- No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
