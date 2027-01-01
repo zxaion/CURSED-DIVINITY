@@ -2290,3 +2290,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira's medical restrictions persist: left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain. No training, combat, power activation, healing or clearance.
 - The equipment-glass lunar reflection passes when the angle changes and is not treated as a signal. No message or source is established.
 - Amaya's last independent captivity beat remains CH158; next meaningful independent action should fall within the CH164–166 window. Her location and any relation to Akira's anomalies remain unknown.
+
+
+## CH161–162 continuity checkpoint — 2027-01-02
+- CH161 survey site is a Human Realm ruin on a sloped ledge under morning canopy light. No named region, city, facility or destination.
+- The translucent survey, old seven-recess sketch and damaged SOLARIUS accession are separate references. Broad symmetry does not prove lineage or transformation. Their inscriptions differ.
+- Miko brushes loose mineral dust only; the worn symbol remains unreadable. Aoi's photograph includes a scale marker.
+- The shallow groove is behind the ledge. Kael's folded cloth catches on a recessed edge; cracked stone plate remains inside and is not lifted. Shiori maps its position. Two incomplete circular paths remain uninterpreted.
+- CH161 scrape source remains unseen; only a pebble rolls down and stops by the plate. No figure, creature, guardian or attacker.
+- CH162's low arch has no door, hinge or visible mechanism. Gauge's single shift settles; residual activity only. No active passage, stable threshold, realm boundary or confirmed occupant.
+- The inscription shows two repeated marks only; no complete sentence, translation or builder identity. The sheltered court is a local Human Realm ruin; moon-shaped channels are dry and morning sky has no moonlight. Central plinth remains untouched.
+- Akira's right-hand tremor persists; Reina takes his notebook and he carries the map. Medical restrictions remain unresolved. No training, healing, clearance or power activation.
+- CH163 guardians first emerge in CH163 P04. Do not depict, silhouette or foreshadow their exact forms in CH161–162.
+- Amaya has no intercut in CH161–162; last independent action remains CH158. Preserve next independent beat within CH164–166 without revealing location or connecting her to Second Origin.
