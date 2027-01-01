@@ -21,7 +21,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** At first light, party waits beside outer shelter while resident repairs boundary groove; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -39,7 +39,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall. Stage Shiori and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori keeps frame out of work space.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -57,7 +57,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi presents the registry copy without crossing the marked line. She holds it open for the resident to inspect. Stage Aoi and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi presents the registry copy without crossing the marked line. She holds it open for the resident to inspect. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi presents registry copy without crossing marked line; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -75,7 +75,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident compares the copied cadence with a worn mark on the wall. A finger follows the spacing but does not touch the paper. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident compares the copied cadence with a worn mark on the wall. A finger follows the spacing but does not touch the paper. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident compares cadence with worn wall mark; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -93,7 +93,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next. Stage Aoi and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** spacing matches.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -129,7 +129,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael notices several distinct stone layers; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -165,7 +165,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Resident brings three boundary stones from beneath bench; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -201,7 +201,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame. Stage Aoi and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi photographs them in order.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -219,7 +219,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: One mark matches the oldest registry copy. Aoi points to the corresponding spacing without moving the stone. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: One mark matches the oldest registry copy. Aoi points to the corresponding spacing without moving the stone. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** One mark matches oldest registry copy; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -237,7 +237,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira compares the mark with the relay rubbing in its sleeve. He looks from the photographed stone to the copied interval. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira compares the mark with the relay rubbing in its sleeve. He looks from the photographed stone to the copied interval. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira compares it with relay rubbing; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -273,7 +273,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks at the resident and then at the wall. Stage Shiori and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks at the resident and then at the wall. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori asks if cadence belongs to settlement; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -291,7 +291,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident shakes their head and points beyond the wall. The gesture indicates that the pattern extends outside the visible settlement. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident shakes their head and points beyond the wall. The gesture indicates that the pattern extends outside the visible settlement. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident shakes head and points beyond wall; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -309,7 +309,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: No local signature is confirmed. Aoi leaves the source field blank. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: No local signature is confirmed. Aoi leaves the source field blank. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** no local signature is confirmed.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -327,7 +327,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Seraphine's note says pattern may be shared infrastructure; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -345,7 +345,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi records that limitation beside the photographed marks. She does not identify the settlement as the source. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi records that limitation beside the photographed marks. She does not identify the settlement as the source. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi records that limitation; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -363,7 +363,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled. Stage Akira and Amaya only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira leaves Amaya's location blank.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -381,7 +381,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks along the wall toward the older section. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael looks along the wall toward the older section. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael asks how long settlement has stood; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -399,7 +399,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident points to a faded carving set into one of the wall stones. The carving is partly worn away. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident points to a faded carving set into one of the wall stones. The carving is partly worn away. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident points to faded carving; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -435,7 +435,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the carving as an undated image. She does not assign it to a named period. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the carving as an undated image. She does not assign it to a named period. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori records carving without assigning date; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -489,7 +489,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Another resident stacks three stones beside the boundary groove. The stones are placed one above another on a flat base. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Another resident stacks three stones beside the boundary groove. The stones are placed one above another on a flat base. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Another resident stacks three stones beside groove; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -507,7 +507,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The three-stone stack holds. The resident releases it and watches for movement. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The three-stone stack holds. The resident releases it and watches for movement. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** the stack holds; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -543,7 +543,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael catches the loose stone before it rolls away. He holds it clear of the stack and waits. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael catches the loose stone before it rolls away. He holds it clear of the stack and waits. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael catches the loose stone before it rolls; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -561,7 +561,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident gestures for Kael to return the stone. The gesture is directed toward the base of the stack. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident gestures for Kael to return the stone. The gesture is directed toward the base of the stack. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident gestures for him to return it; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -579,7 +579,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael waits for direction.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -597,7 +597,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident adjusts the base stone and presses it into a more stable position. The upper stones remain aside. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident adjusts the base stone and presses it into a more stable position. The upper stones remain aside. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Resident adjusts base stone; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -615,7 +615,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael sets the loose stone back where the resident indicates. He releases it only after the base is steady. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael sets the loose stone back where the resident indicates. He releases it only after the base is steady. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael sets loose stone back; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -633,7 +633,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The stack holds. The resident checks it with one hand and then withdraws. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The stack holds. The resident checks it with one hand and then withdraws. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** stack holds; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -651,7 +651,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** small repair is accepted.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -669,7 +669,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira watches the repaired stack from beside the frame. He remains behind the marked line. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira watches the repaired stack from beside the frame. He remains behind the marked line. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira watches the repair; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -705,7 +705,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira looks toward the deeper ridge, past the marker. The route beyond remains unverified. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira looks toward the deeper ridge, past the marker. The route beyond remains unverified. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** he looks toward the deeper ridge.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -723,7 +723,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira watches the residents return to their work. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira watches the residents return to their work. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira: "They keep this place standing one stone at a time."; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -741,7 +741,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -759,7 +759,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi notes layered boundary system has no single controlling anchor; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -777,7 +777,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks toward the resident. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael looks toward the resident. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael asks for an escort; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -795,7 +795,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident points only to outer path.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -813,7 +813,7 @@
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified. Stage Shiori and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
