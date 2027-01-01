@@ -259,3 +259,12 @@
 
 ### Amaya independent thread cadence — CH281–297
 - CH281 records a changing pulse interval; CH289 preserves the shortened measurement; CH297 moves the concealed original to a second hiding fold. Each action is eight chapters after the previous one, with no location or captor reveal and no Lunar Authority technique.
+
+
+### CH291–300 continuity implementation note — 2027-01-02
+- CH291 preserves individual identity references and informed consent; Akira chooses to cross on his own feet with a handline, not as cargo.
+- CH292–294 the Black Seraphim attempt to seize the archive during final approach. The party escapes without defeating the unit, leaves duplicate working notes, preserves sealed originals and completes the controlled crossing.
+- CH295 confirms the party's Human Realm arrival at the Sanctuary Court with no time displacement. CH296 verifies seals and sources; the outer-wrap mark remains an unresolved possible custody/route index, not a confirmed tracker.
+- CH297 acknowledges lasting costs and advances Amaya's independent thread eight chapters after CH289. CH298 uses limited sealed disclosure to one archive custodian, not public accusation.
+- CH299 reveals public faction preparations to contest Veil Accord jurisdiction and crossing/archive authority; no hidden individual's identity, appearance or personal clue is added.
+- CH300 closes Saga IV. The party is back in the Human Realm; the Cinder archive remains incomplete, Amaya's location unknown, and Akira's reflected-perception limitation persists. Kael's portable frame remains in the Abyss.
