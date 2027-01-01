@@ -2,7 +2,7 @@
 
 **Date:** 2027-01-01  
 **Status:** Assistant-authored CANON under delegated creative authority; written scripts only.  
-**Scope:** Narrative scripts for Chapters 131–140. Visual execution locks and character visibility matrix are now complete for Chapters 131–132 only; Chapters 133–140 remain pending. Artwork, lettering, rendered-panel QC, archival and publication remain separate gates.
+**Scope:** Narrative scripts for Chapters 131–140. Visual execution locks and character visibility matrices are now complete for Chapters 131–134; Chapters 135–140 remain pending. Artwork, lettering, rendered-panel QC, archival and publication remain separate gates.
 
 ## Chapter-level six-question audit
 
@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|---|
 | 131 | Get the team and copies out of the archive (P01–46) | Black Seraphim attackers and Kaito's compromised trust (P10–33) | Akira directs a retreat from the ledge; the group abandons the blocked route and leaves without original material (P38–45) | The team escapes; the black token remains for documentation and the keeper panel stays dark (P43–46) | Kaito is specifically demanded by the hunters (P25–29) | Who told the hunters about the copy? |
 | 132 | Keep the team and evidence safe (P01–46) | Varkesh drains active constructs and targets the case (P08–35) | Kael uses an unpowered stone distraction; the group withdraws and his gauntlet remains drained (P36–46) | The team reaches temporary shelter; Varkesh watches from the ridge and does not pursue beyond the first standing stone (P38–46) | Varkesh: “You brought a full charge. Thank you.” (P16–18) | What triggers and bounds the drain? |
-| 133 | Understand Varkesh's drain enough to survive (P01–45) | The visible marker loses energy under Varkesh's sustained line (P15–31) | The team tests a physical obstruction rather than feeding more power; they preserve the marker and withdraw (P24–45) | A narrow line-of-sight interruption is observed, not a universal counter | The marker relights when the stone corner blocks the line (P25–30) | Can the team use terrain without exposing the case? |
-| 134 | Contribute to the route decision despite restrictions (P01–45) | Akira's injury and his own overconfident misread (P11–22) | He calls the upper route; Reina nearly falls and the team loses time and trust (P14–25) | Akira accepts that observation does not grant command or physical readiness | Reina: “You don't get to spend my legs for a guess.” (P25) | Can Akira regain practical trust without another bad call? |
+| 133 | Understand Varkesh's drain enough to survive (P01–46) | The visible marker loses energy under Varkesh's sustained line (P15–31) | The team tests a physical obstruction rather than feeding more power; they preserve the marker and withdraw (P24–46) | A narrow line-of-sight interruption is observed, not a universal counter | The marker relights when the stone corner blocks the line (P25–30) | Can the team use terrain without exposing the case? |
+| 134 | Contribute to the route decision despite restrictions (P01–46) | Akira's injury and his own overconfident misread (P11–22) | He calls the upper route; Reina nearly falls and the team loses time and trust (P14–25) | Akira accepts that observation does not grant command or physical readiness | Reina: “You don't get to spend my legs for a guess.” (P26) | Can Akira regain practical trust without another bad call? |
 | 135 | Find a low-risk way to interrupt the drain (P01–45) | Varkesh can drain exposed active output and damage the obstruction (P09–36) | Akira asks the team to use terrain, not his unstable SOLARIUS; Seraphine ends the test when his temperature rises (P21–44) | They gain seconds, not victory; Akira's medical condition worsens without output | The slab darkens under Varkesh's hand (P29–35) | How long can they keep retreating with a damaged team? |
 | 136 | Get everyone through the pass (P01–45) | Varkesh closes the route; Reina's ankle and Kael's drained gear limit defence (P04–35) | Reina and Kael combine a beam and trough to buy time, then retreat with injury and friction intact (P16–45) | The group escapes the pass, but neither defender is unscathed | Reina and Kael jointly roll the trough into Varkesh's path (P32–35) | What will the damaged team sacrifice to keep moving? |
 | 137 | Preserve the group and supplies without risking another flare (P01–45) | Reduced supplies, Varkesh's pursuit and Akira's urge to force SOLARIUS (P01–15) | Seraphine removes the meter; Akira does not activate; the team abandons the shelter (P08–22, P39–45) | They lose shelter and supplies; Amaya rejects a bad copied lunar curve (P23–28) | Amaya separates the rejected copy from her original (P23–28) | Where can the group retreat, and what does the lunar source require? |
@@ -19,14 +19,17 @@
 | 139 | Determine whether the lunar rubbing names Tsukuyomi (P01–45) | The rubbing is partial and its provenance is Kaito's uncorroborated account (P05–20) | Aoi preserves it separately and refuses to over-translate the mark (P34–45) | A lunar association is established, not a confirmed name or lineage | Miko: “Moon. That's all I can give you.” (P37) | Can the independent household record corroborate it? |
 | 140 | Learn whether Amaya's family line is tied to the lunar mark (P01–47) | Damaged strokes and mixed-source records (P01–22) | Akira accepts a limited conclusion and asks Aoi to preserve the missing stroke (P33–47) | The surviving comparison supports a Tsukuyomi bloodline connection to Amaya's family line, not her current condition or location | Akira recognizes the sibling relation marker beside the lunar notation (P14–22) | What did Astaroth need from Amaya, and where is she? |
 
-## Visual production synchronization — Chapters 131–132
+## Visual production synchronization — Chapters 131–134
 
 - CH131 script: 46 sequential panels (P01–P46); matching 16-field lock: 736 fields.
 - CH132 script: 46 sequential panels (P01–P46); duplicate closing heading corrected to P46 without changing either narrative beat; matching 16-field lock: 736 fields.
 - `11_VISUAL_BIBLE/CH131-132_CHARACTER_VISIBILITY_MATRIX.md` contains 92 panel rows.
 - `11_VISUAL_BIBLE/CH131-132_ENVIRONMENT_CONTINUITY_LOCK.md` defines the lower archive approach and ravine scene masters as text-only references; no approved environment artwork exists yet.
 - Character visibility is text-derived and remains subject to actual crop verification and attaching the exact approved character-sheet images during generation.
-- Chapters 133–140 visual locks and visibility matrices remain pending.
+- CH133 and CH134 scripts: 46 sequential panels each after duplicate terminal heading IDs were normalized; story text and dialogue were preserved. Matching locks contain 736 fields each and record current source SHAs.
+- `11_VISUAL_BIBLE/CH133-134_CHARACTER_VISIBILITY_MATRIX.md` contains 92 panel rows; `CH133-134_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork was available.
+- `13_AI_CONTEXT/CH133-134_CHARACTER_VOICE_CARDS.md` extends the existing voice guidance; no new speaking identity is introduced.
+- CH135–140 visual locks and visibility matrices remain pending.
 
 ## Continuity checks
 
@@ -55,7 +58,7 @@
 
 ## Verdict
 
-**REVISI RINGAN before visual production.** The ten scripts are sequential and within the 45–70 panel contract. Chapters 131–140 form a coherent escalation and preserve Akira's restrictions, but Chapter 132 and 135 should not be treated as proof of Varkesh's complete mechanics, and Chapter 140's lineage conclusion must remain tied to the surviving comparison rather than omniscient certainty. Visual locks and panel-level visibility verification have not yet been created; therefore the batch is not SIAP PANEL.
+**REVISI RINGAN before visual production.** Chapters 131–134 now have synchronized visual locks and visibility matrices, but CH135–140 remain pending. CH133/134 panel metadata is sequential at 46 panels each; the narrative beats and dialogue were not rewritten. Varkesh's observed line interruption remains a limited field observation, while Chapter 134's route error has a concrete cost. The ten-chapter range is not yet SIAP PANEL because production assets and crop verification remain incomplete for later chapters.
 
 
 ## Correction — Chapter 140 panel count (2027-01-01)
