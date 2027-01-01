@@ -2391,7 +2391,7 @@ Last updated: 2027-01-01
 
 ## 2027-01-02 — CH159–160 production synchronization
 - CH159 The Forgotten Sister and CH160 The Lunar Anomaly remain unchanged CANON English-master scripts, 51 narrative panels each (102 total).
-- Both chapters audited REVISI RINGAN. Six-question audits and panel-specific findings are appended to CH151_160_STORY_AUDIT.md.
+- Both chapters audited REVISI RINGAN. Six-question audits and panel-specific findings are appended to CH159_170_STORY_AUDIT.md.
 - Added CH159 and CH160 visual execution locks: 51 × 16 fields each (1,632 total), each records exact source script SHA. Added 51-row character visibility matrices for both chapters and a shared text-only environment continuity lock.
 - Akira remains medically restricted. His missing Amaya nickname cadence and Seraphine's detected soul-response discontinuity are separate, source-unknown observations; no causal link, power activation, awakening, diagnosis or Amaya location is established.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
@@ -2399,7 +2399,7 @@ Last updated: 2027-01-01
 
 ## 2027-01-02 — CH161–162 production synchronization
 - CH161 The Second Origin and CH162 The Moonlit Sanctuary remain unchanged CANON English-master scripts; 45 and 46 narrative panels respectively.
-- Both chapters audited REVISI RINGAN. Six-question audits, three issues and three strengths per chapter are appended to CH151_160_STORY_AUDIT.md.
+- Both chapters audited REVISI RINGAN. Six-question audits, three issues and three strengths per chapter are appended to CH159_170_STORY_AUDIT.md.
 - Added 16-field visual execution locks: CH161 45 × 16 = 720 fields; CH162 46 × 16 = 736 fields (1,456 total), with exact source script SHAs. Added 45- and 46-row script-derived visibility matrices and a shared text-only environment continuity lock.
 - Added CH161–170 voice guidance for Shiori Amane; existing character voice cards remain active for the other speakers.
 - Second Origin remains an unverified survey possibility, not a lineage, route, transformation or power. Sanctuary remains a local Human Realm ruin with no active passage or stable threshold. Guardians first emerge in CH163 P04.
