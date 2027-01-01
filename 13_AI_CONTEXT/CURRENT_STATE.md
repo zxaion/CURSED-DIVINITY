@@ -2445,3 +2445,13 @@ Last updated: 2027-01-01
 - Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval added.
 - **Next pair:** CH171–172. Preserve CH171's practical balance exercise and its non-mystical conclusion; restore Amaya's next meaningful independent decision/consequence by CH172–174, with location opacity intact.
+
+
+## Latest completed visual-spec pair — CH171–172 (2027-01-02)
+- CH171 — The Moon's Balance: 46 panels; REVISI RINGAN; 16-field locks 46 × 16 = 736; visibility matrix 46 rows.
+- CH172 — The Black Seraphim's Arrival: 50 panels; REVISI RINGAN; 16-field locks 50 × 16 = 800; visibility matrix 50 rows.
+- English-master scripts preserved unchanged; exact source blob SHAs embedded in the visual locks.
+- Shared environment/prop continuity lock added. CH171 balance test remains practical and incomplete; Akira's correction is gauge-based, not sensory recovery. CH172 attackers remain masked; sealed case stays in team custody; Amaya independently rejects the false endpoint and loses her accurate duplicate while preserving the original.
+- Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval added.
+- **Next pair:** CH173–174. Preserve Avelune's bounded reflection/resonance sensory overlay and keep her faction OPEN; do not infer Black Seraphim membership from the CH172 attack.
