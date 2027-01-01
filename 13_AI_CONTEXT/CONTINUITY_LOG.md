@@ -2591,3 +2591,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Generic prop fallback text now preserves established objects and forbids unsupported additions.
 - CH212 P01 / P02 / P25 correctly identify the loose ceiling stone and worn staff where present.
 - No story, dialogue, character-state or canon changes.
+
+## 2027-01-02 — CH211–220 full visual-lock text QA
+- All 450 identity / reference fields and image-prompt visibility lines were reconciled against the English master scripts' explicitly staged actors. The shared 450-row visibility matrix was corrected; anonymous residents, children and watchers remain unnamed.
+- Expression / performance directions were refined across all 450 panels; prop-only beats do not receive invented facial reactions.
+- Camera / POV fields were refined in 285 panels to clarify insert, dialogue and group / travel framing without introducing axis flips.
+- Generic prop fallbacks were replaced in CH213–220 with source-grounded objects or a strict no-addition instruction. CH211–212 retain continuity-aware wording where the source beat has no distinct new prop.
+- All 450 continuity handoffs now preserve established location, screen axis, character side, outfit, injury and named prop state, with only source-stated changes.
+- Structural and source check: 45 panels / 720 fields per chapter; 45 action and 45 motion fields per chapter; all ten visual-lock source hashes match current master scripts.
+- No episode script, dialogue, approval entry, canon premise, power mechanic or character-state event changed. This is text specification QA only; rendered-art QC and final reader audit remain open.
