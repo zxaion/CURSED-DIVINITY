@@ -22,7 +22,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** At first light, party waits beside outer shelter while resident repairs boundary groove; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary groove; no invented symbols, signs or architecture.
@@ -40,7 +40,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Shiori; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori keeps frame out of work space.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -58,7 +58,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Aoi; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi presents registry copy without crossing marked line; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** registry copy; no invented symbols, signs or architecture.
@@ -76,7 +76,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident compares cadence with worn wall mark; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -94,7 +94,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** spacing matches.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -112,7 +112,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Wall mark is older and partly covered by repairs; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -130,7 +130,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael notices several distinct stone layers; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -148,7 +148,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** each uses different wedges.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -166,7 +166,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Resident brings three boundary stones from beneath bench; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -184,7 +184,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** each carries a different repair mark; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -202,7 +202,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Aoi; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi photographs them in order.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -220,7 +220,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** One mark matches oldest registry copy; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** registry copy; no invented symbols, signs or architecture.
@@ -238,7 +238,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Akira; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira compares it with relay rubbing; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** relay rubbing; no invented symbols, signs or architecture.
@@ -256,7 +256,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** cadence persists across repairs.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -274,7 +274,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Shiori; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori asks if cadence belongs to settlement; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -292,7 +292,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident shakes head and points beyond wall; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -310,7 +310,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** no local signature is confirmed.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -328,7 +328,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Seraphine's note says pattern may be shared infrastructure; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -346,7 +346,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Aoi; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi records that limitation; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -364,7 +364,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Akira; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira leaves Amaya's location blank.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -382,7 +382,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael asks how long settlement has stood; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -400,7 +400,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident points to faded carving; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** undated wall carving; no invented symbols, signs or architecture.
@@ -418,7 +418,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** wall is shown with a smaller roof.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -436,7 +436,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Shiori; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori records carving without assigning date; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** undated wall carving; no invented symbols, signs or architecture.
@@ -454,7 +454,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** no calendar or founding name is provided; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -472,7 +472,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** residents continue their work.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -490,7 +490,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Another resident stacks three stones beside groove; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones, boundary groove; no invented symbols, signs or architecture.
@@ -508,7 +508,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** the stack holds; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -526,7 +526,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** a fourth stone makes it slip.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -544,7 +544,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael catches the loose stone before it rolls; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -562,7 +562,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident gestures for him to return it; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -580,7 +580,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael waits for direction.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -598,7 +598,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Resident adjusts base stone; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -616,7 +616,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael sets loose stone back; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -634,7 +634,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** stack holds; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -652,7 +652,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** small repair is accepted.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -670,7 +670,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Akira; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira watches the repair; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -688,7 +688,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** distant cadence remains visible beyond wall; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -706,7 +706,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Only object / group members required by action; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** he looks toward the deeper ridge.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -724,7 +724,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Akira; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira: "They keep this place standing one stone at a time."; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
@@ -742,7 +742,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Shiori; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
@@ -760,7 +760,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Aoi; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi notes layered boundary system has no single controlling anchor; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -778,7 +778,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Kael; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael asks for an escort; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -796,7 +796,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
 5. **Composition / blocking:** Anonymous resident; one action focal point, readable hand / object relation. BG-2 scene; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** resident points only to outer path.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** Only props stated in source.; no invented symbols, signs or architecture.
@@ -814,7 +814,7 @@
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Close objective insert at stone / carving height. Maintain the master axis.
 5. **Composition / blocking:** Shiori / Anonymous resident; one action focal point, readable hand / object relation. BG-1 insert; keep wall / shelter landmark.
-6. **Identity / references:** Akira approved BATCH_01/Akira.png and daily outfit text lock; Kael approved BATCH_01/Kael Veyron sheet.png; Shiori/Aoi text-lock only; resident anonymous generic staging.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
 9. **Environment / props:** boundary groove; no invented symbols, signs or architecture.
