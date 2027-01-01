@@ -39,7 +39,8 @@
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork. | DOCUMENT TEXT (lettering overlay): "CLASSIC RADIANCE".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: One page contains the phrase CLASSIC RADIANCE. The other preserves a broken outer contour. Visible cast: none. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
@@ -179,7 +180,8 @@
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork. | DOCUMENT TEXT (lettering overlay): "SOLAR".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: Seraphine circles the surviving fragment SOLAR on her note. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
@@ -779,7 +781,8 @@
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork. | DOCUMENT TEXT (lettering overlay): "NOT SEEN".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: She opens the page to the blank NOT SEEN column. Visible cast: Amaya Kurogane. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png. Location Unidentified room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
@@ -839,7 +842,8 @@
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork. | DOCUMENT TEXT (lettering overlay): "FIND THE COMPLETE SOURCE".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: She writes one short note beneath it: FIND THE COMPLETE SOURCE. Visible cast: Amaya Kurogane. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png. Location Unidentified room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
