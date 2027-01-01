@@ -8,9 +8,9 @@
 |---|---|---|---|---|
 | P01 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
 | P02 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
-| P03 | Kael | None | NONE — no exact dialogue in this panel. | Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png |
-| P04 | Reina | None | NONE — no exact dialogue in this panel. | Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
-| P05 | Akira | None | NONE — no exact dialogue in this panel. | Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
+| P03 | Kael; Akira; Reina; Shiori; Miko; Aoi; Seraphine | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png; New character/Shiori Amane.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png; New character/Akane aoi.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
+| P04 | Reina | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
+| P05 | Akira | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P06 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
 | P07 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
 | P08 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | MASKED ATTACKER: "Leave the lunar case. Walk away." | No individual identity sheet; anonymous/established guardian only |
@@ -20,10 +20,10 @@
 | P12 | Kael | None | KAEL: "That exit's covered." | Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png |
 | P13 | Shiori | None | NONE — no exact dialogue in this panel. | Shiori: New character/Shiori Amane.png |
 | P14 | Shiori | None | SHIORI: "The floor lane still holds. Avoid the bright cuts." | Shiori: New character/Shiori Amane.png |
-| P15 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
+| P15 | ANONYMOUS MASKED ATTACKER | No individual identity; masked / anonymous | See source script | No individual character sheet |
 | P16 | Kael | None | NONE — no exact dialogue in this panel. | Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png |
 | P17 | Reina | None | NONE — no exact dialogue in this panel. | Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
-| P18 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
+| P18 | ANONYMOUS MASKED ATTACKER | No individual identity; masked / anonymous | See source script | No individual character sheet |
 | P19 | Miko | None | NONE — no exact dialogue in this panel. | Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png |
 | P20 | Miko | None | MIKO: "There's another one behind the wall!" | Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png |
 | P21 | Aoi | None | NONE — no exact dialogue in this panel. | Aoi: New character/Akane aoi.png |
@@ -31,28 +31,28 @@
 | P23 | Akira | None | AKIRA: "Don't take the right lane. The ceiling's split." | Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P24 | Shiori | None | NONE — no exact dialogue in this panel. | Shiori: New character/Shiori Amane.png |
 | P25 | Seraphine | None | NONE — no exact dialogue in this panel. | Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
-| P26 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
-| P27 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
-| P28 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
+| P26 | ANONYMOUS MASKED ATTACKER | No individual identity; masked / anonymous | See source script | No individual character sheet |
+| P27 | ESTABLISHED STONE GUARDIAN | None | See source script | No individual character sheet |
+| P28 | ANONYMOUS MASKED ATTACKER | No individual identity; masked / anonymous | See source script | No individual character sheet |
 | P29 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
 | P30 | Reina | None | NONE — no exact dialogue in this panel. | Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
 | P31 | Kael | None | NONE — no exact dialogue in this panel. | Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png |
-| P32 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
-| P33 | Seraphine | None | NONE — no exact dialogue in this panel. | Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
+| P32 | ANONYMOUS MASKED ATTACKER | No individual identity; masked / anonymous | See source script | No individual character sheet |
+| P33 | Seraphine | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
 | P34 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
 | P35 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
-| P36 | Reina | None | NONE — no exact dialogue in this panel. | Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
-| P37 | Kael | None | NONE — no exact dialogue in this panel. | Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png |
-| P38 | Akira | Aoi | NONE — no exact dialogue in this panel. | Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
-| P39 | ANONYMOUS FIGURE / ESTABLISHED STONE GUARDIAN | None | NONE — no exact dialogue in this panel. | No individual identity sheet; anonymous/established guardian only |
+| P36 | Reina | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
+| P37 | Kael; Reina | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
+| P38 | Akira; Aoi | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; New character/Akane aoi.png |
+| P39 | ANONYMOUS MASKED ATTACKERS; ESTABLISHED STONE GUARDIAN | No individual identity; masked / anonymous | See source script | No individual character sheet |
 | P40 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
 | P41 | Shiori | None | NONE — no exact dialogue in this panel. | Shiori: New character/Shiori Amane.png |
-| P42 | Seraphine | None | NONE — no exact dialogue in this panel. | Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
+| P42 | Seraphine | None | See source script | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png |
 | P43 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
 | P44 | Akira | None | NONE — no exact dialogue in this panel. | Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P45 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
-| P46 | Aoi | None | NONE — no exact dialogue in this panel. | Aoi: New character/Akane aoi.png |
-| P47 | Amaya | None | NONE — no exact dialogue in this panel. | Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P46 | Aoi | None | See source script | New character/Akane aoi.png |
+| P47 | Amaya | None | No dialogue; action only | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
 | P48 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
-| P49 | Amaya | None | NONE — no exact dialogue in this panel. | Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
-| P50 | No named character explicitly staged | None | NONE — no exact dialogue in this panel. | No character sheet |
+| P49 | Amaya | None | No dialogue; action only | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P50 | Amaya | None | No dialogue; action only | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
