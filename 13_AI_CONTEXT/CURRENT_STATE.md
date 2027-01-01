@@ -2660,3 +2660,11 @@ Last updated: 2027-01-01
 - Artwork generation, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
 
 - Added CH211–220 character voice / performance cards. Corrected all ten visual locks and the shared matrix / continuity lock to use approved Batch 09 Aoi Akane and Shiori Amane sheets; Akira's latest daily outfit spec remains controlling.
+
+
+## CH211–220 scene-expansion checkpoint — 2027-01-02
+- All ten English master scripts now have scene-level panel writing: 450 panels total, 45 per chapter. Action, reaction, prop handling, spatial blocking and visible consequences were expanded; existing dialogue wording was preserved.
+- All ten visual-lock source SHA references were refreshed against the expanded master scripts.
+- CH216 Amaya action remains independent and location-opaque; CH217 rejection cause remains unknown; CH218 service obligation remains exactly one repair at the lower shelf marker; CH219–220 permission remains outer-shelter approach only.
+- Final six-question reader audit, continuity verification and per-chapter weakest-panel assessment remain pending. Batch verdict remains REVISI BESAR until that audit is completed.
+- No artwork, lettering, rendered QC, archival, chapter completion or publication/release approval is implied.
