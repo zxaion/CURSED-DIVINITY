@@ -947,3 +947,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Team:** Reina's ankle remains supported; Kael's gauntlet remains drained. No recovery or ability output.
 - **Amaya:** No intercut in CH201–202. Next scripted location-opaque scene is CH203 P30–38; it is separate from the sanctuary case and route papers.
 - **Open issues:** CH197 alcove transfer gap and CH198 P30 sheath-handling restriction conflict remain unresolved. No new power, Veil clue, statue event or realm crossing.
+
+
+## Chapters 203–204 — 2027-01-02
+- **Akira:** Remains medically restricted with persistent right-hand tremor and left-forearm limitation. CH204 permits noncombat travel under Shiori's observation only; no medical clearance, combat clearance, training permission or power activation. Tremor worsens after arrival at P39; he steadies his hand against his jacket.
+- **Amaya:** CH203 P30–38 independently detects a changed final stroke, folds the altered copy inward, keeps the original concealed and refuses Astaroth's request to identify a destination. Location, captor's physical position, route, destination, recipient and mark meaning remain unknown.
+- **Reina:** Remains in Human Realm with Miko and the sealed case; ankle strain persists. Her own stated limit is walking without chasing.
+- **Miko:** Remains with Reina and the sealed case in the sanctuary court.
+- **Kael:** Crosses with the portable anchor frame; gauntlet remains drained; no combat output established.
+- **Shiori:** Crosses first carrying the authenticated destination impression and monitors Akira; approved character sheet not found in inspected BATCH_01–08 folders, so visual spec is TEXT-LOCK ONLY.
+- **Aoi:** Crosses with registry notes and protects the destination impression; approved character sheet not found in inspected BATCH_01–08 folders, so visual spec is TEXT-LOCK ONLY.
+- **Case:** Remains sealed and in the sanctuary court with Reina and Miko; no transfer, opening or Stone activation.
