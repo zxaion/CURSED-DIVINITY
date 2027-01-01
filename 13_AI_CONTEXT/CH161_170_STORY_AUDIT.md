@@ -36,3 +36,58 @@
 - Preserve uncertainty around the second Origin and recovered weapon.
 - Keep all three anomaly threads separate until independent evidence links them.
 - Create visual locks and visibility matrices only after the story revision is reviewed; artwork and publication remain separate gates.
+
+
+## Pair-level review — CH165–166 (2027-01-02)
+
+### CH165 — The Face of Regret
+**Verdict: REVISI RINGAN.** Akira's regret is grounded in a mundane, specific memory and the chapter gives the team a measurable discovery; the visual treatment must keep the memory personal and the spacing result limited.
+
+1. **What does Akira want?** Akira wants to face the memory attached to the grocery receipt and make sense of the personal regret it brings back (P01–P18, P41–P45).
+2. **What blocks him?** The memory carries a painful omission, the basin remains dark, and the sanctuary's matching interval does not explain the mark's function (P05–P21, P22–P40).
+3. **What choice does he make, and what does it cost?** He folds the receipt and returns it to his notebook rather than seeking another basin display, accepting the memory without forcing a new answer (P41–P45); the cost is emotional discomfort, not a new physical or supernatural penalty.
+4. **What changes by the end?** The team establishes one measurable spacing correspondence at the western rim, while the second damaged notch and the mark's function remain unresolved (P22–P40).
+5. **What moment will readers remember?** Akira admits, “I made her carry both,” then remembers that Amaya still waited for him at the corner (P05–P13).
+6. **Why continue to the next chapter?** The team has one concrete spacing result and one damaged interval still unresolved, while Akira's regret has not been settled (P35–P45; CH166 P01 onward).
+
+**Three largest issues**
+- **P05–06:** Akira remembers Amaya asking him to carry the heavier bag and his refusal. **Impact:** a full, objective flashback could be mistaken for a verified basin memory or a present-day Amaya appearance. **Fix:** keep this as a subjective memory beat through Akira's reaction and receipt; if Amaya is shown, use a fragmentary, non-locating memory insert with no new dialogue.
+- **P22–35:** The lunar-stroke copy overlaps once with the western-rim curve and fits a shallow notch. **Impact:** an overconfident visual may imply shared authorship, complete decoding or a mechanism. **Fix:** show one measured fit only; retain divergence, no activation and no forced alignment.
+- **P37–40:** The second notch is damaged and Seraphine warns that spacing does not prove function. **Impact:** a clean, fully legible second notch could prematurely solve the pattern. **Fix:** keep the second notch physically damaged and unmeasurable; do not add labels or a completed diagram.
+
+**Three strengths to preserve**
+- **P03–13:** The grocery receipt makes Akira's regret concrete and specific rather than abstract.
+- **P14–21:** Kael's flask and Miko's abandoned joke provide quiet, distinct support without a sentimental group speech.
+- **P22–40:** Shiori's measured comparison advances the mystery through a physical test while preserving uncertainty.
+
+### CH166 — The Unforgiven Memory
+**Verdict: REVISI RINGAN.** The chapter now has two distinct character tracks: Akira faces an incomplete memory, while Amaya independently records what she witnessed and refuses to fill an unsupported interval. The visual edit must clearly separate the basin's remembered Amaya from the present-tense Amaya intercut.
+
+1. **What does Akira want?** Akira wants to face the remembered evening of his last argument with Amaya and determine what he can honestly recall (P01–P16, P21–P31).
+2. **What blocks him?** The basin image is distorted and silent, its source remains unknown, and Seraphine's gauge shows no stable output or soul reading (P05–P22).
+3. **What choice does he make, and what does it cost?** He chooses not to look away, closes his notebook after admitting he expected to make things right later, and asks Shiori to leave the damaged notch untested (P10–P16, P27–P31, P53); the cost is emotional exposure and continued uncertainty, not a power or injury cost.
+4. **What changes by the end?** Akira has faced the remembered argument without gaining its missing context; Amaya creates a separate record of registration, command and resistance while deliberately leaving the unverified interval blank (P31–P38).
+5. **What moment will readers remember?** Amaya's pencil stops over the blank interval, and she crosses out the unsupported duration before it becomes a claim (P34–P36).
+6. **Why continue to the next chapter?** The guardian leaves a physical stone token, the damaged notch remains untested, and Amaya's new note preserves a question without solving it (P32–P45, P53; CH167 P01 onward).
+
+**Three largest issues**
+- **P11–12 vs. P31–38:** The basin reflection shows Amaya in Akira's remembered hallway, while the later intercut shows Amaya acting independently. **Impact:** identical framing or lighting could make readers mistake the present-tense intercut for a basin image. **Fix:** keep the reflection visibly contained by the basin and use a clean, unlocatable cut for Amaya's separate scene; do not add a transition effect linking them.
+- **P31–38:** Amaya records three observed beats and leaves the interval blank. **Impact:** an invented timestamp, mechanism or clear room detail would reveal more than she knows and compromise the location-opaque thread. **Fix:** show only the three labels/marks as illegible writing, the blank interval, and her physical choice to preserve the incomplete note separately.
+- **P32–44:** The guardian leaves a stone token, but its purpose is unknown. **Impact:** a close-up that resembles a key or activates the basin would overstate its role. **Fix:** depict a plain flat stone token with no glow, inscription or mechanical response; Akira does not pick it up.
+
+**Three strengths to preserve**
+- **P08–16:** Akira's short admission and refusal to look away carry the emotional scene without explaining his feelings.
+- **P31–38:** Amaya's independent decision advances her investigation and preserves the uncertainty she cannot honestly resolve.
+- **P32–45:** The guardian's silent token placement gives the team a tangible next question without turning the scene into a fight or a solved mechanism.
+
+### Shared continuity / production check
+- CH165 contains 45 sequential narrative panels; CH166 now contains 53 after adding eight Amaya intercut panels (P31–P38). Both meet the 45–70 panel requirement.
+- CH165 visual lock: 45 × 16 = 720 fields. CH166 visual lock: 53 × 16 = 848 fields. Matrices contain 45 and 53 script-derived rows.
+- CH165 retains the grocery receipt in Akira's notebook; the receipt is folded along its existing crease. The western-rim mark and first notch match one measured interval only; the second notch remains damaged and unmeasurable. No mechanism or activation.
+- CH166's basin image remains a silent, source-unknown remembered hallway. It is distinct from Amaya's independent location-opaque intercut.
+- Amaya's new scrap records only registration, command and resistance. The interval remains blank; she does not establish a duration, repeatable technique, new ability, Stone mechanic or link to the sanctuary.
+- Amaya's original notes and copied spacing remain separate. No captor, location, route, destination, recipient or additional speaker is identified.
+- The stone token is a physical object left by the second guardian; its purpose remains unknown. Akira does not pick it up.
+- Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- No Veil clue, special-character clue, new faction, active portal, stable threshold or realm crossing.
+- **Per-chapter verdict:** CH165 — REVISI RINGAN; CH166 — REVISI RINGAN. CH166's eight-panel Amaya intercut is an assistant-authored continuity repair under delegated creative authority; no owner approval is attributed.
