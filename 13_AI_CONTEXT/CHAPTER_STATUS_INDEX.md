@@ -508,3 +508,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Lunar response remains involuntary and unstable; Akira remains medically restricted. CH176 Dream Eater exit-mechanic issue remains unresolved.
 - Amaya has no independent action in CH177–180; meaningful location-opaque decision/consequence is overdue.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Verified repository update — Chapters 179–180 (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Audit / release |
+|---:|---|---|---:|---|---|---|
+| 179 | The Violet Moon | Existing CANON English master; unchanged | 47 | 47 × 16 = 752 fields | 47 rows | REVISI RINGAN; artwork/release pending |
+| 180 | TSUKUYOMI | Existing CANON English master; unchanged | 45 | 45 × 16 = 720 fields | 45 rows | REVISI RINGAN; artwork/release pending |
+- Shared continuity file: CH179-180_ENVIRONMENT_CONTINUITY_LOCK.md.
+- TSUKUYOMI first-observation boundaries synchronized to 05_POWER_SYSTEM/eidolon_system.md; deeper source remains OPEN.
+- Akira remains medically restricted; CH176 Dream Eater exit-mechanic defect remains unresolved.
+- Amaya's next independent action is in CH186, 14 chapters after CH172 P47–50; arc interval exceeds the 6–8 chapter target.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
