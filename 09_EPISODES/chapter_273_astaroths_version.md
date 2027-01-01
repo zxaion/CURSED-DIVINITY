@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 58
+**Narrative panel count:** 62
 
 ## Panel-by-panel production script
 
@@ -181,16 +181,29 @@ The old Cinder office mark remains on the wall.
 ### Panel 58
 Astaroth's version survives, but it is not the whole record.
 
+### Panel 59
+Cut to an unidentified room. Amaya places a separate copied statement beside the torn register corner she preserved.
+
+### Panel 60
+She checks the statement's cut edge. The paper was cut after the ink dried; the missing line was removed deliberately.
+
+### Panel 61
+Amaya folds the torn margin inward and places it with the concealed original, preserving the shape of the missing line without guessing its words.
+
+### Panel 62
+She leaves the working copy visible with the blank unfilled. The omitted text remains unknown.
+
 ## End-state
 - A partial written statement attributed to Astaroth presents his grievance against the Immutable Concordance persuasively, emphasizing divergence, refusal and local choice.
 - The statement omits the later Compulsory Oaths and the consequences for people who refused; the omission may be editorial or part of the original account, and the record does not establish which.
 - The transcript is consistent with the earlier dissent and Cinder office records, but its date and full source chain remain incomplete.
+- Amaya independently preserves a deliberately cut statement margin, eight chapters after CH265. She does not reconstruct the missing text or reveal her location, captor, route, destination or recipient.
 - The party keeps the statement separate from the Compulsory Oath record and refuses to treat either as the whole history.
 - Akira remains medically restricted with delayed right-hand fine control; no further power use occurs.
 - Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH274 follows the missing witness reference; the witness's identity must remain unknown.
+- CH274 follows the missing witness reference; the witness's identity must remain unknown. Amaya's CH273 intercut advances her independent thread eight chapters after CH265 without revealing the omitted text.
 - The Astaroth statement remains partial and does not excuse Compulsory Oaths.
 - The missing date and omitted section remain unresolved.
