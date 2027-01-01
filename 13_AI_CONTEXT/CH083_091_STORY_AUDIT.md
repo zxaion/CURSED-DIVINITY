@@ -1,0 +1,51 @@
+# Story Audit — Chapters 083–091
+
+**Date:** 2027-01-01  
+**Status:** Audit of existing assistant-authored CANON scripts; visual locks repaired separately. No narrative script was changed in this pass.
+
+| Chapter | Want | Obstacle | Choice and cost | Change by the end | Memorable moment | Why continue |
+|---|---|---|---|---|---|---|
+| **083 — The Sealed Hall** | The E-3 group wants to stay safe and account for Nao (P07–P25). | The hall is sealed, remote release is disabled and the service corridor is restricted (P05–P18, P27–P29). | Maren, Daichi, Haruto and Shirome keep the aisle clear and the headcount accurate, at the cost of continued confinement and uncertainty (P19–P25, P33–P39). | Everyone assigned to E-3 is accounted for except Nao; the release circuit is isolated (P34–P45). | Nao's empty chair remains visible while nobody can answer the question about her (P23–P26, P44). | The second door and release circuit remain unresolved (P28–P29, P42–P45). |
+| **084 — Protect Them** | Akira wants to help the students without entering the restricted wing (P02–P06, P11–P18). | Rumours, ambiguous route labels, the sealed structure and his medical restrictions (P07–P19, P24–P28). | He corrects the map label and leaves movement decisions to staff; he must remain outside (P18–P26, P45). | The public notice separates staff access from student evacuation routes and a voice relay reaches E-3 (P20–P33). | Akira cannot close his impaired right hand around the pencil (P42–P43). | The localized support fault still prevents release and has no safe estimate (P39–P45). |
+| **085 — The Price of Strength** | Akira wants to free the student trapped beyond the service door (P08–P14). | The marshal orders him to stay back; the corridor is uncleared and a brace is failing (P09–P23). | Akira crosses the boundary and pushes the student out; the falling brace traps his left forearm and causes blunt trauma (P15–P29). | The student is rescued; Akira is extracted after structural stabilization and sent for urgent assessment (P24–P45). | He pushes the student through before turning back toward the falling brace (P23–P28). | His deliberate violation and serious injury now demand consequences (P39–P45). |
+| **086 — The Failing Light** | Akira wants to know the rescued student's condition and the source of the heat; Amaya wants to preserve the accuracy of her drawing (P06–P14, P26–P35, P42–P45). | Akira's injury and unexplained trace; Amaya cannot verify the covered section (P15–P35, P42–P44). | Akira reports only the sensation; Amaya keeps the original and refuses to overstate the copy (P29–P35, P43–P45). | An amber/gold trace appears without classification; Amaya's original remains concealed (P18–P27, P42–P45). | Amaya says to herself, “I sent what I could stand behind,” then hides the original (P44–P45). | The unexplained heat/symbol remains unresolved and the parallel drawing thread continues (P26–P35, P42–P45). |
+| **087 — The First Origin** | Akira wants to understand the circular symbol and the pulse moving toward him (P05–P24). | The symbol gives no answer, the pulse stops short and his body cannot continue forward (P22–P31). | He does not force contact, reaches once as the point fades, then drops to one knee and wakes with a heat rise (P18–P33). | He has seen a solar symbol internally but gains no name, explanation or repeatable ability (P20–P45). | The four-point center appears inside two concentric rings (P10–P13, P20–P21). | His statement that he saw a sun is the first outward description, while the trace remains unexplained (P37–P45). |
+| **088 — SOLARIUS** | Akira wants to understand and respond to the warmth beneath his sternum (P04–P10, P20–P22). | The manifestation grows without reliable control and reaches his injured side while his hand trembles (P18–P31). | He follows the pulse with one slow breath but cannot stop the flare; heat, fatigue and tremor worsen (P21–P39). | The first incomplete body-close Classic Radiance manifestation occurs; no armour, healing or combat technique is gained (P23–P35, P40–P45). | An incomplete amber outline forms around his torso and right arm, then collapses (P30–P35). | The team must understand the event without treating it as safe or controlled (P39–P45). |
+| **089 — The Golden Awakening** | Akira and the medical team want to observe the warmth without asking him to reproduce it (P02–P08). | The glow returns and spreads despite instructions not to chase it; control remains unknown (P11–P27). | Akira turns away and follows Elowen's voice; the glow collapses but he is exhausted and his fine-motor control worsens (P25–P40). | The manifestation can appear without physical contact; attention may influence it but is not a reliable switch (P33–P45). | The ceramic marker remains untouched while heat shimmers above the sheet (P21–P23). | Further attempts are stopped, leaving the involuntary behaviour unresolved (P39–P45). |
+| **090 — Unfamiliar Power** | Akira wants the unexpected flare to stop and tries to respond to Elowen's voice (P05–P12, P19–P24). | The light persists after he looks away and grows faster than before (P10–P22). | He shifts attention rather than forcing the light; it subsides, but heat, fatigue and tremor worsen (P24–P39). | The team treats Classic Radiance as unpredictable and not reliably initiated or stopped by Akira (P41–P45). | The gold bands break unevenly before the final flare collapses toward his chest (P27–P34). | Akira says he did not call it, so the next observation must remain tightly bounded (P41–P45). |
+| **091 — The Solar Strike** | Akira wants to know whether solar output can affect a target without contact (P02–P11). | His restrictions remain active, output is unstable and the physician does not know a safe limit (P04–P07, P17–P21, P35–P44). | He allows one brief focus through his open right palm; the pulse splits the pre-scored strip, then his fingers shake and cannot fully close (P15–P30). | A narrow directed Radiant Edge is observed once at about one metre and under one second; no repeatability or combat clearance (P22–P45). | The two ceramic halves remain apart on the tray after the light vanishes (P22–P25, P40–P45). | The observation is stopped pending medical review; the next story must address cost before further use (P35–P45). |
+
+## Verdicts
+
+- **083 — REVISI RINGAN:** Clear ensemble crisis, but repeated status checks need visual variation.
+- **084 — REVISI RINGAN:** Akira contributes through observation; the emergency remains static until Chapter 085.
+- **085 — SIAP PANEL:** Consequential unsafe choice, immediate rescue and serious cost; the rescue does not excuse the violation.
+- **086 — REVISI RINGAN:** Amaya's independent agency is clear and non-identifying; avoid repeated monitor close-ups.
+- **087 — REVISI RINGAN:** Strong visual mystery; keep author-side SOLARIUS identity separate from character knowledge.
+- **088 — REVISI RINGAN:** Clear first awakening with cost; Akira has no control.
+- **089 — REVISI RINGAN:** Adds a meaningful limitation; avoid another repetitive medical demonstration.
+- **090 — REVISI RINGAN:** The involuntary flare escalates risk without granting mastery.
+- **091 — SIAP PANEL:** One bounded output, immediate cost and a clear stop condition; no combat readiness.
+
+## Three largest issues and repair plan
+
+1. **Chapters 083–084 — repeated containment status (Ch083 P23–P26, P34–P45; Ch084 P31–P45).** Headcounts and sealed-door updates repeat without changing Nao's status. Preserve the mystery, but future chapters should add a new consequence or character decision rather than restating the same status. Do not invent Nao's location or condition.
+2. **Chapters 086–091 — repeated medical-monitor staging (Ch086 P16–P35; Ch088 P11–P39; Ch089 P09–P40; Ch090 P04–P39; Ch091 P09–P43).** The power progression is distinct, but the repeated monitor/physician/temperature pattern risks visual monotony. Vary the visual carrier and use body language, room objects and team reactions while preserving costs and limits.
+3. **Chapters 087–088 — title and knowledge boundary (Ch087 P20–P45; Ch088 P04–P45).** The titles give readers author-side information before characters can identify the symbol. Keep this dramatic-ironical separation explicit; characters must not name the Origin before the established discovery/research beat.
+
+## Three strengths to preserve
+
+- **Akira's Chapter 085 mistake:** He disobeys a clear boundary, saves a student and is seriously injured. The rescue does not retroactively make the choice safe.
+- **Amaya's parallel agency:** Chapter 081 follows her Chapter 074 beat after seven chapters; Chapter 086 develops the same drawing thread without revealing location, captor, recipient or destination.
+- **Earned SOLARIUS progression:** Internal symbol → incomplete awakening → unstable observation → involuntary flare → one bounded output. Each step adds cost or limitation; no healing, mastery or combat readiness is granted.
+
+## Continuity and drawability checks
+
+- Akira's serious left-forearm injury and blunt impact trauma begin in Chapter 085 and remain unresolved through Chapter 091. The older right-hand fine-motor impairment and NULL TRACE strain remain separate and active.
+- SOLARIUS first awakens in Chapter 088. Chapters 086–087 do not identify the source or grant an ability. Chapter 091's Radiant Edge occurs once only.
+- Nao Fujita remains unaccounted for. No abduction, injury, culprit or connection to Kanda/the structural fault is established.
+- The Kanda/copied-key thread, E-3 sealed-door fault and ceiling-support fault remain separate evidence threads.
+- Amaya's original drawing remains concealed; Chapter 086 has no unseen speaker. No Veil, statue or special-character event is added.
+- All 405 visual locks now specify a panel-level location, visible cast, anonymous visible roles, blocking, exact dialogue/SFX and continuity handoff. Academy and medical environments remain text-locked because no approved environment sheet is verified.
+
+**Overall batch verdict: REVISI RINGAN.** Story progression and canon boundaries are sound. The main remaining risks are repeated emergency/medical staging and the need to vary future scene presentation, not missing plot logic.
