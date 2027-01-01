@@ -98,3 +98,58 @@
 - CH176 P33–37 Dream Eater exit-mechanic defect remains unresolved.
 - Amaya's next independent action remains scheduled in CH186. Gap from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve CH186 and location opacity; do not fabricate agency in Akira's memory or link her to sanctuary anomalies.
 - Visual locks and matrices are script-derived, not final rendered-image confirmation or artwork / lettering / publication approval.
+
+
+## Verified pair audit — Chapters 183–184 (2027-01-02)
+
+### CH183 — The Sealed Case
+**Verdict: REVISI RINGAN.** The shifted case and altered strap create a concrete mystery, and Akira's decision to stay seated preserves his injury continuity; the investigation repeats several confirmation beats and the chapter's final image does not materially advance the question of what moved the case.
+
+1. Akira wants to know whether the recovered case was opened or disturbed and whether the team can move it safely (P14–16, P30–31, P39–40).
+2. The shifted case, altered strap, scrape and latch pressure line show disturbance, but no visible opening, new tracks or supported route identifies its cause (P01–10, P17–26).
+3. Akira starts to lean forward, stops himself and asks Shiori to describe the marks; he accepts leaving the case closed, at the cost of continued uncertainty and delay (P29–33, P39–46).
+4. The case is established as shifted less than a handspan with an unexplained scrape and latch mark, while its seal remains closed and the evidence is left in place (P05–21, P36–46).
+5. The outer strap lies at a new angle while the seal is still closed (P01–07), a small but unsettling physical contradiction.
+6. The covered coating fragment and unexplained case movement leave the next chapter to separate residue samples and test whether any resonance is actually present (P11–16, P36–46; CH184 P01–19).
+
+**Three largest issues / production fixes**
+- **P01–10:** strap angle, stop command, seated check, latch, position sketch, displacement and scrape are introduced in rapid sequence. **Impact:** readers may not understand the case's exact old/new position. **Fix:** establish one clean wide comparison and a close insert of the rear foot; preserve the less-than-handspan displacement.
+- **P17–28:** outer-path check, distance measurement, second latch mark, no tracks, roof guess, intact ceiling and dust strip form a long chain of negative findings. **Impact:** the mystery stalls through repeated elimination rather than changing the stakes. **Fix:** vary the evidence framing and make the pressure line / displaced dust the two distinct new facts; do not add an attacker route.
+- **P38–46:** sealed status, no latch contact, watch volunteers, scrape, cord movement and final evidence hold repeat closure. **Impact:** the chapter ends on procedural confirmation rather than a fresh emotional beat. **Fix:** let the altered strap and case that does not move in the wind carry the ending; keep the master unchanged in this pass.
+
+**Three strengths to preserve**
+- P01–07: a subtle strap-angle change leads into measurable displacement without showing an intruder.
+- P14–16: Seraphine distinguishes “no opening visible” from proof the seal was untouched.
+- P29–33: Akira checks his impulse to move and requests a verbal description instead; the injury affects his choice.
+
+### CH184 — The Three Notes
+**Verdict: REVISI RINGAN.** The chapter usefully separates ordinary sound from the hostile prepared resonance and keeps the residue's origin open; repeated negative readings and perimeter reports flatten the second half, while Akira's worsening tremor supplies the strongest personal cost.
+
+1. Akira wants to know whether the three-note resonance can be reproduced and whether the fleck has a meaningful connection to the earlier attack (P11–19).
+2. The fleck is inert, the samples share only a surface sheen, and Seraphine refuses to imitate a hostile technique without its source conditions (P06–19).
+3. Akira accepts that the sound cannot be safely reproduced, stops trying to close his right hand and takes the cup with his left; the cost is worsening tremor and another period of enforced rest (P33–46).
+4. The sample comparison ends without source attribution or resonance, while Akira's physical condition worsens and he is assigned rest rather than another task (P11–19, P33–46).
+5. Miko's three ordinary table taps produce no effect, making the distinction between casual sound and prepared resonance visually / audibly clear (P22–25).
+6. Akira's worsening tremor and the false-positive check in CH185 show the lingering cost of looking for a pattern after the first manifestation (P33–46; CH185 P01–10).
+
+**Three largest issues / production fixes**
+- **P08–17:** random humming, stop command, sample comparison, sheen, source uncertainty and separate sketches create several consecutive explanation beats. **Impact:** the reader may lose the important distinction between ordinary noise and prepared resonance. **Fix:** use one visual contrast between casual sound and the separately diagrammed prepared film; do not imply that the three-note technique was successfully recreated.
+- **P20–32:** perimeter check and no movement are reported twice, with faction-mark discussion between them. **Impact:** repeated absence of movement weakens the focus on evidence separation. **Fix:** make the second report a changed practical detail or compress visually in future revision; no new intruder or faction attribution.
+- **P39–46:** sealed sheet, slate wipe, fleck, gauge, rest assignment and group refusal stack confirmations. **Impact:** the final emotional beat is diluted. **Fix:** emphasize Akira's offended look and the unchanged assignment; reduce redundant gauge / sample inserts in visual pacing.
+
+**Three strengths to preserve**
+- P11–17: similar surface sheen is not treated as proof of a shared source; the two diagrams remain separate.
+- P18–25: Seraphine refuses to recreate a hostile technique, and Miko's ordinary taps have no effect.
+- P33–38: worsening tremor is shown through Akira's failed hand closure; Reina gives a blunt practical instruction and Miko quietly slides the cup closer.
+
+### Cross-chapter continuity / production checks
+- CH183 and CH184 each contain 46 narrative panels (92 total), within the 45–70 requirement. Both English-master scripts remain unchanged.
+- CH183 case shift is less than a handspan; strap angle differs; shallow scrape ends before cabinet base; latch plate has a pressure line, not a broken lock. Seal is closed, but not certified untouched. No one touches latch or opens case.
+- CH183 coating crescent, CH182 inert fleck, CH179 black disc fragments / dried film and earlier prepared reflective film remain distinct samples. Similar dark sheen does not establish common origin.
+- CH184 ordinary humming / table taps produce no effect and do not recreate Avelune's prepared three-note resonance or Dream Eater. No TSUKUYOMI response, violet ring, silver lines or aura.
+- Akira remains seated / medically restricted. Right-hand tremor worsens by CH184 P33–35; left forearm injury persists. No healing, clearance, training, combat, blade handling, NULL GENESIS, SOLARIUS or repeat TSUKUYOMI activation.
+- Akira's katana remains sheathed; recovered lunar weapon remains sealed and of unknown provenance. Guardian remains in western alcove. Reina's ankle strain remains unresolved.
+- Attacker identities, factional relation, information source and route remain unknown. No Black Seraphim or Avelune attribution; no new attacker, portal, realm crossing, statue event or Veil clue.
+- CH176 P33–37 Dream Eater exit-mechanic defect remains unresolved; CH183–184 do not repair it.
+- Amaya has no independent action in CH183–185. CH186 remains the next location-opaque decision, 14 chapters after CH172 P47–50. This exceeds the 6–8 chapter target; preserve CH186 and do not invent a hidden scene, location, captor, route, recipient or link to the sanctuary case.
+- Visual locks and matrices are script-derived; they are not final rendered-image confirmation or artwork / lettering / publication approval.
