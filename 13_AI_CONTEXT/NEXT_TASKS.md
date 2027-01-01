@@ -2484,7 +2484,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ## Saga IV — CH281–290 return arc completion (2027-01-02)
-- [x] Write CH281–290 as scene-level English-master scripts with varied panel counts: 51, 54, 62, 56, 53, 57, 57, 52, 62 and 54 (554 total; sequential and all at least 50).
+- [x] Write CH281–290 as scene-level English-master scripts with varied panel counts: 55, 54, 58, 56, 53, 57, 57, 52, 62 and 54 (558 total; sequential and all at least 50).
 - [x] Preserve route requirements: verified Origin Anchor, verified destination signature, and stable Threshold Window; no realm crossing before all three are ready.
 - [x] Let the old CH218 residual anchor signature fail without recovering the physical stone from its custodian.
 - [x] Respect Tarin's witness terms and Reina Kurose's limited promise; old debt remains unsettled.
