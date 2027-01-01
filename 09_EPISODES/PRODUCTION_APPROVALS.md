@@ -324,3 +324,12 @@
 - **Continuity:** Second Origin remains an unverified survey possibility, not a lineage, transformation or power. Sanctuary is a local Human Realm ruin; no active passage or stable threshold. Guardians first emerge at CH163 P04. Akira's medical restrictions persist. Amaya remains off-panel through CH162; review of CH164–170 found no independent scene, so restore a meaningful Amaya decision/consequence by CH166 at the latest before locking CH165–166.
 - **Voice guidance:** Added Shiori Amane to `13_AI_CONTEXT/CH161_170_CHARACTER_VOICE_CARDS.md`; existing cards remain active for the other speakers.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 163–164 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH163 has 48 narrative panels and CH164 has 45 (93 total).
+- **Audit verdict:** CH163 — REVISI RINGAN; CH164 — REVISI RINGAN before artwork. Six-question audits and panel-level findings are recorded in `13_AI_CONTEXT/CH159_170_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH163_VISUAL_EXECUTION_LOCKS.md` and `CH164_VISUAL_EXECUTION_LOCKS.md`, with 48 × 16 = 768 and 45 × 16 = 720 fields and exact source script blob SHAs. Added individual 48- and 45-row character visibility matrices and shared text-only environment continuity lock.
+- **Continuity:** Guardians first emerge in CH163 P04; their identity and full operating rules remain unknown. CH164 basin displays silent personal scenes with unknown source/selection rule; no objective recording or Amaya location is established. Akira's medical restrictions persist.
+- **Amaya arc:** No independent Amaya action in CH163–164; last independent scene remains CH158. Restore a meaningful independent decision/consequence by CH166 at latest, preserving location opacity.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
