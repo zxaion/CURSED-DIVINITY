@@ -114,11 +114,11 @@
 
 
 ## Chapters 131–140 — written canon record (2027-01-01; production synchronization updated)
-- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 455 narrative panels total (CH131: 46; CH132: 46; CH133: 46; CH134: 46; CH135–139: 45 each; CH140: 46).
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 458 narrative panels total (CH131–136: 46 each; CH137–139: 45 each; CH140: 47).
 - **Story scope:** Black Seraphim pursuit; Varkesh's bounded energy-drain demonstration; Akira's consequential route error; Reina and Kael's defensive retreat; Amaya's separate rejection of an unreliable lunar copy; collapse of the lower archive route; partial lunar notation and bounded Tsukuyomi family-line confirmation.
 - **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS output, new transformation, realm crossing or deeper-chamber breach. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Kaito is not confirmed as the attackers' informant.
-- **Visual specification:** CH131–134 each have 46 sequential narrative panels and matching 16-field locks (736 fields each). CH131–132 and CH133–134 character visibility matrices each contain 92 panel rows. CH133–134 environment continuity is text-locked only; no approved environment artwork is available.
-- **Voice guidance:** `13_AI_CONTEXT/CH131-132_CHARACTER_VOICE_CARDS.md` and `13_AI_CONTEXT/CH133-134_CHARACTER_VOICE_CARDS.md` are present. CH135–140 visual locks and matrices remain pending.
+- **Visual specification:** CH131–136 each have 46 sequential narrative panels and matching 16-field locks (736 fields each). Character visibility matrices cover CH131–132, CH133–134 and CH135–136 (92 panel rows per pair). CH133–136 environment continuity is text-locked only; no approved environment artwork is available.
+- **Voice guidance:** Voice-card files exist for CH131–132, CH133–134 and CH135–136. CH137–140 visual locks and matrices remain pending.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
 
 
