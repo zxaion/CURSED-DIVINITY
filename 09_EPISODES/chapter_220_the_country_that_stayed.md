@@ -8,139 +8,143 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-At first light, party waits beside outer shelter while resident repairs boundary groove
+At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line.
 
 ### Panel 02
-Shiori keeps frame out of work space.
+Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall.
 
 ### Panel 03
-Aoi presents registry copy without crossing marked line
+Aoi presents the registry copy without crossing the marked line. She holds it open for the resident to inspect.
 
 ### Panel 04
-resident compares cadence with worn wall mark
+The resident compares the copied cadence with a worn mark on the wall. A finger follows the spacing but does not touch the paper.
 
 ### Panel 05
-spacing matches.
+The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next.
 
 ### Panel 06
-Wall mark is older and partly covered by repairs
+The wall mark is older and partly covered by later repairs. Its edges are worn beneath different stones.
 
 ### Panel 07
-Kael notices several distinct stone layers
+Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section.
 
 ### Panel 08
-each uses different wedges.
+Different wedges hold the layers in place. Their shapes and materials vary from one repair to another.
 
 ### Panel 09
-Resident brings three boundary stones from beneath bench
+The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side.
 
 ### Panel 10
-each carries a different repair mark
+Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name.
 
 ### Panel 11
-Aoi photographs them in order.
+Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame.
 
 ### Panel 12
-One mark matches oldest registry copy
+One mark matches the oldest registry copy. Aoi points to the corresponding spacing without moving the stone.
 
 ### Panel 13
-Akira compares it with relay rubbing
+Akira compares the mark with the relay rubbing in its sleeve. He looks from the photographed stone to the copied interval.
 
 ### Panel 14
-cadence persists across repairs.
+The cadence remains visible across different repairs. The marks preserve the spacing even where the wall itself has been rebuilt.
 
 ### Panel 15
-Shiori asks if cadence belongs to settlement
+Shiori looks at the resident and then at the wall.  
+**Shiori:** "Does that cadence belong to this settlement?"
 
 ### Panel 16
-resident shakes head and points beyond wall
+The resident shakes their head and points beyond the wall. The gesture indicates that the pattern extends outside the visible settlement.
 
 ### Panel 17
-no local signature is confirmed.
+No local signature is confirmed. Aoi leaves the source field blank.
 
 ### Panel 18
-Seraphine's note says pattern may be shared infrastructure
+Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership.
 
 ### Panel 19
-Aoi records that limitation
+Aoi records that limitation beside the photographed marks. She does not identify the settlement as the source.
 
 ### Panel 20
-Akira leaves Amaya's location blank.
+Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled.
 
 ### Panel 21
-Kael asks how long settlement has stood
+Kael looks along the wall toward the older section.  
+**Kael:** "How long has this place stood?"
 
 ### Panel 22
-resident points to faded carving
+The resident points to a faded carving set into one of the wall stones. The carving is partly worn away.
 
 ### Panel 23
-wall is shown with a smaller roof.
+The carving shows the wall with a smaller roofline behind it. It depicts an earlier arrangement but carries no readable date.
 
 ### Panel 24
-Shiori records carving without assigning date
+Shiori records the carving as an undated image. She does not assign it to a named period.
 
 ### Panel 25
-no calendar or founding name is provided
+No calendar mark or founding name appears beside the carving. The age of the settlement remains unknown.
 
 ### Panel 26
-residents continue their work.
+The residents return to their work. The group stays outside the marked line.
 
 ### Panel 27
-Another resident stacks three stones beside groove
+Another resident stacks three stones beside the boundary groove. The stones are placed one above another on a flat base.
 
 ### Panel 28
-the stack holds
+The three-stone stack holds. The resident releases it and watches for movement.
 
 ### Panel 29
-a fourth stone makes it slip.
+A fourth stone is added to the top. The stack leans and begins to slip.
 
 ### Panel 30
-Kael catches the loose stone before it rolls
+Kael catches the loose stone before it rolls away. He holds it clear of the stack and waits.
 
 ### Panel 31
-resident gestures for him to return it
+The resident gestures for Kael to return the stone. The gesture is directed toward the base of the stack.
 
 ### Panel 32
-Kael waits for direction.
+Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go.
 
 ### Panel 33
-Resident adjusts base stone
+The resident adjusts the base stone and presses it into a more stable position. The upper stones remain aside.
 
 ### Panel 34
-Kael sets loose stone back
+Kael sets the loose stone back where the resident indicates. He releases it only after the base is steady.
 
 ### Panel 35
-stack holds
+The stack holds. The resident checks it with one hand and then withdraws.
 
 ### Panel 36
-small repair is accepted.
+The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows.
 
 ### Panel 37
-Akira watches the repair
+Akira watches the repaired stack from beside the frame. He remains behind the marked line.
 
 ### Panel 38
-distant cadence remains visible beyond wall
+The distant cadence marker remains visible beyond the wall. Its final stroke is still too far away to read.
 
 ### Panel 39
-he looks toward the deeper ridge.
+Akira looks toward the deeper ridge, past the marker. The route beyond remains unverified.
 
 ### Panel 40
-Akira: "They keep this place standing one stone at a time."
+Akira watches the residents return to their work.  
+**Akira:** "They keep this place standing one stone at a time."
 
 ### Panel 41
-Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.
+Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated.
 
 ### Panel 42
-Aoi notes layered boundary system has no single controlling anchor
+Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works.
 
 ### Panel 43
-Kael asks for an escort
+Kael looks toward the resident.  
+**Kael:** "Can someone walk us to the next marker?"
 
 ### Panel 44
-resident points only to outer path.
+The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
 
 ### Panel 45
-Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.
+Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
