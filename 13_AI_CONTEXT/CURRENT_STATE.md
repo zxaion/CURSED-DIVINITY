@@ -2425,3 +2425,13 @@ Last updated: 2027-01-01
 - [x] Added six-question audits, three issues and three strengths for each chapter to CH161_170_STORY_AUDIT.md.
 - Amaya's intercut remains location-opaque and does not connect her note to the sanctuary, basin or Second Origin. The interval remains blank; no new technique or timing mechanic.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## Chapters 167–168 — visual specification synchronization (2027-01-02)
+- [x] CH167 English-master script retained unchanged at 45 panels; 16-field visual lock completed (720 fields); visibility matrix completed (45 rows).
+- [x] CH168 English-master script retained unchanged at 46 panels; 16-field visual lock completed (736 fields); visibility matrix completed (46 rows).
+- [x] Shared sanctuary environment continuity lock completed.
+- [x] Six-question audits, three principal issues and three strengths per chapter appended to CH161_170_STORY_AUDIT.md.
+- Token/basin coincidence, temporary sequence confusion, Akira's one-trace perception gap and the angle-dependent dust band remain bounded and unexplained.
+- Amaya's next independent decision/consequence remains due within CH172–174; location opacity preserved.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
