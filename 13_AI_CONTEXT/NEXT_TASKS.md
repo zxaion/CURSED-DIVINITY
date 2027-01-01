@@ -2044,3 +2044,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Akira remains medically restricted. Preserve right-hand tremor and Reina taking his notebook; no training, healing or clearance.
 - Amaya's last independent action is CH158. CH164–170 scripts have no Amaya scene, creating a 12-chapter gap. Before locking CH165–166, restore a meaningful independent Amaya decision/consequence in CH166 at the latest. Keep her location, captor route and destination opaque; do not link her to Akira's Second Origin or anomalies.
 - Verify existing lock/matrix files before creating; no artwork or publication approval implied.
+
+
+## CH163–164 visual production closeout — 2027-01-02
+- [x] Read CANON_RULES.md, story overview, continuation guide, character-state ledger, production approvals, CH162–165 source scripts, current voice cards and prior CH159–162 audit context.
+- [x] Preserve CH163 (48 panels) and CH164 (45 panels) English-master scripts unchanged.
+- [x] Add CH163 and CH164 visual execution locks: 48 × 16 = 768 and 45 × 16 = 720 fields; exact source script blob SHAs embedded.
+- [x] Add CH163 and CH164 script-derived character visibility matrices: 48 and 45 rows.
+- [x] Add shared text-only sanctuary court environment continuity lock.
+- [x] Add six-question pair audit, three largest issues and three strengths for each chapter.
+- [x] Update character-state ledger, continuity log, current state, status index and production approvals.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH165–166. CH166 must restore a meaningful independent Amaya decision/consequence; preserve location opacity and do not connect her to Akira's Second Origin or basin display without evidence. Recheck CH165/166 scripts and approvals before any narrative change.
