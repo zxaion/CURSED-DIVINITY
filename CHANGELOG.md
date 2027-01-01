@@ -2316,3 +2316,9 @@
 - Delivered the Sixfold Notice to six realm offices; preserved distinct jurisdictional objections and no emergency mandate.
 - Advanced Amaya's independent thread at CH313 while preserving location opacity; added a narrow, sealed maintenance account; documented the Human Realm service disruption and evacuation; restored omitted Compulsory Oaths context without resolving source or identities.
 - Updated Saga V roadmap, Current State, Character State Ledger, Continuity Log and Next Tasks. Artwork and visual-lock gates remain separate.
+
+## 2027-01-02 — Saga V Arc B checkpoint
+- Added CH321 as a 50-panel English-master script and introduced Renji Takamura with a text-only character dossier.
+- Added CH322–330 as draft scene scaffolds; explicitly marked them DRAFT pending full dramatic and panel-level rewrite.
+- Advanced Amaya's independent thread at CH321 and CH329 while preserving location opacity.
+- Updated Current State, Character State Ledger, Continuity Log, Next Tasks and Saga V roadmap.
