@@ -448,3 +448,10 @@
 - English master scripts remain unchanged. Assistant-authored 16-field visual locks and script-derived visibility matrices are synchronized to exact source blob SHAs.
 - Shared sanctuary / prop continuity lock added. The case remains sealed and unmoved; the latch / katana sounds remain separate and unresolved.
 - Approval is limited to audit and visual-spec synchronization. Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
+
+
+## Chapters 193–194 — audit and visual-spec synchronization (2027-01-02)
+- Written English-master scripts retained unchanged: CH193 46 panels; CH194 45 panels.
+- Both chapters receive REVISI RINGAN. See `13_AI_CONTEXT/CH191_200_STORY_AUDIT.md` for six-question audit and panel-specific findings.
+- Added 16-field visual locks and script-derived visibility matrices for both chapters. This records production specification only.
+- No artwork, lettering/layout, rendered-panel QC, binary archival, completed-chapter or publication/release approval is granted.
