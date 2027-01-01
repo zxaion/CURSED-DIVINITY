@@ -114,3 +114,60 @@
 - Amaya has no independent scene in CH161–162. Her last action remains CH158. Inspection of CANON scripts CH164–170 confirms no independent Amaya scene in that range; this creates a 12-chapter gap and exceeds the 6–8 chapter pacing target. A meaningful Amaya decision/consequence must be restored by CH166 at the latest before locking the CH165–166 production pair. Do not reveal her location or connect her to the Second Origin.
 - No Veil clue, special-character identity clue, new faction, facility route, realm crossing or Amaya location is introduced.
 - **Per-chapter verdict:** CH161 — REVISI RINGAN; CH162 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
+
+
+## Pair-level review — CH163–164 (2027-01-02)
+
+### CH163 — The Lunar Guardians
+**Verdict: REVISI RINGAN.** The guardians create a strong escalation from the sanctuary's stillness, and their restrained non-combat behavior is distinctive; however, the script's conclusions about what they accept or permit exceed what their visible actions prove.
+
+1. **What does Akira want?** Akira wants the team to observe the three newly emerged figures without provoking or splitting the group (P08–09, P30–32, P38–39).
+2. **What blocks him?** The guardians' purpose and response rules are unknown; their floor-channel light, attention to the survey and movement at a marked line cannot yet be interpreted (P10–28, P30–39).
+3. **What choice does he make, and what does it cost?** He keeps the team together and follows Shiori's safe lane rather than testing the guardians or stepping onto the plinth (P08–09, P29, P46–47); the cost is restraint and reduced access, not a physical injury or power expenditure.
+4. **What changes by the end?** The guardians withdraw and the team gains a safe walking lane, but access remains limited and the figures' purpose is unresolved (P40–48).
+5. **What moment will readers remember?** Three smooth-faced stone figures emerge from shallow alcoves, then one redirects a pale floor line away from a damaged section (P04–05, P21–23).
+6. **Why continue to the next chapter?** The court's plinth and the unresolved gap between the two survey arrangements invite the next test, while the guardians' withdrawal leaves the site unexplained (P31–39, P40–48; CH164 P01 onward).
+
+**Three largest issues**
+- **P13–24:** Shiori says the guardian is measuring the court, then later says it accepted the route, not the explanation. **Impact:** the dialogue assigns intent and comprehension that the script has not demonstrated. **Fix:** treat these as provisional character readings, not objective truth; visual locks show only palm placement, line direction and the team's reactions, with no confirmation glyph or translated response.
+- **P28–29:** The nearest guardian moves only when someone crosses a marked line, but the script does not identify who crosses or define the boundary's full rule. **Impact:** a visual staging error could make the guardian appear to attack or establish a precise activation mechanic prematurely. **Fix:** show the exact crossing already implied by the script without inventing a new test; keep the movement small and non-contact, and do not name a trigger condition beyond the observed event.
+- **P48:** “The guardians allowed observation, not unrestricted access” summarizes an interpretation rather than a demonstrated permission. **Impact:** readers may believe the guardians consciously granted a formal allowance. **Fix:** preserve the line as the team's cautious inference only; do not depict a nod, approval gesture, spoken authorization or new access rule.
+
+**Three strengths to preserve**
+- **P04–08:** First emergence is visually clear and immediately changes the team's posture; the guardians have a distinct silhouette without weapons.
+- **P20–26:** The pale line's rerouting around damaged flooring provides a readable non-combat demonstration with environmental stakes.
+- **P40–48:** The guardians withdraw instead of escalating into a fight; the team proceeds cautiously and the mystery remains open.
+
+### CH164 — The Trial of Memory
+**Verdict: REVISI RINGAN.** The chapter turns the sanctuary into a personal test through specific, imperfect memories rather than generic spectacle; the basin's activation and selection rule remain underexplained by design and must not be filled in visually.
+
+1. **What does Akira want?** Akira wants to understand what the basin is displaying and whether the scenes it shows are memories he recognizes (P04–14, P15–17, P24–30).
+2. **What blocks him?** The display's source and selection rule are unknown, the scenes contain missing context or reasons, and the channel boundary prevents casual contact (P03–12, P17–19, P24–30).
+3. **What choice does he make, and what does it cost?** He stops at the channel boundary, refuses to touch the display, steps back and asks for a minute instead of forcing another image (P10, P22–23, P36, P40–43); the emotional cost is leaving the unresolved memory open, with no confirmed physical or supernatural cost.
+4. **What changes by the end?** The basin has begun displaying personally recognizable scenes, but the test's demand and the source of the images remain unexplained (P04–19, P24–35, P43–45).
+5. **What moment will readers remember?** Akira recognizes Amaya's umbrella on the empty stairwell landing and looks away first (P24–28).
+6. **Why continue to the next chapter?** Akira remains with the empty chair in view while the basin goes dark, leaving the emotional consequence to unfold rather than forcing another display (P40–45; CH165 P01 onward).
+
+**Three largest issues**
+- **P01–03:** The plinth opens when Shiori places both survey copies beside it, but the activation mechanism and exact cause are unknown. **Impact:** overdesigned art could imply a solved key-and-lock system or a deliberate power activation by Shiori. **Fix:** show only the scripted opening and rising shallow basin; no gears, runes, light beam, touch panel or explanatory interface.
+- **P08–19:** The kitchen and school corridor scenes appear as silent reflections, but their completeness and source are uncertain. **Impact:** an objective flashback or supernatural message could be inferred. **Fix:** keep the reflections contained to the basin; no external voice, sound, new angle proving objective camera capture, or Amaya physically appearing in the present court.
+- **P32–35:** The plinth-rim mark matches the interrupted circle from CH161, while Miko calls it a sequence boundary. **Impact:** the visual could falsely confirm a shared maker or explain the sanctuary mechanism. **Fix:** preserve only a visual resemblance and Miko's limited reading; no activation, route map or complete inscription.
+
+**Three strengths to preserve**
+- **P04–14:** The empty kitchen chair makes Amaya's absence legible before the chapter explains anything.
+- **P15–30:** The school corridor and umbrella memories contain a specific gap in Akira's understanding; his short answers carry more weight than exposition.
+- **P36–45:** Akira steps back, the group waits, and the basin stays dark; the chapter ends on a held emotional beat rather than a forced reveal.
+
+### Shared continuity / production check
+- CH163 has 48 sequential narrative panels; CH164 has 45. Both meet the 45–70 panel requirement.
+- English-master scripts remain unchanged. Added 48 × 16 = 768 visual-lock fields and 45 × 16 = 720 fields (1,488 total), plus 48- and 45-row script-derived visibility matrices.
+- CH163's three smooth-faced stone guardians first appear at P04. They have crescent chest plates and no weapons. No identity, voice, faction, builder, origin or complete operating rule is established. The gauge remains steady; the floor light is limited to the described channel.
+- CH163's movement at the marked line is an observed event only. Do not infer a complete trigger system, hostile intent or permission protocol. The team uses Shiori's safe lane and does not touch the plinth.
+- CH164 plinth opening and shallow basin rise occur after Shiori places both survey copies beside it. No mechanical explanation or new power output is established.
+- The basin scenes are silent and source-unknown. Akira recognizes the kitchen, school corridor and umbrella scene, but the memory of the reason for the umbrella argument is incomplete. No Amaya location, current appearance, message or objective recording is established.
+- CH164 gauge shows no increase in spiritual output. The channel boundary remains; no one touches the basin or forces another image. The basin dims and remains dark.
+- CH164's rim mark resembles the interrupted circle from CH161; no common origin, function, builder or route is confirmed. Miko reads a sequence boundary, not a word.
+- Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- Amaya appears only as a remembered figure/absence in Akira's personal scenes; she has no independent action in CH163–164. Her last independent scene remains CH158. CH166 remains the latest acceptable point to restore a meaningful independent decision/consequence without revealing location or linking her to Second Origin.
+- No Veil clue, special-character clue, new faction, facility route, active portal, stable threshold or realm crossing.
+- **Per-chapter verdict:** CH163 — REVISI RINGAN; CH164 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
