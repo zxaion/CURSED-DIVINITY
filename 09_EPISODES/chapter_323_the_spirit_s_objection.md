@@ -1,181 +1,182 @@
 # CHAPTER 323 — The Spirit's Objection
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 54
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: The Spirit delegation convenes in an archive room with stored impressions kept offline.
+A narrow archive room. The Spirit delegation has covered the playback ports with numbered paper seals; no stored impression is active.
 
 ### Panel 02
-A delegate points to the practical consequence: The Spirit delegation convenes in an archive room with stored impressions kept offline.
+Miko stands beside a table of index cards. She keeps her hands clear of the sealed devices.
 
 ### Panel 03
-A second voice challenges the first account: The Spirit delegation convenes in an archive room with stored impressions kept offline.
+A keeper opens a ledger to a page marked **REFERENCE ONLY**. “We were asked to make these records searchable during an emergency.”
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: The Spirit delegation convenes in an archive room with stored impressions kept offline.
+Miko points to a blank line. “Searchable by what? A name? A voice? A remembered face?”
 
 ### Panel 05
-The exchange changes the terms of the discussion: The Spirit delegation convenes in an archive room with stored impressions kept offline.
+The keeper says, “By shelf reference. Nothing more.”
 
 ### Panel 06
-The room settles around the matter: Miko asks whether a memory-safe index can establish a living person's identity.
+A Divine observer places the proposed emergency form beside the ledger. “A shelf reference won't help if the person is in immediate danger.”
 
 ### Panel 07
-A delegate points to the practical consequence: Miko asks whether a memory-safe index can establish a living person's identity.
+Miko turns the form so the observer can see its empty identity field. “Then don't fill this with someone else's memory.”
 
 ### Panel 08
-A second voice challenges the first account: Miko asks whether a memory-safe index can establish a living person's identity.
+The observer answers, “We need to find the right record quickly.”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: Miko asks whether a memory-safe index can establish a living person's identity.
+“Finding a record isn't finding a person,” Miko says.
 
 ### Panel 10
-The exchange changes the terms of the discussion: Miko asks whether a memory-safe index can establish a living person's identity.
+The keeper removes a card from a locked drawer. Its title is **MEMORY-SAFE INDEX — PILOT**.
 
 ### Panel 11
-The room settles around the matter: The custodian says it can point to a shelf, never establish consent or testimony.
+The card lists shelf code, source type, consent status and review date. No name or impression is attached.
 
 ### Panel 12
-A delegate points to the practical consequence: The custodian says it can point to a shelf, never establish consent or testimony.
+Miko reads the fields twice. “Can this tell us whether the person agreed to be recorded?”
 
 ### Panel 13
-A second voice challenges the first account: The custodian says it can point to a shelf, never establish consent or testimony.
+“Only if consent was documented separately,” the keeper replies. “The index can't create it.”
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The custodian says it can point to a shelf, never establish consent or testimony.
+The Divine observer taps the shelf code. “Can it tell us where the record is?”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The custodian says it can point to a shelf, never establish consent or testimony.
+“Yes,” says the keeper. “It can't tell you what the record means.”
 
 ### Panel 16
-The room settles around the matter: The Divine observer argues that emergencies require faster access.
+Renji leans against the far wall, folder closed. “Who reviews a keeper who refuses to release even the shelf code?”
 
 ### Panel 17
-A delegate points to the practical consequence: The Divine observer argues that emergencies require faster access.
+The keeper looks at the Spirit delegate. “The local archive authority.”
 
 ### Panel 18
-A second voice challenges the first account: The Divine observer argues that emergencies require faster access.
+Renji opens his folder. “And who reviews that authority?”
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: The Divine observer argues that emergencies require faster access.
+The Spirit delegate replies, “An appeal can be filed. It doesn't grant immediate access.”
 
 ### Panel 20
-The exchange changes the terms of the discussion: The Divine observer argues that emergencies require faster access.
+“Then the appeal needs a deadline,” Renji says. “Otherwise it's another locked door.”
 
 ### Panel 21
-The room settles around the matter: Renji asks who reviews a keeper's refusal to release a record.
+The keeper places a damaged index on the table. One corner is missing; the shelf suffix is visible.
 
 ### Panel 22
-A delegate points to the practical consequence: Renji asks who reviews a keeper's refusal to release a record.
+Miko compares it with the reference cited in the CH318 archive note. The final two characters differ.
 
 ### Panel 23
-A second voice challenges the first account: Renji asks who reviews a keeper's refusal to release a record.
+She sets the cards side by side without touching the sealed playback port.
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: Renji asks who reviews a keeper's refusal to release a record.
+“The suffix doesn't match,” she says. “That tells us the references differ. It doesn't tell us why.”
 
 ### Panel 25
-The exchange changes the terms of the discussion: Renji asks who reviews a keeper's refusal to release a record.
+Seraphine checks the copy's date and the handwritten transfer mark. “We don't have the source sheet.”
 
 ### Panel 26
-The room settles around the matter: A damaged index shows a shelf suffix that differs from the CH318 reference.
+The Divine observer asks, “Could the record have been moved?”
 
 ### Panel 27
-A delegate points to the practical consequence: A damaged index shows a shelf suffix that differs from the CH318 reference.
+“It could,” Seraphine says. “It could also be a copying error. We can't choose between them.”
 
 ### Panel 28
-A second voice challenges the first account: A damaged index shows a shelf suffix that differs from the CH318 reference.
+Miko slides the damaged index into a clear sleeve. “Keep both references. Don't repair the gap by guessing.”
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: A damaged index shows a shelf suffix that differs from the CH318 reference.
+The keeper reaches toward the sleeve, then stops. “The damaged card belongs to this archive.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: A damaged index shows a shelf suffix that differs from the CH318 reference.
+Seraphine releases it. “Then the archive keeps the original. We record only the mismatch.”
 
 ### Panel 31
-The room settles around the matter: Seraphine refuses to infer identity or provenance from the mismatch.
+The Divine observer turns back to the pilot card. “What if an impression is the only lead during an active breach?”
 
 ### Panel 32
-A delegate points to the practical consequence: Seraphine refuses to infer identity or provenance from the mismatch.
+Miko's expression hardens. “Then it's a lead. The person whose memory it came from can't be cross-examined.”
 
 ### Panel 33
-A second voice challenges the first account: Seraphine refuses to infer identity or provenance from the mismatch.
+The observer says, “A delay can cost lives.”
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: Seraphine refuses to infer identity or provenance from the mismatch.
+“And a copied memory can cost someone their privacy,” Miko replies. “You don't get to spend it for them.”
 
 ### Panel 35
-The exchange changes the terms of the discussion: Seraphine refuses to infer identity or provenance from the mismatch.
+The Spirit delegate places a second sheet beside the pilot card. “We can share source labels. Access stays with the office that holds the record.”
 
 ### Panel 36
-The room settles around the matter: The Spirit delegate proposes shared source labels while keeping access authorization local.
+Renji points to the bottom of the sheet. “What happens when that office says no?”
 
 ### Panel 37
-A delegate points to the practical consequence: The Spirit delegate proposes shared source labels while keeping access authorization local.
+The keeper draws a small box under **REFUSAL REASON**. “The reason is written down. The appeal goes to a separate reviewer.”
 
 ### Panel 38
-A second voice challenges the first account: The Spirit delegate proposes shared source labels while keeping access authorization local.
+“Separate from the keeper?” Renji asks.
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: The Spirit delegate proposes shared source labels while keeping access authorization local.
+The Spirit delegate nods. “For the pilot, yes. We can name the reviewer before the first request.”
 
 ### Panel 40
-The exchange changes the terms of the discussion: The Spirit delegate proposes shared source labels while keeping access authorization local.
+The Divine observer frowns. “And if the reviewer is unavailable?”
 
 ### Panel 41
-The room settles around the matter: A blank template is prepared with source type, consent and expiry fields.
+The keeper adds a second contact field. “A substitute reviewer. No access by default while both are absent.”
 
 ### Panel 42
-A delegate points to the practical consequence: A blank template is prepared with source type, consent and expiry fields.
+Miko studies the revised form. “Add a way to withdraw consent. A person may change their mind.”
 
 ### Panel 43
-A second voice challenges the first account: A blank template is prepared with source type, consent and expiry fields.
+The keeper writes **WITHDRAWAL REQUEST / DATE RECEIVED**. “The archive can restrict future use. Existing copies need separate accounting.”
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: A blank template is prepared with source type, consent and expiry fields.
+The Divine observer asks, “Can we at least test the index?”
 
 ### Panel 45
-The exchange changes the terms of the discussion: A blank template is prepared with source type, consent and expiry fields.
+The Spirit delegate looks to Miko. She nods, but keeps the playback seals in place.
 
 ### Panel 46
-The room settles around the matter: The offices accept a limited trial without playback of stored impressions.
+The keeper enters a shelf code from a public training record. The index returns a location and source type only.
 
 ### Panel 47
-A delegate points to the practical consequence: The offices accept a limited trial without playback of stored impressions.
+The screen displays **NO CONTENT ACCESS — LOCAL REVIEW REQUIRED**.
 
 ### Panel 48
-A second voice challenges the first account: The offices accept a limited trial without playback of stored impressions.
+The Divine observer exhales through their nose. “That won't be fast.”
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The offices accept a limited trial without playback of stored impressions.
+Miko closes the index. “It's fast enough to find the door. It doesn't pick the lock.”
 
 ### Panel 50
-The exchange changes the terms of the discussion: The offices accept a limited trial without playback of stored impressions.
+The Spirit delegate signs the limited pilot request: source labels shared, consent status visible, access local, refusal reviewable.
 
 ### Panel 51
-The archive keeper stamps the template with a trial expiry date.
+The Divine observer leaves the approval line blank. “I'll take the terms back. I won't sign them here.”
 
 ### Panel 52
-Miko returns the damaged index to its shelf without copying its contents.
+Renji collects his folder. “Then the refusal gets a date too.”
 
 ### Panel 53
-The custodian names a reviewer for the first appeal.
+The keeper dates the unsigned response field and places the damaged index in a separate sleeve from the pilot form.
 
 ### Panel 54
-The blank template is sent to all six offices.
+Miko checks every playback seal before leaving. All remain intact; no stored impression has been opened.
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The Spirit delegation submits a limited memory-safe index pilot. It exposes shelf reference, source type, consent status and review date only; it does not expose stored content or establish a living person's identity.
+- Memory impressions remain sealed and are not used as testimony or emergency confirmation.
+- Local archive offices retain access control, but refusals must carry reasons and a dated appeal route with a separately named reviewer and substitute.
+- A damaged index suffix differs from the CH318 reference. The discrepancy is preserved without attributing cause, movement, operator or provenance.
+- Seraphine records the mismatch only; no claim is made that the underlying record was moved or altered.
+- Renji presses for review deadlines but gains no archive access or supernatural knowledge.
+- No new memory power, identity reveal, faction-wide accusation, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH324 continues from the political and personal state established here.
+- CH324 turns to the Cursed Realm petition and the practical consequences of conflicting closure notices. The damaged Spirit index remains unresolved and separate from other archive threads.
