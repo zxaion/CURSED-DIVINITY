@@ -2497,3 +2497,15 @@ Last updated: 2027-01-01
 - CH176 Dream Eater exit-mechanic defect remains unresolved.
 - Amaya's next independent action is in CH186, but the interval from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve location opacity and continue tracking her agency.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## Latest completed production pair — CH181–182 (2027-01-02)
+- CH181 — The Afterimage: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH182 — The Broken Surface: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- English-master scripts unchanged; source script SHAs embedded in visual locks.
+- Added shared environment continuity lock. CH181 afterimage remains a symptom, not a second manifestation. CH182 blocking / covering the reflected surface interrupts the visible line in this scene only; no universal counter.
+- Akira remains medically restricted; no healing, training, combat, blade handling or power activation. Katana sheathed; recovered weapon sealed. Reina's ankle strain persists; guardian remains in western alcove.
+- CH182 black fleck is inert and origin-unknown. CH176 Dream Eater exit-mechanic defect remains unresolved.
+- Amaya's next independent action remains CH186; 14 chapters after CH172, exceeding target interval. Preserve location opacity.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+- **Next pair:** CH183–184. Audit CH183–184 with CH182/185 context. Preserve sealed-case ambiguity, unknown fleck origin, no weapon opening, and no inference that attackers returned absent script evidence.
