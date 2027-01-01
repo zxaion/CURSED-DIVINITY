@@ -97,3 +97,59 @@
 - CH193 is Amaya's next independent scene, seven chapters after CH186. This restores the 6–8 chapter cadence without inventing an intervening scene. Her scene remains location-opaque; no sanctuary, case, attacker, route, captor or destination link.
 - No Dream Eater resolution, Avelune attribution, Stone activation, portal, realm crossing, Veil clue, statue event or special-character clue.
 - Master scripts unchanged. Visual locks / matrices are script-derived and do not constitute artwork, lettering, final visual QC, archival, chapter completion or publication approval.
+
+
+# CHAPTERS 193–194 — STORY AUDIT
+
+**Scope:** Existing English-master scripts audited; no narrative text changed. Audit and production specifications authored under delegated creative authority.
+
+## CH193 — The Line She Withheld
+**Verdict: REVISI RINGAN.** Core dramatic choice is legible and Amaya's agency advances after CH186; the scene remains intentionally location-opaque.
+
+1. **Want:** Amaya wants to verify the fourth ritual interval against the original lunar record rather than supply a guess (P05–08, P20).
+2. **Obstacle:** Astaroth pressures her to fill the gap while withholding the source page; the copy contains only a partial pressure mark (P09–10, P20–26).
+3. **Choice and cost:** She refuses to complete the interval and leaves the copy with Astaroth, losing control of that sheet while preserving her hidden original (P28–31, P38–45).
+4. **Change:** The scene begins with Astaroth demanding completion and ends with the fourth interval still blank and the original untouched (P01–03, P38–46).
+5. **Memorable moment:** Amaya folds the corner over the blank and answers, “You left room for a guess” (P16–19).
+6. **Next-chapter pull:** Astaroth retains the incomplete copy while Amaya has memorized the fold position; the consequences of the withheld line remain unresolved (P29–33, P44–46).
+
+**Three largest issues**
+- **P20–26:** The source page is refused, then the pressure mark is inspected. Without a clean visual distinction between original and copy, readers may think Amaya is examining her concealed original. **Fix:** keep the copy foregrounded and the concealed original never visible; the pressure mark stays incomplete and unreadable.
+- **P37–43:** Amaya's private mark, stopped mark, inward fold and untouched original risk becoming a sequence of near-identical paper gestures. **Fix:** make P40 the only clear new mark, P41 the visible stop, and P42–43 a single compact handoff / concealment beat in the visual lock.
+- **P34–36:** The guard's edge-of-frame entrance and Amaya's curled fingers are not linked by an explicit physical cause. **Fix:** stage the guard as a silent pressure at the frame edge; do not imply contact, threat or new command.
+
+**Three strengths to preserve**
+- **P08, P16, P28:** Amaya's short, precise refusals carry her voice without explanatory speeches.
+- **P19, P22–27:** The folded corner and incomplete pressure mark turn her refusal into a concrete visual choice.
+- **P38–45:** The original remains protected while the ritual copy stays with Astaroth; the decision has a tangible cost.
+
+**Continuity / drawability:** Location remains opaque; no identifying architecture, captor route, destination, recipient, extra speaker or Stone mechanism. Amaya's violet eyes and silver-lavender hair follow approved sheet. Astaroth appears only as staged. Guard remains unnamed and edge-of-frame. All paper actions are drawable, but original/copy distinction needs strict prop staging.
+
+## CH194 — A Safer Position
+**Verdict: REVISI RINGAN.** The group makes a practical, bounded plan and Akira contributes without violating medical restrictions; however, the plan's geometry and the reason for moving the case need clearer visual hierarchy.
+
+1. **Want:** Akira wants the team to choose a safer local position for the sealed case without exposing it to another attempt (P17–20, P27).
+2. **Obstacle:** The current position is beneath a damaged arch, the alternate route has a loose flagstone, and the cradle is not yet built (P08–17, P21–24).
+3. **Choice and cost:** The team chooses a local relocation plan but delays movement until an empty cradle is tested; Reina volunteers to guide despite her ankle strain and must rest first (P20–27, P31–35, P42–45).
+4. **Change:** The case begins in its existing position beneath the damaged arch; by the end, a route and empty-cradle build are underway, but the case remains unmoved (P01–04, P34–45).
+5. **Memorable moment:** Akira's dry line, “I hadn't planned to impress the furniture,” lets him participate while Seraphine keeps his physical limits in place (P05–07).
+6. **Next-chapter pull:** The team must build and test the empty cradle before anyone approaches the case (P34–45; CH195 P01–03).
+
+**Three largest issues**
+- **P08–17:** Map discussion stacks several route facts and opinions without a single dominant spatial view. **Fix:** establish the current case point, damaged arch, narrow passage, alcove and loose flagstone on one readable map composition; alternate speakers with reaction inserts.
+- **P20–27:** “Move the support, not the case, until the turn” is potentially ambiguous: it can read as moving the existing case support before the cradle is ready. **Fix:** visual lock must show this as a route / cradle staging proposal only; no physical support or case movement occurs in CH194.
+- **P31–43:** Reina's volunteer offer, ankle warning, condition, map handoff and equipment preparation crowd the final sequence. **Fix:** prioritize Reina's choice and visible rest, then one clean setup montage; do not show a lift or case approach.
+
+**Three strengths to preserve**
+- **P05–07:** Seraphine's boundary and Akira's dry reply retain distinct voices and character dynamics.
+- **P16–20:** Kael and Reina disagree for understandable practical reasons; Akira contributes a bounded solution.
+- **P34–45:** The condition that the cradle be tested empty prevents reckless case handling and gives CH195 a concrete task.
+
+**Continuity / drawability:** Case stays in its CH191–192 position; outer seal closed, inner latch fractionally raised. Floor slope remains a possible factor only. Akira remains seated, left-hand map use only; no lifting, weapon handling, training, combat or power activation. Reina's ankle strain persists; Kael's gauntlet remains drained. The route is within the same court; no portal, realm crossing or new location. CH194 contains no Amaya scene; CH193 is the independent beat seven chapters after CH186, meeting the 6–8 chapter cadence.
+
+## Shared continuity and canon review
+- No direct conflict with established canon found.
+- CH193 does not identify Amaya's location, captor route, destination, recipient or additional speaker; the pressure mark reveals no complete character or message.
+- CH194 does not move or open the case, test the latch, alter the seal, connect the katana tick to the click, or activate any power.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event or special-character clue.
+- Existing English master scripts remain unchanged. The visual locks and matrices are production documents, not narrative revisions or artwork approval.
