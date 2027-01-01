@@ -1045,3 +1045,17 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 
 ### CH249 Amaya continuation — 2027-01-02
 - **Amaya:** eight chapters after CH241, she independently preserves a torn register corner with two different ink-pressure strokes beneath an erased line, concealing it with her protected original. The second hand remains unidentified. No Lunar Authority technique is used; no location, captor, route, destination, recipient or additional speaker is revealed.
+
+
+## CH251–260 checkpoint — 2027-01-02
+- **Akira:** CH251 uses NULL TRACE once to interrupt the narrow connection from the copied witness mark to the Name-Eater's effect. The interruption is momentary and does not destroy the entity or remove the anchor. Substantial Eidolon strain and reduced fine-motor precision carry forward; CH252–260 right-hand response remains delayed and uneven. No medical clearance, recovery, combat, training, strenuous lifting, blade handling or further power use.
+- **Amaya:** CH257 advances her independent investigation seven chapters after CH250. In an unidentified room, she refuses to carry a false rescue message and protects the concealed original; she reveals no location, captor, route, destination or recipient. No new Lunar Authority technique is demonstrated.
+- **Tarin:** remains in the Quiet Country with family. Their missing original record cannot be reconstructed from copied impressions. A separate first-person statement is filed with the witness line left blank.
+- **Reina Kurose:** CH253 refuses to purchase, certify or circulate Tarin's testimony and makes a personal commitment governing only her own conduct. The old service slip and debt remain unsettled; she remains distinct from Reina Ashford and unaffiliated.
+- **Echo broker:** sells copied recollection impressions and later offers a voluntary paid delivery contract tied to the false rescue message. The unnamed cursed visitor refuses. The broker's role in the staged notice's creation remains unknown.
+- **Unnamed cursed visitor:** returns in CH257 after delivering medicine to the dependent resident. Refuses to carry the false rescue message or guide strangers through a threshold; cooperation remains limited to one known medicine delivery. Dependent remains unnamed and beyond the drainage cut.
+- **Name-Eater:** remains unresolved. NULL TRACE briefly interrupts one trigger-to-effect relation but does not remove its copied-slip anchor or destroy the entity.
+- **Records:** the old Reina–broker service slip shares one filing code with an Ash Register fragment; this is a shared reference only, not proof of common author or command. The original index register is closed; a partial public relay index is retained.
+- **Route:** staged rescue notice is sealed and not pursued. CH260 identifies only a candidate path toward an abandoned Cinder-era transit station; exact name, location, condition and route remain unknown. No safe crossing, Origin Anchor, Destination Signature or Threshold Window is established.
+- **Equipment:** Kael's gauntlet remains drained; portable anchor frame lower brace remains flexed and unrepaired. CH247 service passage remains collapsed and closed.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
