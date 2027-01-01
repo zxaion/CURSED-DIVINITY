@@ -98,80 +98,80 @@ Shiori confirms her own reference. The four slips align with the route record.
 The seam steadies for one full pulse.
 
 ### Panel 31
-Kael steps through first, carrying only the evidence case. The portable frame remains behind.
+The seam steadies for one full pulse. Kael checks its width without crossing.
 
 ### Panel 32
-Aoi follows, keeping the route sheet close.
+Aoi checks the four traveler slips. Each remains matched to its verified witness reference.
 
 ### Panel 33
-Shiori crosses next. The seam holds.
+Shiori looks toward the Sanctuary Court side. The receiving marker's light holds steady.
 
 ### Panel 34
-Akira remains at the ridge for one last moment. His right hand hangs still.
+Miko and Reina remain beside the destination marker. The sealed lunar case stays behind them, untouched.
 
 ### Panel 35
-He looks toward the Abyss, not at the reflection.
+Reina checks the registry. **REINA ASHFORD:** "Destination signature holds."
 
 ### Panel 36
-**AKIRA:** "Amaya."
+Miko watches the reflected line without touching the case. **MIKO:** "The route can carry them. It hasn't carried anyone yet."
 
 ### Panel 37
-He steps through.
+Akira looks at the seam directly. He does not use TSUKUYOMI.
 
 ### Panel 38
-The seam contracts behind him. No second passage remains.
+**AKIRA:** "Then we cross when the others are ready."
 
 ### Panel 39
-The group arrives at the Sanctuary Court receiving marker. Miko and Reina stand beyond the boundary line.
+Shiori checks the route sheet. **SHIORI:** "We have one stable cycle. We still need the final approach."
 
 ### Panel 40
-Miko looks at Akira's eyes. **MIKO:** "You tried to hold the moon too long."
+Kael looks at the outer ridge. **KAEL:** "And the Black Seraphim know where the station is."
 
 ### Panel 41
-Akira looks away from the polished marker plate. **AKIRA:** "It wouldn't stay."
+Aoi seals the four identity slips in a clear sleeve. They remain with the party.
 
 ### Panel 42
-Reina checks the route registry. The crossing is complete; the route is now closed.
+The seam holds open for another pulse, then narrows slightly.
 
 ### Panel 43
-Shiori looks back at the sealed seam. **SHIORI:** "Everyone made it."
+Akira turns away from the shallow pool. Reflected positions still split at the edge of his vision.
 
 ### Panel 44
-Kael sets the evidence case down. He does not lift the damaged frame, which remains in the Abyss.
+Miko notices the movement. **MIKO:** "Don't test it."
 
 ### Panel 45
-Aoi checks the four traveler slips. All four are accounted for.
+**AKIRA:** "I'm not."
 
 ### Panel 46
-Akira tries to look at the reflection in the marker plate. The reflected edge splits into two.
+Shiori marks the route as stable enough to cross, but not yet crossed.
 
 ### Panel 47
-He turns away immediately. His ordinary direct vision remains clear.
+The evidence case remains on the Abyss side with the party.
 
 ### Panel 48
-Miko studies the afterimage in his eyes without touching him. **MIKO:** "Don't use the reflection again."
+Reina keeps the destination marker clear. She does not open the sealed lunar case.
 
 ### Panel 49
-Akira nods. **AKIRA:** "I know."
+Kael checks the ridge path. The final approach remains exposed.
 
 ### Panel 50
-Shiori closes the route record. The return is complete, but the cost remains.
+Aoi records the remaining window cycle. It is short and cannot be extended by the group.
 
 ### Panel 51
-The evidence case contains the Cinder records, the partial index and Kael's preserved strip, each separately sealed.
+Akira looks at the direct line of the seam, avoiding its reflection.
 
 ### Panel 52
-Reina looks at the case. **REINA ASHFORD:** "You brought back more than a route."
+**AKIRA:** "We pay the cost before we step through."
 
 ### Panel 53
-Akira looks toward the Sanctuary Court exit. **AKIRA:** "Not what I went for."
+Shiori folds the route record. The route is assembled and stable for one cycle.
 
 ### Panel 54
-The group leaves the receiving marker. The route behind them is closed.
+The four travelers remain in the Abyss, ready for the final approach but not yet across.
 
 ## End-state
-- The four travelers—Akira, Kael, Aoi and Shiori—cross from the Abyss to the Sanctuary Court using a newly assembled route with a verified fixed Origin Anchor, verified Sanctuary Court destination signature, four individual identity references and a stable Threshold Window.
-- The crossing succeeds once; the route closes behind them and cannot be reused without new verification.
+- The new route is assembled from a verified fixed Origin Anchor, verified Sanctuary Court destination signature, four individual identity references and a Threshold Window stable enough for one cycle.
+- The four travelers—Akira, Kael, Aoi and Shiori—remain on the Abyss side; the crossing has not yet occurred. The final approach remains exposed and must be completed before the window closes.
 - Miko and Reina Ashford remain at the Sanctuary Court receiving marker; the sealed lunar case is not opened, moved or activated.
 - Akira's overuse of the first TSUKUYOMI reflected-perception manifestation causes a lasting limitation: reflected surfaces produce doubled positions and cannot be relied on for navigation or route judgment. His ordinary direct vision remains usable; he must not use reflected perception again until a separately earned recovery/training phase establishes safe limits.
 - Akira remains medically restricted with delayed right-hand fine control; no further power use, combat, training or blade handling occurs.
@@ -180,6 +180,6 @@ The group leaves the receiving marker. The route behind them is closed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH291 begins the next phase with the group back in the Human Realm, carrying incomplete Cinder evidence and lasting consequences from the return.
+- CH291 begins the final approach while the group remains in the Abyss; every traveler must retain an individual anchor reference and informed choice before the crossing.
 - Akira's reflected-perception limitation is now active; do not treat it as a temporary afterimage or allow effortless TSUKUYOMI navigation.
 - The route is closed; any future crossing requires a new verified origin anchor, destination signature and Threshold Window.
