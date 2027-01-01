@@ -95,3 +95,10 @@ The project owner has delegated story creation and execution of the remaining de
 - Injury sides: Chapter 010 bruise on RIGHT shoulder; Chapter 011 impact on LEFT shoulder and LEFT side; cut on RIGHT palm. This explicit owner lock supersedes neutral-side wording in Chapters 012 and 024, neither of which establishes a conflicting side.
 - Chapter 011 illustration direction: original digital hand-painted anime. This chapter-specific direction does not change other chapters' visual style locks.
 - Approval covers written narrative and synchronized visual specifications only; artwork and release gates remain separate.
+
+
+## Chapter panel-count requirement — creator instruction (2027-01-02)
+- Every numbered main-series chapter must contain **at least 50 narrative panels**.
+- Exact panel counts must vary between chapters; do not standardize all chapters to one count.
+- Select a chapter-specific count based on dramatic pacing and scene needs. The current operating range is 50–70 panels unless the creator changes it.
+- This newer explicit instruction supersedes any older 45-panel minimum or guidance that treats 50 as optional. Production notes, end-state summaries, and visual locks are not narrative panels.
