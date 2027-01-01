@@ -2347,3 +2347,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update affected rows in CH211-220_CHARACTER_VISIBILITY_MATRIX.md and log findings in CH211_220_STORY_AUDIT.md.
 - [ ] Continue full source-to-lock QA across all 450 panels: exact actor visibility, props, pose, injury, spatial blocking, camera axis and prompt fidelity.
 - [ ] Complete per-chapter three-weakest-panel review and final six-question / continuity re-audit before changing the REVISI BESAR verdict.
+### CH213–215 source-to-lock QA — 2027-01-02
+- [x] Compare all 135 source panels against their visual-lock panel sections.
+- [x] Rebuild 135 Pose / action fields from the English master beats, keeping dialogue out of the action field.
+- [x] Clarify 135 Motion / effects fields as source-stated motion or explicitly static beats.
+- [x] Verify 45 panels / 720 fields per chapter and matching source blob SHA for CH213, CH214 and CH215.
+- [ ] Continue detailed source-to-lock QA on the next unreviewed chapters, then return for full expression, props, camera axis, injury/outfit and continuity-handoff review across all 450 panels.
+- [ ] Complete final six-question reader audit and three weakest-panel review for each chapter. Keep REVISI BESAR until the evidence supports a change.
+- [ ] Do not invent CH221; stop at CH220 unless the next master script becomes available.
