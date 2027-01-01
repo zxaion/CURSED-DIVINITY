@@ -343,3 +343,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Structural check: 522/522 visual locks contain exactly 16 ordered fields.
 - 0 unresolved identity rows; 358 panel rows document Field 6/Field 13 exact-path attachment gaps for later reconciliation. No source script or lock was changed.
 - Next matrix batch: CH041–CH050.
+
+
+## Chapters 211–220 — Saga IV Arc A scripts (2027-01-01)
+| Chapter | Title | Script | Panels | Story audit | Visual locks / artwork / release |
+|---:|---|---|---:|---|---|
+| 211 | The Broken Compass | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 212 | The Narrow Shelter | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 213 | A Familiar Trace | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 214 | The Wrong Footprint | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 215 | The Quiet Warning | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 216 | The Cost of Carrying | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 217 | A Door That Refuses | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 218 | The Anchor's Debt | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 219 | Beyond the First Boundary | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+| 220 | The Country That Stayed | Written CANON | 45 | REVISI RINGAN batch audit | Pending |
+- Total: **450 narrative panels**. See CH211_220_STORY_AUDIT.md and CH211_220_CHARACTER_VOICE_CARDS.md.
+- Publisher approval, visual locks, character visibility matrices, artwork, lettering, rendered-image QC, archival and release remain pending.
