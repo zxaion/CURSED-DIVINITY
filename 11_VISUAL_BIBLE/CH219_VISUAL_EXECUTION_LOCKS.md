@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Wide establishing view from behind and slightly to the side of the four-person party as they reach the ridge edge and pause. Their silhouettes and distinct approved designs anchor the foreground; the inhabited pale shelf and layered wall open ahead. Keep the inner settlement screened by the wall.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The ridge opens onto a broad shelf of pale stone. The group reaches the edge and pauses to take in the inhabited area ahead.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone, ridge, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The ridge opens onto a broad shelf of pale stone. The group reaches the edge and pauses to take in the inhabited area ahead.
@@ -43,7 +43,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Low buildings cluster behind a layered boundary wall. Their roofs and upper walls are visible, but the inner settlement remains screened by the wall. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Low buildings cluster behind a layered boundary wall. Their roofs and upper walls are visible, but the inner settlement remains screened by the wall.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A thin column of smoke rises from one roof. No source or activity is visible from the group's position. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A thin column of smoke rises from one roof. No source or activity is visible from the group's position.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A thin column of smoke rises from one roof. No source or activity is visible from the group's position.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael scans the wall from one end to the other. He keeps the portable frame behind the marked boundary line. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael scans the wall from one end to the other. He keeps the portable frame behind the marked boundary line.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael scans the wall from one end to the other. He keeps the portable frame behind the marked boundary line.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Two residents carry water along the outer side of the wall. Their containers swing slightly as they walk. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Two residents carry water along the outer side of the wall. Their containers swing slightly as they walk.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** The two anonymous residents stop on the outer side of the wall as they notice the party and portable frame. Keep the four-person group visible beyond the marked line, with Shiori and Aoi nearer the front and Akira held farther back as established in the preceding panels. Neither side approaches or crosses the line.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The residents stop when they notice the party and the portable frame. They do not approach.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame and the residents' water containers; keep both sides of the marked line distinct.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -169,7 +169,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: One resident points toward the sleeve. The other keeps hold of the water containers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** One resident points toward the sleeve. The other keeps hold of the water containers.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** sleeve; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: One resident points toward the sleeve. The other keeps hold of the water containers.
@@ -205,7 +205,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand rests close to his side, fingers slightly open. He keeps it away from the frame. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His right hand rests close to his side, fingers slightly open. He keeps it away from the frame.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: His right hand rests close to his side, fingers slightly open. He keeps it away from the frame.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents.
@@ -241,7 +241,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework.
@@ -295,7 +295,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several layers of repair in the wall. Different stones and wedges are visible along the lower course. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael notices several layers of repair in the wall. Different stones and wedges are visible along the lower course.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -349,7 +349,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers.
@@ -439,7 +439,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael explains that the anchor was borrowed under one recorded service obligation. He does not suggest the debt has been paid. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael explains that the anchor was borrowed under one recorded service obligation. He does not suggest the debt has been paid.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -493,7 +493,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The resident does not invite the group through the wall. The marked line remains between them. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The resident does not invite the group through the wall. The marked line remains between them.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach.
-8. **Expression / performance:** A restrained nod; hold the gaze on the addressee and avoid a broad smile.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach.
@@ -547,7 +547,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** The two anonymous residents resume carrying their water containers along the outer side of the wall. Keep their movement within the established work area; no escort or approach toward the group is implied.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The residents return to carrying water. Neither offers to guide the group or join them.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** the two residents' water containers and the established outer-wall work area; no new tools or objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The residents return to carrying water. Neither offers to guide the group or join them.
@@ -583,7 +583,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi marks the outer path as a possible rest point on the map. She does not label it as a safe return route. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi marks the outer path as a possible rest point on the map. She does not label it as a safe return route.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** map; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -637,7 +637,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A faint cadence is visible on a marker farther inside the shelf. Its final portion is difficult to distinguish from the worn surface. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A faint cadence is visible on a marker farther inside the shelf. Its final portion is difficult to distinguish from the worn surface.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -673,7 +673,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The final stroke on the marker is obscured by wear and distance. The match cannot be completed. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The final stroke on the marker is obscured by wear and distance. The match cannot be completed.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Smoke drifts across the next marker and hides its lower edge. No further route detail can be read. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Smoke drifts across the next marker and hides its lower edge. No further route detail can be read.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** One resident resumes carrying water. The other watches the frame rather than the travelers.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame, water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
