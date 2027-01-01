@@ -17,7 +17,7 @@
 ## 16-field panel locks
 
 ### P01
-1. **Beat / purpose:** At first light, party waits beside outer shelter while resident repairs boundary groove; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** At first light, the party waits on the broad shelf while a resident repairs the boundary groove.
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Broad outer shelf beside narrow shelter approach; first light; outside inner settlement.
 4. **POV / camera:** Wide establishing view from shelf, showing frame position, resident and boundary groove.
@@ -27,12 +27,12 @@
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** Portable frame with flexed lower brace; boundary groove and loose stonework.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: At first light, the party waits beside the outer shelter while a resident repairs the boundary groove. The resident works from the wall's side of the marked line.
+11. **Motion / effects:** Small hand movements as resident repairs; party remains still.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime establishing panel. At first light, show the party and their flexed portable frame waiting on the broad outer shelf beside the narrow shelter approach. An anonymous resident repairs the boundary groove from the wall side of the marked line. Keep the inner settlement screened. No text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Carry frame's broad-shelf position from CH219 P45; resident remains on wall side of the line.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** First-light continuity; frame on broad shelf; party outside marked line.
 
 ### P02
 1. **Beat / purpose:** Shiori keeps frame out of work space.; preserve exact beat without adding interpretation.
@@ -737,7 +737,7 @@
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P41
-1. **Beat / purpose:** Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** The resident indicates only the outer path, then returns to the boundary repair.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelf and boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Medium-wide two-plane view: resident at groove foreground, outer path visible behind.
@@ -747,15 +747,15 @@
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** Boundary groove, loose stones and outer path.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated.
+11. **Motion / effects:** Single pointing gesture followed by return to work.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show an anonymous resident pointing toward the outer path before turning back to the boundary groove. The party stays outside the marked line in the background. No escort, identity markers, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** The pointed direction leads into P42–45; resident returns to work and does not join the group.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** Outer path direction clear; resident remains anonymous and at boundary.
 
 ### P42
-1. **Beat / purpose:** Aoi notes layered boundary system has no single controlling anchor; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** Shiori chooses the wider outer path instead of the narrow shelter approach.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Broad outer shelf between narrow shelter approach and wider outer path.
 4. **POV / camera:** Medium view from behind Shiori, with both path options visible.
@@ -765,15 +765,15 @@
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** Flexed portable frame on broad shelf; narrow shelter path and wider outer path.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
+11. **Motion / effects:** Controlled head turn from narrow path to outer path.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Shiori on the broad outer shelf looking from the narrow shelter approach toward the wider outer path. The flexed frame remains on the shelf behind the group; everyone stays outside the marked line. No inner settlement view, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Carry frame position from P01; Shiori's choice sets direction for Kael's movement in P43.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** Both path options readable; frame remains on broad shelf; no boundary crossing.
 
 ### P43
-1. **Beat / purpose:** Kael asks for an escort; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** Kael guides the flexed frame toward the wider outer path.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Broad outer shelf at first light, adjoining the wider outer path.
 4. **POV / camera:** Low three-quarter view along frame's lower brace and wider path.
@@ -783,15 +783,15 @@
 8. **Expression / performance:** Concentrated practical focus; no exertion beyond ordinary handling.
 9. **Environment / props:** Portable frame with flexed lower brace; outer path stones.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
+11. **Motion / effects:** Careful short repositioning; no twisting or repair.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Kael carefully guiding the portable frame from the broad shelf toward the wider outer path, checking that its flexed lower brace clears the stones. He does not turn toward or enter the settlement. No repair, extra tool, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Carry the frame from broad shelf into wider outer path for P44–45; brace remains flexed.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** Frame moves only along outer path; no brace repair or inward crossing.
 
 ### P44
-1. **Beat / purpose:** resident points only to outer path.; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** Akira accepts the limited direction and chooses the outer path.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Broad outer shelf at entrance to wider outer path; first light.
 4. **POV / camera:** Medium close-up on Akira with outer path visible over his shoulder.
@@ -801,15 +801,15 @@
 8. **Expression / performance:** Dry, low-key resolve; no broad grin or speechifying.
 9. **Environment / props:** Outer path and portable frame in background.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
+11. **Motion / effects:** Small head turn and mouth movement for dialogue.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime close-up. Akira turns from the resident's work toward the wider outer path, speaking with restrained dry resolve. Keep portable frame and group behind him, outside the marked settlement line. Preserve approved daily outfit and injuries. No text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Carry Akira's chosen direction into group movement in P45; remain outside inner settlement.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** Akira faces outer path; no inward route or access claimed.
 
 ### P45
-1. **Beat / purpose:** Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.; preserve exact beat without adding interpretation.
+1. **Beat / purpose:** The party begins along the outer path and records only the visible stretch.
 2. **Scroll / format:** Short insert, 9:16.
 3. **Location / time:** Wider outer path beyond broad shelf, still outside layered boundary wall.
 4. **POV / camera:** Wide rear three-quarter view following group along outer path.
@@ -819,12 +819,12 @@
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** Portable frame with flexed lower brace; outer path; Aoi's existing map / notes only.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified.
+11. **Motion / effects:** Measured forward movement along visible outer path.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime wide panel. Show Akira, Kael, Shiori and Aoi beginning along the wider outer path with their flexed portable frame. The layered wall screens the inner settlement. Aoi records only the stretch visible from the boundary. No escort, inward access, safe return route, text or effects.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Carry group and frame along outer path; only visible stretch is mapped; no settlement entry or safe route established.
-16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
+16. **QC:** Group follows outer path; frame brace remains flexed; inner settlement screened.
 
 ## End-state lock
 The party remains at the outer boundary approach. The inner route is unverified; the one-marker service remains outstanding. This specification is not artwork approval.
