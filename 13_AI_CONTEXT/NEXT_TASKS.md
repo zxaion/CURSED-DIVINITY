@@ -1969,3 +1969,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Map named recurring characters to exact approved sheet paths; retain anonymous candidates/staff as generic; resolve text-derived ambiguities against panel Field 6.
 - [x] Document 358 panel-level Field 6/Field 13 attachment-gap rows without modifying source locks; 0 unresolved identity rows remain.
 - **Next task:** Stage A5 — Chapters 041–050 character visibility matrix.
+
+
+## Saga IV — Chapters 211–220 closeout (2027-01-01)
+- [x] Write ten English-master scripts for Chapters 211–220, 45 panels each (450 total).
+- [x] Preserve Amaya's location opacity while advancing her independent resistance in Chapter 216.
+- [x] Establish obsolete compass bearing, relay cadence evidence, copied footprint trail, threshold reuse risk and cargo cost.
+- [x] Record Akira's rejected passage and the one-service temporary-anchor obligation without inventing a cause or extra debt.
+- [x] Introduce the inhabited boundary shelf through visible multi-generation maintenance without granting inner settlement access.
+- [x] Add CH211_220_STORY_AUDIT.md and CH211_220_CHARACTER_VOICE_CARDS.md.
+- [ ] Reconcile the existing Chapter 207 roadmap/script SOLARIUS discrepancy at publisher level.
+- [ ] Create 16-field visual locks and panel-by-panel character visibility matrices after story revision and approval.
+- [ ] Artwork, lettering, rendered-image QC, archival, chapter completion and publication/release remain pending.
+- **Next writing batch:** Chapters 221–230, Arc B — The Quiet Country. Enter the settlement only under local supervision; preserve internal disagreement and avoid treating residents as a single faction.
