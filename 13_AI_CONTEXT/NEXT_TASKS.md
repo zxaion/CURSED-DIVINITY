@@ -2063,3 +2063,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH167's stone-token test must preserve its single measured fit and the basin's temporary sequence confusion; do not convert it into memory loss or a new power.
 - CH168's missing trace perception remains unexplained and must not be linked to Amaya, the Stone, basin or NULL GENESIS without evidence.
 - Continue Amaya's independent arc within the 6–8 chapter interval after CH166; next meaningful decision/consequence should occur by CH172–174 at latest, without revealing location, route, captor or recipient.
+
+
+## Next production pair — CH169–170
+- Audit CH169–170 before visual lock production; preserve the sheathed recovered weapon's unknown provenance and function.
+- The cabinet's lack of visible mechanism and the recovered object's wrapped state remain; no weapon draw, activation, identity or owner inference.
+- CH170's two faint metallic ticks from Akira's sheathed katana remain proximity observations only; no bond, recognition or awakening conclusion.
+- Akira remains medically restricted; no handling/drawing of either blade, power activation or combat clearance.
+- Amaya's next meaningful independent decision/consequence remains due by CH172–174, location-opaque.
