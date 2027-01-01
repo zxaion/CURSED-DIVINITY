@@ -2890,3 +2890,10 @@ Last updated: 2027-01-01
 - CH319 maps copied credential methods, local witness gaps, coercive emergency authority and selective public framing as separate points with only supported connectors. CH320 the six realm representatives reach incompatible demands; no emergency central authority is approved. The assembly recesses without a vote.
 - Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss; route strip remains separate. Sealed lunar case remains closed. No Veil clue, statue event, Stone activation, new power or transformation.
 - Saga V Arc A closes at CH320. Arc B begins at CH321 with six seats and no unity; Renji Takamura debuts as an independent order-first ideological rival, not a delegate or presumed Astaroth loyalist.
+
+## Saga V Arc B checkpoint — CH321–330 (2027-01-02)
+- CH321 “Six Seats, No Unity” is a 50-panel English-master script and assistant-authored canon under delegated authority. It opens Arc B with six incompatible realm positions and introduces Renji Takamura as an independent order-first ideological rival. His invitation source remains unresolved; he is not a realm delegate, faction subordinate or presumed Astaroth loyalist.
+- CH322–330 have been committed as scene scaffolds with sequential panel numbering and varied declared counts (52, 54, 51, 55, 53, 55, 55, 55, 55). They are explicitly DRAFT and are not production-ready: dialogue, blocking, character-specific reactions and panel-level dramatic progression still require a full scene pass. Do not treat their panel totals as evidence of story completion.
+- Amaya's independent thread advances at CH321 and again at CH329, preserving the unidentified room and unknown captor, route, destination and recipient. She keeps each pulse measurement separate; no new Lunar Authority technique is used.
+- Renji's text dossier is at `04_CHARACTERS/renji_takamura.md`. No approved visual sheet was found; exact appearance and visual lock remain unavailable.
+- Next work: fully rewrite CH322–330 as drawable scenes before proceeding to CH331–340. Keep the six realm interests distinct and preserve the Custodians' unresolved split.
