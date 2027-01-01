@@ -429,3 +429,11 @@
 - **Continuity:** CH185 false positive remains ordinary perception error; no TSUKUYOMI response. Akira remains seated and medically restricted. CH186 preserves Amaya's independent location-opaque decision: reject inaccurate interval, retain original, separate rejected strip and leave final stroke blank. No link to sanctuary case.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
 - **Next pair:** CH187–188. Preserve CH187 metallic ticks as unexplained, with no weapon bond or activation; preserve CH188 instrument/subject mismatch as unexplained and unlinked.
+
+## Chapters 187–188 — visual specification synchronization (2027-01-02)
+- **Written status:** CANON English-master scripts preserved unchanged: CH187 has 46 narrative panels; CH188 has 46 narrative panels (92 total).
+- **Audit verdict:** CH187 — REVISI RINGAN; CH188 — REVISI RINGAN. Six-question audits, three issues and three strengths per chapter appended to `13_AI_CONTEXT/CH181_190_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH187_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH188_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script SHAs. Added 46-row visibility matrices and shared environment / prop continuity lock.
+- **Continuity:** CH187 ticks remain unexplained, from Akira's own sheathed katana; no repeat, gauge response, bond, recognition or activation. Recovered lunar katana remains sealed. CH188 instrument detects a trace Akira cannot visually locate; cap returns gauge to baseline; no diagnosis or TSUKUYOMI link.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+- **Next pair:** CH189–190. Preserve unknown attacker identities / route, Akira's medical restriction, Reina's ankle strain and covered reflective disc.
