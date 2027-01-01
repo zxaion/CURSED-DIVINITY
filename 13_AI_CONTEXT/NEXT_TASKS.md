@@ -2457,3 +2457,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run a scene-level continuity and voice pass across CH251–260, especially NULL TRACE cost, Reina Kurose's commitment, the visitor's limited cooperation, and the false rescue message's provenance.
 - [ ] Begin Saga IV Arc D scripting at CH261, preserving the distinction between historical Cinder Authority evidence and current responsibility. The transit station is a candidate destination, not a verified route.
 - [ ] Maintain varied 50–70 narrative panel counts; do not pad scenes or use a fixed count.
+
+
+## Saga IV — CH261–270 scene scripting completion (2027-01-02)
+- [x] Write CH261–270 as scene-level English-master scripts with distinct panel counts: 55, 52, 58, 56, 60, 57, 53, 51, 59 and 54 (555 total; sequential, at least 50, all counts distinct within the batch).
+- [x] Establish the Cinder station as an Abyss-local transit/archive site; no realm crossing occurs without the three required elements.
+- [x] Introduce only a limited Black Seraphim retrieval unit recovering one specific archive fragment, not a general assault.
+- [x] Keep Miko and Reina Ashford in the Human Realm with the sealed lunar case; Miko's custody-mark discovery is an independent intercut, not a communication to the Abyss party.
+- [x] Confirm Astaroth's former office, his earlier dissent, later Compulsory Oaths and a partial connection between the counter-operation and fracture onset without excusing coercion or asserting sole causation.
+- [x] Preserve the Closed-Gate Edict as bounded authority and restricted crossing; no new power or Veil clue.
+- [ ] Run a scene-level continuity and character-voice pass across CH261–270, especially Black Seraphim retrieval scope, Miko's Human Realm scene, Amaya's custody-mark intercut and the Fracture Ledger's causal uncertainty.
+- [ ] Begin CH271–280 under Arc D, following only evidence that can be sourced; preserve the missing second custody path and the unknown author of the Closed-Gate Edict.
+- [ ] Keep all chapter panel counts varied within 50–70; never pad to a quota.
