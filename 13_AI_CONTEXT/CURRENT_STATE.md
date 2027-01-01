@@ -2565,3 +2565,13 @@ Last updated: 2027-01-01
 - Added 16-field visual execution locks for all 91 panels and script-derived character visibility matrices (46 and 45 rows). Source blob SHAs embedded in the locks.
 - CH193 preserves Amaya's independent refusal and the original/copy distinction; her location remains opaque. CH194 creates a local relocation plan only; the sealed case remains unmoved pending an empty-cradle test.
 - Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
+
+
+## Chapters 195–196 — 2027-01-02 production synchronization
+- CH195 — The Empty Cradle: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- CH196 — The First Lift: 47 panels; REVISI RINGAN; 16-field visual lock 47 × 16 = 752 fields; visibility matrix 47 rows.
+- English-master scripts unchanged; exact source blob SHAs embedded in both visual locks.
+- CH195 completes and tests the empty cradle before case approach. CH196 transfers the sealed case onto the non-wheeled cradle and advances only a few inches; one internal rattle at P40 causes a stop and does not repeat.
+- Outer seal remains closed/unchanged; inner latch fractionally raised; gauge baseline. Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist.
+- CH197's opening location (case already in inner alcove) requires a visible continuity bridge because CH196 ends only a few inches past the first floor seam.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
