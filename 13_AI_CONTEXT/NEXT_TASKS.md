@@ -2217,3 +2217,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Maintain Akira's medical restriction, Reina's ankle strain and Kael's drained gauntlet; no power activation or blade handling.
 - [ ] Continue Amaya's independent, location-opaque arc only if source timing calls for it; do not invent a link to sanctuary events.
 - [ ] Create six-question audits, 16-field locks, visibility matrices and synchronized continuity/state records; no artwork or publication approval implied.
+
+
+## Next production pair — CH199–200 (2027-01-02)
+- [ ] Audit CH199–200 against CH198 ending and CH201 continuation; verify exact source files, canon and approvals.
+- [ ] Preserve CH199's pre-existing floor crack as an already-known feature, not new damage; route change stays on intact stone and case does not move again in CH199.
+- [ ] Maintain sealed case / closed outer seal / fractionally raised inner latch; preserve no second katana tick and no gauge response from CH198.
+- [ ] Carry CH197 alcove transfer gap as unresolved unless a written source repair is authorized; do not hide it in visual locks.
+- [ ] Reconcile CH198 P30's sheath handling against Akira's medical restriction before artwork approval; no silent master edit.
+- [ ] Maintain Akira's medical restriction, Reina's ankle strain and Kael's drained gauntlet; no power activation or combat.
+- [ ] Complete six-question audits, 16-field locks, visibility matrices and continuity/state synchronization; no artwork or publication approval implied.
