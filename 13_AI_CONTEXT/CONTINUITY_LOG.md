@@ -2750,3 +2750,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH309 Kael identifies procedural resemblance to Ash Register route-service sequence. Hardware and filing codes differ; copied, brokered or shared-intermediary use remain alternatives.
 - CH310 separates local oversight gap, brokerable procedural reuse and observed Black Seraphim retrieval. No unified conspiracy, common operator or faction-wide responsibility established. Temporary alternate corridor protects utility workers while annex remains sealed.
 - Arc A ends with Sixfold Notice preparation. Akira's limitations persist; Kael's gauntlet and frame remain unresolved; the old route is spent. Sealed lunar case remains closed.
+
+## 2027-01-02 — Saga V Chapters 311–320 scripted
+- Added English-master scripts CH311–320 with verified sequential narrative panel counts 50, 52, 54, 51, 55, 53, 55, 55, 55 and 55 (535 total). Counts vary; all meet the 50–70 requirement.
+- Sixfold Notice delivery and six jurisdiction-specific responses are recorded. The notice does not create a coalition, emergency mandate or unified interpretation.
+- CH313 advances Amaya's location-opaque independent thread eight chapters after CH305. She separates a new pulse interval from the preserved original and hides a working scrap separately. No protected location/captor/route/destination/recipient information or new ability is disclosed.
+- CH313 adds a voluntary, sealed, narrowly bounded maintenance account. Identity and access remain protected; the account does not identify an operator or motive.
+- CH314's outside-window notation does not establish a crossing or route location. CH315–316 record a temporary Human Realm evacuation and utility isolation without a threshold opening or confirmed supernatural cause.
+- CH317–318 restore missing context to a cropped Compulsory Oaths excerpt. Refusals are recorded, but coercive bindings remain documented; source, editor and affected identities remain unresolved.
+- CH319 maps the breach chain with explicit evidentiary gaps. CH320 ends with incompatible demands and no emergency vote. Arc A closes; Arc B begins CH321.
+- Akira's medical restrictions and reflected-perception limitation persist. No new power, transformation, Veil clue, statue event or Stone activation.
