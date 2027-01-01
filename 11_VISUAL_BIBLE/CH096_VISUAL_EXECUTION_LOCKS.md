@@ -139,7 +139,8 @@
 9. **Environment and props:** Only source-named chart, citation, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork. | DOCUMENT TEXT (lettering overlay): "SOLARIUS".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: Elowen looks at the line marked SOLARIUS on the historical citation. Visible cast: Elowen. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
@@ -579,7 +580,8 @@
 9. **Environment and props:** Only source-named chart, citation, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork. | DOCUMENT TEXT (lettering overlay): "UNCLASSIFIED".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: Yuto writes UNCLASSIFIED beside the existing blank field. Visible cast: Yuto. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Location text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
