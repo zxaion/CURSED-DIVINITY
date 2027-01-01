@@ -239,3 +239,12 @@
 - **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers all speaking characters; no new speaking identity or voice revision required.
 - **Audit:** Existing `CH141_150_STORY_AUDIT.md` already records the ten-chapter audit and 458-panel range. This update does not alter its story verdict.
 - **Artwork approval:** NONE ADDED. These are written production specifications only; lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 143–144 — visual production synchronization (2027-01-01)
+- **Written status:** CH143 and CH144 remain assistant-authored CANON English-master scripts; 48 and 46 sequential narrative panels respectively (94 total). No story, dialogue, panel order or count changed.
+- **Visual specification:** `CH143_VISUAL_EXECUTION_LOCKS.md` contains 48 × 16 = 768 fields; `CH144_VISUAL_EXECUTION_LOCKS.md` contains 46 × 16 = 736 fields. Both record the exact source script blob SHA. Exact dialogue is preserved in Field 12 and lettering remains separate.
+- **Visibility:** Individual character visibility matrices contain 48 and 46 script-derived crop candidates. These are not final rendered visibility confirmations.
+- **Environment:** `CH143-144_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is available for the field station, upper-ruin route/shelter or Amaya's separate work surface.
+- **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers all speakers; no new speaking identity or voice revision is required.
+- **Artwork approval:** NONE ADDED. No artwork generation, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
