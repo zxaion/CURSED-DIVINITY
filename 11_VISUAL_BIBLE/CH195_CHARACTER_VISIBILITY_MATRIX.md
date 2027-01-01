@@ -11,7 +11,7 @@
 | P03 | Miko | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png | Character action / reaction | Miko brings a third rail from the storage alcove. |
 | P04 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | Reina tests the board bridge over the loose flagstone. |
 | P05 | None explicitly named | NONE | Prop / spatial insert | It holds under her careful weight. |
-| P06 | Seraphine | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png | Character action / reaction | Seraphine watches her ankle. |
+| P06 | Seraphine, Reina (implied by “her ankle”) | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | Seraphine watches Reina's ankle. |
 | P07 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Character action / reaction | REINA: "It passed. I didn't." |
 | P08 | Kael | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png | Character action / reaction | Kael tells her to stop testing it. |
 | P09 | Aoi | New character/Akane aoi.png | Character action / reaction | Aoi checks the cradle's four support blocks. |
