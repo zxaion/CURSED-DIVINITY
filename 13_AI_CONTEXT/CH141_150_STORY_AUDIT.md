@@ -200,3 +200,51 @@
 - Amaya has no intercut in CH147–148; CH144 remains her latest independent action. The 4-chapter gap is within the intended 6–8 chapter cadence.
 - No Veil clue, statue event, special-character clue, Varkesh manifestation or deeper sealed-chamber breach.
 - **Per-chapter verdict:** CH147 — REVISI RINGAN before visual production, chiefly because P18–21 risks over-claiming deliberate editing and P39 is a summary beat. CH148 — REVISI RINGAN before visual production, chiefly because P13–15 risks implying a known destination and P36–38 must remain a non-opening vibration. No story edits are made in this synchronization pass.
+
+
+## Detailed review — Chapters 149–150
+
+### CH149 — The Moon's Calling
+1. **Akira's objective:** Determine whether the brief sensory disturbance at the camp has a reliable connection to the ridge seam or to Amaya (P07–22, P28–36).
+2. **Obstruction:** The cup returns to still water, the passive ward strip and Miko's charm ring do not react, and Seraphine cannot attribute the sensation to Akira or the seam (P13–15, P23–32, P36).
+3. **Choice and cost:** Akira stops pressing for a personal connection and turns away from the ridge, leaving the question unresolved and losing another night to wakefulness (P35–43).
+4. **Change:** The group moves from a closed physical boundary to one subjective sensory disturbance, but gains no destination, mechanism, personal link or new ability (P07–18, P23–45).
+5. **Memorable moment:** The crescent doubles in the water for one instant while the actual Moon remains ordinary (P07–09).
+6. **Next-chapter pull:** Akira stays awake after the disturbance, leaving emotional space for the dream sequence that follows without establishing a causal or supernatural connection (P40–45).
+
+**Three largest issues to monitor**
+- **P08–09:** The doubled reflection can be read as an external lunar event. Keep the effect brief and confined to Akira's perception; the actual Moon remains ordinary and the water is still immediately afterward.
+- **P17–19:** “A missing beat” and Akira's tightened wrapped hand risk suggesting a power trigger. Stage this as a subjective sensation and involuntary tension only; no energy, glyph, aura or physical response.
+- **P35–36:** Akira asks about Amaya, but Seraphine explicitly limits the evidence to a lunar relation. Do not visually or narratively confirm a personal connection.
+
+**Three strengths to preserve**
+- **P07–15:** The cup reflection provides a simple visual anomaly, then the still water and nonreactive charm prevent a convenient explanation.
+- **P20–27:** Seraphine's check is practical and inconclusive; the scene does not turn a sensory impression into a diagnostic result.
+- **P37–45:** Akira turns away, remains awake, and the morning reflection is ordinary; the quiet ending preserves uncertainty.
+
+### CH150 — The Silver Dream
+1. **Akira's objective:** After waking, decide what weight to give the dream image of Amaya and whether it can guide the search (P27–44).
+2. **Obstruction:** The dream offers only a distant silhouette, no answer, and disconnected images that do not form a sequence; Seraphine can confirm only that Akira was asleep (P09–24, P29–35).
+3. **Choice and cost:** Akira labels the experience “DREAM — NO SOURCE.” and chooses to continue the search without treating it as evidence, while his right-hand tremor forces him to write with his left hand (P36–44).
+4. **Change:** Akira moves from an emotionally vivid but incoherent dream to an explicit distinction between private experience and usable evidence; his search continues without new knowledge (P27–47).
+5. **Memorable moment:** The familiar silhouette remains beyond the broken line, and the apartment window disappears before Akira can touch it (P09–10, P21–24).
+6. **Next-chapter pull:** Akira returns to the road while the next chapter shifts to Amaya's independent captivity perspective, restoring her agency after the CH144–150 interval (P43–47; CH151 P01 onward).
+
+**Three largest issues to monitor**
+- **P09–12:** The silhouette may be mistaken for a verified appearance of Amaya. Keep the face obscured, the figure distant and the scene unmistakably dreamlike; do not attach Amaya's character-sheet identity to the silhouette.
+- **P17–20:** The apartment window and breakfast-cup space can imply recovered memory. Keep each image isolated and discontinuous; do not establish sequence, date, location or factual recall.
+- **P32–35:** “I saw her” is Akira's account of a dream, not proof that Amaya appeared or communicated. Preserve Seraphine's question and Akira's “Nothing” without adding interpretation.
+
+**Three strengths to preserve**
+- **P03–08:** The two crescents and broken reflection create a distinct dream grammar without adding lore or a new mechanism.
+- **P16–26:** The disconnected images and disappearing window communicate incompleteness visually rather than through explanatory dialogue.
+- **P36–47:** The notebook label, left-hand writing and transport-board departure convert the emotional beat into a grounded choice; the search resumes without a dream-derived clue.
+
+### Shared continuity / production check
+- CH149 has 45 sequential narrative panels; CH150 has 47. Both meet the 45–70 requirement.
+- No story beat or dialogue was changed. The 16-field visual locks and visibility matrices are derivative production specifications; no artwork was generated or approved.
+- CH149's water-cup reflection is briefly doubled at P08 only; the actual Moon is ordinary at P09, water is still at P13, passive ward strip remains inactive at P24–25, charm ring does not react at P31–32, and no new mark appears by P45.
+- CH150 P03–26 is dream-space. The silhouette is unidentified; the apartment fragments are disconnected and not verified memory. P27 returns to the physical shelter. Akira's uninjured appearance at P04 is dream-only; waking injury and right-hand tremor persist.
+- Amaya's last independent action before this pair remains CH144. CH151 resumes her independent captivity perspective, making a seven-chapter gap from CH144 to CH151 and satisfying the intended 6–8 chapter cadence. CH149–150 do not reveal her location, captor, route, destination or recipient.
+- No Veil clue, statue event, special-character clue, new power, NULL GENESIS activation, realm crossing or deeper sealed-chamber breach.
+- **Per-chapter verdict:** CH149 — REVISI RINGAN before artwork, chiefly because P08/P17 could be over-read as external or power-related and P35–36 must remain non-personal. CH150 — REVISI RINGAN before artwork, chiefly because P09–10 and P17–20 must remain dream-only, with no verified memory or communication. No story edits are made in this synchronization pass.
