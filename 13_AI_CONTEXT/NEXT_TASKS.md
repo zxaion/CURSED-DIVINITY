@@ -2314,3 +2314,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Reconcile remaining panel-level continuity or staging ambiguities before artwork.
 - [ ] Artwork generation, lettering, rendered QC, archive, chapter completion and publication/release remain separate gates.
 - **Next batch:** CH221–230. CH221 was not found in the inspected 09_EPISODES directory; locate or create the next source only after existing CH221 content is available. Read CH220 as prior context, then inspect the actual next script and one following chapter before continuing. Do not invent a chapter-221 premise.
+
+
+## CH211–220 scene-writing pass — 2027-01-02
+- [x] Expanded all 450 panel beats into drawable scene-level writing across CH211–220.
+- [x] Preserved panel counts and existing dialogue wording.
+- [x] Refreshed exact source SHA references in all ten visual execution lock files.
+- [ ] Run the final reader-facing audit for all ten chapters: six one-sentence story answers with panel evidence, continuity, drawability, repetition, Amaya cadence, three strongest elements, three largest remaining weaknesses and three weakest revised panels.
+- [ ] Check CH210 → CH211 continuity and inspect actual CH221 / one following chapter before asserting the batch handoff; CH221 was not found in the earlier inspected directory.
+- [ ] Keep REVISI BESAR until the final audit supports a lower verdict. Artwork, lettering, rendered QC, archive, chapter completion and publication remain separate gates.
