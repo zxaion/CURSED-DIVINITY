@@ -2302,4 +2302,4 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The inscription shows two repeated marks only; no complete sentence, translation or builder identity. The sheltered court is a local Human Realm ruin; moon-shaped channels are dry and morning sky has no moonlight. Central plinth remains untouched.
 - Akira's right-hand tremor persists; Reina takes his notebook and he carries the map. Medical restrictions remain unresolved. No training, healing, clearance or power activation.
 - CH163 guardians first emerge in CH163 P04. Do not depict, silhouette or foreshadow their exact forms in CH161–162.
-- Amaya has no intercut in CH161–162; last independent action remains CH158. Preserve next independent beat within CH164–166 without revealing location or connecting her to Second Origin.
+- Amaya has no intercut in CH161–162; last independent action remains CH158. CH164–170 scripts currently contain no independent Amaya scene; the 12-chapter gap exceeds the 6–8 chapter pacing target. Restore a meaningful independent decision/consequence by CH166 at the latest; preserve location opacity and do not connect her to the Second Origin.
