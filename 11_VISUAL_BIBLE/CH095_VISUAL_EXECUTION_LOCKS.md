@@ -119,7 +119,8 @@
 9. **Environment and props:** Only source-named index folio, citation, six-path chart, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral archive or medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork. | DOCUMENT TEXT (lettering overlay): "SOLARIUS".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: One surviving line contains the word SOLARIUS. Visible cast: anonymous role only. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Arcane Academy archive reading room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented archive/medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
@@ -299,7 +300,8 @@
 9. **Environment and props:** Only source-named index folio, citation, six-path chart, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral archive or medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork. | DOCUMENT TEXT (lettering overlay): "CLASSIC RADIANCE".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: A second surviving phrase reads CLASSIC RADIANCE. Visible cast: anonymous role only. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Arcane Academy archive reading room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented archive/medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
@@ -539,7 +541,8 @@
 9. **Environment and props:** Only source-named index folio, citation, six-path chart, medical report, restriction sheet, monitor, sensor and bed.
 10. **Lighting and palette:** Neutral archive or medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork. | DOCUMENT TEXT (lettering overlay): "SOLARIUS" / "CLASSIC RADIANCE".
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: Seraphine points to SOLARIUS and CLASSIC RADIANCE without touching the ink. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Arcane Academy medical observation room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented archive/medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
