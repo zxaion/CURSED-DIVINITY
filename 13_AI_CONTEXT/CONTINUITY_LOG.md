@@ -2604,3 +2604,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 ### Boundary verification — 2027-01-02
 - Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
 - Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
+
+## 2027-01-02 — CH211–220 reader-facing story audit
+- Six-question audit completed for all ten chapters. Individual verdicts: CH211–218 REVISI RINGAN; CH219–220 REVISI BESAR. Batch verdict: REVISI BESAR.
+- CH219 P26–31 and P41–45 repeat the limited outer-shelter permission / no-escort outcome. CH220 P41–45 repeats the access limit without a sufficiently distinct forward turn.
+- CH217 P43–45's unidentified figure and CH218 P01's basket-carrying watcher require visual continuity clarification; identity and affiliation remain unknown.
+- Amaya's CH216 P43–45 action follows CH208 by eight chapters, remains location-opaque and costs her the working measurements. Akira's medical restrictions and all separate evidence categories persist.
+- No direct canon conflict found. No master script, dialogue, production approval, character state or power rule changed. Stage 2 restructuring remains pending publisher authorization.
