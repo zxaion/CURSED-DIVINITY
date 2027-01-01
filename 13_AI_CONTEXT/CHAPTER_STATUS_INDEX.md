@@ -427,3 +427,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH163 guardians first appear at P04; CH164 basin displays silent personal scenes with source and selection rule unknown.
 - Amaya has no independent action in this pair; meaningful independent decision/consequence due by CH166 at latest.
 - No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Chapters 165–166 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 165 | The Face of Regret | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
+| 166 | The Unforgiven Memory | Assistant-authored CANON; eight-panel Amaya intercut added under delegated authority | 53 | Complete — 53 × 16 fields | Complete — 53 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter; see CH161_170_STORY_AUDIT.md.
+- Environment continuity: text-only; sanctuary court, western rim, basin, guardian alcoves, outer step and token are spatially locked; Amaya intercut remains deliberately unlocatable.
+- Amaya's independent record preserves three observed beats and leaves the interval blank; no new technique, duration, location or route.
+- No artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
