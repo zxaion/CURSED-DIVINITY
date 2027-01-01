@@ -2402,3 +2402,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH182 black fleck is inert under the stated test and origin-unknown; not linked to attackers or earlier black film/disc fragments. CH176 Dream Eater exit defect remains open.
 - Amaya's CH186 action remains location-opaque; 14-chapter interval from CH172 remains beyond 6–8 chapter target.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## 2027-01-02 — CH183–184 visual / continuity synchronization
+- CH183 (46 panels) and CH184 (46 panels) English-master scripts preserved unchanged.
+- Both audited REVISI RINGAN; six-question audits, three issues and three strengths appended to CH181_190_STORY_AUDIT.md.
+- Added 16-field visual locks: CH183 46 × 16 = 736 fields; CH184 46 × 16 = 736 fields. Added 46-row character visibility matrices for each chapter and shared sanctuary case / residue environment continuity lock.
+- CH183 case shifted less than a handspan; strap angle differs; shallow scrape ends before cabinet base; latch pressure line is not a broken lock. Seal closed, not certified untouched; no one touches latch or opens case.
+- CH183 dark coating crescent, CH182 black fleck, CH179 disc fragments / dried film and prepared reflective film remain distinct samples. Similar sheen does not establish common source.
+- CH184 ordinary humming / table taps produce no effect and do not reproduce prepared three-note resonance / Dream Eater. No TSUKUYOMI output or new power rule.
+- Akira remains medically restricted; right-hand tremor worsens by CH184 P33–35; left forearm injury persists. Katana sheathed; recovered lunar weapon sealed. Reina's ankle strain persists; guardian remains in western alcove.
+- CH176 Dream Eater exit defect remains open. Attacker identity, faction, route and information source remain unknown. Amaya CH186 remains location-opaque; 14-chapter gap from CH172 exceeds target cadence.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
