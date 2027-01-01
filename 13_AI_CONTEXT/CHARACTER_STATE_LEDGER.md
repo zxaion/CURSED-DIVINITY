@@ -719,3 +719,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Astaroth:** Appears in CH152 and states a personal interpretation of the Creator's order and his desire for Amaya's authority. This is his partial account, not objective full history. He does not activate the Stone or demonstrate a new technique.
 - **Eternal Soul Stone / frame:** Stone remains inside the layered support frame and gives no visible response. Marked and offset lines remain incomplete; the shallow frame scratch stops before reaching the Stone. No activation, offering registration, Threshold Opening or manifestation.
 - **Location / objects:** Holding room, repeated-finish passage and Stone chamber are distinct scenes; their physical adjacency and the facility's geographic location remain unknown. Torn cloth stays in Amaya's sleeve; sketch is hidden beneath loose cot bolt. No route is recoverable.
+
+## Chapters 153–154 character-state update — 2027-01-01
+- **Amaya Kurogane:** In CH153, challenges Astaroth's personal account and privately replaces “beyond” with “interface” on her unfinished sketch. “Interface” is her working hypothesis, not a verified Stone term. In CH154, refuses the forced phase-holding assignment, steps forward before guards can touch her while explicitly denying consent, and records the metal band's open inner groove as “not a circle.” She remains captive and under watch; no injury, escape route, destination or current location is established.
+- **Astaroth:** Continues to frame his grievance with the Creator as personal historical interpretation. His statement that the Stone can reach “beyond the Origins” is a claim, not independently verified fact. He postpones the CH154 test until the Stone is ready.
+- **Edmund Kalt:** Challenges Astaroth's account as interpretation and records the exchange; no new memory offering or Stone activation occurs in CH153–154.
+- **Iseult Draven:** Enforces the assignment to measure Amaya's response and positions herself between Amaya and the Stone; no consent from the Bound Witness is established.
+- **Meridia Vask:** Keeps the sealed identity folio away from the Stone and asserts knowledge of its contents; she does not open it or establish consent.
+- **Unnamed guards:** Move closer in CH154 P28; remain anonymous and generic.
+- **Stone / operation:** CH153–154 show no Stone activation, phase-holding, Covenant execution or Threshold Opening. The metal band's inner groove remains open; its function is unknown.
+- **Floor vibration:** Returns in CH153 P45 with the missing beat, then does not return in CH154 P48–49. No causal link to the band, Stone, operation or any person is established.
