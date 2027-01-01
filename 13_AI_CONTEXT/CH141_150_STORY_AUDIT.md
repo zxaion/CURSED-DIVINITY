@@ -102,3 +102,52 @@
 - Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. The separate records remain distinct.
 - CH144 advances Amaya's independent arc after CH137. Her intercut remains unsynchronized and location-opaque.
 - **Per-chapter verdict:** CH143 — REVISI RINGAN before visual production, chiefly because P44 is a summary beat and P27–35 risk abstract repetition. CH144 — REVISI RINGAN before visual production, chiefly because P17–20 risk repeated observation/medical beats and P29 leaves the water recipients unnamed. No story edits are made in this synchronization pass.
+
+
+## Detailed review — Chapters 145–146
+
+### CH145 — The Kingdom That Remembered
+1. **Akira's objective:** Understand what the four surviving fragments say about the removed panel and the unusual broken-circle mark (P18–27).
+2. **Obstruction:** Three of seven recesses are empty, the missing panel left no fastener, and the four fragments have no established order (P05, P15–22).
+3. **Choice and cost:** Akira keeps the group from treating the fragments as a sequence and later asks Aoi to preserve each image separately; the team must withdraw from the unstable terrace without recovering the missing panel (P21–22, P32–46).
+4. **Change:** The group moves from searching for a missing record to accepting that the remaining pieces preserve fragments but cannot restore the missing history (P15–25, P41–46).
+5. **Memorable moment:** Kaito reaches toward the empty recess, stops, and lowers his hand after Reina's warning (P37–40).
+6. **Next-chapter pull:** The four separate fragments must be compared with the lunar records without forcing an order or reading (P43–46).
+
+**Three largest issues to monitor**
+- **P21–25:** The refusal to read the fragments as a sequence and Seraphine's comparison to the archive label are both important, but the scene can become a string of cautions. Keep each action physically distinct: Miko withdraws from sequencing, Seraphine aligns the photograph, and the difference remains visible.
+- **P27–30:** Akira's line “It records a relation that didn't hold” is an inference, not a verified translation. Keep the camera on the gap and his gaze; don't turn it into a new ability clue or a confirmed explanation.
+- **P45:** “Far below, the lower ruins remain buried” is a broad establishing statement, not a new story action. The image should be a restrained geographical confirmation only; do not reveal a lower entrance, chamber or hidden figure.
+
+**Three strengths to preserve**
+- **P05–17:** The seven recesses, four fragments and clean patch establish absence with concrete geometry rather than exposition.
+- **P23–30:** The NULL GENESIS comparison is deliberately limited to one structural feature; Seraphine's correction keeps Akira's hypothesis provisional.
+- **P37–46:** Kaito's stopped hand and the terrace withdrawal make the boundary and practical danger visible without manufacturing a fight.
+
+### CH146 — The Lunar Records
+1. **Akira's objective:** Determine whether the repeated lunar curve explains Amaya's family-line mark and what role the records may describe (P13–19, P33–35).
+2. **Obstruction:** One photograph is rotated, the fragments cannot be arranged by shape, the translation is incomplete, and no clear Stone designation appears (P08–10, P20–27).
+3. **Choice and cost:** Akira keeps the incomplete reading visible while Aoi leaves blank spaces unfilled; the team departs without a full translation or a confirmed map (P33–42).
+4. **Change:** The evidence shifts from a simple lineage comparison toward a possible continuity / passage-holding role, but the mechanism and its relation to the Stone remain unknown (P13–20, P25–35).
+5. **Memorable moment:** Miko turns the photograph face down and says they need the next line (P36–37).
+6. **Next-chapter pull:** The incomplete record requires another line or source before the role can be understood (P37–45).
+
+**Three largest issues to monitor**
+- **P18–20:** “Something that holds a passage steady” is a partial translation and risks sounding like a definitive power explanation. Keep the visual focused on the mark and Miko's uncertainty; do not depict a working gate or a supernatural demonstration.
+- **P28–32:** Kaito's statement that the missing panel may have held the rest is plausible but unverified. His answer “I'm trying not to make the same mistake twice” signals personal restraint without identifying the mistake; do not resolve it prematurely.
+- **P43–45:** The wind and loose fragment create a small physical ending, but the sequence must not imply supernatural response or an encoded message. Aoi's catch should be an ordinary reflex.
+
+**Three strengths to preserve**
+- **P01–10:** The comparison begins with actual orientation and source separation, not a premature theory.
+- **P25–32:** The Stone remains unconfirmed and Kaito's guarded behavior gains a personal edge without a confession.
+- **P36–45:** Miko stops the interpretation, Aoi preserves blanks, and the caught fragment gives the chapter a quiet, drawable ending.
+
+### Shared continuity / production check
+- CH145: 46 sequential narrative panels; CH146: 45 sequential narrative panels. Both meet the 45–70 panel requirement.
+- No script beat or dialogue changed. Visual locks are derivative production specifications; no artwork is generated or approved.
+- Akira remains on the supported transport board; his right hand remains wrapped. No power activation, training, combat clearance or medical clearance.
+- Reina's ankle strain and Kael's drained gauntlet persist. Kaito's copy stays in the shared case.
+- Four fragments, archive-label photograph, lunar rubbing, household index and disposition copy remain separate. The missing panel's content, owner and removal circumstances remain unknown.
+- CH145–146 contain no Amaya intercut; CH144 remains her latest independent action. Her location, captor, route, destination and recipient remain unknown.
+- No Veil clue, statue event, Varkesh manifestation, deeper sealed-chamber breach or realm crossing.
+- **Per-chapter verdict:** CH145 — REVISI RINGAN before visual production, chiefly because P21–30 risks abstract interpretation and P45 is a broad establishing beat. CH146 — REVISI RINGAN before visual production, chiefly because P18–20 risks over-defining an incomplete translation and P28–32 leaves Kaito's withheld mistake unexplained by design. No story edits are made in this synchronization pass.
