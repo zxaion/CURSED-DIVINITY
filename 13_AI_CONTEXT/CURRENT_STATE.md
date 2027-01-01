@@ -2558,3 +2558,10 @@ Last updated: 2027-01-01
 - Akira's medical restrictions persist; Reina ankle strain and Kael drained gauntlet persist.
 - CH193 is Amaya's next independent location-opaque decision, seven chapters after CH186.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
+
+
+## Chapters 193–194 — 2027-01-02 production synchronization
+- CH193 (46 panels) and CH194 (45 panels) audited; both receive REVISI RINGAN. English master scripts remain unchanged.
+- Added 16-field visual execution locks for all 91 panels and script-derived character visibility matrices (46 and 45 rows). Source blob SHAs embedded in the locks.
+- CH193 preserves Amaya's independent refusal and the original/copy distinction; her location remains opaque. CH194 creates a local relocation plan only; the sealed case remains unmoved pending an empty-cradle test.
+- Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
