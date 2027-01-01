@@ -126,7 +126,7 @@ Kaito offers his own flask; Reina accepts it but keeps him in sight.
 Mio studies the channel mouth.
 
 ### Panel 37
-MIo: "He's waiting for the easy exit."
+MIO: "He's waiting for the easy exit."
 
 ### Panel 38
 Shiori marks a narrow side passage on the map.
