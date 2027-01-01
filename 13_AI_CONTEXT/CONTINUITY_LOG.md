@@ -2054,3 +2054,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya's Chapter 081 P51–P54 intercut occurs seven chapters after her Chapter 074 beat: she starts a second copy, stops before reproducing a covered section, and keeps the incomplete copy separate from the original. Chapter 086 revisits the original; her line is self-directed. No additional speaker, location, recipient, route, destination or identity clue appears.
 - Nao's location/condition remain unknown. The east-wing support fault is not attributed to sabotage or supernatural action.
 - The copied-key audit, Kanda's claim, the sealed-hall access failure and the structural fault remain separate evidence threads.
+
+## 2027-01-01 — Chapters 083–091 visual execution repair
+- Rebuilt the existing nine 16-field visual-lock documents rather than changing the written story. Corrected panel IDs, scene locations, composition/blocking, visible recurring cast, anonymous visible roles, exact dialogue/SFX, image prompts and continuity handoffs.
+- Corrected the 405-row character visibility matrix to separate recurring cast from generic visible roles and off-panel speakers. Chapter 084 P32–P33 contain voice-only speakers; no student or marshal is shown.
+- Corrected the Chapter 086 voice-card mismatch. Amaya's P44 line is self-directed; no unseen voice or additional identity clue is present.
+- Reverified all 405 panels and locks, 6,480 fields, sequential order, exact source SHA, dialogue/SFX transcription and approved character-sheet path consistency.
+- Written scripts and canon state remain unchanged. Artwork, lettering, final visual QC, archival and release approval remain separate gates.
