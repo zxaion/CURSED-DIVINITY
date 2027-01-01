@@ -50,10 +50,7 @@
 - **Humor:** Situational only; no jokes that trivialize the danger.
 - **Never says:** Precise institutional jargon unless they are repeating a visible announcement.
 
-## Unseen voice in Chapter 086
-- **Sentence length:** One brief, pointed sentence.
-- **Evasion:** No additional explanation.
-- **Anger:** Not established.
-- **Humor:** Not established.
-- **Never says:** A name, title, faction, location, or identifying clue.
-- **Scope:** The speaker says only, “You sent less than they asked for.” Identity, role, location and relationship to Amaya remain OPEN. Do not connect this voice to Veil or any named character.
+## Chapter 086 — Amaya's self-directed line
+- No unseen or off-panel speaker appears in the chapter's Amaya intercut.
+- Amaya's line, “I sent what I could stand behind,” is self-directed; do not assign it to another character or create an additional voice.
+- Her location, interlocutor, recipient and destination remain unidentified; the scene must not create an identity clue.
