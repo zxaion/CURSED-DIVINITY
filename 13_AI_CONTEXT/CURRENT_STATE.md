@@ -2708,3 +2708,11 @@ Last updated: 2027-01-01
 - Replaced 59 generic prop fallbacks with a continuity-specific instruction not to introduce new objects and to retain established props.
 - Corrected three CH212 loose-ceiling-stone references. Verified 45 panels / 720 fields per chapter and matching source hashes.
 - No master script or dialogue changed. Further full visual-lock QA remains open; CH211–220 stays REVISI BESAR.
+
+## 2027-01-02 — CH211–220 full visual-lock text QA
+- Completed a structured source-to-lock QA pass across all 450 panels in CH211–220.
+- Reconciled all 450 identity / reference fields and all 450 image-prompt visibility lines to explicit source staging; corrected the 450-row character visibility matrix (396 rows changed).
+- Refined all 450 expression / performance fields, 285 camera / POV fields and all 450 continuity handoffs. Replaced 236 generic prop fallbacks in CH213–220; CH211–212 retain continuity-aware no-new-prop wording for 59 fallback fields.
+- Verified 45 panels / 720 fields per chapter, 45 action fields and 45 motion fields per chapter, and current source SHA match for all ten locks.
+- No master episode script, dialogue, production approval or canon event changed. This is text-level visual specification QA, not generated-art or rendered QC.
+- Story verdict remains REVISI BESAR; final six-question reader audit and chapter-level weakest-panel review remain open.
