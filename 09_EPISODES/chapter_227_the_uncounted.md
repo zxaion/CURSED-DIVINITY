@@ -154,13 +154,13 @@ The resident says only when the well cover needed attention.
 ### Panel 49
 Akira steps aside as the resident passes. He does not try to restart the conversation.
 
-### Panel 43
+### Panel 50
 Shiori looks at the ledger copy. The blank line remains unresolved.
 
-### Panel 44
+### Panel 51
 Aoi places the two ledger copies side by side. Their blank lines align, but the surrounding entries do not.
 
-### Panel 45
+### Panel 52
 Aoi closes the sleeve around her notes. She has a discrepancy, not a missing-person report.
 
 ## End-state
