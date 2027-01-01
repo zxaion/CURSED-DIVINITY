@@ -2832,7 +2832,7 @@ Last updated: 2027-01-01
 
 
 ## Saga IV checkpoint — Chapters 281–290 (2027-01-02)
-- CH281–290 are scene-level English-master scripts with varied sequential panel counts: 51, 54, 62, 56, 53, 57, 57, 52, 62 and 54 (554 total; all at least 50 and variable).
+- CH281–290 are scene-level English-master scripts with varied sequential panel counts: 55, 54, 58, 56, 53, 57, 57, 52, 62 and 54 (558 total; all at least 50 and variable).
 - CH281 the natural Threshold Window begins narrowing. Amaya independently records a changing pulse interval in an unidentified room, eight chapters after CH273; she conceals the note with her original. The old temporary anchor signature is no longer stable; the portable frame's flexed brace cannot replace it.
 - CH282 the party chooses the safer, evidence-poor return route over the unverified second custody path. CH283 Tarin permits the party to carry only the fact that a witness spoke, not their name or testimony.
 - CH284 Reina Kurose refuses the echo broker's copy as payment for her old debt, fulfills her personal promise and delays departure to tell Tarin directly. The old debt remains unsettled.
