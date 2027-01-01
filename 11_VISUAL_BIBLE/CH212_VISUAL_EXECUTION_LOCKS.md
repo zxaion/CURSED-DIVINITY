@@ -1,6 +1,6 @@
 # CHAPTER 212 — The Narrow Shelter — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_212_the_narrow_shelter.md` (blob `e7306da136dad34072dd75f5da164ac078db82e2`)  
+**Source:** `09_EPISODES/chapter_212_the_narrow_shelter.md` (blob `76840a9c7baf776c99853e59838af0375d15e56f`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
