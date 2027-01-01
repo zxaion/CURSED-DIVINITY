@@ -23,7 +23,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: A lone watcher stands ahead on the ridge, holding a narrow staff with a worn grip. The watcher remains at a distance and does not block the path. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** A lone watcher stands ahead on the ridge, holding a narrow staff with a worn grip. The watcher remains at a distance and does not block the path.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** worn staff; no invented signs, symbols or equipment.
@@ -59,7 +59,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher points the staff toward two scars cut into the stone shelf. The gesture is deliberate, but the watcher gives no spoken explanation.
 8. **Expression / performance:** Eyes follow the indicated object or direction; expression held and deliberate, with no theatrical emphasis.
 9. **Environment / props:** stone shelf, staff; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -131,7 +131,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher taps the older scar with the staff tip, then taps the newer one. The two taps are separated by a short pause.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -149,7 +149,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi looks from the crossing scars to the watcher. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi looks from the crossing scars to the watcher.
 8. **Expression / performance:** Show the eye-line shift named in the beat; keep the mouth relaxed and let the turn carry the reaction.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -167,7 +167,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The watcher raises two fingers and holds them there. The gesture does not identify a cause or a count of crossings.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -221,7 +221,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher gives one slow nod. The gesture confirms reuse, not how often or by whom.
 8. **Expression / performance:** A restrained single nod; keep the gaze on the person being acknowledged and avoid a broad smile.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -239,7 +239,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher turns the staff toward the anchor frame, then shakes their head. The warning is directed at the frame's use here.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -275,7 +275,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The group leaves the scarred shelf untouched. Kael keeps the frame back from the cut stone.
 8. **Expression / performance:** Held, cautious attention toward the stated object; restrained posture and no invented emotional display.
 9. **Environment / props:** scarred shelf, frame, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -293,7 +293,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Shiori opens Seraphine's notes to the section on threshold scars. A line warns that a scar cannot establish a safe crossing window.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** notes, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -329,7 +329,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The reading fluctuates below the marked threshold. Aoi waits for it to settle, but it does not rise.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -365,7 +365,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher points farther along the ridge, toward a stretch of intact ground. The gesture indicates direction only.
 8. **Expression / performance:** Eyes follow the indicated object or direction; expression held and deliberate, with no theatrical emphasis.
 9. **Environment / props:** ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -383,7 +383,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher remains where they are. No invitation, escort or assurance of a safe passage follows. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The watcher remains where they are. No invitation, escort or assurance of a safe passage follows.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -401,7 +401,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks along the ridge, then back at the watcher. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks along the ridge, then back at the watcher.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -419,7 +419,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives no answer. Their staff remains angled toward the intact ground. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher gives no answer. Their staff remains angled toward the intact ground.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -473,7 +473,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher places a small stone beside the older scar. The stone is set down gently and does not touch the cut.
 8. **Expression / performance:** Concentrated task focus: eyes track the exact object or mark being handled; keep the jaw and mouth natural, without adding an emotion.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -563,7 +563,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher turns one palm upward, then slowly closes it. The gesture offers no measurable duration.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -599,7 +599,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The gauge remains low. Aoi keeps it in view while the group prepares to withdraw. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The gauge remains low. Aoi keeps it in view while the group prepares to withdraw.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
@@ -617,7 +617,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks toward the watcher. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks toward the watcher.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -635,7 +635,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher points along the ridge again but stays beside the scarred shelf. They do not join the group.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** scarred shelf, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -653,7 +653,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael watches the watcher remain in place. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael watches the watcher remain in place.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, with a small mouth shape for the line and no posed expression.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -671,7 +671,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher taps the staff twice against intact stone. The taps are spaced evenly. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher taps the staff twice against intact stone. The taps are spaced evenly.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** worn staff, boundary stone; no invented signs, symbols or equipment.
@@ -689,7 +689,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Keep the staff tip and intact stone in the foreground; in the background, show the four-person group registering the faint vibration with small, restrained shifts in posture. The scarred shelf remains unchanged and no threshold opens.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. The watcher remains anonymous and unnamed; show no identifying details.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi; watcher (anonymous) — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** A faint vibration travels through the stone beneath the staff. The group feels it but sees no change in the shelf.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** scarred shelf, staff, stone, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -743,7 +743,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The group withdraws along the intact ridge. Kael keeps the frame clear of the scarred shelf.
 8. **Expression / performance:** Held, cautious attention toward the stated object; restrained posture and no invented emotional display.
 9. **Environment / props:** scarred shelf, frame, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -761,7 +761,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher stays beside the two scars and does not follow. Their staff remains planted on the intact side.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** staff; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -815,7 +815,7 @@
 3. **Location / time:** Abyss ridge, scarred threshold shelf. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Wide rear three-quarter view of Akira, Kael, Shiori and Aoi continuing along the intact ridge in the indicated direction. Keep the watcher behind beside the scarred shelf, not accompanying them; the route ahead remains unverified.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`. The watcher remains anonymous and unnamed.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi; watcher (anonymous) — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The party continues along the ridge in the direction indicated, without an escort or a confirmed safe route.
 8. **Expression / performance:** Use the source action to set the eye-line and facial tension; keep the performance restrained and avoid adding an emotion not shown by the beat.
 9. **Environment / props:** scarred shelf, ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
