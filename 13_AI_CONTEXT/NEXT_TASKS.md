@@ -1761,3 +1761,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 6. Keep Amaya's original drawing concealed; Chapter 086 adds no new speaker or identity clue. Her next independent decision is due within the next 6–8 chapters.
 7. Keep Nao Fujita's location and condition unknown until an actual scene establishes them. Do not connect her absence to Kanda or the structural fault without evidence.
 8. Create and verify the next batch's exact character visibility matrix and 16-field locks before visual generation.
+
+## Chapters 083–091 visual repair closeout — 2027-01-01
+- [x] Rebuild all 405 panel-specific 16-field visual locks; correct location contamination and generic blocking.
+- [x] Restore exact script dialogue, display text and SFX in Field 12; verify full panel IDs and source SHAs.
+- [x] Separate recurring cast, anonymous visible roles and off-panel speakers in the 405-row matrix.
+- [x] Correct Chapter 086 voice-card contradiction; Amaya's line is self-directed.
+- [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
+
+**Next working batch:** Chapters 092–100. Chapter 092 onward is not currently present as active script files; develop sequentially from the roadmap and Chapter 091 end-state. Preserve the one-off Radiant Edge event, Akira's injury/NULL TRACE costs, and the next Amaya agency beat due within 6–8 chapters.
