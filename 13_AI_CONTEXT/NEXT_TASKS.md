@@ -2120,3 +2120,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] **CH176 narrative repair required:** P33–37 end the Dream Eater without visibly satisfying both established collapse conditions (resonance interruption and removal/disablement of the last viable reflective anchor). P34 cuts the hum; P36 shows the basin cover on the ground. Do not mark CH176 SIAP PANEL or final visual-ready until the written beat is repaired or explicitly reconciled. Do not invent a new technique, actor or cause.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH177–178. Preserve the unresolved CH176 exit-mechanic issue, Akira's medical restrictions, the incomplete childhood nickname, and the fact that Amaya's false image is not agency. No independent Amaya action occurs in CH173–179; a meaningful location-opaque decision with a concrete consequence remains due by CH180 at latest. CH178 does not mention Amaya; CH180's mention only preserves the missing sound and does not count as independent agency.
+
+
+## Next visual-spec pair — CH179–180 (2027-01-02)
+- Audit CH179–180 against current canon, approvals, ledger and continuity before creating visual locks.
+- Read CH178 as previous context and CH181 as next context; verify active source SHAs and exact character references.
+- Preserve CH179's transient violet iris ring as a brief observation only; no stable eye-color change or combat clearance. Preserve CH180's first TSUKUYOMI manifestation as one nearby false-continuity perception, brief and unstable, with visible cost; no memory restoration, mind-reading, soul manipulation, domain or broad illusion immunity.
+- Akira remains medically restricted. His katana stays sheathed; recovered blade stays sealed and unlinked.
+- **Priority story issue:** Amaya has no independent action in CH177–180. CH172 P47–50 remains her last meaningful decision. A new location-opaque decision with a concrete consequence is overdue. Do not treat Akira's memory of her as agency or invent location, captor, route, destination or recipient. Do not alter any approved master without the required authorization; log a proposed continuity repair if needed.
+- Preserve unresolved CH176 P33–37 Dream Eater exit mechanic; do not assign a cause or actor.
+- Verify existing lock/matrix files before creating. No artwork or publication approval implied.
