@@ -197,3 +197,57 @@
 - Avelune does not appear in CH175–176. Her faction remains OPEN; no new appearance or faction clue is added.
 - No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
 - **Production status:** CH175 visual spec is script-aligned with minor staging cautions. CH176 visual spec is provisional pending narrative repair of P33–37 exit mechanics. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication approval is implied.
+
+
+## Verified pair audit — Chapters 177–178 (2027-01-02)
+
+### CH177 — The Moon Awakens
+**Verdict: REVISI BESAR.** The chapter provides a clear first involuntary lunar response, but spends too long on repeated observation and measurement without a strong personal decision or a sufficiently concrete immediate stake.
+
+1. Akira wants to understand why the silver reflection follows the sanctuary seam and whether the response is connected to the broken circle (P07–18, P27–35).
+2. His unresolved injury and tremor limit movement, while the channel response is unstable and the gauge cannot settle (P12–16, P23–25).
+3. He tries to lift his hand, then stops when the reflection fades and his tremor worsens; the cost is a visibly less stable right hand without gaining control or an explanation (P23–28).
+4. The response advances from a seam-following reflection to a one-heartbeat fill of the dark segment and a reordered three-note hum, then disappears; Akira still cannot summon it (P08–11, P33–47).
+5. The three-note hum arriving in the wrong order gives the lunar response its most distinctive sensory beat (P33–38).
+6. The involuntary response and unresolved channel pattern invite the next chapter to test whether the effect can occur without another memory or deliberate action (P41–47).
+
+**Three largest issues / production fixes**
+- **P12–16, P27–30:** Gauge, katana tick, broken-circle reading and survey comparison accumulate as successive observations. **Impact:** the middle risks feeling like a repeated investigation beat rather than a scene with rising pressure. **Fix:** preserve the script as written for now; in any authorized narrative pass, compress repeated confirmation and make the practical consequence of the dark segment clearer without inventing a mechanism.
+- **P23–28:** Akira attempts to lift his hand and the tremor worsens, but the exact physical limit is not visually anchored. **Impact:** the cost may read as a generic reaction rather than a persistent injury constraint. **Fix:** show the existing right-hand tremor and his immediate stop; do not add pain diagnosis or recovery.
+- **P39–47:** “one involuntary response” and “no one calls it a transformation” repeat the same status information. **Impact:** the final movement loses momentum. **Fix:** keep the visual ending on the fading response and Akira's inability to summon it; do not add a new power explanation.
+
+**Three strengths to preserve**
+- P08–11: the reflection follows the stone seam rather than Akira's fingers, giving the phenomenon a specific visual rule.
+- P23–28: Akira's attempt fails and worsens his tremor; no sudden competence or power control.
+- P33–38: the wrong-order three-note hum and one-heartbeat channel fill are memorable, bounded events.
+
+### CH178 — The Lunar Awakening
+**Verdict: REVISI RINGAN.** Akira makes a personal choice not to pursue another memory, and the involuntary response respects that boundary; the observation sequence still repeats some of CH177's beats.
+
+1. Akira wants to avoid another memory-driven test and understand whether the silver line can appear without chasing it (P18–21, P22–32).
+2. The response remains involuntary and attention-dependent, while his injuries and the team's uncertainty prevent a safe repeat (P22–30, P37–41).
+3. He says he does not want another memory and releases the stone when Reina tells him to let go; the cost is leaving the response unexplained and accepting that he cannot control it (P18–21, P29–32, P43–45).
+4. The line appears, vanishes under direct gaze, returns at the edge of vision and disappears when he releases the step; the team leaves the court undisturbed (P22–45).
+5. “I don't want another memory” followed by Seraphine closing the notebook makes the emotional boundary concrete (P18–21).
+6. The unstable response remains unresolved, while CH179's transient violet eye change is the next visible development (P22–45; CH179 P22–27).
+
+**Three largest issues / production fixes**
+- **P03–12:** Gauge check and survey-copy inspection repeat the previous chapter's measurement rhythm. **Impact:** the opening is procedural before Akira's personal stake appears. **Fix:** preserve exact master for now; if a future authorized revision occurs, let the opening carry one new practical consequence rather than another neutral confirmation.
+- **P22–32:** The silver line's appear / disappear / return / disappear cycle is clear but visually repetitive. **Impact:** readers may mistake repeated observation for controlled testing. **Fix:** differentiate peripheral sight from direct gaze and show Akira releasing the stone as a physical stop; no intentional activation.
+- **P36–45:** Time notation, classification, case movement, failed repeat and final statement stack multiple confirmations. **Impact:** the chapter over-explains that the response is unstable. **Fix:** preserve one definitive observation and end on the group's restraint; no stable form or control.
+
+**Three strengths to preserve**
+- P18–21: Akira's refusal to pursue another memory is a character decision, not exposition alone.
+- P22–32: the line's attention-dependent appearance has a readable visual condition and a clear stop action.
+- P38–45: the weapon remains unlinked, Akira refuses to overclaim control, and the court is left undisturbed.
+
+### Cross-chapter continuity / production checks
+- CH177 has 47 panels; CH178 has 45. Both remain within the 45–70 target. Their English-master scripts are unchanged in this production pass.
+- Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. CH177 P25 worsens the visible tremor; no diagnosis, healing, clearance, training, combat or deliberate power activation.
+- The silver response is involuntary and localized to the sanctuary channels / Akira's peripheral perception. It is not a stable transformation, aura, beam, memory recovery or controlled ability.
+- Akira's own katana remains sheathed; recovered blade remains sealed. No weapon link or activation.
+- Reina's ankle strain persists; she stops testing it when it hurts. Guardian remains in the western alcove; CH177 head turn is not emergence.
+- **Amaya arc:** no independent Amaya action occurs in CH177–178. CH179 and CH180 also contain no independent Amaya action; their references concern Akira's memory and do not count as her agency. The next meaningful, location-opaque Amaya decision with a concrete consequence is overdue and must be treated as a priority in the next story-authoring pass. Do not invent a location, captor, route, destination or recipient.
+- **Dream Eater exception:** CH176 P33–37 remains unresolved. CH177–178 do not satisfy or explain the missing reflective-anchor disablement; no actor or cause is assigned.
+- No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
+- **Production status:** CH177 and CH178 visual locks and matrices are script-derived production specs. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication approval is implied.
