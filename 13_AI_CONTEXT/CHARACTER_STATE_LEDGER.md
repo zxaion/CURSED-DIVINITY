@@ -759,3 +759,15 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Miko:** Stops teasing when Akira describes the missing cadence; no new knowledge or ability.
 - **Anomalies:** CH159's missing vocal cadence and CH160's soul-response discontinuity are separate observations. No causal link, shared source, Amaya connection, Stone connection, lunar-relic connection or NULL GENESIS connection is established.
 - **Location / objects:** Both chapters use the team's temporary Human Realm staging point. Custody extract, personal notebook, separate memory-gap page, measuring thread, two secured readings, equipment case and route map remain distinct. No named facility or new route is established.
+
+
+## Chapters 161–162 character-state update — 2027-01-02
+- **Akira Kurogane:** In CH161 compares the second lunar survey curve with the damaged SOLARIUS accession; broad symmetry is observed but inscriptions differ. He refuses to lift the cracked plate before Shiori maps it. In CH162 pauses before the sanctuary arch; right hand trembles around the notebook, which Reina takes. Akira carries the map. Left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. No training, combat, healing, medical clearance, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- **Shiori Amane:** Pins and compares survey sheets, marks the slope newly exposed rather than newly formed, maps the cracked plate without lifting it, and identifies the second curve as a possible direction only. In CH162 measures the arch/wall and identifies a likely sanctuary structure without confirming builders or function.
+- **Miko:** Counts the seven recesses, brushes only loose dust, and recognizes a family of two repeated marks without reading a full sentence. No translation or builder identity.
+- **Aoi Akane:** Photographs the worn symbol with a scale marker and records partial readings as uncertain. No provenance or meaning is established.
+- **Kael Veyron:** Tests the groove with folded cloth and checks the far side of the arch; no gauntlet output or equipment repair.
+- **Reina Ashford:** Finds the worn path, braces the survey board, takes Akira's notebook when his hand trembles and remains practically attentive. Existing ankle strain remains unresolved.
+- **Seraphine Noctis:** Gauge shifts once and settles; she calls this residual activity only. No active passage, stable threshold, realm boundary or confirmed occupancy.
+- **Site / objects:** CH161 newly exposed lunar ruin on sloped ledge; CH162 local Human Realm sanctuary ruin. Survey sheet, old sketch, damaged SOLARIUS accession, mineral-dust line, groove, folded cloth and cracked plate remain distinct. CH162 seven-recess wall, low arch, dry moon-shaped channels and empty central plinth remain fixed; plinth untouched. No guardian emerges until CH163 P04.
+- **Second Origin:** Remains a survey possibility, not a confirmed lineage, route, transformation or power. No TSUKUYOMI awakening or new ability.
