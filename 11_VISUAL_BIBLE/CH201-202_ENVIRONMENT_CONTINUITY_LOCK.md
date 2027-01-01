@@ -4,7 +4,7 @@
 
 ## Sanctuary inner court
 - Both chapters continue in the established sanctuary inner court after CH200. Preserve the court table, chair, alcove, court marker and arch relationships from the prior environment lock.
-- No verified approved image reference for the sanctuary court was identified in the current repository. Use TEXT-LOCK ONLY; do not substitute any statue or statue-place reference images.
+- No verified approved sanctuary-court image reference was identified in the inspected environment folders. Use TEXT-LOCK ONLY; do not substitute any statue or statue-place reference images.
 - The lunar case remains level on the padded cradle in the inner alcove. Outer seal closed and unchanged; inner latch fractionally raised. No movement, opening, click, Stone activation or cause inferred.
 - No statue, guardian, portal, realm crossing or special-character event appears.
 
