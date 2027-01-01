@@ -72,7 +72,7 @@ Akira glances at his secured forearm.
 **AKIRA:** What did this meeting change?
 
 ### Panel 21
-**YUTO:** It stops the academy from pretending the chart has an answer.
+**YUTO:** It keeps us from assigning you a path we can't support.
 
 ### Panel 22
 The physician places the medical report beside the citation.
