@@ -2504,3 +2504,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Threshold closes at CH204 P38. Four travelers are separated within a limited arrival zone: Akira on rough black stone, Shiori several paces away, Kael beyond a low ridge, Aoi near a broken marker. No one vanishes; no return route or time displacement.
 - Akira remains medically restricted and noncombat-only; right-hand tremor worsens at P39. Reina ankle strain and Kael drained gauntlet persist. Case remains sealed in sanctuary.
 - No approved Aoi/Shiori sheets or matching environment images were found in inspected folders; use TEXT-LOCK ONLY. CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
+
+
+## CH205–206 continuity lock — 2027-01-02
+- CH205 inherits CH204's limited Abyss arrival zone: rough black stone, low ridge, broken arch, no visible threshold, no established return route. Group regroups gradually; Akira takes Kael's forearm with left hand at P39 and moves with him to ridge marker at P40.
+- CH205 haze remains local environmental observation. Route line appears doubled only in the view through haze; original paper remains unchanged at P10–11. Kael's delayed finger movement resolves on second attempt; Akira's ridge-edge visual loss is brief and resolves after blinking. No power or cause inferred.
+- Akira stops reaching when tremor increases; left hand accepts Kael's forearm. Right-hand tremor / left forearm injury / visual strain persist; medical restriction remains.
+- CH206 copied registry notes and physical relay groove are distinct. Similar cadence is not personal signature. Groove's current function unverified; no calibrated instrument. Air pulse and needle movement are observations only; needle returns to anchor frame.
+- Two scratches under dust have unknown age / maker. Second groove ends at broken stone lip; Shiori marks it an unverified route. Group chooses marked route only as far as next safe ridge.
+- CH207 narrow route marker / relay photograph remain distinct from CH206 relay groove / registry cadence. No personal mark, faction, destination or Amaya connection.
+- Kael's gauntlet remains drained. Aoi / Shiori approved sheets and Abyss environment image not verified in inspected assets; use TEXT-LOCK ONLY.
+- No Amaya intercut, new identity, Veil clue, statue event, portal, return route, new power, combat or case transfer.
