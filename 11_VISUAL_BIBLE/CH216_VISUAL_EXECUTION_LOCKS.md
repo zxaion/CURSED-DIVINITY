@@ -43,7 +43,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The lower brace is visibly bent inward. Its edge no longer sits flush with the frame. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The lower brace is visibly bent inward. Its edge no longer sits flush with the frame.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael grips the frame at its solid upper rail and tests the brace with light pressure. He does not try to straighten it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael grips the frame at its solid upper rail and tests the brace with light pressure. He does not try to straighten it.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -169,7 +169,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand trembles against his knee. He pauses between items and keeps the list steady with his left hand. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His right hand trembles against his knee. He pauses between items and keeps the list steady with his left hand.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: His right hand trembles against his knee. He pauses between items and keeps the list steady with his left hand.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks two spare stakes as nonessential on the load list. She leaves the anchor pin's line unchanged. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori marks two spare stakes as nonessential on the load list. She leaves the anchor pin's line unchanged.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori marks two spare stakes as nonessential on the load list. She leaves the anchor pin's line unchanged.
@@ -367,7 +367,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The tripod leans to one side. Its cracked clamp cannot hold the joint in place. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The tripod leans to one side. Its cracked clamp cannot hold the joint in place.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** damaged tripod/clamp; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The tripod leans to one side. Its cracked clamp cannot hold the joint in place.
@@ -403,7 +403,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi ties the damaged tripod pieces together with a short length of cord. She keeps the bundle separate from the supplies. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi ties the damaged tripod pieces together with a short length of cord. She keeps the bundle separate from the supplies.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi ties the damaged tripod pieces together with a short length of cord. She keeps the bundle separate from the supplies.
@@ -475,7 +475,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The brace remains bent. When Kael eases his hold, the frame's slight flex is still visible. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The brace remains bent. When Kael eases his hold, the frame's slight flex is still visible.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -511,7 +511,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira changes the load list with his left hand. He keeps the paper supported against his knee. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Akira changes the load list with his left hand. He keeps the paper supported against his knee.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** paper; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira changes the load list with his left hand. He keeps the paper supported against his knee.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand trembles more sharply while he writes. The pen line breaks across the item he is recording. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** His right hand trembles more sharply while he writes. The pen line breaks across the item he is recording.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: His right hand trembles more sharply while he writes. The pen line breaks across the item he is recording.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael removes the cracked clamp from the tripod joint. He keeps the broken piece away from the frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael removes the cracked clamp from the tripod joint. He keeps the broken piece away from the frame.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael removes the cracked clamp from the tripod joint. He keeps the broken piece away from the frame.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The anchor frame remains flexed without the tripod attached. Its lower brace is still bent. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The anchor frame remains flexed without the tripod attached. Its lower brace is still bent.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -637,7 +637,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The lighter cargo may help the frame's stability at the next threshold. Shiori marks it as a possible improvement, not a guarantee. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The lighter cargo may help the frame's stability at the next threshold. Shiori marks it as a possible improvement, not a guarantee.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -655,7 +655,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She leaves the passage status blank. The notes do not certify that the frame can cross. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She leaves the passage status blank. The notes do not certify that the frame can cross.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** frame, notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: She leaves the passage status blank. The notes do not certify that the frame can cross.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Medium-wide group composition: Akira, Shiori, Kael and Aoi gather the lighter portable frame, route map and sealed evidence for departure. Keep the discarded tripod clearly separated on the ground behind them. Do not assign an unestablished individual carrying role; show coordinated shared handling.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The next marker remains visible farther along the ridge. The group has not reached it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The next marker remains visible farther along the ridge. The group has not reached it.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -799,7 +799,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: She drops the pieces into separate water cups. The ink loosens and her handwritten measurements become unreadable; the concealed original stays out of sight. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She drops the pieces into separate water cups. The ink loosens and her handwritten measurements become unreadable; the concealed original stays out of sight.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
