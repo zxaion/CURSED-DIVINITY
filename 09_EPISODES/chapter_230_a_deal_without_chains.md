@@ -169,13 +169,13 @@ The broker reads the condition and initials the margin.
 ### Panel 54
 Before they leave, the clerk places a blank notice board over the empty frame. No route is written on it.
 
-### Panel 43
+### Panel 55
 The broker looks at the signed page in his hand. He does not answer.
 
-### Panel 44
+### Panel 56
 Aoi checks both signatures against the spoken terms. Neither copy contains a penalty for withdrawing before the consultation.
 
-### Panel 45
+### Panel 57
 From the covered lane, someone removes a public route notice and leaves the board bare.
 
 ## End-state
