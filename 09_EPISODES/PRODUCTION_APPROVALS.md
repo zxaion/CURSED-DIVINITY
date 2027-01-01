@@ -299,3 +299,10 @@
 - **Visual specification:** Added 16-field visual locks for all 94 panels, exact source script blob SHAs, 46- and 48-row character visibility matrices, and a shared text-only environment continuity lock.
 - **Continuity:** CH155 ordinary Nullification suspends one ward condition along one line for eight heartbeats; Edmund's chosen mentor memory is inaccessible and distinct from CH157's Threefold Offering Memory component. CH156's copied spacing omits the marginal mark; the mark only resembles pendant notation.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+## Chapters 157–158 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH157 has 49 panels and CH158 has 45 (94 total).
+- **Audit verdict:** CH157 — REVISI RINGAN; CH158 — REVISI RINGAN before artwork. Findings are recorded in 13_AI_CONTEXT/CH151_160_STORY_AUDIT.md.
+- **Visual specification:** Added 16-field visual locks for all 94 panels, exact source script blob SHAs, 49- and 45-row character visibility matrices, and a shared text-only environment continuity lock.
+- **Continuity:** Threefold Offering components remain separate; identity reference is not consent; the Bound Witness remains resistant and bound; Amaya's intervention targets only the threshold boundary phase and stalls progression before Threshold Opening. No manifestation or release.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
