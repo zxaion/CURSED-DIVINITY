@@ -1,6 +1,6 @@
 # CH121 VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_121_the_soul_archive.md` — SHA `3b918d8c7c3d482f04b952153db17e76d6d75634`
+**Source:** `09_EPISODES/chapter_121_the_soul_archive.md` — SHA `10534d3f911987eb795b05faba5fb1a6cc673c5d`
 **Coverage:** 45 panels × 16 fields = 720 fields.
 **Style:** Japanese manga visual language; vertical Webtoon; full color and strong lineart.
 **Environment:** TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.

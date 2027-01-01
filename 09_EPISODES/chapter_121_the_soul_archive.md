@@ -4,7 +4,7 @@
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
 **Narrative panel count:** 45  
-**Primary focus:** The group reads the inhabitants' archive under the keeper's custodial terms and discovers that one displaced name tile belongs to a child listed as a witness, not a test subject.
+**Primary focus:** The group reads the inhabitants' archive under the keeper's custodial terms and finds a child listed as a witness, while the restored name tile remains unreadable.
 
 ## Continuity
 - The group remains in the Human Realm, inside and around the lower drainage ruins in Kurobane Forest. No realm crossing occurs.
