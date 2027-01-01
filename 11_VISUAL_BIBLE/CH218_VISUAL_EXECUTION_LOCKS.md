@@ -1,6 +1,6 @@
 # CHAPTER 218 — The Anchor's Debt — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_218_the_anchors_debt.md` (blob `1085908663d9d5f6e64efc2e12a9b436cf79605a`)  
+**Source:** `09_EPISODES/chapter_218_the_anchors_debt.md` (blob `cc9d7399d9a6b2990cda0273711244cc2e7bedc6`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
