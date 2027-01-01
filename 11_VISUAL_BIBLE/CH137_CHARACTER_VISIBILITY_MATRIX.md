@@ -26,13 +26,13 @@
 | P20 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P21 | Kael | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P22 | Seraphine | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png | Candidate only; verify actual crop; do not add off-panel mentions. |
-| P23 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
-| P24 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
+| P23 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Candidate only; verify actual crop; do not add off-panel mentions. |
+| P24 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P25 | Object / environment crop | NONE | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P26 | Object / environment crop | NONE | Candidate only; verify actual crop; do not add off-panel mentions. |
-| P27 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
+| P27 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P28 | Object / environment crop | NONE | Candidate only; verify actual crop; do not add off-panel mentions. |
-| P29 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
+| P29 | Amaya | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P30 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P31 | Reina | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P32 | Kael | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png | Candidate only; verify actual crop; do not add off-panel mentions. |
@@ -49,4 +49,4 @@
 | P43 | Object / environment crop | NONE | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P44 | Object / environment crop | NONE | Candidate only; verify actual crop; do not add off-panel mentions. |
 | P45 | Daichi | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_03/Daichi Shindou.png | Candidate only; verify actual crop; do not add off-panel mentions. |
-| P46 | Akira, Amaya, Shiori | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png<br>11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya Kurogane sheet.png<br>New character/Shiori Amane.png | Candidate only; verify actual crop; do not add off-panel mentions. |
+| P46 | Akira, Amaya, Shiori | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png<br>11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png<br>New character/Shiori Amane.png | Candidate only; verify actual crop; do not add off-panel mentions. |
