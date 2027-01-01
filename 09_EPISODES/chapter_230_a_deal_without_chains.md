@@ -137,7 +137,7 @@ Akira says, "At least this one has an exit."
 The broker looks at the signed page in his hand. He does not answer.
 
 ### Panel 44
-The group holds position while the resident finishes the task. No one claims the missing information or extends the agreement beyond its written terms.
+Aoi checks both signatures against the spoken terms. Neither copy contains a penalty for withdrawing before the consultation.
 
 ### Panel 45
 From the covered lane, someone removes a public route notice and leaves the board bare.
