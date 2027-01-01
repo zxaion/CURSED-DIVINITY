@@ -643,3 +643,9 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Aoi / Shiori have no matching sheets in inspected BATCH_01–08 folders; they remain TEXT-LOCK ONLY. Watchers / residents are anonymous. Do not infer faction or identity.
 - Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate pending gates.
 - CH221 script was not found in the inspected 09_EPISODES directory; no downstream story continuity is assumed.
+
+
+### CH211–220 — QA clarification (2027-01-02)
+- Approved Batch 09 character sheets are present for Aoi Akane (`New character/Akane aoi.png`) and Shiori Amane (`New character/Shiori Amane.png`); earlier TEXT-LOCK ONLY notes based on BATCH_01–08-only inspection are superseded.
+- All ten lock files' embedded source blob SHAs match their current master scripts. Their 720-field structure is present, but spot-checking exposed generic placeholder wording in some fields; do not treat the locks as final-ready solely because their field count and hashes match.
+- CH210 is available; CH221 is absent from the current `09_EPISODES` directory listing. The batch remains REVISI BESAR pending visual-lock QA and final story audit.
