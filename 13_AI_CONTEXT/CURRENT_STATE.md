@@ -2813,3 +2813,19 @@ Last updated: 2027-01-01
 - The station archive remains split; the Black Seraphim fragment and second custody path remain unresolved. No safe route or realm crossing is established.
 - Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## Saga IV checkpoint — Chapters 271–280 (2027-01-02)
+- CH271–280 are scripted as scene-level English masters with varied sequential panel counts: 51, 54, 62, 53, 57, 53, 55, 52, 59 and 54 (550 total; all at least 50; counts vary across the batch).
+- CH271 a major Cinder Authority exertion leaves a detectable red-gold trace along the station relay. The trace lasts briefly and splits; it does not establish the exact source or Astaroth's location.
+- CH272 the party chooses to preserve the known return path rather than descend an unverified stair after the trace fades.
+- CH273 a partial statement attributed to Astaroth presents his grievance against the Immutable Concordance persuasively but omits Compulsory Oaths. Amaya independently preserves a deliberately cut statement margin eight chapters after CH265; she does not reconstruct the missing text or reveal her location.
+- CH274 the archive references a witness whose identity, condition and testimony are missing. The party does not infer whether the witness was a resident, official, prisoner or oath-bound person.
+- CH275 a limited Black Seraphim retrieval unit disagrees over whether to preserve the recovered fragment intact or replace missing text with an approved account. The unit remains operational; the disagreement is not a faction-wide schism.
+- CH276 Kael confronts institutional legitimacy versus moral correctness through his former Shadow Guild experience. The planned Lucien beat is deferred because Lucien's current location and a valid route into the Abyss are not established.
+- CH277 the party refuses to publish the incomplete archive as a final judgment; it preserves source-separated evidence and excludes unsupported claims.
+- CH278 one local Cinder relay output is manually isolated; the wider network remains active and the station door stays closed.
+- CH279 Kael preserves an unattributed route strip that may implicate former contacts, accepting personal risk without naming anyone.
+- CH280 the party leaves the station with corroborated but incomplete evidence of Astaroth's former office, dissent, Compulsory Oaths, a partial fracture link and restrictions consistent with the Closed-Gate Edict. The party remains in the Abyss.
+- Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
