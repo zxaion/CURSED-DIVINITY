@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** The group escapes the immediate pursuit but loses its safe shelter and some supplies; Akira's attempted SOLARIUS response is stopped before output, while Amaya independently rejects a copied lunar notation that would compromise her original work.
 
 ## Continuity
@@ -146,13 +146,13 @@ The broken wall settles behind them.
 ### Panel 43
 Varkesh's silhouette remains beyond the channel.
 
-### Panel 43
+### Panel 44
 The group reaches the side passage before the dust settles.
 
-### Panel 44
+### Panel 45
 Daichi checks the pouch again and confirms the missing flasks cannot be recovered.
 
-### Panel 45
+### Panel 46
 Akira looks back once, then turns toward the route Shiori marked.
 
 ## End-state
