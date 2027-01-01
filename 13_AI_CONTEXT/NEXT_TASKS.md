@@ -2444,3 +2444,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 ### CH249 Amaya continuity update — 2027-01-02
 - [x] Add Amaya's location-opaque independent action to CH249, eight chapters after CH241; preserve the torn register corner with two ink-pressure strokes and keep the second hand unidentified.
 - [x] Re-verify CH249 panel count: 60 sequential panels. CH241–250 batch total is now 548 panels.
+
+
+## Saga IV — CH251–260 scene scripting completion (2027-01-02)
+- [x] Write CH251–260 as scene-level English-master scripts with varied panel counts: 53, 55, 54, 51, 57, 56, 52, 58, 50 and 59 (539 total; sequential, at least 50, no repeated count within the batch).
+- [x] Carry NULL TRACE's narrow interruption and established cost forward without destroying the Name-Eater or granting a new ability.
+- [x] Keep Tarin's missing original record unresolved; preserve the separate first-person statement and the witness-line blank.
+- [x] Give Reina Kurose a limited personal commitment that does not settle the old broker debt or make her a faction member.
+- [x] Establish the staged rescue message as unverified and refuse to use it as an Amaya locator.
+- [x] Advance Amaya's independent thread in CH257, seven chapters after CH250, without revealing her location or adding a new Lunar Authority technique.
+- [x] Close access to the original register while preserving a partial public relay index; identify only a candidate Cinder-era station path.
+- [ ] Run a scene-level continuity and voice pass across CH251–260, especially NULL TRACE cost, Reina Kurose's commitment, the visitor's limited cooperation, and the false rescue message's provenance.
+- [ ] Begin Saga IV Arc D scripting at CH261, preserving the distinction between historical Cinder Authority evidence and current responsibility. The transit station is a candidate destination, not a verified route.
+- [ ] Maintain varied 50–70 narrative panel counts; do not pad scenes or use a fixed count.
