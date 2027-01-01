@@ -153,3 +153,47 @@
 - CH176 P33–37 Dream Eater exit-mechanic defect remains unresolved; CH183–184 do not repair it.
 - Amaya has no independent action in CH183–185. CH186 remains the next location-opaque decision, 14 chapters after CH172 P47–50. This exceeds the 6–8 chapter target; preserve CH186 and do not invent a hidden scene, location, captor, route, recipient or link to the sanctuary case.
 - Visual locks and matrices are script-derived; they are not final rendered-image confirmation or artwork / lettering / publication approval.
+
+## Verified pair audit — Chapters 185–186 (2027-01-02)
+
+### CH185 — The Cost of Looking
+**Verdict: REVISI RINGAN.** The false positive is correctly treated as an ordinary perception error and Akira makes a useful decision from his chair, but the chapter repeats confirmation beats around the seam and case notes.
+
+1. Akira wants to describe the room accurately without looking toward the basin and later help choose the watch order (P01–05, P28–37).
+2. His visual fatigue, unresolved memory gap and medical restrictions limit the check; the matte screen also blocks his view of the polished arch (P01–10, P23–27, P35–45).
+3. He accepts the ordinary seam classification, rests, and chooses Kael then Reina for watch from his chair; the cost is that the false continuity remains unexplained and he cannot participate physically (P07–10, P25–27, P35–40).
+4. The apparent line is identified as ordinary grout, the headache eases, the case sketch is corrected, and Akira's role shifts to assigning watch positions without a power response (P05–10, P27–37, P41–45).
+5. “Your chair's moving. Keep up.” (P11–13) gives the scene a concise character exchange without erasing the restriction.
+6. The corrected scrape length changes the watch position and hands the next chapter a bounded case-security concern; CH186 separately advances Amaya's parallel thread (P28–37; CH186 P01–30).
+
+**Three largest issues / production fixes**
+- **P01–10:** matte screen, room description, grout check, classification and response check form a dense confirmation chain. **Impact:** the ordinary mistake risks feeling like a second supernatural test. **Fix:** make the grout seam unmistakably mundane in composition and avoid repeated eye/gauge inserts.
+- **P14–22:** note-taking and second-angle checks restate that the seam is ordinary. **Impact:** procedural rhythm slows the character beat. **Fix:** vary shot scale and let the two-angle comparison carry the conclusion.
+- **P28–45:** case sketch, watch-plan dialogue, pulse and still-gauge checks crowd the close. **Impact:** the final no-response line repeats an established limit. **Fix:** prioritize the corrected scrape and Akira's watch choice; preserve master dialogue and outcome.
+
+**Three strengths to preserve**
+- P05–10: Akira makes an ordinary perception error; no TSUKUYOMI response or transformed eye state occurs.
+- P11–18: Reina's chair remark and Akira's dry complaint give the scene a human rhythm.
+- P28–40: Akira notices the shorter scrape and makes a practical watch decision while remaining seated.
+
+### CH186 — The Stroke She Kept
+**Verdict: REVISI RINGAN.** Amaya makes a concrete independent decision and protects the original from an unsupported reconstruction; repeated measuring and end-state confirmations can be tightened visually without changing the master.
+
+1. Amaya wants to determine whether the copied interval is reliable before completing the final stroke (P01–10).
+2. The second fold does not align and the reverse supplies no guide, leaving the missing interval unsupported (P05–10, P15–16).
+3. She tears the inaccurate copy, preserves the original and replaces “FAILED” with “UNSUPPORTED”; the cost is losing the attempted copy and leaving the final stroke blank (P11–16, P23–30, P39–46).
+4. She moves from testing the copy to rejecting it, keeping the original concealed and the rejected strip separate (P01–14, P21–35, P39–46).
+5. “I won't give them a guess.” (P29–30) makes her decision legible without explaining her wider situation.
+6. The missing interval remains unresolved and the original remains protected; the next chapter returns to the sanctuary thread without implying a connection between the two (P31–46; CH187 P01–13).
+
+**Three largest issues / production fixes**
+- **P03–10:** repeated alignment and measurement attempts use similar hand-and-paper framing. **Impact:** the discovery of the mismatch may feel slower than necessary. **Fix:** vary the fold comparison and reverse-side insert; preserve every scripted action.
+- **P23–28:** the note's wording is revised through several small steps. **Impact:** the label change can become a bureaucratic beat rather than a personal choice. **Fix:** emphasize the pencil hesitation and crossed-out word; avoid extra readable writing.
+- **P36–46:** shadow, waiting, empty frame and repeated separation statements prolong the ending. **Impact:** location-opacity safeguards may become visible authorial explanation. **Fix:** use the shadow and divided papers as visual evidence; do not add identifying context or a speaker.
+
+**Three strengths to preserve**
+- P11–16: Amaya rejects the inaccurate copy and refuses to fill the gap from memory.
+- P17–23: her small physical actions protect the original and keep the rejected strip separate.
+- P24–30: changing “FAILED” to “UNSUPPORTED” is a specific, memorable act of intellectual restraint.
+
+**Continuity / canon:** CH185 false positive is an ordinary perception error, not TSUKUYOMI. Akira remains seated and medically restricted; no power response or clearance. The sealed case remains closed; the corrected scrape only changes watch position. CH186 is a location-opaque independent Amaya action; no captor, route, destination, recipient, speaker, landmark or link to the sanctuary case is introduced. The 14-chapter interval from CH172 P47–50 to CH186 remains recorded as an overdue cadence gap, not repaired by inventing an earlier scene.
