@@ -2180,3 +2180,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Recovered lunar katana remains sealed; Akira's own katana remains sheathed. CH187 ticks stay unexplained. CH188 trace mismatch stays unlinked.
 - CH176 Dream Eater exit defect remains open. Amaya CH186 decision remains independent and location-opaque; track next independent action cadence without inventing an earlier scene.
 - Verify exact source SHAs, character refs and existing visual files before adding 16-field locks / matrices. No artwork or publication approval implied.
+
+## Next production pair — CH191–192 (2027-01-02)
+- Audit CH191–192 against canon, approvals, current ledger and continuity; read CH190 as previous context and CH193 as next context.
+- CH190 case remains sealed; inner latch slightly raised, outer seal closed. Katana tick and latch click remain separate and unexplained; no second tick/click or causal connection.
+- Preserve Akira's medical restrictions, right-hand tremor and left forearm injury; no blade handling, combat, training or repeat TSUKUYOMI.
+- Preserve Reina's ankle strain and Kael's drained gauntlet. Do not heal either.
+- Attackers remain unidentified; CH189's incomplete resonance does not establish Dream Eater completion, Avelune membership, faction, route or source.
+- Amaya's CH193 decision is the next independent location-opaque beat; do not imply a sanctuary link or reveal captor, route, destination or recipient.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. No Veil clue, statue event, portal or realm crossing.
+- Verify source SHAs, exact character references and existing lock/matrix files before creating 16-field locks. No artwork or publication approval implied.
