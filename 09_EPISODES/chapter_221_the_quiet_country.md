@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 52
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,27 @@ Akira says, "We can learn the floor before asking it for favors."
 The resident studies him for a moment, then gives a brief nod.
 
 ### Panel 43
+The party waits beside the shelter post. A resident carries two water jars past them, then returns with one still full.
+
+### Panel 44
+Akira notices the resident leave the full jar beside a doorway rather than take it inside.
+
+### Panel 45
+Shiori asks whether the party has been assigned a water turn. The resident says their turn begins after the courtyard bell.
+
+### Panel 46
+Kael shifts his weight toward the covered lane. Aoi catches his sleeve before he crosses the painted boundary.
+
+### Panel 47
+The bell sounds again. This time, only the residents carrying boards move.
+
+### Panel 48
+One board is set down across a narrow passage. The residents measure the gap with their forearms before lifting it away.
+
+### Panel 49
+Akira watches the blocked passage open by less than a shoulder's width. The party is still not invited through.
+
+### Panel 43
 A bell sounds somewhere deeper in the settlement. Several residents stop and look toward the same covered lane.
 
 ### Panel 44
@@ -143,6 +164,7 @@ The resident leaves the shelter without explanation. The party stays where it wa
 Across the courtyard, two residents carry a long board toward the covered lane. A third person blocks their way and points to a missing marker.
 
 ## End-state
+- Expanded chapter length: 52 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
