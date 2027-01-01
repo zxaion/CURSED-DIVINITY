@@ -2403,3 +2403,10 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Later polish pass: consider compressing repeated evidence-recording beats in CH213–214; do not alter evidence categories or Amaya cadence.
 - [ ] CH221 remains absent from the inspected episode directory; do not invent its premise.
 - Artwork generation, lettering, rendered QC, archive and publication remain separate gates.
+
+
+## Next production work — after CH221–230 scripts
+1. Complete the six-question reader audit for CH221–230 and address any story-level blockers before visual production.
+2. Build and verify matching 16-field visual execution locks and a 450-row character visibility matrix for CH221–230, using the approved Batch 09 sheets for Aoi Akane and Shiori Amane and existing exact references for recurring cast.
+3. Synchronize the character-state ledger, continuity log, current state, chapter status index and production records.
+4. Continue with CH231–240 in Arc B, preserving the Quiet Country's internal disagreement and the limits established by CH221–230.
