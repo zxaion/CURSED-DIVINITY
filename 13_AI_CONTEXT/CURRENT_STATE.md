@@ -2676,3 +2676,10 @@ Last updated: 2027-01-01
 - The 16-field count is structurally present (720 numbered fields per chapter), but field count is not a quality guarantee. Spot-checking found generic placeholder language in some composition / identity fields, including object-only panels, and several prompts still need panel-specific visual QA. The locks are therefore synchronized by source hash but are NOT yet declared final-ready.
 - CH221 is absent from the current `09_EPISODES` directory listing. CH210 exists and is available for the preceding continuity check.
 - Batch verdict remains REVISI BESAR pending visual-lock cleanup and final reader-facing audit. No artwork or publisher approval is implied.
+
+
+## CH211–220 visual-lock specificity pass — 2027-01-02
+- Replaced generic composition, identity and prompt fields with source-beat-specific text across all 450 panels in the ten visual locks.
+- Each chapter now has 45 panel-specific composition fields, 45 identity/reference fields and 45 image prompts; all ten retain 720 fields / 45 panel sections.
+- CH220's stale Batch 09 reference wording has been corrected. Shiori and Aoi use approved Batch 09 PNGs.
+- Batch remains REVISI BESAR pending a detailed visual accuracy / continuity review and final story audit. CH221 remains absent from the episode directory.
