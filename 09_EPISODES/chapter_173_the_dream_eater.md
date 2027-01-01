@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** Lunar Legacy  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 46  
+**Narrative panel count:** 48  
 **Primary focus:** The Dream Eater.
 
 ## Panel-by-panel production script
@@ -145,6 +145,12 @@ AVELUNE: "Let's see what you refuse to lose."
 
 ### Panel 46
 The court darkens around the team.
+
+### Panel 47
+Aoi notices the reflected image only appears after the three-note hum reaches the polished buckle.
+
+### Panel 48
+Avelune steadies herself against the arch as her doubled outline falls back into place.
 
 ## End-state
 - Akira remains medically restricted; no combat clearance is granted.

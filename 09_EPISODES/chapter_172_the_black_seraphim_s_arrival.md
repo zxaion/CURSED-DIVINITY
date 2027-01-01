@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** Lunar Legacy  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 50  
 **Primary focus:** The Black Seraphim's Arrival.
 
 ## Panel-by-panel production script
@@ -142,6 +142,21 @@ Akira sees the attackers knew what to ask for.
 
 ### Panel 45
 No one knows how they learned about the weapon.
+
+### Panel 46
+Aoi recognizes the black-feather mark on the recovered disc casing from the earlier Black Seraphim token.
+
+### Panel 47
+Elsewhere, Amaya studies a duplicate lunar interval beside the original record.
+
+### Panel 48
+The duplicate contains a clean endpoint that the original does not support.
+
+### Panel 49
+Amaya refuses to reproduce the false endpoint, even though it would complete her comparison.
+
+### Panel 50
+She scrapes away her own tracing and keeps the original untouched; the accurate copy is lost.
 
 ## End-state
 - Akira remains medically restricted; no combat clearance is granted.
