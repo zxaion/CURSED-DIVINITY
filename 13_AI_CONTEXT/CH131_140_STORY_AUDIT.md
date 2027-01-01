@@ -35,7 +35,7 @@
 - CH137 and CH138 scripts: 46 sequential panels each after duplicate heading IDs were normalized; story beats and dialogue were preserved. Matching 16-field locks contain 736 fields each and record exact current source SHAs.
 - `11_VISUAL_BIBLE/CH137_CHARACTER_VISIBILITY_MATRIX.md` and `CH138_CHARACTER_VISIBILITY_MATRIX.md` each contain 46 panel rows. `CH137-138_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is available.
 - `13_AI_CONTEXT/CH137-138_CHARACTER_VOICE_CARDS.md` confirms existing voice guidance is sufficient; no new speaking identity is introduced.
-- CH139–140 visual locks and matrices remain pending; CH139 also has a duplicate P45 heading requiring metadata normalization.
+- CH139 and CH140 now have sequential scripts, matching 16-field visual locks and individual character visibility matrices; the CH139 duplicate P45 heading was normalized to P46.
 
 ## Continuity checks
 
@@ -64,11 +64,13 @@
 
 ## Verdict
 
-**REVISI RINGAN before visual production.** Chapters 131–136 now have synchronized visual locks and visibility matrices, but CH137–140 remain pending. CH133–136 panel metadata is sequential at 46 panels each; the narrative beats and dialogue were not rewritten. Varkesh's observed line interruption remains a limited field observation, while Chapter 134's route error and Chapter 136's abrasive cooperation have concrete consequences. The ten-chapter range is not yet SIAP PANEL because CH139–140 production assets and crop verification remain incomplete. CH137–138 are now script-aligned at 46 panels each; their six story questions are answered by the existing scenes, with the key cost in CH137 being the lost shelter and supplies, and in CH138 the blocked lower archive route.
+**REVISI RINGAN before visual production.** Chapters 131–136 now have synchronized visual locks and visibility matrices, but CH137–140 remain pending. CH133–136 panel metadata is sequential at 46 panels each; the narrative beats and dialogue were not rewritten. Varkesh's observed line interruption remains a limited field observation, while Chapter 134's route error and Chapter 136's abrasive cooperation have concrete consequences. The ten-chapter range remains REVISI RINGAN before artwork because the text-derived visibility matrices still require crop-level verification and the two final chapters have closely related archive-analysis pacing. CH137–138 are now script-aligned at 46 panels each; their six story questions are answered by the existing scenes, with the key cost in CH137 being the lost shelter and supplies, and in CH138 the blocked lower archive route.
 
 
-## Correction — Chapter 140 panel count (2027-01-01)
-- The source script contains 47 sequential narrative panels, not 45 or 46. The script header is corrected to 47; the reconciled CH131–140 batch total is 458 narrative panels. The earlier count was a metadata error; no story beat was changed.
+## Panel-count reconciliation — Chapters 139–140 (2027-01-01)
+- CH139 contains 46 narrative panels; its duplicate P45 heading was corrected to P46 and its header updated from 45 to 46. No story beat or dialogue was changed.
+- CH140 contains 47 sequential narrative panels; its header already correctly states 47.
+- CH131–139 each contain 46 panels and CH140 contains 47, for a verified range total of 461.
 
 
 ## CH137–138 audit and production synchronization — 2027-01-01
@@ -81,3 +83,43 @@
 - **Drawability:** Both scripts provide concrete actions and props, but visual locks still require crop verification; text-derived matrices are candidate lists, not proof that every named speaker is visible.
 - **Metadata note:** CH139 contains 46 panel blocks despite a 45-panel header and duplicate P45 heading; defer normalization to the CH139–140 batch. Current CH131–140 total from actual panel blocks is 461.
 - **Verdict for CH137–138 written scripts:** REVISI RINGAN before artwork generation: no structural rewrite is indicated, but the source numbering metadata required correction and the character visibility matrices still require crop-level verification. No dialogue or story beat was changed.
+
+
+## CH139–140 audit and production synchronization — 2027-01-01
+
+### CH139 — A Memory of the Moon
+1. **Want:** Miko wants to identify the partial crescent notation (P06–10).
+2. **Obstacle:** The rubbing is incomplete and its source is an uncorroborated copied wall fragment (P14–18, P24–27).
+3. **Choice and cost:** The group preserves it as a separate, qualified source instead of claiming a confirmed Tsukuyomi reading (P36–39), leaving the family question unresolved.
+4. **Change:** The team now has a tentative historical lunar association, but no confirmed name or family identity (P19–27, P39–42).
+5. **Memorable moment:** The moon passes behind shifting cloud and nothing answers the symbol (P41–42).
+6. **Next-chapter pull:** The separate rubbing can be compared with the household witness index and preserved lineage notation.
+
+### CH140 — The Pure Lunar Bloodline
+1. **Want:** Akira wants to know whether the record connects Amaya to the lunar line and what that means for her (P15–21, P29–35).
+2. **Obstacle:** The final stroke is damaged and the record cannot establish her present condition or location (P11–14, P23–30).
+3. **Choice and cost:** Akira asks Aoi to preserve the comparison exactly, including the missing stroke (P45–46), accepting an incomplete answer rather than filling the gap.
+4. **Change:** The evidence now supports a Tsukuyomi bloodline connection to Amaya's family line, but does not establish the full purpose of the inheritance (P11–21, P24–30).
+5. **Memorable moment:** Akira says only her name when the family-line match begins to emerge (P15–22).
+6. **Next-chapter pull:** The group has a credible reason Amaya was targeted, but still needs to discover what the bloodline can do and where she is.
+
+### Three largest issues to monitor
+- **CH139 P14–18:** Kaito's source explanation and Seraphine's uncorroborated label arrive in a compact information exchange; keep the uncertainty visible and avoid later treating his date range as verified provenance.
+- **CH139 P22–27:** Two crescent observations repeat the same clue-reading rhythm; future scenes should convert the clue into a choice or consequence rather than repeat another close reading.
+- **CH140 P11–21 and P24–34:** The lineage conclusion is deliberately bounded, but the sequence risks becoming a chain of confirmations and caveats; preserve distinct character actions and do not add more explanatory dialogue.
+
+### Three strengths to preserve
+- **CH139 P19–27:** Miko refuses to overclaim the meaning of the marks; the missing strokes remain meaningful.
+- **CH139 P41–42:** The absence of a supernatural response keeps the symbol grounded and avoids an unearned power reveal.
+- **CH140 P14–22 / P29–34:** Akira gets a personal answer about Amaya's line without receiving false reassurance that she is alive or safe.
+
+### Continuity / drawability / repetition
+- Akira remains on the transport board; his right hand trembles and remains impaired. He accepts water with his left hand in CH139. No standing, walking, training, combat clearance or power activation.
+- The lunar rubbing remains separate from the seven-recess photograph and the household panel. CH140's three source items remain distinct; the final stroke stays incomplete.
+- Kaito's copied wall source and date range remain uncorroborated. His silence and watchfulness do not prove faction membership or informant status.
+- Both scenes are drawable from explicit locations, props and single actions, but the visibility matrices are candidate crops, not rendered-crop proof.
+- Amaya's independent arc last advanced in CH137; the 6–8 chapter cadence is maintained by the CH137 decision. CH139–140 contain no Amaya intercut and reveal no location, captor, route or recipient.
+- No realm crossing, Veil appearance/clue, statue event, special-character clue, new power or deeper-threshold crossing.
+
+### Verdict
+**REVISI RINGAN** for CH139–140 before artwork generation. The six story questions are answered in both chapters and no structural rewrite is required. Main weakness is consecutive archive-analysis pacing and the risk of over-explaining a deliberately incomplete clue. Script panel metadata is now sequential and count-correct; all story beats and dialogue remain unchanged. Visual production specifications are synchronized, but crop verification and artwork gates remain open.
