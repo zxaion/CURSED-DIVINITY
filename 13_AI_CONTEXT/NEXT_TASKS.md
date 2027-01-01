@@ -2171,3 +2171,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH188 instrument/subject mismatch remains unexplained and unlinked to CH159–160 memory/soul anomalies or TSUKUYOMI.
 - Preserve CH176 Dream Eater exit-mechanic defect as unresolved; preserve Avelune and attacker faction/identity as OPEN.
 - Verify source SHAs, exact character refs and existing visual files before adding 16-field locks and matrices. No artwork or publication approval implied.
+
+## Next production pair — CH189–190 (2027-01-02)
+- Audit CH189–190 against canon, approvals, current ledger and continuity; read CH188 as previous context and CH191 as next context.
+- CH189 attack: preserve established outer cord / inner marker / broken arch geometry. Attackers remain unidentified; no faction, route, source or motive inference. Weighted hook, hooked pole, reflective disc and three-note resonance remain separate props / mechanics.
+- CH189 resonance is interrupted by the pole strike beside the disc; cloth covers disc before lamp reflection. Do not imply Dream Eater completes or establish a new counter beyond the shown scene.
+- Akira remains seated; no TSUKUYOMI response. Reina's ankle buckles and Kael stops the chase; do not heal her.
+- Recovered lunar katana remains sealed; Akira's own katana remains sheathed. CH187 ticks stay unexplained. CH188 trace mismatch stays unlinked.
+- CH176 Dream Eater exit defect remains open. Amaya CH186 decision remains independent and location-opaque; track next independent action cadence without inventing an earlier scene.
+- Verify exact source SHAs, character refs and existing visual files before adding 16-field locks / matrices. No artwork or publication approval implied.
