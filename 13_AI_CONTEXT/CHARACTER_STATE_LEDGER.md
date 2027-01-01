@@ -994,3 +994,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Anchor service:** CH218 records exactly one future repair service at the lower shelf marker. No deadline or additional service. The strained anchor stone is retained by its custodian after passage and is unavailable for reuse.
 - **Route / settlement:** CH219–220 reach an inhabited outer boundary shelf. Approach to outer shelter only; no settlement entry, escort, alliance or safe return route. Inner route remains unverified.
 - **Evidence:** Compass bearing obsolete; ridge map remains accurate. Mineral seam produces slight non-repeatable shift. Relay cadence is infrastructure evidence, not personal locator. Copied footprints remain separate and unattributed. Threshold scars show stability risk without a known recovery interval.
+
+## CH217–220 Stage 2 revision checkpoint — 2027-01-02
+- **Anonymous basket carrier:** CH217 P43–44 now shows the same anonymous basket-carrying watcher later approaching the side platform in CH218 P01. This is visual continuity only; name, faction, species, rank, allegiance and motive remain unknown.
+- **Akira:** CH219 P44 uses dry formal sarcasm while he remains clear of the caught frame; his right hand stays open. CH220 P44 chooses the wider outer path. Medical restriction, right-hand tremor, visual strain and left-forearm injury persist; no strenuous handling, combat, training, blade handling or power activation.
+- **Kael / Shiori:** CH219 P43 Kael begins to reach for the frame but Shiori stops him before he twists the flexed brace. CH220 P43 Kael carefully guides it along the wider outer path; gauntlet remains drained and no ability is used.
+- **Frame / route:** CH219 P42 frame foot catches on a raised stone lip at the narrow shelter approach; no new break occurs. P45 returns it to the broad outer shelf with the brace still flexed. CH220 opens at that shelf; party begins along the wider outer path. No settlement entry, escort, safe return route or verified inward route is gained.
+- **Residents:** Remain anonymous and on their side of the marked line. Their indication of the outer path is not an escort or invitation inward.
+- No power rule, injury state, Amaya information, Veil clue, faction identity, anchor debt or canon foundation changes.
