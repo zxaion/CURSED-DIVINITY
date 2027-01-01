@@ -2548,3 +2548,13 @@ Last updated: 2027-01-01
 - CH189 attackers remain unidentified; incomplete resonance does not establish a Dream Eater effect. CH190 tick and latch click remain unlinked.
 - Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. Amaya's next independent decision remains CH193.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval implied.
+
+## Latest production state — CH191–192 (2027-01-02)
+- CH191 — A Click Without a Cause: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720; visibility matrix 45 rows.
+- CH192 — The Weight of the Seal: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736; visibility matrix 46 rows.
+- English master scripts unchanged; source blob SHAs embedded in locks.
+- Shared sanctuary / prop continuity lock created. Case remains sealed and unmoved; inner latch fractionally raised; no second click or katana tick.
+- CH192 floor slope predates click and is only a possible factor; changed lamp positions make photo shadow inconclusive.
+- Akira's medical restrictions persist; Reina ankle strain and Kael drained gauntlet persist.
+- CH193 is Amaya's next independent location-opaque decision, seven chapters after CH186.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
