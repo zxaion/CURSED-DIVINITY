@@ -2703,3 +2703,8 @@ Last updated: 2027-01-01
 - Preserved all current canon constraints: Amaya's CH216 scene stays location-opaque; CH217 rejection cause stays unknown; CH218 retains one repair obligation; CH219–220 remain outside-settlement approach only.
 - Remaining QA is the other visual-lock dimensions: expression, props/environment, camera axis, injury/outfit, continuity handoff and complete image-prompt fidelity.
 - Story verdict remains REVISI BESAR. No artwork, lettering, visual QC, archive, chapter completion or publication approval is implied.
+## 2027-01-02 — CH211–212 expression / prop QA
+- Refined 80 repeated expression fallbacks across CH211–212 into task-focused performance guidance without adding ungrounded emotions.
+- Replaced 59 generic prop fallbacks with a continuity-specific instruction not to introduce new objects and to retain established props.
+- Corrected three CH212 loose-ceiling-stone references. Verified 45 panels / 720 fields per chapter and matching source hashes.
+- No master script or dialogue changed. Further full visual-lock QA remains open; CH211–220 stays REVISI BESAR.
