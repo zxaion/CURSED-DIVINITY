@@ -500,3 +500,13 @@
 - CH204 establishes the first confirmed crossing in this sequence using distinct Origin Anchor, authenticated Destination Signature and brief Threshold Window. Four travelers arrive separated within a limited zone; no return route or time displacement.
 - Akira's travel permission is noncombat-only, not medical clearance. Reina remains with Miko and the sealed case in the Human Realm.
 - Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 205–206 — audit and visual-spec synchronization (2027-01-02)
+- Existing CANON English-master scripts retained unchanged: CH205 45 panels; CH206 45 panels.
+- Both receive REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH201_210_STORY_AUDIT.md`.
+- Added 16-field visual locks (720 fields each), script-derived visibility matrices (45 rows each), and shared environment / prop / continuity lock; exact source SHAs embedded.
+- CH205 haze / air effects remain local observations; paper route line is unchanged; transient visual strain and Kael's momentary hand delay do not establish a power or cause.
+- CH206 relay mark remains a physical groove with unverified function; cadence is not personal signature; scratches' age unknown; second branch unverified.
+- Akira remains medically restricted; Kael's gauntlet remains drained. Aoi / Shiori / Abyss environment references remain TEXT-LOCK ONLY.
+- Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
