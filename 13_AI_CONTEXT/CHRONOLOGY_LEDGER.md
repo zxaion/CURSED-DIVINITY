@@ -177,3 +177,12 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **Chapter 129:** Akira views one brief memory imprint of an ancient king hesitating over a binding order. The image ends before the king's decision; no power activation, possession or complete historical account occurs.
 - **Chapter 130:** Kaito reveals a copied disposition fragment he had withheld and attempts to remove it from the table. He returns it after the keeper's warning. The name he seeks remains unread and unidentified.
 - Exact calendar dates and elapsed time remain OPEN. No realm crossing occurs.
+
+
+## Chapters 211–220 — chronology checkpoint (2027-01-01)
+- **211–212:** After Chapter 210's limited permission, the party follows the ridge to a temporary shelter. The compass is found to point toward an obsolete threshold; no calendar date or time displacement is established.
+- **213:** Akira matches one lunar spacing interval associated with Amaya to a relay rubbing. The record cannot be dated; no exact location or current signal is identified.
+- **214–215:** The party identifies a deliberately copied footprint trail and receives a warning about repeated threshold use. The author of the trail and the threshold's recovery time remain unknown.
+- **216:** Amaya privately withholds a corrected interval from Astaroth and preserves her original. No temporal synchronization or location is established.
+- **217–218:** Akira is rejected by a local threshold, then crosses with a strained temporary anchor after accepting one specific future marker-repair service. No realm change occurs; the party was already in the Abyss.
+- **219–220:** The party reaches an inhabited boundary shelf and observes layered repairs and a faded carving. The community's exact age and founding date remain unknown.
