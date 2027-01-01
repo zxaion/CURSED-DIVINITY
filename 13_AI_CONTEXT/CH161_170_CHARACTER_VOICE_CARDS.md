@@ -1,13 +1,28 @@
 # CHAPTERS 161–170 — CHARACTER VOICE CARDS
 
-**Status:** Production reference for assistant-authored scripts.
+**Status:** Author-side dialogue guidance. Existing cards for Akira, Aoi, Reina, Kael, Miko and Seraphine in `CH151_160_CHARACTER_VOICE_CARDS.md` remain active; this file adds voice guidance for the Lunar Legacy survey group.
 
-- **Akira:** Usually concise, dry and evasive when personally exposed; jokes through understatement, not formal over-explanation. Anger appears as clipped corrections or refusal to elaborate.
-- **Amaya:** Not physically present in this batch; her agency is represented only through the previously established copied lunar stroke. No new dialogue or unseen voice is added.
-- **Aoi:** Precise and evidence-conscious, but speaks naturally; separates observations without sounding like a form.
-- **Shiori:** Spatial and practical vocabulary; explains geometry through measurements and placement. Corrects assumptions directly.
-- **Seraphine:** Skeptical, economical and technically exact; resists unsupported causal claims.
-- **Miko:** Curious, quick and lightly teasing; abandons jokes when the emotional temperature changes. Not an omniscient translator.
-- **Reina:** Direct, physically observant and protective without mothering Akira; challenges him in plain language.
-- **Kael:** Practical, guarded and action-oriented; short assessments, occasional blunt humor, no unnecessary exposition.
-- **Lunar guardians:** No speech. Their intentions remain uncertain and are conveyed only through bounded physical actions.
+## Shiori Amane
+- **Sentence length:** Short-to-medium, economical and spatially precise; often uses concrete survey terms.
+- **Evasion:** Refuses to convert a measurement into a conclusion; narrows the claim to what the alignment actually shows.
+- **Anger:** Becomes brisk and directive, especially around unsafe ground or careless handling of survey material.
+- **Humor:** Dry and lightly corrective; she does not perform for the group.
+- **Never says:** Grandiose mystical explanations, certainty about an untested route, or an interpretation her measurements do not support.
+
+## Akira Kurogane (carry-forward)
+- Concise and observant; occasionally over-formal about trivial matters as a private comic habit. Sarcasm thins when pain or uncertainty catches him. Never gives polished exposition about his own emotions.
+
+## Miko (carry-forward)
+- Lively, informal, curious; jokes quickly but abandons humor when stakes turn serious. Never presents partial readings as a confident translation.
+
+## Aoi Akane (carry-forward)
+- Measured and clear; distinguishes what she photographed from what it means. Never claims an inscription proves more than it shows.
+
+## Kael Veyron (carry-forward)
+- Economical, guarded and practical; answers with an observation or question. Never sentimentalizes risk or implies drained equipment is functional.
+
+## Reina Ashford (carry-forward)
+- Direct, practical and action-oriented; concern appears as help or correction rather than a lecture. Never erases Akira's limitations with reassurance.
+
+## Seraphine Noctis (carry-forward)
+- Precise and cautious; distinguishes residual activity from active passage and resemblance from lineage. Never gives a diagnosis or supernatural conclusion unsupported by the reading.
