@@ -196,3 +196,12 @@
 - CH228's immediate witness-protection action is assigned to Aoi rather than Reina Ashford because Reina Ashford remains in the Human Realm with Miko and the sealed lunar case; Reina Kurose is reserved for her distinct debut in CH229. This is a continuity-preserving implementation of the roadmap beat, not a new Reina identity or faction connection.
 - CH224's Miko beat is a separate Human Realm intercut; Amaya's parallel action remains location-opaque.
 - CH230's party–broker consultation agreement is separate from the broker's pre-existing Reina Kurose service debt; the party does not assume that debt.
+
+
+### CH231–240 continuity implementation note — 2027-01-02
+- CH231–232 carry the outer-marker clue into a practical shelter exchange. The older inward groove remains unexplained; the Shadow Guild-style resemblance is not faction attribution. The east drain is temporarily redirected, but the marker bed remains unstable.
+- CH233–234 introduce an unnamed cursed visitor whose immediate objective is to deliver medicine to an unnamed dependent resident beyond the outer drainage cut. The visitor is not admitted, and no safe route or identity is established.
+- CH235–236 establish conflicting public route intervals and a traveler harmed after relying on the wider notice. The author of the false interval remains unknown; the undated scrap is not treated as attribution.
+- CH237 the settlement chooses a narrow public warning. CH238 residents and party members hold a failing boundary together, but the marker remains roped off and the portable anchor frame is further damaged.
+- CH239–240 the community grants one supervised consultation. The sealed floor record contains an old Cinder Authority trace associated with relay notation, predating the current marker damage; it does not identify a current operator or prove responsibility for the present alteration.
+- Arc B ends without a settlement alliance, escort, safe deeper route, current culprit, or Amaya location reveal. The Quiet Country remains an independent community.
