@@ -2469,3 +2469,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run a scene-level continuity and character-voice pass across CH261–270, especially Black Seraphim retrieval scope, Miko's Human Realm scene, Amaya's custody-mark intercut and the Fracture Ledger's causal uncertainty.
 - [ ] Begin CH271–280 under Arc D, following only evidence that can be sourced; preserve the missing second custody path and the unknown author of the Closed-Gate Edict.
 - [ ] Keep all chapter panel counts varied within 50–70; never pad to a quota.
+
+
+## Saga IV — CH271–280 scene scripting completion (2027-01-02)
+- [x] Write CH271–280 as scene-level English-master scripts with varied panel counts: 51, 54, 62, 53, 57, 53, 55, 52, 59 and 54 (550 total; sequential and all at least 50).
+- [x] Establish a brief Cinder Trace after a major Cinder Authority exertion without confirming Astaroth's exact location; the party preserves its return path.
+- [x] Present Astaroth's grievance and later Compulsory Oaths as distinct evidence, without excusing coercion or claiming full fracture causation.
+- [x] Keep the missing witness unidentified and the Black Seraphim disagreement limited to the retrieval unit.
+- [x] Adapt CH276's institutional legitimacy beat to Kael because Lucien's current location and valid route into the Abyss are not established.
+- [x] Refuse publication of the incomplete archive as a final verdict; isolate one local relay output only; preserve Kael's unattributed evidence strip.
+- [ ] Run scene-level continuity and voice pass across CH271–280, especially Cinder Trace provenance, Black Seraphim unit scope, the missing witness, and Kael's personal admission.
+- [ ] Begin CH281–290 under Arc E — The Cost of Return; establish the narrowing Threshold Window and verify each traveler's anchor references, destination signature and return plan before any realm crossing.
+- [ ] Preserve Akira's post-NULL TRACE impairment and Kael's equipment damage; no instant recovery or unearned repair.
