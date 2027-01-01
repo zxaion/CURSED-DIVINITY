@@ -790,7 +790,7 @@
 ### P44 — By morning, the water cup holds only an ordinary reflection.
 1. **Panel ID / story beat:** P44; By morning, the water cup holds only an ordinary reflection. One captured instant only.
 2. **Scroll / format:** TALL / 9:16, deliberate scroll pause; preserve reading flow and reserve balloon-safe negative space.
-3. **Location / time:** Temporary field camp near the closed ridge threshold, Human Realm, night; ordinary clouded moonlight.
+3. **Location / time:** Temporary field camp near the closed ridge threshold, Human Realm, early morning; first light after the night watch.
 4. **POV / camera:** Objective camera; medium shot, eye-level, three-quarter view; maintain axis and screen direction from adjacent panels; no false spatial match between dream and waking camp.
 5. **Composition / blocking:** Object/environment-led composition; no unrequested character silhouette. Background level BG-2. Camp geometry remains minimal and consistent; do not add a new structure, doorway, device or symbol. 
 6. **Character identity / references:** No character visibly required by this beat; do not add one merely to stage dialogue. 
@@ -804,6 +804,48 @@
 14. **Negative prompt / prohibitions:** No text, speech balloons, captions, logos, watermarks, extra characters, invented symbols, readable writing, new architecture, power activation, glowing eyes, energy aura, open threshold, realm crossing, confirmed Amaya location, Veil clue or statue clue. No outfit/face drift, missing or extra fingers, hand swap, injury erasure or unintended prop duplication. 
 15. **Continuity handoff:** Preserve the same camp axis, night-to-dawn progression, prop custody, Akira's supported position and unresolved injuries. The ridge remains closed and the Moon/cup reflection remains ordinary after the brief subjective disturbance.
 16. **QC acceptance:** (a) beat matches source verbatim; (b) only staged characters/props appear; (c) canonical identity/outfit and injury state hold; (d) no forbidden power or mystery reveal; (e) background level and camera are justified; (f) no text is embedded.
+
+### P45 — No new mark appears.
+1. **Panel ID / story beat:** P45; No new mark appears. One captured instant only.
+2. **Scroll / format:** STANDARD / 9:16, varied vertical crop; preserve reading flow and reserve balloon-safe negative space.
+3. **Location / time:** Temporary field camp near the closed ridge threshold, Human Realm, early morning; first light after the night watch.
+4. **POV / camera:** Objective camera; insert shot, low angle focused on hands/object; maintain axis and screen direction from adjacent panels; no false spatial match between dream and waking camp.
+5. **Composition / blocking:** Object/environment-led composition; no unrequested character silhouette. Background level BG-2. Camp geometry remains minimal and consistent; do not add a new structure, doorway, device or symbol. 
+6. **Character identity / references:** No character visibly required by this beat; do not add one merely to stage dialogue. 
+7. **Pose / action:** Render only the exact action in the panel beat; specify contact and hand use only where the beat names them. Do not combine the preceding/following action into one image.
+8. **Expression / performance:** Manga-readable micro-acting: restrained brows, eyelid tension and mouth shape matched to the beat; no generic heroic expression, exaggerated distress or explicit emotion label.
+9. **Environment / props:** Water cup, lantern, notebook, passive ward strip, charm ring and ridge silhouette only where named; keep each object in a stable position and do not add active glyphs. BG-2 rationale: recurring camp geography needs a few stable landmarks.
+10. **Lighting / palette:** Ordinary cool moonlight / early dawn with restrained warm lantern bounce; no supernatural illumination. Character linework stays higher contrast than background.
+11. **Motion / effects:** Only the brief reflection doubling at P08 and the subjective missing-beat sensation at P17; no energy aura, pulse, beam, glyph activation or physical seam response. Otherwise NONE.
+12. **Dialogue / narration / SFX:** NONE — no lettering in this panel All lettering added separately; no rendered text. Any unspoken beat remains silent.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Depict exactly: No new mark appears. Use the approved character reference(s) listed above, preserve canonical outfit and anatomy, panel-specific camera and blocking, BG-2 background treatment, restrained painterly lighting, strong clean lineart, expressive but controlled manga acting, clear hand anatomy, lettering-safe negative space. No text or balloons.
+14. **Negative prompt / prohibitions:** No text, speech balloons, captions, logos, watermarks, extra characters, invented symbols, readable writing, new architecture, power activation, glowing eyes, energy aura, open threshold, realm crossing, confirmed Amaya location, Veil clue or statue clue. No outfit/face drift, missing or extra fingers, hand swap, injury erasure or unintended prop duplication. 
+15. **Continuity handoff:** Preserve the same camp axis, night-to-dawn progression, prop custody, Akira's supported position and unresolved injuries. The ridge remains closed and the Moon/cup reflection remains ordinary after the brief subjective disturbance.
+16. **QC acceptance:** (a) beat matches source verbatim; (b) only staged characters/props appear; (c) canonical identity/outfit and injury state hold; (d) no forbidden power or mystery reveal; (e) background level and camera are justified; (f) no text is embedded.
+
+
+
+### P45 — No new mark appears.
+1. **Panel ID / story beat:** P45; No new mark appears. One captured instant only.
+2. **Scroll / format:** STANDARD / 9:16, varied vertical crop; preserve reading flow and reserve balloon-safe negative space.
+3. **Location / time:** Temporary field camp near the closed ridge threshold, Human Realm, night; ordinary clouded moonlight.
+4. **POV / camera:** Objective camera; insert shot, low angle focused on hands/object; maintain axis and screen direction from adjacent panels; no false spatial match between dream and waking camp.
+5. **Composition / blocking:** Object/environment-led composition; no unrequested character silhouette. Background level BG-2. Camp geometry remains minimal and consistent; do not add a new structure, doorway, device or symbol. 
+6. **Character identity / references:** No character visibly required by this beat; do not add one merely to stage dialogue. 
+7. **Pose / action:** Render only the exact action in the panel beat; specify contact and hand use only where the beat names them. Do not combine the preceding/following action into one image.
+8. **Expression / performance:** Manga-readable micro-acting: restrained brows, eyelid tension and mouth shape matched to the beat; no generic heroic expression, exaggerated distress or explicit emotion label.
+9. **Environment / props:** Water cup, lantern, notebook, passive ward strip, charm ring and ridge silhouette only where named; keep each object in a stable position and do not add active glyphs. BG-2 rationale: recurring camp geography needs a few stable landmarks.
+10. **Lighting / palette:** Ordinary cool moonlight / early dawn with restrained warm lantern bounce; no supernatural illumination. Character linework stays higher contrast than background.
+11. **Motion / effects:** Only the brief reflection doubling at P08 and the subjective missing-beat sensation at P17; no energy aura, pulse, beam, glyph activation or physical seam response. Otherwise NONE.
+12. **Dialogue / narration / SFX:** NONE — no lettering in this panel All lettering added separately; no rendered text. Any unspoken beat remains silent.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. Depict exactly: No new mark appears. Use the approved character reference(s) listed above, preserve canonical outfit and anatomy, panel-specific camera and blocking, BG-2 background treatment, restrained painterly lighting, strong clean lineart, expressive but controlled manga acting, clear hand anatomy, lettering-safe negative space. No text or balloons.
+14. **Negative prompt / prohibitions:** No text, speech balloons, captions, logos, watermarks, extra characters, invented symbols, readable writing, new architecture, power activation, glowing eyes, energy aura, open threshold, realm crossing, confirmed Amaya location, Veil clue or statue clue. No outfit/face drift, missing or extra fingers, hand swap, injury erasure or unintended prop duplication. 
+15. **Continuity handoff:** Preserve the same camp axis, night-to-dawn progression, prop custody, Akira's supported position and unresolved injuries. The ridge remains closed and the Moon/cup reflection remains ordinary after the brief subjective disturbance.
+16. **QC acceptance:** (a) beat matches source verbatim; (b) only staged characters/props appear; (c) canonical identity/outfit and injury state hold; (d) no forbidden power or mystery reveal; (e) background level and camera are justified; (f) no text is embedded.
+
+
+
+
 
 ### P45 — No new mark appears.
 1. **Panel ID / story beat:** P45; No new mark appears. One captured instant only.
