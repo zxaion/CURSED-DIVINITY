@@ -12,7 +12,7 @@ Akira is permitted one fifteen-minute seated, non-contact strategy session only.
 ## Panel-by-panel production script
 
 ### Panel 01
-The physician reviews a one-page request beside Akira's bed. The screen on the bedside tablet is dark.
+The physician reviews the overnight temperature trace before the strategy-session request. The screen on the bedside tablet is dark.
 
 ### Panel 02
 **PHYSICIAN:** Fifteen minutes. Seated. No power discussion, no physical task.
