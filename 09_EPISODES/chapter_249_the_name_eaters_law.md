@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** C — Names Under Pressure  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 55
+**Narrative panel count:** 60
 
 ## Panel-by-panel production script
 
@@ -172,17 +172,33 @@ Shiori studies the empty shadow behind the board. **SHIORI:** "It can come back.
 ### Panel 55
 The drawer remains locked. The Name-Eater is gone from sight, not destroyed.
 
+### Panel 56
+Cut to an unidentified room. Amaya lays a torn register corner beside her concealed original; two different ink pressures remain beneath an erased line.
+
+### Panel 57
+She compares the strokes without touching the original. One mark was added after the first entry.
+
+### Panel 58
+Amaya folds the corner inward, keeping both strokes visible to herself but hidden from the outer face.
+
+### Panel 59
+She slips the folded corner beneath the cloth with the concealed original. She leaves the working copy where it can be found.
+
+### Panel 60
+Amaya looks once at the exposed copy, then turns away. The second hand remains uncredited and unidentified.
+
 ## End-state
 - The Name-Eater is a cursed entity whose effect exploits one person's conflicting identity records.
 - Its observed effect requires a visible false record and someone speaking the false version; it causes nearby witnesses to misrecognize the target temporarily, but does not alter the target's body, erase their identity or permanently remove memory.
 - Its effective range is limited to roughly one room's width around the exposed record; it does not pursue beyond the marked record area.
 - Covering and separating the copied slip interrupts the immediate effect. A living witness using their own recognition can resist the confusion.
 - The Name-Eater is not destroyed, controlled or fully understood; its origin, tag replenishment and wider limits remain OPEN.
+- Amaya independently preserves a torn register corner showing two different ink-pressure strokes beneath an erased line. She hides the corner with her concealed original; the second hand remains unidentified and no location is revealed.
 - Tarin and family remain together. The copied slip stays locked away under the keeper's control.
 - Akira remains medically restricted and does not activate a power in this chapter.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
 
 ## Continuity handoff
-- CH250 focuses on identifying the narrow relation behind the Name-Eater's effect; NULL SIGHT may identify but cannot cancel the curse.
+- CH250 focuses on identifying the narrow relation behind the Name-Eater's effect; NULL SIGHT may identify but cannot cancel the curse. Amaya's CH249 intercut advances her independent investigation eight chapters after CH241 without revealing location or identity.
 - The copied slip remains locked and the keeper controls the drawer.
 - The Name-Eater has withdrawn, not been defeated. Its observed range and trigger are provisional to this encounter, not a universal law for all identity curses.
