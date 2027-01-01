@@ -889,3 +889,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Akira / CH188:** cannot visually locate the faint spiritual trace that the gauge registers. Focusing worsens right-hand tremor; Seraphine stops the test. Pulse elevated then settling; vision clears after quiet interval. No diagnosis, new ability or confirmed link to TSUKUYOMI.
 - **Team:** opaque cap returns gauge to baseline; trace no longer under test. Reports kept separate. Reina's ankle strain persists; guardian / sanctuary boundaries unchanged.
 - **Amaya:** CH186 remains latest independent decision, location-opaque; original lunar sheet protected, inaccurate copy rejected, final stroke blank. No link to sanctuary evidence.
+
+## CH189–190 carry-forward — 2027-01-02
+- CH189 sanctuary attack remains unresolved: attackers unidentified, faction/source/route/motive/priority unknown. Preserve outer cord, inner marker, broken arch and upper ledge geometry.
+- Weighted hook, hooked pole, reflective disc and three-note resonance remain separate. Disc is cloth-covered before lamp reflection; resonance is faint/incomplete and interrupted by a pole strike beside the disc. No completed Dream Eater or new general counter.
+- Reina's ankle buckles in CH189 P26; Kael catches her shoulder and stops pursuit. No recovery/healing. Kael's gauntlet remains drained.
+- Akira remains seated in CH189 and medically restricted in CH190; no TSUKUYOMI response, training, combat or blade handling. Right-hand tremor and left forearm injury persist.
+- CH190 case inner latch is slightly raised; outer seal remains closed. Akira's sheathed katana gives one soft tick; case latch gives one click. No causal connection or repeat.
+- Amaya CH186 decision remains independent/location-opaque. CH193 remains the next meaningful independent decision per CH191 end-state.
