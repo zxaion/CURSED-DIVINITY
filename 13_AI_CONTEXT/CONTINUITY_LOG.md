@@ -2267,3 +2267,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The marginal mark only resembles incomplete phase notation from Amaya's pendant. She does not tell Edmund and copies spacing only, not the mark. The pendant itself is not shown, handled or activated.
 - The copied spacing is folded and hidden; Amaya returns to her location-opaque holding room and hides the new sheet separately from her earlier sketch. One interval is longer and marked with a notch; meaning remains unknown.
 - No Stone activation or Threshold Opening in CH156; no location, route, destination, captor identity or message recipient is revealed.
+
+## CH157–158 continuity checkpoint — 2027-01-02
+- Keep the supplied lived Memory, True Name reference and Soul Covenant as three separate components. Recognition/registration does not equal consent or stable execution.
+- Meridia verifies the True Name reference without speaking it; identity reference does not establish the Bound Witness's consent.
+- The CH155 unidentified participant behind the partition, the CH157 Bound Witness, and the supplied Memory component participant remain distinct people unless a later script explicitly establishes otherwise. Do not conflate Edmund's CH155 mentor-memory offering with CH157's supplied lived Memory.
+- The Bound Witness resists Iseult's forced Covenant clause and remains bound after CH158. No True Name is spoken, no protected person's identity is disclosed, and no release occurs.
+- CH157's three marks appear at different intervals; the Covenant phase is unstable and slips behind the other two. The Stone does not open a threshold. Amaya measures the pulses and waits; she does not intervene in CH157.
+- CH158 Amaya uses Lunar Authority to constrain the threshold boundary phase, not the Covenant. All three registered marks remain present; progression stalls before Threshold Opening; no manifestation occurs.
+- Amaya's lunar perception blurs and precision is disrupted. She cannot repeat the intervention during this confrontation. No universal cooldown or recovery duration is defined.
+- The separate lunar relic in CH158 is not the Moonveil Pendant. Its voice-like impression has no clear words, identifiable speaker, source or location. It is unresolved whether it is a memory trace or external echo.
+- The room vibration returns uneven and distant; no source or facility geography is identified.
