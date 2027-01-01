@@ -182,7 +182,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “At least they're together.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira exhales. Location: Arcane Academy public waiting area. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -213,7 +213,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student: “Someone says the east hall's about to collapse.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student reads a forwarded message. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -244,7 +244,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “Who saw it happen?”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira looks up. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -275,7 +275,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student: “Nobody. It was forwarded.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The student checks the chat. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -306,7 +306,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “Then don't pass it on. The hall's sealed. That's what we know.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira taps the public board. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -337,7 +337,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “They're keeping the aisle clear. Maren's map is helping.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto enters with a marshal's permission. Location: Arcane Academy command / response coordination room. Visible recurring cast: Akira Kurogane; Haruto Shimizu. Other visible roles: unnamed campus marshal. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane and Haruto Shimizu in the source-described relation; unnamed campus marshal only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -368,7 +368,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “Does it show the damaged ceiling section?”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira points at the map. Location: Arcane Academy command / response coordination room. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -399,7 +399,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “Not on this copy. Daichi marked it on the room version.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto shakes his head. Location: Arcane Academy command / response coordination room. Visible recurring cast: Haruto Shimizu. Other visible roles: none. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -523,7 +523,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “Someone could read those as one route.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto compares the public summary with the map. Location: Arcane Academy command / response coordination room. Visible recurring cast: Haruto Shimizu. Other visible roles: none. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -554,7 +554,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “Can you check which revision the board uses?”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira turns the map so the marshal can see it. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: unnamed campus marshal. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation; unnamed campus marshal only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -585,7 +585,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed campus marshal: “It's the current map. The summary copied the labels badly.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The nearby marshal checks the revision code. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: none. Other visible roles: unnamed campus marshal. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed campus marshal only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -616,7 +616,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “Split the two routes. Don't list staff access under student movement.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto looks from the map to the board operator. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Haruto Shimizu. Other visible roles: none. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -709,7 +709,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “Better. Nobody has to guess.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira watches the correction. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -740,7 +740,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student 2: “You caught that. You should go with the response team.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student approaches him. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: anonymous student. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation; anonymous student only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -771,7 +771,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “I'm not cleared for the east wing.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira shakes his head. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -802,7 +802,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “I can point out a bad label. They decide where anyone goes.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: He nods toward the marshal. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: unnamed campus marshal. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation; unnamed campus marshal only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -926,7 +926,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed technician: “Voice only. It doesn't release the doors.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A technician checks the relay. Location: Arcane Academy command / response coordination room. Visible recurring cast: none. Other visible roles: unnamed technician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed technician only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -957,7 +957,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** PA announcement (speaker off-panel): Your headcount is confirmed. Stay in the marked area. Keep clear of doors and the damaged ceiling section.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The speaker in E-3 clicks on. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -985,7 +985,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student (off-panel): “What about Nao?”
 13. **Image-generation prompt:** Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon insert. Exact beat: A student asks from inside. Show the empty Lecture Hall E-3 interior and the source-named speaker/display only. No visible student, marshal, face, body or silhouette. Neutral emergency practical lighting, minimal BG-1. No captions, balloons, readable incidental text, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
 15. **Continuity handoff:** Previous: The speaker in E-3 clicks on. Current: A student asks from inside. Next: A marshal answers through the speaker. Preserve cast, location, injuries, props and knowledge; no unshown recovery, access or ability.
@@ -1012,7 +1012,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed campus marshal (off-panel): “Her status is still unconfirmed. The search continues.”
 13. **Image-generation prompt:** Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon insert. Exact beat: A marshal answers through the speaker. Show the empty Lecture Hall E-3 interior and the source-named speaker/display only. No visible student, marshal, face, body or silhouette. Neutral emergency practical lighting, minimal BG-1. No captions, balloons, readable incidental text, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
 15. **Continuity handoff:** Previous: A student asks from inside. Current: A marshal answers through the speaker. Next: The room absorbs the answer. One student looks at Nao's empty desk, then sits. Preserve cast, location, injuries, props and knowledge; no unshown recovery, access or ability.
@@ -1073,7 +1073,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Daichi Moriyama: “Water's enough for now. The sealed cabinet stays shut.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Daichi checks the accessible supplies. Location: Lecture Hall E-3, east wing. Visible recurring cast: Daichi Moriyama. Other visible roles: none. Use exact approved sheets: New character/Daichi Moriyama.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Daichi Moriyama in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1104,7 +1104,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Maren Whitlock: “Everyone's clear of the ceiling seam.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Maren checks the group's position. Location: Lecture Hall E-3, east wing. Visible recurring cast: Maren Whitlock. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Maren Whitlock in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1135,7 +1135,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “You stopped that rumor from becoming a direction.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto returns to Akira. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane; Haruto Shimizu. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane and Haruto Shimizu in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1166,7 +1166,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Akira Kurogane: “I just read the map. You got them to listen.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Akira glances at his trembling hand. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Akira Kurogane. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Akira Kurogane in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1228,7 +1228,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Elowen Calder: “The hall stays sealed until the support is secured. No release estimate.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen reads the notice. Location: Arcane Academy public waiting area and emergency board. Visible recurring cast: Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Neutral academy practical light with restrained emergency-red indicators. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
