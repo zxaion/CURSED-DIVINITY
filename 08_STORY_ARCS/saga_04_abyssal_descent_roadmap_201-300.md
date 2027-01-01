@@ -228,3 +228,14 @@
 - CH256's rescue notice is staged, reuses the withdrawn false interval and has no reliable source or destination. CH257 the unnamed cursed visitor refuses the echo broker's voluntary offer to carry it; their cooperation remains limited to one medicine delivery. Amaya's independent thread advances in a location-opaque intercut seven chapters after CH250.
 - CH258 the original register becomes inaccessible; a partial public relay index is retained. CH259 Akira chooses partial, supportable evidence over the unverified pale-haired impression. CH260 identifies a candidate path toward an unnamed abandoned Cinder-era transit station, not a verified route.
 - Arc C ends without Amaya's location, a safe crossing, a current culprit or a faction-wide attribution. Akira's post-NULL TRACE impairment and Kael's damaged equipment carry forward.
+
+
+### CH261–270 continuity implementation note — 2027-01-02
+- CH261–262 the party reaches the abandoned Cinder station by a visible local path within the Abyss; its inner door requires a verifiable route credential. No realm crossing occurs.
+- CH263 a limited Black Seraphim retrieval unit recovers one specific Cinder route leaf and leaves; the action is retrieval, not conquest or a general assault.
+- CH264 the party finds two custody sockets. Miko's independent Human Realm intercut with Reina Ashford and the sealed lunar case recognizes a two-path custody mark on the case wrapper; she does not open the case or contact the Abyss party.
+- CH265 confirms Astaroth's former office title, Seraph of Divergence. Amaya's location-opaque independent action occurs eight chapters after CH257 and preserves a second custody mark without revealing her location.
+- CH266 the partial Immutable Concordance draft is a proposal, not enacted law. CH267 preserves Astaroth's dissent before counter-operation authorization; CH268 later records Compulsory Oaths and refusals while binding continued.
+- CH269 links the counter-operation to a later fracture onset but lacks the missing causal sequence. Do not claim Astaroth alone caused the Celestial Fracture.
+- CH270 records restrictions consistent with the Closed-Gate Edict: crossing authority withdrawn, local Cinder function bounded and prepared anchors required. The local flicker is not proof of recent Astaroth exertion.
+- The station archive remains split, one Black Seraphim fragment is removed, and the second custody path is unknown. The station is not a verified realm crossing or safe route.
