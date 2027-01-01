@@ -2163,3 +2163,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update character-state ledger, continuity log and current state.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** CH185–186. Preserve CH185 false positive as ordinary perception error, not TSUKUYOMI. CH186 is Amaya's next independent action; keep location opacity and the existing consequential choice. Do not invent identifying surroundings, captor, route, recipient or link to the sanctuary case. Record the 14-chapter agency gap; do not disguise it with invented scenes.
+
+## Next production pair — CH187–188 (2027-01-02)
+- Audit CH187–188 against canon, approvals, current ledger and continuity; read CH186 as previous context and CH189 as next context.
+- CH187: recovered lunar weapon remains sealed with unknown owner/provenance/function; Akira's own katana remains sheathed. Two faint metallic ticks do not establish a bond, recognition, awakening or activation. Gauge shows no response; Akira remains medically restricted.
+- CH186 Amaya action remains location-opaque and independent; preserve the rejected strip/original separation and do not connect her to the sanctuary case.
+- CH188 instrument/subject mismatch remains unexplained and unlinked to CH159–160 memory/soul anomalies or TSUKUYOMI.
+- Preserve CH176 Dream Eater exit-mechanic defect as unresolved; preserve Avelune and attacker faction/identity as OPEN.
+- Verify source SHAs, exact character refs and existing visual files before adding 16-field locks and matrices. No artwork or publication approval implied.
