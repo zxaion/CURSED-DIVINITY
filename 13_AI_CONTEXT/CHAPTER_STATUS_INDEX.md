@@ -369,3 +369,11 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 152 | The Prison of Stars | Assistant-authored CANON; unchanged | 47 | Complete — 47 × 16 fields | Complete — 47 rows | Pending |
 - Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
 - Environment continuity: text-only; holding room, passage and Stone chamber remain location-opaque. No artwork approval added.
+
+## Chapters 153–154 — visual specification record (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 153 | The Fallen Seraph | Assistant-authored CANON; unchanged | 47 | Complete — 47 × 16 fields | Complete — 47 rows | Pending |
+| 154 | The Moon's Refusal | Assistant-authored CANON; unchanged | 49 | Complete — 49 × 16 fields | Complete — 49 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
+- Environment continuity: text-only; window room, Stone chamber and holding room remain spatially constrained. No artwork approval added.
