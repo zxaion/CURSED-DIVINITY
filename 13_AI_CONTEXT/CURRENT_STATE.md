@@ -2403,5 +2403,5 @@ Last updated: 2027-01-01
 - Added 16-field visual execution locks: CH161 45 × 16 = 720 fields; CH162 46 × 16 = 736 fields (1,456 total), with exact source script SHAs. Added 45- and 46-row script-derived visibility matrices and a shared text-only environment continuity lock.
 - Added CH161–170 voice guidance for Shiori Amane; existing character voice cards remain active for the other speakers.
 - Second Origin remains an unverified survey possibility, not a lineage, route, transformation or power. Sanctuary remains a local Human Realm ruin with no active passage or stable threshold. Guardians first emerge in CH163 P04.
-- Akira's medical restrictions persist. No training, healing, clearance, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Amaya remains off-panel; next independent beat tracked for CH164–166.
+- Akira's medical restrictions persist. No training, healing, clearance, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Amaya remains off-panel through CH162. Review of CH164–170 reveals no independent scene; the gap from CH158 reaches 12 chapters. A meaningful Amaya decision/consequence must be restored by CH166 at the latest before locking CH165–166.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
