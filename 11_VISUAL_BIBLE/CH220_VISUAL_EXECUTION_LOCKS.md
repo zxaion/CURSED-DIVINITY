@@ -471,7 +471,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height for rhythm.
 3. **Location / time:** Outer shelter / boundary groove at first light; party outside inner settlement.
 4. **POV / camera:** Eye-level objective medium; wide only when spatial relationship must be established. Maintain the master axis.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: The residents return to their work. The group stays outside the marked line. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Residents return to their ordinary work along the boundary groove while Akira, Kael, Shiori and Aoi remain together on the outer side of the marked line. Preserve a clear spatial separation; no one crosses into the inner settlement.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** residents continue their work.; one instant only, no implied sequence beyond the panel.
 8. **Expression / performance:** Specific eyeline and restrained brow / mouth / shoulder acting; no synchronized reaction or generic heroic pose.
@@ -479,7 +479,7 @@
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The residents return to their work. The group stays outside the marked line. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained first-light warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show anonymous residents returning to their boundary work while Akira, Kael, Shiori and Aoi remain outside the marked line in the foreground. Keep the inner settlement screened. Use the four approved character references and Akira's controlling daily outfit; residents remain generic and unnamed. No extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
 15. **Continuity handoff:** Preserve first-light direction, outside-wall position, Akira restrictions and the still-unverified inward path.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
