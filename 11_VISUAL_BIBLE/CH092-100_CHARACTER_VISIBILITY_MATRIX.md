@@ -1,8 +1,8 @@
 # CHARACTER VISIBILITY MATRIX — CHAPTERS 092–100
 
-**Scope:** 405 narrative panels. This matrix lists physically visible characters in each panel. Dialogue mentions of an absent character do not count as visual appearances. Anonymous staff are separated from named recurring cast.
+**Scope:** 405 narrative panels. This matrix lists physically visible characters in each panel. Dialogue mentions of an absent character do not count as a visual appearance. Anonymous staff are separated from named recurring cast.
 
-| Panel | Visible character(s) / anonymous role(s) | Dialogue / SFX |
+| Panel | Visible character(s) / anonymous role(s) | Dialogue / display text / SFX |
 |---|---|---|
 | CH092-P01 | Akira Kurogane | Dialogue: NONE |
 | CH092-P02 | Akira Kurogane | Dialogue: NONE |
@@ -424,3 +424,4 @@
 - Anonymous physician/nurse roles receive no invented personal identity or character-sheet assignment.
 - Medical, archive, strategy-room and Amaya-room environments remain TEXT-LOCK ONLY until an approved environment reference is verified.
 - Amaya is visible in Chapter 094 P38–P43 and P45, and Chapter 099 P38–P44. No other person or voice is added to those intercuts.
+- Required display/document text is specified in Field 12 for separate lettering. Generated artwork must remain free of rendered text.
