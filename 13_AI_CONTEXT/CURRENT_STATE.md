@@ -2716,3 +2716,10 @@ Last updated: 2027-01-01
 - Verified 45 panels / 720 fields per chapter, 45 action fields and 45 motion fields per chapter, and current source SHA match for all ten locks.
 - No master episode script, dialogue, production approval or canon event changed. This is text-level visual specification QA, not generated-art or rendered QC.
 - Story verdict remains REVISI BESAR; final six-question reader audit and chapter-level weakest-panel review remain open.
+
+## 2027-01-02 — CH211–220 reader-facing story audit
+- Completed the six-question reader audit for all ten chapters, with panel references, individual chapter verdicts, cross-chapter continuity, drawability, repetition, Amaya cadence, strengths, canon conflicts and revision plan.
+- Individual verdicts: CH211–218 REVISI RINGAN; CH219–220 REVISI BESAR. Overall batch verdict remains **REVISI BESAR**.
+- Three largest issues: repeated outer-approach / no-escort beats in CH219 P26–31 and P41–45; CH220's repeated access limitation and weak forward turn; anonymous figure continuity between CH217 P43–45 and CH218 P01.
+- Three strengths to preserve: Akira's practical medical limitations, Amaya's independent costly CH216 action (eight chapters after CH208), and distinct evidence categories / resident agency.
+- No direct canon conflict found. No master script, dialogue or production approval entry was changed. Stage 2 restructuring has not started; report is awaiting publisher authorization.
