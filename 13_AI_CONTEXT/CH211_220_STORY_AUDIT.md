@@ -261,3 +261,11 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - No master episode script, dialogue, approval register, canon premise, character state, or visibility-matrix row was changed in this pass.
 - **Remaining limitation:** expression, prop/environment, camera-axis, injury/outfit, continuity handoff and full prompt accuracy still require panel-by-panel review. This pass does not certify all 16 fields as artwork-ready.
 - Batch verdict remains **REVISI BESAR**.
+### Full-batch action / motion field synchronization — 2027-01-02
+- Extended the CH213–215 correction to CH211–212 and CH216–220. Across all ten chapters, all 450 Pose / action fields now reproduce the source panel's physical beat without carrying speaker dialogue into the action field.
+- All 450 Motion / effects fields now distinguish source-stated movement from static observational beats. No new aura, particles, power effect or unsupported motion was introduced.
+- Re-fetched every master script and lock after the writes. Verification: 45 source panels, 45 lock panels, 720 numbered fields, 45 action fields and 45 motion fields per chapter; zero dialogue-speaker leakage in action fields; embedded source blob SHA matches the current master script for all ten chapters.
+- Canon-sensitive checks remain intact: CH213 relay cadence is not an Amaya locator; CH214 prints remain unattributed and separate; CH215 threshold reuse gives no safe interval; CH216 Amaya remains location-opaque; CH217 rejection cause remains unknown; CH218 service debt remains exactly one repair; CH219–220 permission remains outer-shelter approach only.
+- No master episode script, dialogue, approval register or visibility-matrix row changed.
+- This is a 450-panel action / motion synchronization pass, not a complete approval of all 16 fields. Expression, environment / prop detail, camera axis, injury / outfit continuity, panel handoffs and prompt accuracy remain open.
+- Verdict remains **REVISI BESAR**.
