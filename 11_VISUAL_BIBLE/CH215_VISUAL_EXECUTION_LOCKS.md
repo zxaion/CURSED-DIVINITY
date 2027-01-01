@@ -1,6 +1,6 @@
 # CHAPTER 215 — The Quiet Warning — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_215_the_quiet_warning.md` (blob `e69cf7a3e19e9cf9597af021e5b73a7176733d6d`)  
+**Source:** `09_EPISODES/chapter_215_the_quiet_warning.md` (blob `af8355c1a7e188c4570a7a35ff18a93a6cfd14a2`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
