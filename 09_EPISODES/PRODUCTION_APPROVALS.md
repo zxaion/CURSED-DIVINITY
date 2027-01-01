@@ -68,3 +68,12 @@
 - Tightened selected medical-scene dialogue to remove repeated “we don't know” / formulaic phrasing and make the speakers more direct.
 - Chapter 087 Elowen leaves the symbol unnamed; Chapter 088 asks what Akira asked before the flare; Chapter 090 physician distinguishes observed trigger from Akira's intent; Chapter 091's output/stop lines are more natural.
 - Matching Field 12 entries and source SHAs were synchronized in Chapters 086–091. Story beats, power mechanics, injury costs and approval boundaries remain unchanged.
+
+### Chapters 092–100 — written canon and visual execution closeout (2027-01-01)
+- **Written status:** Chapters 092–100 are assistant-authored CANON under delegated story-development authority. Each contains 45 narrative panels (405 total).
+- **Visual specification:** Nine matching 16-field visual-lock files cover 405/405 panels (6,480 numbered fields). Exact approved character sheets are assigned only to visible recurring cast; anonymous physician/nurse roles remain unnamed. Medical, archive, strategy-room and Amaya-room environments remain TEXT-LOCK ONLY.
+- **Story progression:** Chapter 092 establishes overheating risk without another activation; Chapter 093 gives Akira's team a seated, non-contact strategy victory after his opening assumption is corrected; Chapter 094 preserves the cost of his earlier unsafe rescue and adds Amaya's private seen/not-seen index.
+- **SOLARIUS research:** Chapter 095 discovers damaged historical references to SOLARIUS and CLASSIC RADIANCE; Chapter 096 keeps Akira unclassified; Chapter 097 tests recognition of an early warmth only, with no output; Chapters 098–099 introduce a tentative second-configuration/Solar Armor reading from incomplete records; Chapter 100 ends with Akira accepting that control must wait for medical review.
+- **Amaya:** Chapter 094 creates a private index from personally inspected details; Chapter 099 circles the concealed section and sets the private objective FIND THE COMPLETE SOURCE. No location, captor, route, destination, recipient or new speaker is revealed.
+- **Continuity:** Akira's serious left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and NULL TRACE/Eidolon strain remain unresolved. Radiant Edge remains a one-time Chapter 091 output. No physical training, combat, full SOLARIUS form, Solar Armor, healing or clearance is established.
+- **Separate production gates:** Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain pending and are not approved by this record.
