@@ -2484,7 +2484,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ## Saga IV — CH281–290 return arc completion (2027-01-02)
-- [x] Write CH281–290 as scene-level English-master scripts with varied panel counts: 51, 54, 58, 56, 53, 57, 57, 52, 58 and 54 (550 total; sequential and all at least 50).
+- [x] Write CH281–290 as scene-level English-master scripts with varied panel counts: 51, 54, 62, 56, 53, 57, 57, 52, 62 and 54 (554 total; sequential and all at least 50).
 - [x] Preserve route requirements: verified Origin Anchor, verified destination signature, and stable Threshold Window; no realm crossing before all three are ready.
 - [x] Let the old CH218 residual anchor signature fail without recovering the physical stone from its custodian.
 - [x] Respect Tarin's witness terms and Reina Kurose's limited promise; old debt remains unsettled.
@@ -2494,3 +2494,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run scene-level continuity and character-voice pass across CH281–290, especially anchor failure, Miko/Reina destination preparation, the visitor's autonomy and Akira's lasting TSUKUYOMI limitation.
 - [ ] Complete CH291–300's final approach and controlled crossing first; Saga V / CH301–310 begins after the party reaches the Human Realm. Do not assume Akira has recovered or that the route can be reused.
 - [ ] Maintain varied 50–70 narrative panel counts; no padding.
+
+
+### Amaya cadence validation — CH281–297
+- [x] CH281, CH289 and CH297 each advance Amaya's independent thread at eight-chapter intervals, preserving location opacity and avoiding new power use.
