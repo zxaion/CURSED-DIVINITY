@@ -252,3 +252,12 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - **CH215 P38/P45:** showed the group's restrained reaction to the vibration and their departure along the indicated ridge, while keeping the watcher anonymous and behind; matrix synchronized.
 - Re-ran targeted identity and group-visibility checks across the sampled chapter ranges. Remaining prop-only inserts were retained where the actual panel beat is a close detail rather than a character action.
 - This remains a targeted QA pass, not a complete 450-panel review. The batch verdict remains REVISI BESAR.
+### Detailed source-to-lock QA — CH213–215 — 2027-01-02
+- Re-read each English master script and compared all 135 panel beats against the corresponding 16-field visual lock.
+- CH213: 45/45 source panels and 45/45 lock panels match; the lock source SHA matches the current master script. Corrected all 45 Pose / action fields to carry the exact source-described physical beat without dialogue lettering, and all 45 Motion / effects fields to distinguish source-stated movement from static beats.
+- CH214: same 45/45 source-to-lock and SHA verification. Rebuilt all 45 Pose / action fields without speaker text and clarified all 45 Motion / effects fields. The copied prints remain distinct from the relay cadence; no maker, trap or route is assigned.
+- CH215: same 45/45 source-to-lock and SHA verification. Rebuilt all 45 Pose / action fields without speaker text and clarified all 45 Motion / effects fields. The watcher remains anonymous; the staff vibration does not open the threshold or establish a safe interval.
+- Structural verification after writes: each of CH213–215 contains 45 panel sections and exactly 720 numbered fields; all 45 action fields and 45 motion fields are present per chapter; all embedded source blob SHAs match the current master scripts.
+- No master episode script, dialogue, approval register, canon premise, character state, or visibility-matrix row was changed in this pass.
+- **Remaining limitation:** expression, prop/environment, camera-axis, injury/outfit, continuity handoff and full prompt accuracy still require panel-by-panel review. This pass does not certify all 16 fields as artwork-ready.
+- Batch verdict remains **REVISI BESAR**.
