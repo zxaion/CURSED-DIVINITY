@@ -2077,3 +2077,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 100 ends with Akira choosing to pursue safe control only after medical review. No new ability, form or clearance.
 - Created nine matching 16-field visual-lock files (405/405 panels, 6,480 fields), a 405-row character visibility matrix and Chapter 092–100 voice cards. Exact approved character-sheet paths are used for visible recurring cast; anonymous medical roles and unavailable environments remain text-locked.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+## 2027-01-01 — Chapters 092–100 lettering/visibility precision pass
+- Added exact Field 12 display/document text for the Chapter 093 victory screen, Amaya's private index, historical SOLARIUS / CLASSIC RADIANCE entries, UNCLASSIFIED field, incomplete SOLAR— label and FIND THE COMPLETE SOURCE note.
+- Corrected off-panel name mentions so Akira is not falsely shown in Chapter 095 P23, Chapter 096 P08 or Chapter 099 P12. Added visible Amaya references through the pronoun-led panels in Chapters 094 and 099, and corrected silent two-shot/medical observation visibility.
+- Refreshed the 405-row character visibility matrix. Display text is lettering-overlay only; generated artwork remains text-free.
