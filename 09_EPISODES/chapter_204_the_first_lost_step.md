@@ -62,7 +62,7 @@ Reina accepts the watch position.
 Akira asks whether he can accompany the crossing.
 
 ### Panel 19
-Seraphine permits him as a noncombat traveler under direct observation; his medical restriction remains.
+Seraphine permits him as a noncombat traveler, with Shiori assigned to monitor him; his medical restriction remains.
 
 ### Panel 20
 SERAPHINE: "Take one step. Don't prove anything."
