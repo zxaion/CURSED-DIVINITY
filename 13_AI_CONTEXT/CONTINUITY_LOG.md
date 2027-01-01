@@ -2082,3 +2082,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added exact Field 12 display/document text for the Chapter 093 victory screen, Amaya's private index, historical SOLARIUS / CLASSIC RADIANCE entries, UNCLASSIFIED field, incomplete SOLAR— label and FIND THE COMPLETE SOURCE note.
 - Corrected off-panel name mentions so Akira is not falsely shown in Chapter 095 P23, Chapter 096 P08 or Chapter 099 P12. Added visible Amaya references through the pronoun-led panels in Chapters 094 and 099, and corrected silent two-shot/medical observation visibility.
 - Refreshed the 405-row character visibility matrix. Display text is lettering-overlay only; generated artwork remains text-free.
+
+## 2027-01-01 — Chapters 101–110 written canon and visual execution
+
+- Created Chapters 101–110 as assistant-authored CANON under delegated creative authority. Panel counts: 59, 56, 54, 48, 55, 58, 59, 56, 57 and 57 respectively (559 total); each is within the 45–70 main-chapter requirement.
+- Created ten matching 16-field visual execution lock files covering 559/559 panels (8,944 numbered fields). Exact approved character sheet references are assigned for visible recurring cast; new environments remain TEXT-LOCK ONLY pending approved sheets.
+- The Northern Expedition remains ordinary Human Realm travel by regional rail and academy vehicle. No gate, threshold, realm crossing or time displacement is established.
+- Mizunagi's missing ground shadows and the north-wall projection are observations only. No soul-loss, curse, entity identity or cause is confirmed.
+- Aoi Akane joins as an independent evidence/testimony analyst; Shiori Amane joins as an independent dimensional cartographer who cannot open gates alone. Their roles do not create an unapproved faction or romance.
+- The missing survey team remains unaccounted for. The abandoned camp and contradictory witness summaries do not prove death, abduction, sabotage or faction involvement.
+- Chapter 105's original map stays in village custody; Aoi holds a documented field copy only.
+- Chapter 106 advances Amaya's independent investigation through a failed rotation test and rejection of one unreliable copied mark. The scene remains locationless and unsynchronized; no captor, recipient, route, destination or extra speaker is introduced.
+- Chapter 108 contains one unstable involuntary Classic Radiance flare, not a repeat Radiant Edge. Chapter 110 is the first incomplete, involuntary Solar Armor manifestation: localized white-gold overlapping plates, under two seconds, one impact partially redirected, then fractured. Costs and medical restrictions remain active.
+- No Veil appearance/clue, statue event, special-character identity clue, NULL GENESIS manifestation or TSUKUYOMI awakening is introduced.
+- Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.

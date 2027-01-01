@@ -53,3 +53,13 @@ For every artifact scene, record:
 - unresolved custody gap.
 
 No transfer is valid merely because a character refers to, studies, or recognizes an artifact.
+
+## 5. Mizunagi survey map — Chapters 105–110
+
+| Event | Confirmed information | Custody status | Unresolved |
+|---|---|---|---|
+| Chapter 105 — original map | A folded old ridge-survey map is found behind a panel in the village's wooden measuring board. It aligns three landmarks and its final line points toward Kurobane Forest. | The original remains in village custody with the caretaker. Aoi has permission to photograph and copy it, not remove it. | Author, date, original destination, script/legend meaning, and whether the final line is complete |
+| Chapter 105 onward — field copy | Aoi creates a dated working copy and keeps the custody note with it. | Aoi holds the field copy for the expedition's evidence work. It is not the original and does not establish ownership. | Later transfer, storage and return to the village archive |
+| Chapters 106–110 — route chart | Shiori's route overlay and team annotations are working observations based on the field copy. | Separate from the village original and Aoi's documentary field copy. | Whether any measured bend leads to a threshold or only describes local terrain |
+
+No map transfer, portal activation, or realm crossing is established by this batch.

@@ -572,3 +572,23 @@
 - [Character Voice Cards — Chapters 083–091](13_AI_CONTEXT/CH083_091_CHARACTER_VOICE_CARDS.md)
 - [Visual Execution Locks — Chapters 083–091](11_VISUAL_BIBLE/CH083_VISUAL_EXECUTION_LOCKS.md)
 - [SOLARIUS first-awakening limits](05_POWER_SYSTEM/eidolon_system.md)
+
+## Saga III — The Lost Kingdom (Chapters 101–110)
+
+- [Chapter 101 — Beyond the Academy](09_EPISODES/chapter_101_beyond_the_academy.md) — 59 panels
+- [Chapter 102 — The Northern Expedition](09_EPISODES/chapter_102_the_northern_expedition.md) — 56 panels
+- [Chapter 103 — A Village Without Shadows](09_EPISODES/chapter_103_a_village_without_shadows.md) — 54 panels
+- [Chapter 104 — The Missing Expedition](09_EPISODES/chapter_104_the_missing_expedition.md) — 48 panels
+- [Chapter 105 — The Ancient Map](09_EPISODES/chapter_105_the_ancient_map.md) — 55 panels
+- [Chapter 106 — Into the Forbidden Forest](09_EPISODES/chapter_106_into_the_forbidden_forest.md) — 58 panels
+- [Chapter 107 — The Guardian Beast](09_EPISODES/chapter_107_the_guardian_beast.md) — 59 panels
+- [Chapter 108 — A Test of Strength](09_EPISODES/chapter_108_a_test_of_strength.md) — 56 panels
+- [Chapter 109 — The Solar Armor](09_EPISODES/chapter_109_the_solar_armor.md) — 57 panels
+- [Chapter 110 — The White-Gold Flame](09_EPISODES/chapter_110_the_white_gold_flame.md) — 57 panels
+- [Chapter 101–105 visual locks](11_VISUAL_BIBLE/CH101_VISUAL_EXECUTION_LOCKS.md) · [Chapter 102](11_VISUAL_BIBLE/CH102_VISUAL_EXECUTION_LOCKS.md) · [Chapter 103](11_VISUAL_BIBLE/CH103_VISUAL_EXECUTION_LOCKS.md) · [Chapter 104](11_VISUAL_BIBLE/CH104_VISUAL_EXECUTION_LOCKS.md) · [Chapter 105](11_VISUAL_BIBLE/CH105_VISUAL_EXECUTION_LOCKS.md)
+- [Chapter 106–110 visual locks](11_VISUAL_BIBLE/CH106_VISUAL_EXECUTION_LOCKS.md) · [Chapter 107](11_VISUAL_BIBLE/CH107_VISUAL_EXECUTION_LOCKS.md) · [Chapter 108](11_VISUAL_BIBLE/CH108_VISUAL_EXECUTION_LOCKS.md) · [Chapter 109](11_VISUAL_BIBLE/CH109_VISUAL_EXECUTION_LOCKS.md) · [Chapter 110](11_VISUAL_BIBLE/CH110_VISUAL_EXECUTION_LOCKS.md)
+- [Mizunagi Village & Kurobane Forest locations](03_WORLD_BUILDING/mizunagi_village_and_kurobane_forest.md)
+- [Chapters 101–110 character voice cards](13_AI_CONTEXT/CH101_110_CHARACTER_VOICE_CARDS.md)
+- [Character visibility matrix — Chapters 101–105](11_VISUAL_BIBLE/CH101-105_CHARACTER_VISIBILITY_MATRIX.md)
+- [Character visibility matrix — Chapters 106–110](11_VISUAL_BIBLE/CH106-110_CHARACTER_VISIBILITY_MATRIX.md)
+- [Chapters 101–110 story audit](13_AI_CONTEXT/CH101_110_STORY_AUDIT.md)

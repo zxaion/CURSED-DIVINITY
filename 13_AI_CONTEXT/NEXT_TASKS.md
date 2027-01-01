@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -1792,3 +1792,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 8. Chapter 104 introduces Aoi Akane as an independent testimony analyst; she can identify divergences in witness accounts, not automatically solve the missing-expedition mystery.
 9. Chapter 107 introduces Shiori Amane as a dimensional cartographer; she maps threshold geometry but cannot open gates alone.
 10. Build the next batch's panel-specific 16-field locks and character visibility matrix after the scripts are complete; keep unverified environment references text-locked.
+
+## Immediate next batch — after Chapter 110 (2027-01-01)
+
+- [x] Develop Chapters 101–110 as English-master assistant-authored CANON (559 panels).
+- [x] Create matching 16-field visual execution locks for 559/559 panels and record source SHA values.
+- [x] Update character state, chronology, continuity, route, custody, mystery, open-mystery, chapter-status and production-approval records.
+- [ ] Develop Chapters 111–120 as the next ten-chapter batch, continuing the Kurobane Forest / Guardian Beast consequence without repeating the first encounter.
+- [ ] Preserve Akira's unresolved injury and no-clearance state; Solar Armor remains incomplete and costly after its single Chapter 110 manifestation.
+- [ ] Continue Amaya's independent agency thread within the next 6–8 chapter interval, without revealing protected identity/location/route/recipient information.
+- [ ] Continue to separate Human Realm travel from an actual realm crossing; a crossing requires all three documented Veil Accord conditions.
+- [ ] Generate, review and archive artwork only through the separate creator-controlled artwork gates. No artwork approval is implied by scripts or visual locks.

@@ -100,3 +100,16 @@ Before scripting a reveal, verify:
 
 ## Mystery-ledger integrity correction — 2026-12-24
 The previous Veil entry was incorrectly assigned M-13, which already belongs to the Chapter 043 Amaya transfer-HOLD evidence. Veil is now M-28. M-13 remains unchanged. All future evidence IDs must be unique and sequentially checked before insertion.
+
+## Chapter 101–110 mystery and evidence additions — 2027-01-01
+
+| ID | Evidence / mystery | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-29 | Mizunagi missing ground shadows | Some villagers show no ground shadow in direct outdoor light while nearby objects cast ordinary shadows. A child's outline is seen on a covered walkway wall. | No soul loss, memory theft, illness, curse, identity theft or cause is established. Do not infer the villagers' shadows were stolen. |
+| M-30 | North retaining-wall projection | A dark human-shaped projection appears high on the north retaining wall, remains briefly after a villager moves, and points toward the forest. | No person, spirit, statue, watcher, signal, faction or relation to the village effect is identified. |
+| M-31 | Missing northern survey team | Witnesses disagree about when the survey party crossed or was last seen; an abandoned camp and unfinished notebook are found. | No member is confirmed dead, injured, abducted, rescued or faction-linked. The camp's owner, departure time and cause of abandonment remain OPEN. |
+| M-32 | Old ridge-survey map | Three landmarks align with local geography; the final ink line points toward Kurobane Forest. | Author, date, kingdom identity, full legend and destination realm remain OPEN. The map is not proof of a gate or realm route. |
+| M-33 | Guardian beast and carved boundary | An unidentified mineral-plated quadruped remains at a carved stone boundary; the route chart shows a local directional irregularity. | Species, motive, source, abilities, allegiance and connection to the map remain unknown. No realm crossing is confirmed. |
+| M-34 | Partial Solar Armor manifestation | Chapter 110 shows an involuntary, localized white-gold plate effect that partially redirects one falling stone impact for under two seconds before fracturing. | No mastery, repeatability, complete form, universal defence, healing, flight or connection to the guardian is established. The event is not proof of the history/technical meaning of the carved relief. |
+
+Keep these evidence items separate from the Amaya copy/rotation test, the academy intrusion, the Black Seraphim marker, the old pendant and the Eternal Soul Stone unless later direct evidence connects them.

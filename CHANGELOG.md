@@ -2029,3 +2029,15 @@
 ## 2027-01-01 — Chapter 092–100 dialogue refinement
 - Replaced several overly formal or aphoristic lines in Chapters 093, 095, 096, 097 and 099 with more character-natural wording.
 - Synchronized exact source dialogue, Field 12 and source SHA values. No plot, power mechanic, injury or knowledge boundary changed.
+
+## 2027-01-01 — Chapters 101–110 written canon and visual execution closeout
+
+- Created Chapters 101–110 as assistant-authored CANON under delegated creative authority. Individual panel counts: 59, 56, 54, 48, 55, 58, 59, 56, 57 and 57; total 559 narrative panels.
+- Created ten matching 16-field visual execution lock files (559/559 panels; 8,944 numbered fields) and synchronized each lock's source master SHA.
+- Established the Northern Expedition as ordinary Human Realm travel to Mizunagi Village. No realm crossing, portal, threshold or time displacement is established.
+- Introduced the village's missing ground-shadow observations, north-wall projection, contradictory witness accounts, old ridge-survey map and unidentified Guardian Beast while keeping their origins and relationships open.
+- Integrated Aoi Akane as an independent evidence/testimony analyst and Shiori Amane as an independent dimensional cartographer; no unapproved faction, romance or gate-opening power is added.
+- Advanced Amaya's separate investigation in Chapter 106 through a failed rotation test; she rejects one unreliable copied mark and preserves the original and rejected strip separately. No protected location, captor, route, destination, recipient or new speaker is revealed.
+- Chapter 108 records one unstable involuntary Classic Radiance flare; Chapter 110 records the first incomplete Solar Armor manifestation, under two seconds, partially redirecting one impact and fracturing. Costs and Akira's medical restrictions persist.
+- Updated character state, chronology, continuity, route, artifact custody, mystery, open mysteries, chapter status, production approvals, artwork tracker, current state, next tasks and master index.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.

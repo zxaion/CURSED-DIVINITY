@@ -82,3 +82,13 @@
 - Added exact document/display-text instructions to Field 12 for the Chapter 093 victory display; Chapter 094 SEEN / NOT SEEN index; Chapters 095–096 historical/classification text; Chapter 098 torn SOLAR— label; and Chapter 099 source-search note.
 - Generated artwork must not render these words; they are separate lettering overlays. The 405-row visibility matrix was refreshed after off-panel mention corrections.
 - All written and visual-lock panel counts remain 405/405; source SHA synchronization is retained. No artwork or release approval is added.
+
+## Chapters 101–110 — written canon and visual execution closeout (2027-01-01)
+
+- **Written status:** Chapters 101–110 are assistant-authored CANON under the creator's delegated story-development authority.
+- **Panel counts:** 59 / 56 / 54 / 48 / 55 / 58 / 59 / 56 / 57 / 57 respectively; 559 narrative panels total. Every chapter meets the 45–70 panel requirement.
+- **Visual specification:** Ten matching 16-field visual execution lock files cover 559/559 panels (8,944 fields). Each lock references the SHA of its current English-master source.
+- **Character references:** The panel locks use the verified approved sheets for visible recurring cast, including Aoi Akane and Shiori Amane. Mizunagi Village, Kurobane Forest, academy/medical interiors and field locations remain TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE where no approved environment reference exists.
+- **Story scope:** The northern expedition remains in the Human Realm; no realm crossing is shown. The village shadow effect, missing survey team, ancient map and guardian beast remain unidentified. Amaya's Chapter 106 rotation test advances her independent thread without revealing location, captor, route, destination, recipient or another speaker. Chapter 110 contains only one involuntary, incomplete Solar Armor manifestation with defined immediate limits and costs.
+- **Artwork approval:** NONE ADDED. This entry records written canon and visual specifications only. It is not creator approval of generated artwork, lineart, color, lettering/layout, final visual QC, binary asset archival, chapter completion or publication/release.
+- **Separate pending gates:** Artwork generation/approval, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate.

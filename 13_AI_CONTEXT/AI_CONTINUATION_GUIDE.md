@@ -78,3 +78,11 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Do not attach Veil to any panel in Chapters 001–084. Follow the creator-reserved appearance schedule and mystery blueprint.
 - Keep Kengo Nishimura and Shunpei Kanda distinct until the Chapter 081 identity conflict is reconciled. Do not attach Kengo's sheet to Shunpei Kanda.
 - Next paired visual rebuild after the dependency map: Chapters 030–031. Preserve current source narrative and create/verify one complete 16-field lock per panel.
+
+## 9. Saga III current checkpoint — Chapters 101–110 (2027-01-01)
+
+- Chapters 101–110 are written CANON and have matching 16-field visual locks. They continue the Lost Kingdom expedition in the Human Realm; no realm crossing is established.
+- Akira remains medically restricted after Chapter 085. Chapter 110's incomplete Solar Armor event is involuntary, limited, costly and not a clearance to train or fight.
+- Amaya's Chapter 106 action advances her independent thread without revealing location, captor, route, destination, recipient or another speaker.
+- The Northern Expedition mysteries (missing shadows, wall projection, missing team, survey map and guardian beast) remain separate until direct evidence links them.
+- Next writing batch begins at Chapter 111. Re-read Chapters 108–110 and the updated state/route/mystery ledgers before drafting the next ten chapters.

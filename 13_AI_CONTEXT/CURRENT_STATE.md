@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 
 ## Repository
 - GitHub: https://github.com/zxaion/SEVEN-SAGA
@@ -2215,3 +2215,14 @@ Last updated: 2026-12-30
 - Each lock has sequential panel IDs and exactly 16 numbered fields; source SHA values match the active scripts.
 - Character visibility matrix contains 405 panel rows. Exact approved character references are mapped; anonymous medical roles and unavailable environments remain TEXT-LOCK ONLY.
 - No artwork generation, lettering, final rendered-panel QC, archival or publisher/release approval is claimed.
+
+## Current story-development position — 2027-01-01
+
+- Main canon is scripted through **Chapter 110**.
+- Chapters 101–110 complete the first development batch of Saga III — The Lost Kingdom, with 559 narrative panels and matching 16-field visual locks.
+- The story location remains the Human Realm (Mizunagi Village / Kurobane Forest); no realm crossing is established.
+- Aoi Akane and Shiori Amane enter the ongoing story in their approved roles. The missing survey team and guardian beast remain unidentified.
+- Akira remains under medical travel-only restrictions. Chapter 108 adds one unstable Classic Radiance flare; Chapter 110 adds one incomplete, involuntary Solar Armor manifestation. Neither establishes combat clearance or mastery.
+- Amaya's Chapter 106 rotation test advances her private investigation without revealing her location, captor, route, recipient or any extra speaker.
+- Next main-series writing batch: Chapters 111–120.
+- Artwork generation, lettering, visual QC, archival, chapter completion and publication remain separate; no Chapter 101–110 artwork approval is recorded.

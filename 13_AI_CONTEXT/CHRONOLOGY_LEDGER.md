@@ -135,3 +135,17 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-090:** Chapter 090 — An involuntary flare nearly overwhelms Akira. Attention shift and environmental cooling help it subside, but no universal counter is established.
 - **C-091:** Chapter 091 — One supervised seated non-contact observation produces Radiant Edge at approximately one metre for less than one second, cutting a pre-scored ceramic strip. No repeat attempt or combat clearance.
 - Exact dates and elapsed time remain OPEN. Do not infer a recovery interval between Chapters 085–091.
+
+## Chapters 101–110 chronology checkpoint — 2027-01-01
+
+- **Chapter 101:** Mission authorization and medical travel restriction occur after Chapter 100. Exact calendar date remains OPEN.
+- **Chapter 102:** The team travels by ordinary regional rail to North Junction, then by academy field vehicle to Mizunagi Village in the Human Realm. No realm crossing, threshold, Origin Anchor, Destination Signature or gate is established.
+- **Chapter 103:** The group conducts observations in Mizunagi Village across late morning, midday and late afternoon. The absent ground-shadow effect and wall projection are observed; cause and timing pattern remain unresolved.
+- **Chapter 104:** Witness accounts are reviewed, then the bridge and north footpath are examined. The witnesses disagree about timing; no member of the missing survey crew is found.
+- **Chapter 105:** The old survey map is found in the village measuring board. Aoi makes a field copy while the original remains with the village caretaker. The team reaches the north trailhead.
+- **Chapter 106:** The team follows the mapped trail into Kurobane Forest and finds an abandoned survey camp. No missing crew member is found. Amaya's separate private drawing comparison occurs in an unsynchronized, unidentified location; do not assign a date, room, route or relationship to the expedition.
+- **Chapter 107:** Shiori joins the route survey. A local route irregularity is mapped; no crossing occurs. The unidentified guardian beast appears at the carved stone boundary.
+- **Chapter 108:** The attempted approach fails. Akira experiences one involuntary Classic Radiance flare and is knocked down; the team withdraws. Exact medical recovery interval remains OPEN.
+- **Chapter 109:** The group examines an old relief at the marker shelter. The overlapping plate motif is a visual clue only, not an authenticated technical manual.
+- **Chapter 110:** At a lower observation point, a falling stone fragment triggers one incomplete Solar Armor manifestation. The group withdraws to Mizunagi. No realm crossing or guardian pursuit is confirmed.
+- Exact absolute dates, travel durations beyond the stated same-day sequence, and synchronization with Amaya's parallel thread remain OPEN.

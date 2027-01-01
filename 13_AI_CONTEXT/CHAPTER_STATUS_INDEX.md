@@ -151,3 +151,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Character visibility:** `11_VISUAL_BIBLE/CH092-100_CHARACTER_VISIBILITY_MATRIX.md` contains 405 panel rows; voice cards are in `13_AI_CONTEXT/CH092_100_CHARACTER_VOICE_CARDS.md`.
 - **Continuity:** Akira's injuries and medical restrictions remain unresolved; Radiant Edge is a one-time Chapter 091 output. Chapter 097 is awareness-only and produces no output. Solar Armor remains a tentative historical interpretation, not an achieved form. Amaya's private index and complete-source objective are recorded without location or recipient disclosure.
 - **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
+
+## Verified written and visual-specification closeout — Chapters 101–110 (2027-01-01)
+
+- **Active scripts:** Chapters 101–110 are present in `09_EPISODES/`.
+- **Written status:** Assistant-authored CANON under delegated creative authority; not creator artwork approval or release approval.
+- **Narrative panels:** Ch101 59; Ch102 56; Ch103 54; Ch104 48; Ch105 55; Ch106 58; Ch107 59; Ch108 56; Ch109 57; Ch110 57. Total: 559 sequential narrative panels.
+- **Visual specifications:** Ten matching 16-field execution-lock files cover 559/559 panels (8,944 fields); each lock records its matching source script SHA.
+- **Character visibility:** Approved references are used for visible recurring cast in the panel locks. Environment/location sheets for Mizunagi Village, Kurobane Forest, medical/academy rooms and expedition sites are not present; those locations remain TEXT-LOCK ONLY.
+- **Continuity:** Akira remains medically restricted. Chapter 108's Classic Radiance flare and Chapter 110's first incomplete Solar Armor manifestation are single, costly events; neither grants combat or training clearance. Amaya's Chapter 106 drawing comparison is locationless and does not identify a captor, recipient, route or new speaker. Aoi Akane and Shiori Amane use their approved Batch 09 designs and defined roles.
+- **Evidence and route boundaries:** Northern Expedition is ordinary Human Realm transit; no realm crossing is established. The missing survey team remains unaccounted for. The village shadow effect, north-wall projection, map and guardian beast remain unresolved and separate.
+- **Artwork / lettering / QC / archival / chapter completion / release:** no artwork approval or publication status is claimed by this closeout.

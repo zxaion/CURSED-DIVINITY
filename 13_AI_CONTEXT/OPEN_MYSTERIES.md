@@ -149,3 +149,12 @@ Still open:
 - **Sovereignty:** rare culmination in which the Covenant can no longer dictate the person's decisions, intentions, or voluntary actions. Cost: permanent Sovereignty Scar and a lasting soul-force burden that makes peak personal abilities more demanding. It does not sever the Covenant; non-volitional clauses, traceability, and ritual accounting may remain.
 - Astaroth can detect Rebellion more reliably after Reversal but cannot read thoughts or simply suppress Sovereignty. He may exploit external circumstances and remaining non-volitional clauses.
 - Stages are not guaranteed; no stage cancels unrelated magic or bonds. Permanent Covenant severance requires a separate mechanism and remains unresolved.
+
+## Northern Expedition — Chapters 101–110
+
+- **OPEN — Mizunagi shadow effect:** villagers sometimes lack ground shadows in direct outdoor light while object shadows remain ordinary. The north-wall projection has no identified source or relation to the effect.
+- **OPEN — Missing survey team:** conflicting witness timing, a broken compass and an abandoned camp do not establish the crew's fate, route or affiliation.
+- **OPEN — Old ridge-survey map:** the original remains with the village caretaker; the working copy points into Kurobane Forest. Author, age, legend and destination are unknown.
+- **OPEN — Guardian beast:** an unidentified mineral-plated quadruped holds a carved boundary in Kurobane Forest. Do not name its species, faction or intent.
+- **OPEN — Solar Armor:** Chapter 110's partial manifestation is a single involuntary event. Complete form, deliberate trigger, duration, costs beyond the observed event, counterplay and mastery remain to be earned.
+- **Continuity separation:** these mysteries are not yet connected to Amaya's captivity, the Moonveil Pendant, the Eternal Soul Stone, Black Seraphim, the academy intrusion or the missing Nao Fujita.

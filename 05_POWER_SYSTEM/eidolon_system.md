@@ -87,3 +87,17 @@ This entry governs Akira's first awakening in Chapters 088–091 only. It does n
 
 Later SOLARIUS abilities, costs, counters, forms, and mastery remain OPEN until earned and documented.
 - **Visual reference boundary:** `Seven transform/Solaris.png` depicts the fuller black-and-gold armoured SOLARIUS design with a changed hair presentation. It is a later-form reference only and must not be applied to Chapters 086–091. The first-awakening Classic Radiance retains Akira's base face, black hair and patient-gown/daily clothing, with only the limited amber/gold output described above. `Seven origin weapon/SOLARIUS — REGALIA.png` is a separate weapon reference and does not appear in Chapters 088–091.
+
+## SOLARIUS — first incomplete Solar Armor manifestation (assistant-authored canon, 2027-01-01)
+
+This entry records only the single event in Chapter 110. It does not establish a mastered SOLARIUS stage or a repeatable technique.
+
+- **Source:** Akira's latent SOLARIUS transformation affinity, distinct from ordinary Eidolon techniques and from NULL GENESIS.
+- **Trigger observed:** An involuntary defensive response as a falling stone fragment turns toward Akira's upper body. No deliberate activation command or reliable initiation method is established.
+- **Manifestation observed:** Incomplete, body-close white-gold overlapping plates around the right shoulder, upper torso and upper back. The rest of the body remains uncovered; the plates are not a complete armour suit.
+- **Effect observed:** The plates partially redirect one impact. They fracture and disappear in under two seconds. They do not protect other people, defeat the guardian beast, or form a projectile, blade, sustained aura or area defence.
+- **Immediate costs observed:** Rapid body-heat rise, acute fatigue, worsened right-hand fine-motor tremor and loss of balance. The event does not heal the left-forearm injury or remove prior NULL TRACE/Eidolon strain.
+- **Limits:** One involuntary manifestation only; no voluntary activation, repeatability, controlled coverage, full-body protection, flight, healing or weapon output is established. It does not grant medical or combat clearance.
+- **Counterplay / failure states:** Protection is limited to the observed partial arc and short instant; impacts outside that covered area are not shown to be protected. The plates can fracture under the observed impact. Loss of balance and fatigue leave Akira vulnerable immediately after manifestation. Multi-direction defence, sustained protection and exact output ceiling remain untested.
+- **Continuity:** Chapter 091's one-time Radiant Edge remains a separate prior event and is not repeated in Chapters 101–110. Chapter 108's Classic Radiance flare is also separate from the Chapter 110 plates.
+- All later Solar Armor activation conditions, duration, energy cost, coverage, progression, counters and mastery remain OPEN until earned and demonstrated.
