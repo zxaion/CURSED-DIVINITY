@@ -197,3 +197,18 @@
 - **Identity mapping:** 0 unresolved rows remain; generic roles and partial crops are retained without invented identities.
 - **Attachment follow-up:** 358 rows flag Field 6/Field 13 exact-path attachment gaps. These are documented for later reconciliation; no source lock or canon was changed.
 - **Artwork approval:** NONE ADDED. Lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapter 2 — The Lazy Genius — continuity amendment (2027-01-01)
+
+- **Written-script / visual-lock amendment:** P24 leaves the classroom door open after the teacher enters; P25's helper is the earlier invitation classmate in the olive-green sweater; P26 shows the teacher holding the door open again before releasing it for the controlled test.
+- **Apartment blocking:** P39–P48 keep the cabinet and dining table/desk fixed; Amaya's chair remains within reach of the shallow drawer.
+- **Observer:** P52 shows an anonymous right hand emerging from a plain neutral dark sleeve. No identifying design, faction or identity is added.
+- **Protected artwork:** P01–P02 remain unchanged. This written-script amendment does not approve new artwork, lettering/layout, final visual QC, archival, chapter completion or release.
+
+## Chapter 3 — Breakfast War — written script and visual specification record (2027-01-01)
+
+- **Status:** CANON for the 50-panel English-master script and synchronized 16-field visual execution locks under delegated creative authority.
+- **Continuity:** The single bread heel is named consistently; one shopping list moves from the counter in P01 to the table by P19; the separate refrigerator note is the household schedule; the closed food container remains on the table after P36; the anonymous observer's only visible clothing detail is a plain neutral dark sleeve.
+- **Preserved:** Original 50-panel order and dialogue, Amaya's pendant custody and concealment, and the observer's unknown identity, capability and purpose.
+- **Separate gates:** Artwork, lettering/layout, visual QC, archival, chapter completion and publication/release remain unapproved unless separately recorded.
