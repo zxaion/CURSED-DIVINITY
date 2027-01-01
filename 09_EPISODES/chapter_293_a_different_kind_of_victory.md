@@ -107,80 +107,80 @@ The lead stops at the line. **LEAD:** "The archive isn't finished."
 Shiori looks back. **SHIORI:** "Neither are we."
 
 ### Panel 34
-Aoi steps through with the route sheet. The seam holds for her.
+Aoi moves to the inner edge of the threshold with the route sheet. She does not cross.
 
 ### Panel 35
-Kael crosses with the original evidence case.
+Kael sets the original evidence case on the stable side of the line. Its seals remain intact.
 
 ### Panel 36
-Shiori follows, keeping the four identity slips close.
+Shiori checks the four identity slips. All are still secured.
 
 ### Panel 37
-Akira takes the handline and crosses on his own feet. No one carries him.
+Akira holds the handline with his left hand and stays on his own feet.
 
 ### Panel 38
-The seam contracts behind the group. The Black Seraphim remain on the Abyss side.
+The seam contracts, then steadies for one pulse. The party remains on the Abyss side.
 
 ### Panel 39
-Aoi looks back through the fading seam. The retrieval unit has not been defeated; it has been delayed.
+The Black Seraphim stop beyond the anchor base. They do not attempt a crossing without the verified traveler references and destination signature.
 
 ### Panel 40
-Kael sets the evidence case down on the receiving side. The seals remain intact.
+Aoi checks the duplicate sleeve left on the platform. It contains only permitted working notes, not sealed originals.
 
 ### Panel 41
-Shiori checks each traveler. All four are present.
+The second operative reaches for the duplicate sleeve while the lead watches the threshold.
 
 ### Panel 42
-Akira turns away from the reflective surface beside the receiving marker.
+Kael keeps the original evidence case behind Shiori. The seals remain intact.
 
 ### Panel 43
-**AKIRA:** "We got out."
+**KAEL:** "They can have the copies."
 
 ### Panel 44
-Kael looks at the case. **KAEL:** "With the records."
+Shiori looks at him. **SHIORI:** "Only the copies."
 
 ### Panel 45
-Aoi checks the duplicate sleeve left behind. It contained only permitted working notes, not sealed originals.
+The Black Seraphim take the duplicate sleeve. They do not cross the threshold.
 
 ### Panel 46
-The threshold closes. The Black Seraphim are no longer visible.
+Aoi checks the route record. The origin and destination signatures remain aligned.
 
 ### Panel 47
-Shiori checks the route record. The crossing was controlled but costly; the route cannot be reused.
+Akira looks at the seam directly. Reflections are avoided.
 
 ### Panel 48
-Miko and Reina wait beyond the Sanctuary Court marker. The sealed lunar case remains closed.
+**AKIRA:** "We still have the originals."
 
 ### Panel 49
-Miko looks at the four travelers. **MIKO:** "All four?"
+Shiori nods. **SHIORI:** "And one pulse to use."
 
 ### Panel 50
-Aoi nods. **AOI:** "All four."
+Miko and Reina remain visible at the Sanctuary Court receiving marker. The sealed lunar case stays closed.
 
 ### Panel 51
-Reina checks the receiving marker. Its light fades to dark.
+The destination pulse answers once. The route remains open.
 
 ### Panel 52
-The route is closed. No one follows.
+Kael lifts the original evidence case. He does not lift the portable frame.
 
 ### Panel 53
-Akira looks at the evidence case. His right hand remains slow.
+Aoi checks all four traveler references again. Each remains legible.
 
 ### Panel 54
-The party has escaped without defeating the unit, and the evidence has survived.
+The party holds at the threshold, ready to cross together in the next pulse.
 
 ## End-state
 - The party escapes the Black Seraphim retrieval unit without defeating the entire team.
 - Aoi leaves a duplicate sleeve containing permitted working notes as a decoy; the sealed original evidence remains with Kael and crosses intact.
-- The four travelers cross on their own terms; Akira uses the handline for balance and is not carried.
-- The Black Seraphim remain on the Abyss side; their unit is delayed, not destroyed or permanently defeated.
-- The route closes behind the four travelers and cannot be reused without new verification.
+- The four travelers reach the threshold but remain on the Abyss side; Akira uses the handline for balance and is not carried.
+- The Black Seraphim remain on the Abyss side and seize only the duplicate working notes; the sealed originals stay with the party. Their unit is delayed, not destroyed or permanently defeated.
+- The route remains open for one final pulse; the controlled crossing occurs in CH294.
 - Miko and Reina Ashford receive the group at the Sanctuary Court; the sealed lunar case remains closed and unactivated.
 - Akira's reflected-perception limitation and medical restrictions persist; no further power use occurs.
 - Kael's gauntlet remains drained and the portable frame remains in the Abyss.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH294 confirms the controlled return crossing and its cost; no time jump is assumed.
+- CH294 completes the controlled return crossing and its cost; no time jump is assumed.
 - The Black Seraphim unit is not defeated; its retrieval objective remains unresolved.
 - The duplicate working notes are left behind; the original Cinder evidence is with the party.
