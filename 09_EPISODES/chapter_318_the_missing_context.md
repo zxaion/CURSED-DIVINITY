@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,21 @@ The Divine representative refuses to co-sign but does not challenge the page num
 
 ### Panel 50
 The missing context is restored; the missing lives are not.
+
+### Panel 51
+The Spirit delegate signs the index comparison but refuses to certify the people behind its entries.
+
+### Panel 52
+The Divine office requests that the correction be delayed until its legal review.
+
+### Panel 53
+The Cursed delegate sends its own correction immediately, using the same limited wording.
+
+### Panel 54
+The public now receives two notices that agree on the page's missing column.
+
+### Panel 55
+Neither notice resolves who edited the broadcast.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
