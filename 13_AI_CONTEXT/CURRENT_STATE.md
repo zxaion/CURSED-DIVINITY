@@ -2765,7 +2765,7 @@ Last updated: 2027-01-01
 
 
 ## Saga IV checkpoint — Chapters 241–250 (2027-01-02)
-- CH241–250 have been scripted as scene-level English masters with varied sequential panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 55 and 57 (543 total; all at least 50 and no repeated count in the batch).
+- CH241–250 have been scripted as scene-level English masters with varied sequential panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 60 and 57 (543 total; all at least 50 and no repeated count in the batch).
 - CH241 returns to the public index rather than violating CH240's one-time sealed-record permission. The party separates remembered details from the visible public entry and later annotation. Amaya independently identifies an added continuation on a working copy, removes that strip and protects the concealed original; the intercut remains location-opaque.
 - CH242 introduces Tarin's three filed name versions: a chosen name, a temporary work designation and an unauthorized copied variant. The third slip has a blurred copied witness mark and no signature; it is held for keeper review.
 - CH243–245 an unnamed echo broker sells copied recollection impressions with missing provenance. A damaged copy shows a blurred pale-haired figure resembling Amaya, but no date, original, source or location. Akira corrects his initial certainty and refuses to treat it as a route.
@@ -2776,3 +2776,7 @@ Last updated: 2027-01-01
 - Tarin and family remain in the Quiet Country. The keeper retains the copied slip and controls access. The echo broker's impression is separate from the party's evidence.
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced. Amaya's actual location remains unknown.
+
+
+### CH249 cadence correction — 2027-01-02
+- CH249 expanded to 60 panels to include Amaya's next location-opaque independent action, eight chapters after CH241. She preserves a torn register corner showing two different ink-pressure strokes beneath an erased line, concealing it with her original. The second hand remains unidentified; no captor, route, destination or recipient is revealed.
