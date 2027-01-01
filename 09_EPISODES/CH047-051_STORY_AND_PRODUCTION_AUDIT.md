@@ -98,7 +98,7 @@
 
 ## Drawability and visual-lock validation
 
-- All five visual lock files exist and state one matching 16-field lock per narrative panel: CH047 50, CH048 52, CH049 54, CH050 52, CH051 51.
+- All five visual lock files now contain one matching 16-field lock per narrative panel: CH047 50, CH048 52, CH049 54, CH050 52, CH051 51. The audit caught a missing Field 16 in CH051-P50; that single visual-lock defect was corrected by adding panel-specific QC acceptance criteria. No story beat, dialogue, panel order or visual direction was changed.
 - Character sheet paths in the visual locks resolve to existing Batch 01 references for Akira, Amaya, Soren, Reina, Lucien, Miko and Seraphine. Kael and the Cursed Spirit remain governed by their exact source descriptions; do not invent a new design reference.
 - The unnamed leader, technicians and off-panel voice remain role-only. Their visual identity must not be promoted into named recurring character status.
 - CH050's Amaya scene must use only the anonymous administrative surface and cropped visible traits. No location or other person's face is permitted.
@@ -107,7 +107,7 @@
 
 ## Revision plan
 
-1. No canon script or panel-order edit in this pass. The current source scripts are CANON and the continuation guide explicitly says not to reopen the 001–050 repair baseline without a specific continuity reason.
+1. No canon script or panel-order edit in this pass. One derivative visual-lock correction was made: CH051-P50 now has the required Field 16 QC acceptance criteria; its existing Fields 1–15 were preserved. The current source scripts are CANON and the continuation guide explicitly says not to reopen the 001–050 repair baseline without a specific continuity reason.
 2. For future authorized polishing, prioritize the repeated dialogue in CH047 P31–P38/P42–P50 and CH049 P23–P28/P35–P44.
 3. Keep CH050 Amaya P49–P52 unchanged; its independent decision is essential.
 4. Carry CH051 consequences into CH052 and onward; do not let Akira's later observation validate his unauthorized instruction.
