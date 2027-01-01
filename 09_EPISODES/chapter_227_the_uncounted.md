@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 52
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,27 @@ Akira stops immediately. He does not ask another question.
 The resident continues alone. The covered lane swallows them from view.
 
 ### Panel 43
+The clerk retrieves a narrow ruler and measures the blank line.
+
+### Panel 44
+It is the same height as the other entries, with no sign that a name was scraped away.
+
+### Panel 45
+Aoi asks whether the blank was left before or after the ledger was repaired.
+
+### Panel 46
+The clerk cannot tell. The cloth strip covers the binding, not the writing.
+
+### Panel 47
+Shiori asks the resident whether the repair worker used the covered lane every day.
+
+### Panel 48
+The resident says only when the well cover needed attention.
+
+### Panel 49
+Akira steps aside as the resident passes. He does not try to restart the conversation.
+
+### Panel 43
 Shiori looks at the ledger copy. The blank line remains unresolved.
 
 ### Panel 44
@@ -143,6 +164,7 @@ Aoi places the two ledger copies side by side. Their blank lines align, but the 
 Aoi closes the sleeve around her notes. She has a discrepancy, not a missing-person report.
 
 ## End-state
+- Expanded chapter length: 52 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
