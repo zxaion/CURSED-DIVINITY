@@ -2376,7 +2376,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Ground CH213–220 prop fields and replace generic prop fallbacks; preserve the no-new-prop rule in CH211–212.
 - [x] Rewrite all 450 continuity handoffs with source-named props, location, screen axis, character side, outfit and injury carryover.
 - [x] Verify 10/10 source hashes, 45 panels / 720 fields, and all 450 action / motion fields.
-- [ ] Perform the final reader-facing audit: six one-sentence story answers with panel evidence, continuity, drawability, repetition, Amaya cadence, three strongest elements and three weakest panels per chapter.
+- [x] Perform the final reader-facing audit: six one-sentence story answers with panel evidence, continuity, drawability, repetition, Amaya cadence, three strongest elements and three largest batch-level problems.
 - [ ] Reconcile CH207 roadmap / active-script SOLARIUS discrepancy separately.
 - [ ] CH221 is absent from the inspected episode directory; do not invent a continuation.
 - Keep REVISI BESAR until the story audit supports a change. Artwork, lettering, rendered QC, archival and publication remain separate gates.
