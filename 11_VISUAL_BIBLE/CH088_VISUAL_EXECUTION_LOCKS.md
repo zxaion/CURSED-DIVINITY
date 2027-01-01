@@ -3,6 +3,7 @@
 **Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `7cc25ea555d313c2f1296a6e500fa3bed93de59e`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
+**SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
 **Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
 **Special continuity:** Chapter 087 internal perception is not a physical location and contains no additional being. Chapter 086 Amaya scene keeps the room anonymous.
 
