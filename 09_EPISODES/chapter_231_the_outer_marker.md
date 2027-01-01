@@ -2,180 +2,179 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 52
 
 ## Panel-by-panel production script
 
 ### Panel 01
-Kael spots the compromised marker method and prevents a premature accusation.
+The bare notice board from the previous night hangs crooked. A strip of torn paper flutters from one nail.
 
 ### Panel 02
-The action is tested against the actual material, and the first attempt does not work.
+Kael stops beneath it. His eyes move from the empty board to the outer lane.
 
 ### Panel 03
-A pause exposes a disagreement the group had been avoiding.
+**KAEL:** "The marker they listed is out there."
 
 ### Panel 04
-The next step is negotiated in front of the people who will bear its consequences.
+Akira sits on the shelter step, left forearm supported. **AKIRA:** "You sound disappointed."
 
 ### Panel 05
-The result is limited; the group records only what they can directly support.
+**KAEL:** "I was hoping the thief would leave a map."
 
 ### Panel 06
-A character makes a small choice that costs time, comfort, or credibility.
+Shiori unfolds the route sheet but keeps one finger on the last confirmed point. **SHIORI:** "We inspect. We don't follow."
 
 ### Panel 07
-The scene shifts to the person most affected by the decision.
+Aoi checks the consultation agreement. **AOI:** "The keeper hasn't approved this."
 
 ### Panel 08
-The visible consequence forces the group to revise its plan.
+A keeper approaches from the lane carrying a short wooden case. **KEEPER:** "I heard someone was looking for my marker."
 
 ### Panel 09
-A close view catches the small physical detail before anyone comments.
+Kael points toward the outer path, not at the keeper. **KAEL:** "The public list puts it beyond the well."
 
 ### Panel 10
-One member of the group challenges the assumption behind the last observation.
+The keeper looks at the paper. **KEEPER:** "The public list puts many things where they used to be."
 
 ### Panel 11
-A local resident interrupts with a practical concern that changes the immediate task.
+Aoi asks to see the marker number. The keeper closes the case against his hip.
 
 ### Panel 12
-The action is tested against the actual material, and the first attempt does not work.
+**KEEPER:** "You can look. You don't touch."
 
 ### Panel 13
-A pause exposes a disagreement the group had been avoiding.
+Shiori accepts the condition. **SHIORI:** "We need the route page beside the physical mark."
 
 ### Panel 14
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "Then bring the page. Don't bring a crowd."
 
 ### Panel 15
-The result is limited; the group records only what they can directly support.
+Two residents overhear. One turns away; the other follows at a distance.
 
 ### Panel 16
-A character makes a small choice that costs time, comfort, or credibility.
+The group reaches a low stone post beside a narrow drainage cut. The keeper sets down his case.
 
 ### Panel 17
-The scene shifts to the person most affected by the decision.
+A faded number is carved near the base. A newer scratch crosses its final digit.
 
 ### Panel 18
-The visible consequence forces the group to revise its plan.
+Kael crouches, keeping his hands clear. **KAEL:** "That cut isn't weather."
 
 ### Panel 19
-A close view catches the small physical detail before anyone comments.
+The keeper steps between Kael and the post. **KEEPER:** "You said you'd look."
 
 ### Panel 20
-One member of the group challenges the assumption behind the last observation.
+Kael straightens. **KAEL:** "I am. From here."
 
 ### Panel 21
-A local resident interrupts with a practical concern that changes the immediate task.
+Aoi holds the public route page beside the post without letting it touch the stone.
 
 ### Panel 22
-The action is tested against the actual material, and the first attempt does not work.
+The number on the page ends in six. The visible carving could be read as six or eight.
 
 ### Panel 23
-A pause exposes a disagreement the group had been avoiding.
+**AOI:** "The paper says six. The cut could make it eight."
 
 ### Panel 24
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "Could. You don't get to choose which."
 
 ### Panel 25
-The result is limited; the group records only what they can directly support.
+Shiori studies the post's base. A thin groove runs beneath the newer scratch.
 
 ### Panel 26
-A character makes a small choice that costs time, comfort, or credibility.
+**SHIORI:** "There's another line under it."
 
 ### Panel 27
-The scene shifts to the person most affected by the decision.
+Kael leans closer, then stops when the keeper raises a hand.
 
 ### Panel 28
-The visible consequence forces the group to revise its plan.
+**KAEL:** "I've seen that cutting rhythm before. Similar to a Shadow Guild-style mark."
 
 ### Panel 29
-A close view catches the small physical detail before anyone comments.
+The two residents react. One mutters, "So it's them."
 
 ### Panel 30
-One member of the group challenges the assumption behind the last observation.
+Kael turns toward the speaker. **KAEL:** "I said similar. I didn't say who made it."
 
 ### Panel 31
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper lifts his case and moves it behind his leg. **KEEPER:** "Names travel faster than repairs."
 
 ### Panel 32
-The action is tested against the actual material, and the first attempt does not work.
+Akira watches from the lane entrance, still seated on a low crate. **AKIRA:** "Then don't give the name a head start."
 
 ### Panel 33
-A pause exposes a disagreement the group had been avoiding.
+The resident who accused the Guild steps forward. **RESIDENT:** "Someone has to answer for this."
 
 ### Panel 34
-The next step is negotiated in front of the people who will bear its consequences.
+**SHIORI:** "Someone will. We don't know who yet."
 
 ### Panel 35
-The result is limited; the group records only what they can directly support.
+The keeper opens the case. Inside lies a narrow measuring strip and a soft brush.
 
 ### Panel 36
-A character makes a small choice that costs time, comfort, or credibility.
+He brushes grit from the lower groove himself. A second cut appears, finer and darker.
 
 ### Panel 37
-The scene shifts to the person most affected by the decision.
+Aoi shifts the page angle. The second groove points toward the settlement, not down the outer path.
 
 ### Panel 38
-The visible consequence forces the group to revise its plan.
+**AOI:** "The lower cut turns inward."
 
 ### Panel 39
-A close view catches the small physical detail before anyone comments.
+Kael's expression tightens. **KAEL:** "That changes what I thought I saw."
 
 ### Panel 40
-One member of the group challenges the assumption behind the last observation.
+**KEEPER:** "Good. Keep changing it until you stop guessing."
 
 ### Panel 41
-A local resident interrupts with a practical concern that changes the immediate task.
+Shiori asks whether the keeper has seen the lower groove before. He says the post was repaired once, long before this season.
 
 ### Panel 42
-The action is tested against the actual material, and the first attempt does not work.
+**SHIORI:** "Was the groove part of that repair?"
 
 ### Panel 43
-A pause exposes a disagreement the group had been avoiding.
+**KEEPER:** "I wasn't here. The person who did it is gone."
 
 ### Panel 44
-The next step is negotiated in front of the people who will bear its consequences.
+The resident starts to speak, then looks at the keeper and falls silent.
 
 ### Panel 45
-The result is limited; the group records only what they can directly support.
+Aoi writes two separate observations: the upper cut is newer; the lower groove predates the latest surface damage.
 
 ### Panel 46
-A character makes a small choice that costs time, comfort, or credibility.
+Kael asks to compare the groove with the public page's margin marks. The keeper refuses the page-to-stone contact.
 
 ### Panel 47
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "You can compare from there. The stone stays here."
 
 ### Panel 48
-The visible consequence forces the group to revise its plan.
+Shiori holds the page steady while Kael checks the repeated angle. The match is incomplete.
 
 ### Panel 49
-A close view catches the small physical detail before anyone comments.
+**KAEL:** "Same kind of hand. Not enough to name the hand."
 
 ### Panel 50
-One member of the group challenges the assumption behind the last observation.
+The keeper closes his case. **KEEPER:** "Then you've seen enough for today."
 
 ### Panel 51
-A local resident interrupts with a practical concern that changes the immediate task.
+As the group turns back, Akira notices the lower groove disappearing beneath a thin layer of old mortar.
 
 ### Panel 52
-Under the newer cut, a narrow groove turns toward the settlement rather than away from it.
+The newer cut crosses the mortar. Whatever the lower groove once marked, it was there before the latest damage.
 
 ## End-state
-- Kael spots the compromised marker method and prevents a premature accusation.
-- The group inspects the physical marker with keepers present; the damage is deliberate but attribution remains uncertain.
-- Kael identifies a Shadow Guild-style cut pattern from prior exposure, not a confirmed Guild operation.
-- The keeper refuses to let the party remove or alter the marker; they must document and stabilize it locally.
-- The chapter ends with a physical clue: the marker's inner groove carries a second, newer cut beneath the visible one.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- The outer marker has an older, inward-turning groove beneath a newer surface cut; its original purpose remains unknown.
+- Kael recognizes a resemblance to a Shadow Guild-style cutting method but explicitly does not attribute responsibility to the Guild or any named person.
+- The keeper retains control of the physical marker; the party has no permission to alter, remove, or repair it.
+- Aoi records only directly visible differences between the upper cut and lower groove.
+- Akira remains medically restricted and does not handle tools, lift, fight, train, handle his blade, or activate a power.
+- Kael's gauntlet remains drained; the portable anchor frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- CH230's removed public notice leads directly to the group's inspection of the outer marker.
+- The broker's limited consultation agreement remains separate from the old Kurose service slip; this chapter does not expand its terms.
+- The marker's lower groove is a physical mystery only. It does not identify a faction, person, route destination, or supernatural mechanism.
+- The keeper's refusal to permit contact remains in force after the inspection.
