@@ -62,3 +62,9 @@
 - Updated the 405-row character visibility matrix with a separate “Other visible roles” column and corrected location strings. Chapter 086 voice-card contradiction removed: Amaya speaks to herself; no unseen voice is present.
 - Verified 405/405 sequential panels, 16 fields each (6,480 fields), exact source SHA matches, dialogue/SFX coverage, Field 6/13 reference agreement and corrected locations.
 - This repair changes visual execution specifications and production metadata only; no artwork or release approval is added.
+
+
+### Dialogue polish addendum — Chapters 086–091 (2027-01-01)
+- Tightened selected medical-scene dialogue to remove repeated “we don't know” / formulaic phrasing and make the speakers more direct.
+- Chapter 087 Elowen leaves the symbol unnamed; Chapter 088 asks what Akira asked before the flare; Chapter 090 physician distinguishes observed trigger from Akira's intent; Chapter 091's output/stop lines are more natural.
+- Matching Field 12 entries and source SHAs were synchronized in Chapters 086–091. Story beats, power mechanics, injury costs and approval boundaries remain unchanged.
