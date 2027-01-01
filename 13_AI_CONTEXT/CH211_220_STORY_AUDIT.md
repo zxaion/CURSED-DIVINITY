@@ -1,13 +1,13 @@
 # CHAPTERS 211–220 — STORY AUDIT
 
 **Scope:** Written English-master scripts, 10 chapters / 450 narrative panels.  
-**Verdict:** **REVISI RINGAN** before visual production.
+**Verdict:** **REVISI BESAR** before visual production.
 
 ## Six story questions
 1. **What does Akira want?** He wants to continue toward Amaya by reading route evidence accurately, without inventing a destination from the cadence (211 P22–45; 213 P13–45).
 2. **What blocks him?** The compass points to an obsolete threshold, a copied footprint trail misdirects the route, repeated threshold use risks damage, and the next boundary rejects his first passage attempt (211 P1–45; 214 P1–45; 215 P1–45; 217 P5–15).
 3. **What choice does he make, and what does it cost?** He leaves damaged equipment behind and accepts one recorded future repair service to use a temporary anchor, while refusing to force the rejecting threshold (216 P4–19; 217 P5–15; 218 P5–19).
-4. **What changes by the end?** The party reaches an inhabited boundary shelf and confirms that its community has maintained layered boundaries over a long period, but has not entered the inner settlement or found Amaya's location (219 P1–45; 220 P1–45).
+4. **What changes by the end?** The party reaches an inhabited boundary shelf and shows layered boundary repairs without establishing a date or number of generations, but has not entered the inner settlement or found Amaya's location (219 P1–45; 220 P1–45).
 5. **What moment will readers remember?** Akira is rejected by the threshold, refuses to force it, then crosses only after the party accepts a narrowly defined service obligation (217 P5–15; 218 P5–19).
 6. **Why continue?** The relay cadence continues farther inward, while the Quiet Country's rules, records and relationship to the route network remain unknown (219 P13–15; 220 P13–19).
 
@@ -19,11 +19,11 @@
 ## Three strengths to preserve
 - Akira refuses to turn the cadence into an Amaya locator and keeps the unknown date/source visible in the record (213 P13–45).
 - The threshold rejection is not overcome by force; the party accepts a specific cost and uses a temporary anchor with visible strain (217 P5–15; 218 P5–19).
-- The Quiet Country is introduced through ordinary work and generations of boundary repair, not a faction speech or exposition dump (219 P5–15; 220 P1–19).
+- The Quiet Country is introduced through ordinary work and repeated boundary repair, not a faction speech or exposition dump (219 P5–15; 220 P1–19).
 
 ## Continuity and canon check
 - Akira remains medically restricted with right-hand tremor and episodic visual strain. No deliberate SOLARIUS, TSUKUYOMI or NULL GENESIS activation, training clearance or combat clearance occurs.
-- Amaya's Chapter 216 intercut is location-opaque. She preserves the original and withholds a corrected interval from Astaroth; no captor, route, destination, recipient or additional speaker is revealed.
+- Amaya's Chapter 216 intercut is location-opaque. She destroys her working comparison record while preserving the concealed original; this costs her the measurements she made. No captor, route, destination, recipient or additional speaker is revealed.
 - Reina, Miko and the sealed lunar case remain in the Human Realm; the Abyss party consists of Akira, Shiori, Kael and Aoi.
 - The compass bearing, lunar cadence and copied footprint trail remain separate evidence threads.
 - The anchor stone is returned to its unnamed custodian after use. Aoi retains a copy of the one-service obligation; its scope is the lower shelf marker repair only.
@@ -34,3 +34,98 @@ The Saga IV roadmap assigns a SOLARIUS-assisted marker stabilization to Chapter 
 
 ## Revision plan
 Preserve the story outcomes. Before visual production, clarify the ridge/shelter geography, keep the cause of Akira's rejection unresolved, and visually identify the one marker tied to the anchor service. Visual locks and character visibility matrices remain pending.
+
+
+## Chapter-by-chapter six-question audit
+
+### CH211 — The Broken Compass
+1. **Want:** Akira wants a reliable direction from the compass and ridge map (P03–P13).
+2. **Obstacle:** The compass returns to an obsolete bearing and the mineral seam only shifts its reading slightly (P06–P09, P19–P27).
+3. **Choice/cost:** He chooses the ground and map over the compass, accepting that no destination is confirmed (P28–P30).
+4. **Change:** The compass loses route authority while the ridge map remains accurate (P09–P15, P25–P30).
+5. **Memorable:** The shelter floor answers Kael's test with a hollow sound and falling dust (P38–P43).
+6. **Next pull:** The shelter is unstable and the pale light outside remains unexplained (P31–P45).
+
+### CH212 — The Narrow Shelter
+1. **Want:** The group wants temporary shelter and a safer place to rest (P01–P10).
+2. **Obstacle:** Loose ceiling stone, mineral-clouded water and a ledge too narrow for the frame limit them (P01–P12, P22–P32).
+3. **Choice/cost:** They brace the ceiling and rig a filter, but mark the first water run untreated (P12–P27).
+4. **Change:** The shelter is temporarily stable, but water and onward travel remain unresolved (P19–P21, P25–P45).
+5. **Memorable:** Akira's “I can supervise charcoal” and Kael's dry reply (P14–P18).
+6. **Next pull:** A low vibration and pale light remain unexplained (P22–P45).
+
+### CH213 — A Familiar Trace
+1. **Want:** Akira wants to know whether the cadence can narrow the search for Amaya (P01–P06, P16–P23).
+2. **Obstacle:** No date, custodian, station or destination survives (P07–P12, P21–P30).
+3. **Choice/cost:** He records a network trace, not a locator, and continues without a destination (P31–P45).
+4. **Change:** The group has a cadence match associated with Amaya but no chronology or place (P16–P30).
+5. **Memorable:** “Amaya's lunar cadence passed through this network. We don't know when.” (P16–P19).
+6. **Next pull:** The trace gives no direction while the ridge continues inward (P38–P45).
+
+### CH214 — The Wrong Footprint
+1. **Want:** Akira wants to know whether the prints show a genuine pursuit (P01–P12).
+2. **Obstacle:** Their depth and spacing repeat too uniformly and do not match the relay cadence (P07–P30).
+3. **Choice/cost:** The group leaves the trail untouched and walks around it (P31–P45).
+4. **Change:** The prints are treated as deliberate copies, but maker and motive remain unknown (P19–P36).
+5. **Memorable:** The copied prints end at a broken lip with no passage beyond (P41–P44).
+6. **Next pull:** The trail may be a diversion, but its author remains unknown (P34–P45).
+
+### CH215 — The Quiet Warning
+1. **Want:** Akira wants to learn whether the next threshold can be used safely (P01–P14).
+2. **Obstacle:** Overlapping scars and a low fluctuating gauge suggest repeated use has weakened the shelf (P03–P19).
+3. **Choice/cost:** He refuses to test the scarred shelf and accepts only an unverified direction (P20–P45).
+4. **Change:** Repeated use is a stability risk, but no recovery interval is known (P15–P40).
+5. **Memorable:** The watcher demonstrates two scars without opening a threshold (P03–P07, P25–P27).
+6. **Next pull:** The group must reduce its load before attempting another route (P28–P45).
+
+### CH216 — The Cost of Carrying
+1. **Want:** Akira wants to reduce cargo without sacrificing the anchor frame or evidence (P01–P17).
+2. **Obstacle:** The frame brace is bent, the clamp slips and the next threshold has lower cargo tolerance (P02–P20).
+3. **Choice/cost:** The group leaves the unusable tripod and cracked clamp behind (P21–P40).
+4. **Change:** The load is lighter, but the frame remains flexed and passage is not guaranteed (P25–P42).
+5. **Memorable:** “We leave the tripod. We don't leave the record.” (P34–P40).
+6. **Next pull:** The next marker remains ahead and the lighter load has not yet been tested (P34–P45).
+
+### CH217 — A Door That Refuses
+1. **Want:** Akira wants to cross with the others during the brief window (P01–P12).
+2. **Obstacle:** The threshold folds inward and rejects Akira while the other three cross (P13–P24).
+3. **Choice/cost:** Shiori refuses a forced second attempt and lets the window close, leaving Akira separated (P25–P42).
+4. **Change:** The group is split across the threshold and a separate side platform is revealed (P43–P45).
+5. **Memorable:** Akira is pushed back without touching the threshold (P13–P18).
+6. **Next pull:** The group needs a way to reunite without forcing passage (P35–P45).
+
+### CH218 — The Anchor's Debt
+1. **Want:** The group wants to reunite after Akira's rejection (P01–P12).
+2. **Obstacle:** The anchor stone is cracked and assistance requires one bounded future service (P07–P25).
+3. **Choice/cost:** Akira accepts one recorded repair obligation for the lower shelf marker (P26–P32).
+4. **Change:** The group crosses, but the strained anchor is removed and unavailable for reuse (P33–P45).
+5. **Memorable:** The anchor crack lengthens as the brief window forms, then its custodian takes it back (P33–P45).
+6. **Next pull:** The party owes one repair and still lacks a route beyond the shelf (P10–P16, P27–P45).
+
+### CH219 — Beyond the First Boundary
+1. **Want:** Akira wants to learn whether the inhabited shelf offers a safer route deeper into the Abyss (P01–P12, P34–P38).
+2. **Obstacle:** Residents allow only approach to the outer shelter and offer no escort or help finding Amaya (P19–P33, P41–P45).
+3. **Choice/cost:** The group accepts the limited approach instead of demanding entry (P26–P33, P41–P45).
+4. **Change:** They reach an inhabited boundary region but do not enter the settlement (P01–P18, P35–P45).
+5. **Memorable:** A child replaces one loose pebble in the boundary groove (P13–P18).
+6. **Next pull:** A further cadence marker lies beyond the wall (P35–P45).
+
+### CH220 — The Country That Stayed
+1. **Want:** Akira wants to understand the boundary system and whether its cadence belongs to the settlement (P01–P20).
+2. **Obstacle:** The cadence has no confirmed local signature and residents provide no founding date or escort (P04–P25, P41–P45).
+3. **Choice/cost:** The group respects the outer-path limit and accepts that further access must be earned (P40–P45).
+4. **Change:** Layered repairs show repeated maintenance, but the deeper route remains unverified (P06–P18, P21–P45).
+5. **Memorable:** Kael waits for a resident's direction before returning the loose stone (P27–P36).
+6. **Next pull:** The group must learn local customs before it can seek deeper access (P41–P45).
+
+## Additional findings and required correction
+
+- **CH217 P13–P24 / P38–P40:** the frame-foot misalignment is only discovered after Akira is rejected; the script does not prove it caused the rejection. Keep the cause unresolved or revise the staging so the misalignment is visible before the attempt. Do not imply a personal incompatibility or new power.
+- **CH219 P41/P44 and P43/P45:** repeated approach and no-help beats should be consolidated during revision.
+- **CH220 P41:** “multi-generation maintenance” is stronger than the visible evidence. The carving has no date and the residents provide no founding name; use “layered repairs” or “repeated maintenance” instead.
+- **CH216 P43–P45:** Amaya's decision now has a distinct cost: she destroys her working comparison record and loses the measurements she made, while preserving the concealed original. Her location and route remain opaque.
+- The CH216–219 end-state summaries were synchronized to each chapter's actual ending; future events are no longer described as already completed in earlier chapters.
+
+## Updated verdict and revision plan
+
+**REVISI BESAR.** The core arc is coherent, but CH217's rejection needs legible staging without an invented cause, CH219 repeats the permission beat, CH220 overstates the community's history, and multiple panels remain shorthand rather than fully drawable scenes. The next pass should revise these issues, then create 16-field locks, visibility matrices and the shared continuity lock for all ten chapters. No artwork, lettering, final visual QC, archive or publication approval is implied.
