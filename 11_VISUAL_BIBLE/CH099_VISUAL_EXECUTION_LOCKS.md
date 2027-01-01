@@ -1,6 +1,6 @@
 # CH099 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_099_beyond_the_first_awakening.md` — SHA `9c7b09cf0ca6437265d68388dcf2cd982611a5d1`
+**Source master:** `09_EPISODES/chapter_099_beyond_the_first_awakening.md` — SHA `34b825aebb69a11b776c7c2ec923ff6c667565ab`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Power boundary:** Do not depict Solar Armor, a full SOLARIUS form, repeat Radiant Edge, healing, flight, sustained output or combat. Akira's injuries remain unresolved.
@@ -88,23 +88,23 @@
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; no invented character/environment; correct injury and document custody; justified BG level; no unapproved power or text.
 
 ### CH099-P05
-1. **Panel ID and story beat:** CH099-P05. **SERAPHINE:** Enough to suspect more than one configuration. Not enough to map the stages.
+1. **Panel ID and story beat:** CH099-P05. **SERAPHINE:** It points to another configuration. The rest of the sequence is missing.
 2. **Scroll function and format:** Standard vertical panel, approx. 3:4. Vary scroll rhythm.
 3. **Location and time:** Archive reading room / medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Close-up/insert on diagram, face or hand. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named diagram, citation, sleeve, hand or medical prop. Midground: Seraphine in source-described relation. Background: one stable location cue. Background level: **BG-1**. Reason: emphasize a reaction or archival detail. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded shelves and equipment.
 6. **Character identity and appearance:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png Amaya appears only in the source-described unidentified room and approved cardigan.
 
-7. **Pose and action:** **SERAPHINE:** Enough to suspect more than one configuration. Not enough to map the stages. One captured instant only; preserve exact prop contact and hand use.
+7. **Pose and action:** **SERAPHINE:** It points to another configuration. The rest of the sequence is missing. One captured instant only; preserve exact prop contact and hand use.
 8. **Expression and performance:** Source-accurate subtext; specific gaze, brows and mouth. No wonder-struck or heroic pose unless explicitly stated.
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** SERAPHINE: “Enough to suspect more than one configuration. Not enough to map the stages.” Lettering separate; no text rendered in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: **SERAPHINE:** Enough to suspect more than one configuration. Not enough to map the stages. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+12. **Dialogue / narration / SFX:** SERAPHINE: “It points to another configuration. The rest of the sequence is missing.” Lettering separate; no text rendered in artwork.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: **SERAPHINE:** It points to another configuration. The rest of the sequence is missing. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Archive reading room / medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
-15. **Continuity handoff:** Previous: Chapter 091 one-time output; Chapters 092–097 establish heat risk, historical references and no control. Current: **SERAPHINE:** Enough to suspect more than one configuration. Not enough to map the stages. Next: next source panel only. Preserve injuries, record custody and knowledge boundaries.
+15. **Continuity handoff:** Previous: Chapter 091 one-time output; Chapters 092–097 establish heat risk, historical references and no control. Current: **SERAPHINE:** It points to another configuration. The rest of the sequence is missing. Next: next source panel only. Preserve injuries, record custody and knowledge boundaries.
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; no invented character/environment; correct injury and document custody; justified BG level; no unapproved power or text.
 
 ### CH099-P06
