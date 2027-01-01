@@ -76,7 +76,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael scans the wall from one end to the other. He keeps the portable frame behind the marked boundary line. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael scans the wall from one end to the other. He keeps the portable frame behind the marked boundary line. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael scans wall;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -130,7 +130,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps the frame outside the wall and away from the residents' work area. She signals the others to hold position. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps the frame outside the wall and away from the residents' work area. She signals the others to hold position. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori keeps frame outside wall;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -148,7 +148,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi raises the registry sleeve so the residents can see it. She does not cross the marked line or offer the original. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi raises the registry sleeve so the residents can see it. She does not cross the marked line or offer the original. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi raises registry sleeve;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -166,7 +166,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: One resident points toward the sleeve. The other keeps hold of the water containers. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: One resident points toward the sleeve. The other keeps hold of the water containers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** one resident points to the sleeve.;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -184,7 +184,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira remains several steps behind Shiori and Aoi. He does not move closer to the wall. Stage Akira and Shiori and Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira remains several steps behind Shiori and Aoi. He does not move closer to the wall. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Akira stays several steps back;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -220,7 +220,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The gauge remains steady in Aoi's hand. She checks it once, then looks back to the residents. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** gauge remains steady.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -238,7 +238,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework. Stage child only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: A child kneels beside the boundary groove and selects a loose pebble. The child's attention stays on the gap in the stonework. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Child kneels to replace loose pebble in boundary groove;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -256,7 +256,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The child presses the pebble into the groove. It fits between two larger stones. Stage child only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The child presses the pebble into the groove. It fits between two larger stones. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** pebble fits;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -274,7 +274,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The child checks the next stone along the groove and brushes grit from its edge. The repair continues without ceremony. Stage child only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The child checks the next stone along the groove and brushes grit from its edge. The repair continues without ceremony. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** child — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** child checks next stone.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -292,7 +292,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several layers of repair in the wall. Different stones and wedges are visible along the lower course. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several layers of repair in the wall. Different stones and wedges are visible along the lower course. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael notices repair layers in wall;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -310,7 +310,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Each repair layer uses a different stone. Kael follows the changes in material along the wall without touching it. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Each repair layer uses a different stone. Kael follows the changes in material along the wall without touching it. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** each uses different stone;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -328,7 +328,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the visible sequence in her notes. She leaves the dates blank. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori records the visible sequence in her notes. She leaves the dates blank. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori records sequence without dates.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -346,7 +346,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: One resident approaches the outer marker and stops on the wall's side of the line. The other remains with the water containers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Resident approaches outer marker;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -364,7 +364,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident asks where the group came from. The question is brief, and the resident waits for an answer. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident asks where the group came from. The question is brief, and the resident waits for an answer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** asks where group came from;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -382,7 +382,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira points back toward the ridge they crossed. He does not gesture toward any claimed destination. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira points back toward the ridge they crossed. He does not gesture toward any claimed destination. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira points back toward ridge.;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -400,7 +400,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira answers while keeping his distance from the marker. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira answers while keeping his distance from the marker. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "We came through a damaged route. We repaired one stone on the way.";
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -418,7 +418,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident looks at the portable frame and asks about the anchor. Their gaze stays on the frame's lower brace. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident looks at the portable frame and asks about the anchor. Their gaze stays on the frame's lower brace. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** resident asks about anchor.;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -436,7 +436,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael explains that the anchor was borrowed under one recorded service obligation. He does not suggest the debt has been paid. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael explains that the anchor was borrowed under one recorded service obligation. He does not suggest the debt has been paid. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael says anchor was borrowed under one recorded service obligation;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -454,7 +454,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident studies the frame, especially its flexed lower brace. Kael keeps the frame still. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident studies the frame, especially its flexed lower brace. Kael keeps the frame still. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** resident studies the frame.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -472,7 +472,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident points toward a sheltered path beyond the outer wall. The gesture stops short of the inner settlement. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident points toward a sheltered path beyond the outer wall. The gesture stops short of the inner settlement. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Resident points toward sheltered path beyond wall;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -490,7 +490,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident does not invite the group through the wall. The marked line remains between them. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident does not invite the group through the wall. The marked line remains between them. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** no invitation to enter settlement;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -508,7 +508,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori asks whether the group may approach the outer shelter. She keeps the frame behind her. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori asks whether the group may approach the outer shelter. She keeps the frame behind her. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori asks to approach outer shelter.;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -526,7 +526,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The resident gives one nod but keeps a hand on the wall. The permission is limited to the outer approach. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Resident nods once but keeps hand on wall;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -544,7 +544,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori acknowledges the limit with a small nod. No one crosses the settlement boundary. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** permission remains limited;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -580,7 +580,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Aoi marks the outer path as a possible rest point on the map. She does not label it as a safe return route. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Aoi marks the outer path as a possible rest point on the map. She does not label it as a safe return route. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi marks path as possible rest point;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -598,7 +598,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the gauge, then looks toward the ridge behind them. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the gauge, then looks toward the ridge behind them. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori warns stable pressure doesn't prove a safe return;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
@@ -616,7 +616,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira looks inward along the shelf. The path beyond the outer wall remains partly hidden. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira looks inward along the shelf. The path beyond the outer wall remains partly hidden. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks inward.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -652,7 +652,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira compares the visible spacing with the rubbing from Chapter 213. He keeps the rubbing sealed and uses the copied measurements. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira compares the visible spacing with the rubbing from Chapter 213. He keeps the rubbing sealed and uses the copied measurements. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira compares spacing with Chapter 213 rubbing;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -688,7 +688,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira looks from the marker to the ridge beyond the wall. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira looks from the marker to the ridge beyond the wall. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "The route continues past them.";
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -706,7 +706,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks toward the deeper ridge. He keeps his position beside the portable frame. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael looks toward the deeper ridge. He keeps his position beside the portable frame. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks toward deeper ridge;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -742,7 +742,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -760,7 +760,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Stage resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** One resident resumes carrying water; the other watches the frame rather than the travelers.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -778,7 +778,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group. Stage Kael and resident only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. resident — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Kael looks back toward them, waiting. Neither resident moves to join the group.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -796,7 +796,7 @@
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
@@ -814,7 +814,7 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Stage Amaya only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
+5. **Composition / blocking:** Single readable instant from the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Amaya Kurogane — approved character sheet; keep this intercut location-opaque.
 7. **Pose / action:** The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
