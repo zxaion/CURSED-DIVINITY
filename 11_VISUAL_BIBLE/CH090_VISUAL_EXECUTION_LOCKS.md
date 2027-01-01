@@ -1300,7 +1300,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue — Unnamed physician: “We can't tell. It may have started without his intent.”
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed physician: “I didn't see you trigger it.”
 13. **Image-generation prompt:**  Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: **PHYSICIAN:** We can't tell. It may have started without his intent. Location: Arcane Academy medical observation room. Visible recurring cast: none. Other visible roles: unnamed physician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain bed, sensor and table positions. Blocking: Foreground: source-named prop or monitor. Midground: unnamed physician only where shown by the source. Background: one stable medical-room cue. No additional figure or silhouette. Lighting: Neutral medical practical lighting; amber/gold only during the exact source-described manifestation. Background: BG-1. Preserve exact injury, patient gown, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity drift, no full SOLARIUS armour, no silver-white transformation hair, no SOLARIUS Regalia sword, costume redesign, extra fingers, extra characters, unapproved symbols, invented power effects, extra props, readable incidental text, speech balloons or watermark. Do not depict a physical fight, recovery or medical clearance.
