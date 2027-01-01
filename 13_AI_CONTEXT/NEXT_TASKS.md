@@ -2056,3 +2056,10 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update character-state ledger, continuity log, current state, status index and production approvals.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH165–166. CH166 must restore a meaningful independent Amaya decision/consequence; preserve location opacity and do not connect her to Akira's Second Origin or basin display without evidence. Recheck CH165/166 scripts and approvals before any narrative change.
+
+
+## Next production pair — CH167–168
+- Audit CH167–168 against current canon, approvals, ledger and prior pair continuity before creating visual locks.
+- CH167's stone-token test must preserve its single measured fit and the basin's temporary sequence confusion; do not convert it into memory loss or a new power.
+- CH168's missing trace perception remains unexplained and must not be linked to Amaya, the Stone, basin or NULL GENESIS without evidence.
+- Continue Amaya's independent arc within the 6–8 chapter interval after CH166; next meaningful decision/consequence should occur by CH172–174 at latest, without revealing location, route, captor or recipient.
