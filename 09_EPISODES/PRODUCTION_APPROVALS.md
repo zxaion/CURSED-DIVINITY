@@ -473,3 +473,12 @@
 - CH197 opens with case already in alcove although CH196 ends only a few inches past first floor seam; missing transfer remains a written continuity issue and is not invented in artwork.
 - CH198 passive test yields no second katana tick or gauge response. P30 sheath handling by Akira conflicts with standing no-blade-handling restriction; flagged for written reconciliation.
 - No artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is granted.
+
+
+## Chapters 199–200 — audit and visual-spec synchronization (2027-01-02)
+- Existing assistant-authored CANON English-master scripts retained unchanged: CH199 45 panels; CH200 45 panels.
+- Both receive REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in CH191_200_STORY_AUDIT.md.
+- Added 16-field visual locks (720 fields each), 45-row visibility matrices and shared environment / prop continuity lock; exact source SHAs embedded.
+- CH199 pre-existing crack remains old damage; selected route stays on intact stone; case does not move again. CH200 restores Amaya's location-opaque independent action; mark meaning remains unknown.
+- CH197 alcove transfer gap and CH198 P30 weapon-handling conflict remain unresolved written issues.
+- Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
