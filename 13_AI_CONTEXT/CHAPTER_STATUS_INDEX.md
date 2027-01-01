@@ -438,3 +438,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Environment continuity: text-only; sanctuary court, western rim, basin, guardian alcoves, outer step and token are spatially locked; Amaya intercut remains deliberately unlocatable.
 - Amaya's independent record preserves three observed beats and leaves the interval blank; no new technique, duration, location or route.
 - No artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Chapters 167–168 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 167 | The Price of Remembering | Existing assistant-authored canon script retained unchanged | 45 | Complete — 45 × 16 = 720 fields | Complete — 45 rows | Pending |
+| 168 | The Silent Moon | Existing assistant-authored canon script retained unchanged | 46 | Complete — 46 × 16 = 736 fields | Complete — 46 rows | Pending |
+- Pair audit: REVISI RINGAN for each chapter; see CH161_170_STORY_AUDIT.md.
+- Environment continuity lock: CH167–168; token, basin, pale dust band, gauge, arch and guardian alcove remain bounded as recorded.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
