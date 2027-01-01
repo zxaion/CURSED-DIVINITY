@@ -2435,3 +2435,13 @@ Last updated: 2027-01-01
 - Token/basin coincidence, temporary sequence confusion, Akira's one-trace perception gap and the angle-dependent dust band remain bounded and unexplained.
 - Amaya's next independent decision/consequence remains due within CH172–174; location opacity preserved.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## Latest completed visual-spec pair — CH169–170 (2027-01-02)
+- CH169 — The Lunar Weapon: 46 panels; REVISI RINGAN; 16-field locks 46 × 16 = 736; visibility matrix 46 rows.
+- CH170 — The Crescent Blade: 47 panels; REVISI RINGAN; 16-field locks 47 × 16 = 752; visibility matrix 47 rows.
+- English-master scripts preserved unchanged; source SHAs embedded in the lock files.
+- Shared environment/prop continuity lock added. Recovered weapon remains wrapped/sheathed; its provenance and function are unknown. Two faint ticks from Akira's own sheathed katana remain proximity observations only; no bond, recognition or awakening.
+- Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval added.
+- **Next pair:** CH171–172. Preserve CH171's practical balance exercise and its non-mystical conclusion; restore Amaya's next meaningful independent decision/consequence by CH172–174, with location opacity intact.
