@@ -1999,3 +1999,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Record pair-level audit, continuity and character-state checkpoints; existing CH151–160 voice cards cover the speaking cast.
 - [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next visual-spec batch:** CH153–154. Preserve Astaroth's account as his perspective, not objective history; no Stone outcome or new power before its scripted cause, condition and cost.
+
+## Next visual-spec batch — CH155–156 (2027-01-01)
+- [x] CH153–154 source scripts checked and preserved unchanged.
+- [x] Add matching 16-field visual locks: CH153 47 panels / 752 fields; CH154 49 panels / 784 fields.
+- [x] Add script-derived character visibility matrices: 47 and 49 rows.
+- [x] Add shared text-only environment continuity lock.
+- [x] Record story audit, character-state and continuity checkpoints.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** Process CH155–156. Preserve CH155's bounded ordinary Nullification (one constructed ward condition, eight heartbeats, other protections active) as distinct from the later Threefold Offering ritual; track the cost of Edmund's chosen memory without conflating it with the ritual Memory component.
