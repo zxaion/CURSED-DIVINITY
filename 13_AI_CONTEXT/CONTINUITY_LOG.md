@@ -2061,3 +2061,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Corrected the Chapter 086 voice-card mismatch. Amaya's P44 line is self-directed; no unseen voice or additional identity clue is present.
 - Reverified all 405 panels and locks, 6,480 fields, sequential order, exact source SHA, dialogue/SFX transcription and approved character-sheet path consistency.
 - Written scripts and canon state remain unchanged. Artwork, lettering, final visual QC, archival and release approval remain separate gates.
+
+
+## 2027-01-01 — Dialogue polish, Chapters 086–091
+- Tightened selected medical-scene dialogue in Chapters 086–091 to remove repeated formulaic uncertainty statements and bureaucratic phrasing.
+- Chapter 086's physician now records the sensation while leaving the cause unknown; Chapter 087 Elowen leaves the symbol unnamed; Chapter 088 asks what Akira asked before the flare; Chapter 090 distinguishes observed trigger from intent; Chapter 091 uses direct output and stop language.
+- Updated matching Field 12 dialogue and source SHA in all six visual-lock files. No story beat, power mechanic, injury cost, medical restriction or character knowledge changed.
