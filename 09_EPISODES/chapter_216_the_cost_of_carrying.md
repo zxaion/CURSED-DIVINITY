@@ -143,11 +143,10 @@ She drops the pieces into separate water cups; the ink loosens and the measureme
 Astaroth waits for the corrected interval; Amaya keeps the original hidden, but destroys her own comparison record and loses the measurements she had made.
 
 ## End-state
-- The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
+- The duplicate survey tripod and cracked clamp are left behind; the anchor frame, route map and evidence sleeves remain with the group. The frame is still flexed and is not certified repaired.
+- Reduced cargo may improve the next threshold's stability, but does not guarantee passage.
 - Amaya destroys her own working comparison record rather than return a usable interval to Astaroth; she preserves the concealed original but loses the measurements she had made. Her location, captor, route, destination and recipient remain unknown.
-- The copied footprint trail remains unattributed and separate from the relay cadence.
-- The party accepts one specific future service: repair of the lower shelf marker. The obligation is recorded and outstanding; no additional debt is implied.
-- Akira remains medically restricted; the threshold rejects his first attempt, and the temporary anchor later admits him. No power activation, training clearance or combat clearance occurs.
-- The party reaches an inhabited boundary shelf but does not enter the inner settlement or gain an escort. No safe return route is established.
-- No faction identity, Veil clue, statue event, Stone activation or new power is introduced.
+- The relay cadence remains infrastructure evidence, not a personal locator; the copied footprint trail remains separate and unattributed.
+- Akira remains medically restricted with right-hand tremor, episodic visual strain and unresolved left-forearm injury. No combat, training, blade handling or deliberate power activation occurs.
+- The group remains in the Abyss; no safe return route, settlement entry, escort, faction identity, Veil clue, statue event or artifact transfer is established.
 - Visual locks, visibility matrices, artwork, lettering, final visual QC, archival and publication remain separate pending gates.
