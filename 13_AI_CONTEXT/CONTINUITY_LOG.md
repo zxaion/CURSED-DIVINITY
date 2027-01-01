@@ -2760,3 +2760,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH317–318 restore missing context to a cropped Compulsory Oaths excerpt. Refusals are recorded, but coercive bindings remain documented; source, editor and affected identities remain unresolved.
 - CH319 maps the breach chain with explicit evidentiary gaps. CH320 ends with incompatible demands and no emergency vote. Arc A closes; Arc B begins CH321.
 - Akira's medical restrictions and reflected-perception limitation persist. No new power, transformation, Veil clue, statue event or Stone activation.
+
+## 2027-01-02 — Saga V Arc B CH321–330 work checkpoint
+- CH321 “Six Seats, No Unity” added as a 50-panel English-master script. Six realm delegations retain incompatible priorities; Renji Takamura debuts as an independent order-first ideological rival.
+- Added `04_CHARACTERS/renji_takamura.md` with narrative function, motive, knowledge limits and voice card. No approved visual sheet was found; appearance remains unspecified.
+- Amaya acts independently in CH321 and CH329, eight chapters apart. Her room remains unidentified; pulse measurements remain separate; no captor, route, destination, recipient or new technique is revealed.
+- CH322–330 scene scaffolds are committed with sequential panel numbering and varied declared counts, but are explicitly DRAFT pending a full scene rewrite. Do not treat the scaffolds as production-ready or as canon story completion.
+- CH330 records a Custodian split over central emergency authority; no shared command is signed. The limited pilot remains under discussion.
