@@ -92,7 +92,7 @@ Aoi brings the sealed authority dispatch. The conference notice remains unopened
 Kael looks at the seals. **KAEL:** "They won't stop at arguing."
 
 ### Panel 29
-Miko's paper charms stir once, then settle. She says nothing about it.
+Miko folds her paper charms and sets them beside the sealed case.
 
 ### Panel 30
 Akira turns toward the direct line of the doorway. **AKIRA:** "Then we keep the route evidence safe."
