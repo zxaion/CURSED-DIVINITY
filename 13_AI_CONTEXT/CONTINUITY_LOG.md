@@ -2736,3 +2736,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH299 public notices show multiple factions preparing for confrontation over Veil Accord jurisdiction and crossing/archival authority. No hidden individual identity, appearance or personal clue is introduced.
 - CH300 closes Saga IV with the party in the Human Realm, incomplete Cinder evidence, lasting injuries and no verified Amaya location.
 - Akira's reflected-perception limitation, right-hand impairment and medical restrictions persist. Kael's gauntlet remains drained; portable frame remains in Abyss with flexed brace. The sealed lunar case remains unopened.
+
+
+## CH301–310 continuity additions — 2027-01-02
+- CH301 returns the Cinder case to restricted custody; visible seals and source sequence match departure notes. The missing central line, removed route leaf and unidentified witness remain separate gaps. Kael's unattributed route strip stays separate.
+- CH302 finds a responding route marker in a Human Realm municipal utility annex. It creates a brief blue line only; no threshold, destination signature or crossing. Recent groove handling is visible, operator unknown.
+- CH303 Miko and Seraphine compare permitted Cinder copies with an independent registry facsimile. Three entries match; one altered page and missing custody signature mean the full chain is not authenticated.
+- CH304 local Custodian confirms route seal renewal without required witness chain; operator blank and cause unresolved. Annex remains sealed pending local inspection.
+- CH305 public notice blames Abyss inhabitants collectively and calls the archive complete; treated as unverified political messaging. Amaya preserves a pulse record in an unidentified room eight chapters after CH297, without revealing location or captor.
+- CH306 unnamed municipal worker gives a bounded first-hand account that the second groove was absent at prior inspection and appeared by the next morning; an unmarked cart left, but its operator was not seen. Original carbon copy stays with worker; no identity or publication permission.
+- CH307 Custodian refuses municipal renewal log on jurisdictional grounds. Clerk's private remark about suppressing the missing signature remains unverified and unattributed.
+- CH308 party protects the worker instead of publishing private testimony; public-safe summary submitted for limited review only.
+- CH309 Kael identifies procedural resemblance to Ash Register route-service sequence. Hardware and filing codes differ; copied, brokered or shared-intermediary use remain alternatives.
+- CH310 separates local oversight gap, brokerable procedural reuse and observed Black Seraphim retrieval. No unified conspiracy, common operator or faction-wide responsibility established. Temporary alternate corridor protects utility workers while annex remains sealed.
+- Arc A ends with Sixfold Notice preparation. Akira's limitations persist; Kael's gauntlet and frame remain unresolved; the old route is spent. Sealed lunar case remains closed.
