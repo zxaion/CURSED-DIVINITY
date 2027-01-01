@@ -830,3 +830,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Kael Veyron:** Uses leverage in the false scene to shift the apparent slab; this does not establish real sanctuary damage or new equipment output.
 - **Team / site:** Actual group remains in the Lunar Sanctuary court until CH176 P35. CH175 personal scenes and CH176 P01–34 are sensory overlays. Weapon case remains sealed beside the plinth after return.
 - **Dream Eater:** CH176 P34 ends the hum, but the script does not visibly establish the required final reflective-anchor removal/disablement. Exit condition remains a narrative continuity issue; do not assign a cause or actor without repair.
+
+
+## Chapters 177–178 character-state update — 2027-01-02
+- **Akira Kurogane:** CH177's thin silver reflection follows the stone seam rather than his fingers. When he tries to lift his hand, the reflection fades and his right-hand tremor visibly worsens; he is told not to repeat the movement. CH178's faint line appears only at the edge of his vision, vanishes when directly observed, returns peripherally and disappears when he releases the stone. He refuses another memory test. Existing left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. No healing, clearance, training, combat, blade handling, NULL GENESIS, SOLARIUS or controlled TSUKUYOMI activation.
+- **Reina Ashford:** Ankle strain persists. In CH178 she tests it and stops when it hurts; no fall or recovery.
+- **Seraphine / team:** Gauge needle trembles without settling in CH177; CH178 observations remain involuntary and unstable. No verified causal link to the recovered weapon.
+- **Shiori / survey:** CH177 broken circle retains one dark segment; CH178 survey copy shows no moisture, residue or alteration. The circle/curve comparison remains a visual measurement, not a proven mechanism.
+- **Guardian / sanctuary:** Guardian turns its head in the western alcove in CH177 and remains there; no emergence or approach. The dark segment fills for one heartbeat, then returns dim. Sanctuary remains a local Human Realm ruin.
+- **Weapons / props:** Akira's katana remains sheathed; recovered blade remains sealed in its case several steps away. Basin remains covered and is not tested. Black disc fragments remain separate.
+- **Amaya Kurogane:** No independent scene or action in CH177–178. CH179–180 also contain no independent Amaya decision; memory references from Akira do not count as agency. Her CH172 P47–50 decision remains the last confirmed independent action. A new location-opaque decision with concrete consequence is overdue; no location, captor, route, destination or recipient is inferred.
