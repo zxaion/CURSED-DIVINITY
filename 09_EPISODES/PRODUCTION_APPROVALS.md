@@ -374,3 +374,12 @@
 - **Visual specification:** Added `CH173_VISUAL_EXECUTION_LOCKS.md` (48 × 16 = 768 fields) and `CH174_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script blob SHAs. Added individual 48- and 46-row character visibility matrices and shared CH173–174 environment/effect continuity lock.
 - **Continuity:** Avelune's Dream Eater uses prepared reflective anchor plus three-note resonance and remains sensory-only; counterplay and self-orientation cost retained. Her faction remains OPEN. CH174 personal scenes are overlays, not actual travel or physical changes.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 175–176 — written and visual production synchronization (2027-01-02)
+- **Written status:** Existing CANON English-master scripts retained unchanged; CH175 has 46 narrative panels and CH176 has 46 (92 total).
+- **Audit verdicts:** CH175 — REVISI RINGAN; CH176 — REVISI BESAR. Six-question audits, three principal issues and three strengths per chapter are recorded in `CH171_180_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH175_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH176_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script blob SHAs. Added 46-row character visibility matrices and shared CH175–176 environment/effect continuity lock.
+- **Continuity exception:** CH176 P33–37 do not visibly satisfy the established Dream Eater exit condition: the hum ends at P34, but the last viable reflective anchor is not shown covered/broken/disabled, and P36 places the basin cover on the ground. CH176 visual lock is provisional until narrative repair/reconciliation.
+- **Character boundaries:** Amaya's CH175–176 image is false sensory content only; no real presence, communication, location or memory restoration. Akira remains medically restricted; Reina's ankle strain persists.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
