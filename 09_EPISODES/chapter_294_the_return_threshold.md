@@ -122,71 +122,70 @@ Reina looks toward the court doors. **REINA ASHFORD:** "You brought evidence."
 Akira looks at the case. **AKIRA:** "Not enough."
 
 ### Panel 39
-Shiori places a hand on the case handle. **SHIORI:** "Enough to keep searching."
+The far side of the seam brightens. The Sanctuary Court marker is visible through the opening.
 
 ### Panel 40
-Kael lifts the case. He leaves the portable frame behind in the Abyss.
+Miko and Reina stand at the receiving marker. The sealed lunar case remains behind them.
 
 ### Panel 41
-Aoi closes the route sleeve. The receiving record is now the only confirmation of the crossing.
+Reina checks the registry. **REINA ASHFORD:** "Destination signature holds."
 
 ### Panel 42
-The marker remains dark. No threshold opens.
+Miko watches the seam. **MIKO:** "One at a time. Don't stop in the middle."
 
 ### Panel 43
-Akira's right hand trembles again. He keeps it open.
+Kael crosses first, carrying the original evidence case.
 
 ### Panel 44
-Miko notices him avoiding the reflection. She does not ask him to test it.
+Aoi follows with the route sheet and the partial index.
 
 ### Panel 45
-The group leaves the receiving marker together.
+Shiori crosses with the four individual traveler references.
 
 ### Panel 46
-The Sanctuary Court remains quiet. The crossing has not disturbed its boundary.
+Akira reaches the threshold. He keeps his gaze on the direct stone line, not its reflection.
 
 ### Panel 47
-Reina checks the sealed lunar case. Its seal remains unchanged.
+His right hand hangs still. He uses the handline with his left.
 
 ### Panel 48
-Aoi checks the time. The return occurred within the expected interval.
+**AKIRA:** "I'm crossing."
 
 ### Panel 49
-Shiori looks at Akira. **SHIORI:** "We'll deal with the cost when we're safe."
+Shiori waits on the far side. She does not reach back to pull him.
 
 ### Panel 50
-Akira answers, **AKIRA:** "It's already here."
+Akira steps through on his own feet.
 
 ### Panel 51
-Kael looks back at the dark marker. **KAEL:** "Then we carry it."
+The seam contracts behind him. The four traveler references remain matched.
 
 ### Panel 52
-Miko follows them toward the court exit.
+On the Abyss side, the fixed anchor mark dims to darkness.
 
 ### Panel 53
-No one attempts to reopen the route.
+The route's light disappears. No second passage remains.
 
 ### Panel 54
-The evidence case remains sealed.
+Miko checks the receiving marker. Its pulse has ended.
 
 ### Panel 55
-The party's return is complete, but the Cinder archive remains incomplete.
+Reina checks the registry. Four arrival references have been received.
 
 ### Panel 56
-Akira turns his eyes away from a polished pillar. The reflected image doubles.
+The portable frame remains in the Abyss, its lower brace flexed.
 
 ### Panel 57
-He keeps walking by the direct line of the floor tiles.
+The Cinder evidence case is on the far side with Kael. Its seals remain intact.
 
 ### Panel 58
-Shiori notices and matches his pace.
+Akira turns away from the polished marker plate as the reflected edge doubles.
 
 ### Panel 59
-Aoi carries the route record separately from the evidence case.
+He follows the direct line of the floor tiles toward the receiving court.
 
 ### Panel 60
-The Sanctuary Court doors close behind them. The Abyss is behind them, but its cost is not.
-
+The route is spent. The party has crossed, but the other side has not yet had time to settle around them.
 ## End-state
 - The four-person party completes the controlled return crossing to the Sanctuary Court under the verified route conditions; no time displacement occurs.
 - The route closes and cannot be reused without a new Origin Anchor, Destination Signature and Threshold Window.
