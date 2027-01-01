@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 58
+**Narrative panel count:** 60
 
 ## Panel-by-panel production script
 
@@ -180,6 +180,12 @@ She hides the original fragment beneath the cloth and leaves the working copy wh
 
 ### Panel 58
 Amaya checks the concealed edge once, then turns away. The second custody path remains unidentified.
+
+### Panel 59
+She moves the working copy into the open, where it can be found without revealing the original.
+
+### Panel 60
+The concealed fragment stays beneath the cloth. Amaya leaves the two custody paths separate.
 
 ## End-state
 - A damaged station plate confirms the former office title "Seraph of Divergence" and surviving name fragments consistent with Astaroth.
