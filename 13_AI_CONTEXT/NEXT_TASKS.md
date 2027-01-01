@@ -2431,7 +2431,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ## Saga IV — CH241–250 scene scripting completion (2027-01-02)
-- [x] Write CH241–250 as scene-level English-master scripts with varied panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 55 and 57 (543 total; all sequential, at least 50, and varied).
+- [x] Write CH241–250 as scene-level English-master scripts with varied panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 60 and 57 (543 total; all sequential, at least 50, and varied).
 - [x] Advance Amaya's independent thread in CH241 with a location-opaque decision, preserving the concealed original and revealing no captor, route, destination or recipient.
 - [x] Keep the CH240 sealed-record permission intact; no second inspection, copying or removal.
 - [x] Define the Name-Eater's observed trigger, anchor, effect, range, finite tag cost and counterplay without granting permanent identity erasure.
@@ -2439,3 +2439,8 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run scene-level continuity and character-voice pass across CH241–250, especially the echo broker's provenance, Tarin's family, the Name-Eater's finite tag rule and Akira's CH250 cost.
 - [ ] Continue CH251–260 under Arc C; CH251 may use NULL TRACE only as a brief interruption of the one narrow relation identified in CH250, with its established cost and no permanent disabling of the Name-Eater.
 - [ ] Preserve varied 50–70 panel counts; no padding and no fixed quota.
+
+
+### CH249 Amaya continuity update — 2027-01-02
+- [x] Add Amaya's location-opaque independent action to CH249, eight chapters after CH241; preserve the torn register corner with two ink-pressure strokes and keep the second hand unidentified.
+- [x] Re-verify CH249 panel count: 60 sequential panels. CH241–250 batch total is now 548 panels.
