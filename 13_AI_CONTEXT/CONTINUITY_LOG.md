@@ -2566,3 +2566,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH217 rejection remains unexplained after frame-foot realignment; CH218 one service obligation / strained anchor stone retained; no second attempt or extra debt.
 - CH219–220 permission remains limited to outer shelter approach. Residents remain unidentified; no escort or settlement entry.
 - All ten visual-lock source SHA lines refreshed after script updates. Batch still requires final six-question audit and three weakest-panel review.
+
+
+## 2027-01-02 — CH211–220 targeted visual-lock QA
+- Compared selected panel locks directly against their English-master source beats and corrected multiple visibility / staging mismatches, including the group reaction in CH212 P22, group gathering in CH216 P40, distant anonymous figure in CH217 P44, and resident / party staging in CH219–220.
+- Corrected CH211 P01 compass state and CH211 P05–P06 character visibility; synchronized affected matrix rows.
+- Separated the damaged lower-shelf marker from the service slate and written service record in CH218 visual locks; no new identifying mark or service term was added.
+- CH216 P43 visual lock now freezes the working-copy tear as one drawable instant while preserving Amaya's location opacity and concealed original.
+- No episode master script, approval register, canon premise, power rule or Amaya location detail was changed. Full 450-panel QA remains pending; batch verdict remains REVISI BESAR.
