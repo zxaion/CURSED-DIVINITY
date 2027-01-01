@@ -850,3 +850,15 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Seraphine / Shiori / Aoi / Miko:** continue observations and containment; no one establishes the cause of the violet ring or TSUKUYOMI output.
 - **Weapons / props:** Akira's katana remains sheathed; recovered lunar weapon remains sealed and unlinked. Covered basin remains away from Akira; black disc fragments / dried film remain separate and are not touched without containment. Guardian remains in western alcove.
 - **Amaya Kurogane:** no independent action in CH179–180. CH181–185 likewise contain no new independent Amaya action; CH186 script contains her next location-opaque decision. Gap from CH172 P47–50 to CH186 is 14 chapters, exceeding the 6–8 chapter target. Preserve CH186's existing action and location opacity; do not count Akira's memory references as Amaya agency.
+
+
+## CH181–182 checkpoint — 2027-01-02
+- **Akira:** remains in the sanctuary court, medically restricted. CH181's brief double vision is residual afterimage only; he withdraws the request to repeat the test. Right-hand tremor / fine-motor impairment and left-forearm injury persist. CH182 shows no eye response when the reflected line is blocked. No healing, training, combat, blade handling or power activation.
+- **Seraphine:** monitors Akira, refuses repeat test, maintains practical observation boundary; no diagnosis or new TSUKUYOMI rule.
+- **Reina:** ankle strain persists; no recovery established.
+- **Kael:** supports Akira without pulling him up; case remains sealed.
+- **Shiori:** covers basin in CH181; maps real cracks in CH182. **Miko:** moves lamp, identifies fleck without extraction. **Aoi:** separates symptom record and records cross-check; fleck origin remains unknown.
+- **Guardian:** remains in western alcove; no emergence.
+- **Amaya:** no new independent action in CH181–182. CH186 remains next location-opaque decision; 14-chapter gap from CH172 remains an overdue cadence issue.
+- **TSUKUYOMI:** CH180 first limited manifestation remains sole activation. CH181 afterimage is symptom, not repeat. CH182 blocking/covering interrupts visible reflection in this observed scene only; not a universal counter.
+- **Props:** Akira's katana sheathed; recovered lunar weapon sealed; CH181 basin cloth stays in place; CH182 black fleck remains caught in crack, inert and origin-unknown.
