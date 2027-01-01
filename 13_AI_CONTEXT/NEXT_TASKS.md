@@ -2106,3 +2106,5 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Akira remains medically restricted; Reina's ankle strain persists. No power activation, medical clearance or combat.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
 - **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
+
+- **Amaya arc timing:** CH172 P47–50 is her latest independent decision. CH173–179 provide no new independent Amaya action; the current CH180 script also contains none. Schedule a meaningful, location-opaque Amaya decision with a concrete consequence by CH180 at the latest, preferably in the CH177–180 batch. Do not treat Akira's false sensory image/voice of Amaya in CH174–176 as Amaya agency or verified communication. Any change to a CANON master script must preserve existing beats and be documented as assistant-authored under delegated authority.
