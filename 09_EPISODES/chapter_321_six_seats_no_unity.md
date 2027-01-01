@@ -143,19 +143,24 @@ The Human delegate asks for a civilian seat in the review process.
 The Spirit delegate asks that no private memory be copied into the register.
 
 ### Panel 46
-The Cursed representative adds that a closure must state its geographic scope.
+In an unidentified room, Amaya hears a faint tap against the door and stops her hand mid-motion.
+
 
 ### Panel 47
-The Abyssal representative writes that local anchor control remains local.
+A narrow paper strip slides into view; she waits until the sound outside has faded before touching it.
+
 
 ### Panel 48
-The Lost Dimension delegate asks that excluded indexes receive a review path.
+She compares the new pulse interval with the preserved working scrap; the marks do not align.
+
 
 ### Panel 49
-The Divine delegate refuses to endorse the clauses as drafted.
+Amaya keeps both measurements separate and folds the new strip into a different seam.
+
 
 ### Panel 50
-The six delegations leave separately; Renji stays to hear residents' questions.
+She checks that the concealed original remains untouched, then resumes her earlier task.
+
 
 ## End-state
 - The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
