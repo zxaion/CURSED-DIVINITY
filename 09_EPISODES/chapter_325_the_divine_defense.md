@@ -1,184 +1,186 @@
 # CHAPTER 325 — The Divine Defense
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: The Divine delegation presents the old enforcement structure as a safeguard against open war.
+The Divine delegation enters carrying a narrow case of sealed forms. The lead observer places it on the table but keeps the clasps shut.
 
 ### Panel 02
-A delegate points to the practical consequence: The Divine delegation presents the old enforcement structure as a safeguard against open war.
+The Divine delegate faces the room. “You've heard what failed. Now hear what the old system was built to prevent.”
 
 ### Panel 03
-A second voice challenges the first account: The Divine delegation presents the old enforcement structure as a safeguard against open war.
+A clerk projects a route map with several hazard marks. None is connected to a named operator.
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: The Divine delegation presents the old enforcement structure as a safeguard against open war.
+The delegate points to a red boundary. “When a threshold destabilizes, delay can trap people on both sides.”
 
 ### Panel 05
-The exchange changes the terms of the discussion: The Divine delegation presents the old enforcement structure as a safeguard against open war.
+The Human representative asks, “And when the warning is wrong?”
 
 ### Panel 06
-The room settles around the matter: Seraphine requests the underlying review records for emergency bindings.
+The delegate pauses. “Then the order must be corrected. That is why we need a central emergency coordinator.”
 
 ### Panel 07
-A delegate points to the practical consequence: Seraphine requests the underlying review records for emergency bindings.
+The Cursed representative pushes the two conflicting closure notices into the center. “Which coordinator issued these?”
 
 ### Panel 08
-A second voice challenges the first account: Seraphine requests the underlying review records for emergency bindings.
+The Divine delegate studies the notices. “Neither bears a valid central authorization.”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: Seraphine requests the underlying review records for emergency bindings.
+“Yet people obeyed them,” the Cursed representative says. “The gate stayed shut.”
 
 ### Panel 10
-The exchange changes the terms of the discussion: Seraphine requests the underlying review records for emergency bindings.
+The delegate opens the case and removes a blank emergency order. “A valid order would name its scope, duration and issuing authority.”
 
 ### Panel 11
-The room settles around the matter: The clerk supplies a summary but cannot produce the full review list.
+Renji points to the bottom margin. “Who can challenge it while it's active?”
 
 ### Panel 12
-A delegate points to the practical consequence: The clerk supplies a summary but cannot produce the full review list.
+“An appeal can follow once the immediate hazard is contained,” the delegate replies.
 
 ### Panel 13
-A second voice challenges the first account: The clerk supplies a summary but cannot produce the full review list.
+Renji doesn't sit. “A closure can outlast the hazard. Who checks that?”
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The clerk supplies a summary but cannot produce the full review list.
+The delegate says, “The coordinator would be required to review it.”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The clerk supplies a summary but cannot produce the full review list.
+“Reviewing your own order isn't an appeal,” Renji says.
 
 ### Panel 16
-The room settles around the matter: Miko places the CH318 refusal column beside the summary.
+The Divine observer at the delegate's shoulder steps in. “An emergency command cannot be paralysed by objections from every affected office.”
 
 ### Panel 17
-A delegate points to the practical consequence: Miko places the CH318 refusal column beside the summary.
+Reina looks from the observer to the map. “It can still be required to answer for the people it blocks.”
 
 ### Panel 18
-A second voice challenges the first account: Miko places the CH318 refusal column beside the summary.
+The observer turns toward her. “Would you wait for a committee while a threshold collapses?”
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: Miko places the CH318 refusal column beside the summary.
+“No,” Reina says. “I'd move people out. I'd also tell them who ordered the closure and when it will be checked.”
 
 ### Panel 20
-The exchange changes the terms of the discussion: Miko places the CH318 refusal column beside the summary.
+The Human delegate taps the service-lane marker. “This wasn't a collapsing threshold. It was a service closure with no issuer.”
 
 ### Panel 21
-The room settles around the matter: The Divine delegate argues that emergency action cannot wait for complete certainty.
+The Divine delegate closes the case halfway. “The same framework must cover both. We can't build a different command for every incident.”
 
 ### Panel 22
-A delegate points to the practical consequence: The Divine delegate argues that emergency action cannot wait for complete certainty.
+Seraphine places two map sheets side by side: one records an observed interruption, the other a suspected route hazard.
 
 ### Panel 23
-A second voice challenges the first account: The Divine delegate argues that emergency action cannot wait for complete certainty.
+“The records don't establish that these were the same event,” she says. “A shared command doesn't make them one cause.”
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: The Divine delegate argues that emergency action cannot wait for complete certainty.
+The delegate examines the sheets. “The command would still need to coordinate the response.”
 
 ### Panel 25
-The exchange changes the terms of the discussion: The Divine delegate argues that emergency action cannot wait for complete certainty.
+Kael asks, “Coordinate which part? Local inspection, route closure, evacuation, or archive custody?”
 
 ### Panel 26
-The room settles around the matter: Akira asks who could appeal while an emergency binding remained active.
+The Divine observer replies, “All of them, when the hazard crosses jurisdictions.”
 
 ### Panel 27
-A delegate points to the practical consequence: Akira asks who could appeal while an emergency binding remained active.
+Kael shakes his head. “Those duties don't carry the same access rights.”
 
 ### Panel 28
-A second voice challenges the first account: Akira asks who could appeal while an emergency binding remained active.
+The delegate draws four columns on the board: **INSPECT**, **CLOSE**, **EVACUATE**, **HOLD RECORDS**.
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: Akira asks who could appeal while an emergency binding remained active.
+“Then the order can assign separate offices,” the delegate says. “One coordinator sets the priority.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: Akira asks who could appeal while an emergency binding remained active.
+The Spirit delegate points to the final column. “The coordinator cannot open private memory records.”
 
 ### Panel 31
-The room settles around the matter: The clerk cannot identify an appeal path in the surviving record.
+The delegate adds a line beneath it: **SUBJECT TO LOCAL ACCESS RULES**.
 
 ### Panel 32
-A delegate points to the practical consequence: The clerk cannot identify an appeal path in the surviving record.
+Miko reads the line. “And the person whose memory is held can refuse future use?”
 
 ### Panel 33
-A second voice challenges the first account: The clerk cannot identify an appeal path in the surviving record.
+The Divine delegate looks toward the keeper. “That condition can be included.”
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: The clerk cannot identify an appeal path in the surviving record.
+The keeper answers, “Only if withdrawal is recorded and copies are accounted for.”
 
 ### Panel 35
-The exchange changes the terms of the discussion: The clerk cannot identify an appeal path in the surviving record.
+The delegate nods, though the observer beside them does not.
 
 ### Panel 36
-The room settles around the matter: Renji challenges a command structure that cannot be held to account.
+Renji moves to the board. “Who appoints the coordinator?”
 
 ### Panel 37
-A delegate points to the practical consequence: Renji challenges a command structure that cannot be held to account.
+“The Custodians,” the delegate says.
 
 ### Panel 38
-A second voice challenges the first account: Renji challenges a command structure that cannot be held to account.
+“And who removes one who abuses the order?” Renji asks.
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: Renji challenges a command structure that cannot be held to account.
+The delegate starts to answer. The observer interrupts: “Removal during an emergency is not workable.”
 
 ### Panel 40
-The exchange changes the terms of the discussion: Renji challenges a command structure that cannot be held to account.
+The Cursed representative says, “Then your coordinator can keep power after the emergency ends.”
 
 ### Panel 41
-The room settles around the matter: The Lost Dimension delegate offers redacted records to test the proposed registry.
+The delegate writes **SUNSET REVIEW** beneath the appointment line. “The mandate expires unless renewed.”
 
 ### Panel 42
-A delegate points to the practical consequence: The Lost Dimension delegate offers redacted records to test the proposed registry.
+The Human representative asks, “Who decides whether the emergency is over?”
 
 ### Panel 43
-A second voice challenges the first account: The Lost Dimension delegate offers redacted records to test the proposed registry.
+The delegate looks at the Custodian seats. “The appointing body would review the condition.”
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: The Lost Dimension delegate offers redacted records to test the proposed registry.
+Renji taps the board. “The same body appoints, reviews and renews. That's three locks on one door.”
 
 ### Panel 45
-The exchange changes the terms of the discussion: The Lost Dimension delegate offers redacted records to test the proposed registry.
+The Divine observer steps forward. “You offer no alternative that acts quickly.”
 
 ### Panel 46
-The room settles around the matter: The Divine office ends the session without accepting outside review.
+Akira glances at the unfilled appeal field on the emergency order. “Could a local office suspend one part of an order if it creates a separate danger?”
 
 ### Panel 47
-A delegate points to the practical consequence: The Divine office ends the session without accepting outside review.
+The delegate considers him. “A local office could request modification. It couldn't suspend the coordinator.”
 
 ### Panel 48
-A second voice challenges the first account: The Divine office ends the session without accepting outside review.
+“Then it can report the danger but can't stop it,” Akira says.
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The Divine office ends the session without accepting outside review.
+The delegate doesn't answer immediately. The observer closes the case with a sharp click.
 
 ### Panel 50
-The exchange changes the terms of the discussion: The Divine office ends the session without accepting outside review.
+Reina turns the route map toward the delegate. “Your plan can move people faster. It can also keep them trapped if the order is wrong.”
 
 ### Panel 51
-The clerk refuses to certify a missing document.
+The delegate takes the map back, leaving the hazard marks visible. “That risk is real. So is the risk of waiting.”
 
 ### Panel 52
-The Divine delegate ends the session before a vote.
+The Spirit delegate writes a condition on the draft: **NO PRIVATE MEMORY ACCESS BY CENTRAL ORDER**.
 
 ### Panel 53
-Miko leaves the refusal column visible on the table.
+The Human delegate adds: **PUBLIC ISSUER, SCOPE, REVIEW TIME AND APPEAL CONTACT**.
 
 ### Panel 54
-Renji keeps his proposed accountability clauses unsigned.
+The Divine observer refuses to initial either amendment. “Those limits would make the command weaker.”
 
 ### Panel 55
-Seraphine logs the absent review list as an unresolved gap.
+The lead delegate gathers the forms without signing. “I'll defend the need for coordination. I won't pretend we've settled its limits.”
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The Divine delegation defends a central emergency coordinator as a way to act across jurisdictions during a genuine threshold crisis.
+- Its proposal remains incomplete: appointment, review and renewal sit with the same Custodian body, and no immediate independent appeal or local suspension power is granted.
+- The delegate accepts that memory access must remain subject to local consent and that public orders need issuer, scope, review time and appeal contact fields, but the observer refuses to initial those limits.
+- No central command is approved or activated. The Divine delegation takes the disputed draft away for further consideration.
+- The distinction between a suspected route hazard and an observed service interruption remains intact; no causal link is established.
+- Akira remains seated and physically inactive. No power use, combat, training or injury change occurs.
+- Renji remains an independent advocate; Reina's intervention is practical rather than a declaration of allegiance. The Divine delegation retains a genuine safety argument, not a villain label.
+- No new power, authority mechanism, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH326 continues from the political and personal state established here.
+- CH326 examines the Abyssal demand for local control and the limits of outside route authority.
