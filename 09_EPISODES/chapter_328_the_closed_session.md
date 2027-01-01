@@ -1,184 +1,183 @@
 # CHAPTER 328 — The Closed Session
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: The chair closes the gallery and limits confidentiality to private names and route coordinates.
+The gallery doors close. The chair leaves a narrow window in the screen so the public can still see silhouettes.
 
 ### Panel 02
-A delegate points to the practical consequence: The chair closes the gallery and limits confidentiality to private names and route coordinates.
+A clerk posts the session rule: private names and exact route coordinates remain confidential.
 
 ### Panel 03
-A second voice challenges the first account: The chair closes the gallery and limits confidentiality to private names and route coordinates.
+The Human delegate points at the screen. “The public can still hear the terms?”
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: The chair closes the gallery and limits confidentiality to private names and route coordinates.
+“The public can hear the terms,” the chair says. “Not the protected details.”
 
 ### Panel 05
-The exchange changes the terms of the discussion: The chair closes the gallery and limits confidentiality to private names and route coordinates.
+Renji takes the empty seat nearest the door. “Then keep the terms plain.”
 
 ### Panel 06
-The room settles around the matter: A Divine adviser offers provisional archive recognition in exchange for delayed public disclosure.
+A Divine adviser opens a slim folder. “We can recognize the archive request provisionally.”
 
 ### Panel 07
-A delegate points to the practical consequence: A Divine adviser offers provisional archive recognition in exchange for delayed public disclosure.
+The Lost Dimension delegate looks up. “In exchange for what?”
 
 ### Panel 08
-A second voice challenges the first account: A Divine adviser offers provisional archive recognition in exchange for delayed public disclosure.
+“Delayed public disclosure until the central command framework is accepted.”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: A Divine adviser offers provisional archive recognition in exchange for delayed public disclosure.
+The delegate closes the folder. “You want our silence before you give us recognition.”
 
 ### Panel 10
-The exchange changes the terms of the discussion: A Divine adviser offers provisional archive recognition in exchange for delayed public disclosure.
+The adviser replies, “We want to prevent incomplete records from causing another dispute.”
 
 ### Panel 11
-The room settles around the matter: The Human delegate is offered an alert channel conditional on central command authority.
+The Human delegate receives a second sheet. It offers an alert channel, conditional on accepting central command authority.
 
 ### Panel 12
-A delegate points to the practical consequence: The Human delegate is offered an alert channel conditional on central command authority.
+She reads the condition, then lays the sheet face down. “Our trial request didn't ask for command.”
 
 ### Panel 13
-A second voice challenges the first account: The Human delegate is offered an alert channel conditional on central command authority.
+“The channel requires coordination,” the adviser says.
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The Human delegate is offered an alert channel conditional on central command authority.
+“It requires a sender and a working circuit,” she replies. “You added a commander.”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The Human delegate is offered an alert channel conditional on central command authority.
+The adviser doesn't withdraw the offer.
 
 ### Panel 16
-The room settles around the matter: The Cursed representative is offered a pause on closures if it withdraws its inspection objection.
+The Cursed representative is handed a third sheet. A temporary pause on closures is offered if the inspection objection is withdrawn.
 
 ### Panel 17
-A delegate points to the practical consequence: The Cursed representative is offered a pause on closures if it withdraws its inspection objection.
+The representative reads the first line and pushes it back. “You want us to withdraw the inspection before the route is checked.”
 
 ### Panel 18
-A second voice challenges the first account: The Cursed representative is offered a pause on closures if it withdraws its inspection objection.
+“A pause gives everyone time,” the adviser says.
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: The Cursed representative is offered a pause on closures if it withdraws its inspection objection.
+“It gives the issuing office time,” the representative answers. “The residents still have a closed crossing.”
 
 ### Panel 20
-The exchange changes the terms of the discussion: The Cursed representative is offered a pause on closures if it withdraws its inspection objection.
+A Spirit custodian receives a proposed exception: memory references may be included in emergency credentials.
 
 ### Panel 21
-The room settles around the matter: The Spirit custodian refuses an exception allowing memory references into emergency credentials.
+Miko turns the page over. “No.”
 
 ### Panel 22
-A delegate points to the practical consequence: The Spirit custodian refuses an exception allowing memory references into emergency credentials.
+The adviser says, “Only references. Not the memory itself.”
 
 ### Panel 23
-A second voice challenges the first account: The Spirit custodian refuses an exception allowing memory references into emergency credentials.
+“A reference can still point to a person,” Miko replies. “The consent field stays separate.”
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: The Spirit custodian refuses an exception allowing memory references into emergency credentials.
+The keeper beside her folds the exception sheet once, then places it back on the table.
 
 ### Panel 25
-The exchange changes the terms of the discussion: The Spirit custodian refuses an exception allowing memory references into emergency credentials.
+The Abyssal representative is offered an observer role with temporary authority to close local routes.
 
 ### Panel 26
-The room settles around the matter: The Abyssal representative rejects any observer empowered to close a local route.
+The representative doesn't touch the page. “That's not observation. That's a key.”
 
 ### Panel 27
-A delegate points to the practical consequence: The Abyssal representative rejects any observer empowered to close a local route.
+The adviser says, “Only during a confirmed emergency.”
 
 ### Panel 28
-A second voice challenges the first account: The Abyssal representative rejects any observer empowered to close a local route.
+“Who confirms it?” the representative asks.
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: The Abyssal representative rejects any observer empowered to close a local route.
+“The central coordinator.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: The Abyssal representative rejects any observer empowered to close a local route.
+The route keeper lets out a short breath. “Then the coordinator confirms the reason to take control.”
 
 ### Panel 31
-The room settles around the matter: Renji asks what central authority gives up in return for these concessions.
+The chair asks each delegate to state what they would accept without conditions.
 
 ### Panel 32
-A delegate points to the practical consequence: Renji asks what central authority gives up in return for these concessions.
+No one answers.
 
 ### Panel 33
-A second voice challenges the first account: Renji asks what central authority gives up in return for these concessions.
+The Divine adviser rearranges the five sheets into a neat stack. “These are provisional offers. No one is being forced to sign tonight.”
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: Renji asks what central authority gives up in return for these concessions.
+Renji looks at the stack. “The price is still written on every page.”
 
 ### Panel 35
-The exchange changes the terms of the discussion: Renji asks what central authority gives up in return for these concessions.
+The adviser turns to him. “You aren't a delegate. You don't carry a realm's risk.”
 
 ### Panel 36
-The room settles around the matter: Reina asks who bears the cost while every promised protection is deferred.
+Renji closes his folder. “I carry the people who get told to wait outside.”
 
 ### Panel 37
-A delegate points to the practical consequence: Reina asks who bears the cost while every promised protection is deferred.
+The chair intervenes before the adviser can answer. “Mr. Takamura has speaking permission. He has no vote.”
 
 ### Panel 38
-A second voice challenges the first account: Reina asks who bears the cost while every promised protection is deferred.
+The Lost Dimension delegate asks for the archive recognition without the disclosure condition.
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: Reina asks who bears the cost while every promised protection is deferred.
+The adviser refuses. “Not under the current proposal.”
 
 ### Panel 40
-The exchange changes the terms of the discussion: Reina asks who bears the cost while every promised protection is deferred.
+The Human delegate asks for the alert channel without central command.
 
 ### Panel 41
-The room settles around the matter: The delegations demand that each offer and refusal be attached to the minutes.
+“Not under the current proposal,” the adviser repeats.
 
 ### Panel 42
-A delegate points to the practical consequence: The delegations demand that each offer and refusal be attached to the minutes.
+The Cursed representative asks for an inspection date before any pause is discussed.
 
 ### Panel 43
-A second voice challenges the first account: The delegations demand that each offer and refusal be attached to the minutes.
+The adviser has no date to offer.
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: The delegations demand that each offer and refusal be attached to the minutes.
+Miko asks that the memory exception be struck from the draft.
 
 ### Panel 45
-The exchange changes the terms of the discussion: The delegations demand that each offer and refusal be attached to the minutes.
+The chair marks it **REJECTED BY SPIRIT DELEGATION**, not deleted.
 
 ### Panel 46
-The room settles around the matter: The session ends without a signed exchange; the public gallery is told only that talks continue.
+The Abyssal representative requests that local route authority remain untouched.
 
 ### Panel 47
-A delegate points to the practical consequence: The session ends without a signed exchange; the public gallery is told only that talks continue.
+The adviser writes **NOT ACCEPTED** beside the request.
 
 ### Panel 48
-A second voice challenges the first account: The session ends without a signed exchange; the public gallery is told only that talks continue.
+The five offers are collected in separate folders. None has been signed.
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The session ends without a signed exchange; the public gallery is told only that talks continue.
+The gallery screen opens. The public sees the delegates return to their seats, each carrying a different document.
 
 ### Panel 50
-The exchange changes the terms of the discussion: The session ends without a signed exchange; the public gallery is told only that talks continue.
+The chair announces, “No agreement was reached in closed session. The written offers and refusals will be summarized.”
 
 ### Panel 51
-The clerk gives each delegation separate minutes with objections attached.
+The Human delegate asks when the summary will be released.
 
 ### Panel 52
-The Cursed representative checks that residents' notices are listed without names.
+“Before the next session,” the chair replies. “Protected names and coordinates will remain withheld.”
 
 ### Panel 53
-The Human delegate requests a public summary of the failed exchange.
+Renji stops beside the chair. “Put the refusals in the summary too.”
 
 ### Panel 54
-Renji asks that the confidentiality clause itself be recorded.
+The chair nods to the clerk, who adds **OFFERS / REFUSALS / CONDITIONS** to the release checklist.
 
 ### Panel 55
-The chair declines to identify the adviser who drafted the offer.
+Outside, the five delegates pass one another without stopping. Each carries the cost of a different refusal.
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The chapter's central dispute advances through a concrete decision or refusal; no shared emergency command is approved.
+- Records remain limited to what the visible documents establish. Missing signatures, transfers, sources or identities remain unresolved.
+- Akira remains physically inactive; no combat, training, power use or injury change occurs.
+- Renji remains an independent advocate with speaking permission but no delegate vote or command authority.
+- No new ability, faction allegiance, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH329 continues from the political and personal state established here.
+- The unresolved proposals and documented refusals carry into the next chapter. No temporary offer becomes an operating policy without a separate decision scene.
