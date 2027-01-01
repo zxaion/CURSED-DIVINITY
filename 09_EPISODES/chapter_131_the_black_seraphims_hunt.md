@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** A Black Seraphim strike team corners the expedition at the lower archive approach; the group's fractured trust forces them to split responsibilities before the attack can be contained.
 
 ## Continuity
