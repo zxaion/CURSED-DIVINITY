@@ -2122,3 +2122,10 @@
 - Mapped crop-specific visible cast/partial elements and exact approved Akira/Amaya sheet paths; kept anonymous roles and the formless Chapter 018 distortion from receiving invented identities.
 - Documented mismatches between panel Camera/Visual descriptions and broad/incorrect Field 6 identity text for CH011, CH012–013, CH016–018 and CH020. Source locks and story scripts were not modified.
 - Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.
+
+
+## 2027-01-01 — Stage A3 CH021–CH030 visibility matrix
+- Added `11_VISUAL_BIBLE/CH021-030_CHARACTER_VISIBILITY_MATRIX.md` with 505 unique sequential panel rows across ten active masters (CH026 has 55 panels; all other chapters have 50).
+- Recorded all ten current source script SHAs and mapped crop-specific visible cast to exact approved Akira, Amaya and Soren sheets where applicable.
+- Preserved anonymous silhouettes, generic roles, the obscured Chapter 024 entity and the location-opaque Chapter 026 Amaya intercut. No script, lock, character sheet, dialogue or canon was changed.
+- Updated the visual audit inventory and 700-chapter roadmap. Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate gates.

@@ -328,3 +328,10 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **References:** Akira and Amaya use exact approved Batch 01 sheet paths. The Envoy, intruders, Black Seraphim operatives, officers and responder remain anonymous/generic with no invented character-sheet files.
 - **Source caveats:** Text-derived mapping documents Field 6/crop mismatches in CH011, CH012–013, CH016–018 and CH020. The matrix does not imply rendered-crop verification.
 - **Artwork/release:** Pending; no approval added.
+
+
+## Stage A3 — Chapters 021–030 character visibility (2027-01-01)
+- **Matrix:** `11_VISUAL_BIBLE/CH021-030_CHARACTER_VISIBILITY_MATRIX.md` — 505 unique panel rows; CH026 has 55 panels and all other chapters have 50.
+- **Sources:** Current active English-master SHAs for CH021–CH030 are recorded in the matrix.
+- **References:** Exact approved Akira, Amaya and Soren sheets are mapped where visible. Anonymous figures, generic staff/civilians and the obscured entity remain non-identifying; Amaya's Chapter 026 intercut remains location-opaque.
+- **Change scope:** No story script, 16-field lock, character sheet, dialogue or canon changed. Matrix is text-derived; rendered-crop QC and artwork/release gates remain pending.

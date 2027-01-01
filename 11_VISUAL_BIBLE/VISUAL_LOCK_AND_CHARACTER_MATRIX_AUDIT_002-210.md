@@ -11,7 +11,7 @@
 |---|---:|---|
 | 16-field visual lock | 129 of 209 chapters | 80 chapters missing: 131–210 |
 | Lock source synchronization | 122 source-current chapters; 7 stale-source lock files | Reconcile CH031–CH037 |
-| Character visibility matrix | 75 of 209 chapters | 134 chapters missing: 011–064 and 131–210 |
+| Character visibility matrix | 95 of 209 chapters | 114 chapters missing: 031–064 and 131–210 |
 
 **Important interpretation:** Chapters 002–029 contain the 16-field locks inside their active episode scripts. They are not missing simply because they do not have separate files under 11_VISUAL_BIBLE. Chapter 030–130 use separate visual-lock files.
 
@@ -60,12 +60,13 @@ The scripts themselves are present. This is a visual-production specification ga
 
 ## 3. Character visibility matrix inventory
 
-The following 11 matrix files were found and checked for panel-ID coverage and duplicate panel rows.
+The following 13 matrix files were found and checked for panel-ID coverage and duplicate panel rows.
 
 | Matrix file | Chapters | Panel rows | Result |
 |---|---:|---:|---|
 | CH002-010_CHARACTER_VISIBILITY_MATRIX.md | 002–010 | 457 | Complete; unique panel rows |
 | CH011-020_CHARACTER_VISIBILITY_MATRIX.md | 011–020 | 504 | Complete; unique panel rows; text-derived crop conflicts documented |
+| CH021-030_CHARACTER_VISIBILITY_MATRIX.md | 021–030 | 505 | Complete; unique panel rows; Chapter 026 has 55 panels |
 | CH065-073_CHARACTER_VISIBILITY_MATRIX.md | 065–073 | 453 | Complete; unique panel rows |
 | CH074-082_CHARACTER_VISIBILITY_MATRIX.md | 074–082 | 458 | Complete; unique panel rows |
 | CH083-091_CHARACTER_VISIBILITY_MATRIX.md | 083–091 | 405 | Complete; unique panel rows |
@@ -76,11 +77,11 @@ The following 11 matrix files were found and checked for panel-ID coverage and d
 | CH116-120_CHARACTER_VISIBILITY_MATRIX.md | 116–120 | 225 | Complete; unique panel rows |
 | CH121-125_CHARACTER_VISIBILITY_MATRIX.md | 121–125 | 225 | Complete; unique panel rows |
 | CH126-130_CHARACTER_VISIBILITY_MATRIX.md | 126–130 | 225 | Complete; unique panel rows |
-| **Total** | **85 chapters** | **4,141** | **All checked panel rows unique** |
+| **Total** | **95 chapters** | **4,646** | **All checked panel rows unique** |
 
 ### Missing character visibility matrices
 
-- **Chapters 021–064:** 44 chapters. Chapter 011–020 is now covered by `CH011-020_CHARACTER_VISIBILITY_MATRIX.md`; the 061–064 gap remains before the existing combined 065–073 matrix.
+- **Chapters 031–064:** 34 chapters. Chapters 011–030 are now covered; the 061–064 gap remains before the existing combined 065–073 matrix.
 - **Chapters 131–210:** 80 chapters.
 - **Total missing:** 124 chapters.
 
@@ -92,8 +93,8 @@ Do not rebuild matrices for 002–010 or 065–130 merely to change file names o
 |---|---|---|---|
 | 002–010 | Complete; embedded in masters | Complete | Preserve; revalidate only if source changes |
 | 011–020 | Complete; embedded in masters | Complete; 504 rows | Preserve matrix; reconcile documented Field 6 conflicts in a later lock pass |
-| 021–029 | Complete; embedded in masters | Missing | Create matrix |
-| 030 | Complete; separate file, source-current | Missing | Create matrix |
+| 021–029 | Complete; embedded in masters | Complete; included in CH021-030 matrix | Preserve matrix and existing locks |
+| 030 | Complete; separate file, source-current | Complete; included in CH021-030 matrix | Preserve matrix and existing lock |
 | 031–037 | Present; exact 16 fields, stale source SHA | Missing | Reconcile lock to active master, then create matrix |
 | 038–060 | Complete; separate files, source-current | Missing | Create matrices |
 | 061–064 | Complete; separate files, source-current | Missing | Add these four chapters to an appropriately scoped matrix |
@@ -122,9 +123,7 @@ For every chapter:
 Reconcile CH031–CH037 lock content against their current source masters. Preserve existing work where it remains accurate; correct only what the active script requires.
 
 ### Priority 2 — Fill the matrix gap in existing locked chapters
-Create panel-level matrices for 011–064. Use these practical work units:
-- 011–020
-- 021–030
+Create panel-level matrices for the remaining gap in 031–064. Completed work units: 011–020 and 021–030. Remaining practical work units:
 - 031–040
 - 041–050
 - 051–060
@@ -164,3 +163,8 @@ For every future 10-chapter story batch, complete and QC the story first, then c
 **Status: COMPLETE.** Added `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` with 504 unique panel rows (CH011 54; CH012–CH020 50 each). Each row maps the crop-specific visible cast/element, exact approved Akira/Amaya sheet path where applicable, and a note for partial crops or anonymous roles. The matrix is text-derived from the active episode Camera/Visual descriptions and embedded lock identity fields; rendered-image visibility remains subject to later artwork QC.
 
 **Important source conflicts preserved, not silently repaired:** CH011 Field 6 says “No character visible” in all 54 locks despite explicit Akira/Amaya/hostile-presence visuals; CH012–013 contain some over-broad recurring-character references in prop inserts; CH016–017 have broad cast descriptions; CH018's broad identity references do not match the anonymous chamber cast; CH020 uses generic “no character required” wording despite Akira/officer/responder visuals. No episode master, 16-field lock, character sheet, dialogue or canon was changed in Stage A2.
+
+
+## Stage A3 closeout — Chapters 021–030 (2027-01-01)
+
+**Status: COMPLETE.** Added `11_VISUAL_BIBLE/CH021-030_CHARACTER_VISIBILITY_MATRIX.md` with 505 unique sequential panel rows across ten active English masters (CH021 50; CH022–025 50 each; CH026 55; CH027–030 50 each). All ten current source script SHAs are recorded in the matrix. Visible cast is mapped from crop-specific Camera/Visual descriptions; approved Akira, Amaya and Soren sheet paths are used where visible. Anonymous silhouettes, generic staff/civilians and the obscured Chapter 024 entity remain non-identifying. The Chapter 026 Amaya intercut remains location-opaque. No episode master, visual lock, character sheet, dialogue or canon was changed. Rendered-crop QC and all artwork/release gates remain separate.

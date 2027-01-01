@@ -1938,7 +1938,8 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Verify all 373 panel locks contain exactly 16 ordered fields (5,968 total fields).
 - [x] Keep artwork, lettering, final visual QC, archival, chapter completion and publication/release as separate pending gates.
 - [x] **Stage A2 — CH011–020:** created and verified the 504-row character visibility matrix; documented crop/Field 6 conflicts without editing locks.
-- **Next task:** Stage A3 — create the missing character visibility matrix for Chapters 021–030.
+- [x] **Stage A3 — CH021–030:** created and verified the 505-row character visibility matrix; all ten active source SHAs recorded.
+- **Next task:** Stage A4 — create the missing character visibility matrix for Chapters 031–040.
 
 
 ## Stage A2 — CH011–020 visibility matrix (2027-01-01)
@@ -1947,4 +1948,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Documented Field 6/crop mismatches in CH011, CH012–013, CH016–018 and CH020; did not change any source lock or story panel.
 - [x] Verified the matrix source SHAs against all ten active episode masters.
 - [ ] Rendered crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.
-- **Next task:** Stage A3 — Chapters 021–030 character visibility matrix.
+- [x] Verified 505 unique sequential rows and current source SHAs for all ten masters; no source lock or script changed.
+- **Next task:** Stage A4 — Chapters 031–040 character visibility matrix.
+
+
+## Stage A3 — CH021–CH030 visibility matrix (2027-01-01)
+- [x] Created `11_VISUAL_BIBLE/CH021-030_CHARACTER_VISIBILITY_MATRIX.md` with 505 unique sequential panel rows (CH021–025 50 each; CH026 55; CH027–030 50 each).
+- [x] Recorded current active English-master SHA for all ten chapters.
+- [x] Mapped visible-in-crop cast from Camera/Visual descriptions and attached exact approved Akira, Amaya and Soren sheet paths where applicable.
+- [x] Kept anonymous silhouettes, generic staff/civilians and the obscured Chapter 024 entity non-identifying; preserved Amaya's Chapter 026 location-opaque intercut.
+- [x] Left all episode masters, 16-field locks, character sheets, dialogue and canon unchanged.
+- [ ] Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.
+- **Next task:** Stage A4 — Chapters 031–040 character visibility matrix.

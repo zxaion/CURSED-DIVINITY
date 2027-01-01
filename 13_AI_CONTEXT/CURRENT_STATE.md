@@ -2327,3 +2327,10 @@ Last updated: 2027-01-01
 - Mapped visible cast and partial character crops from panel Camera/Visual descriptions, attached exact approved Akira/Amaya sheet paths, and kept anonymous/generic roles text-locked.
 - Documented crop-to-Field 6 conflicts in CH011, CH012–013, CH016–018 and CH020. No source script, embedded 16-field lock, character sheet, dialogue or canon was edited.
 - Matrix is text-derived; rendered-image crop QC and all artwork/release gates remain pending.
+
+
+## 2027-01-01 — Stage A3 character visibility matrix (CH021–CH030)
+- Created `11_VISUAL_BIBLE/CH021-030_CHARACTER_VISIBILITY_MATRIX.md` with 505 unique sequential panel rows across ten active English-master scripts; CH026 contains 55 panels and the other nine contain 50 each.
+- Recorded current source SHAs for all ten masters. Mapped crop-specific visible cast and exact approved Akira, Amaya and Soren sheet paths; unnamed staff, civilians, attendants, silhouettes and the obscured entity remain generic/non-identifying.
+- Preserved the Chapter 026 Amaya intercut's location opacity. No story script, 16-field lock, character sheet, dialogue or canon was changed.
+- Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain pending.
