@@ -111,6 +111,6 @@
 - Akira's right-hand tremor and existing medical restrictions persist; Reina takes his notebook. No recovery, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - The moon-shaped channels are dry; there is no moonlight in the morning sky. The empty plinth remains untouched in CH162.
 - CH163's guardians are not introduced early in CH161–162. The three figures only emerge in CH163 P04; no statue movement, guardian silhouette or hint should be inserted before that panel.
-- Amaya has no independent scene in CH161–162. Her last action remains CH158; preserve the planned independent development window CH164–166, without revealing her location or linking her to the Second Origin.
+- Amaya has no independent scene in CH161–162. Her last action remains CH158. Inspection of CANON scripts CH164–170 confirms no independent Amaya scene in that range; this creates a 12-chapter gap and exceeds the 6–8 chapter pacing target. A meaningful Amaya decision/consequence must be restored by CH166 at the latest before locking the CH165–166 production pair. Do not reveal her location or connect her to the Second Origin.
 - No Veil clue, special-character identity clue, new faction, facility route, realm crossing or Amaya location is introduced.
 - **Per-chapter verdict:** CH161 — REVISI RINGAN; CH162 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
