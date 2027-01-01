@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** The failing seal and the damaged ruins force a costly retreat; the group saves its copies but loses access to the lower archive, while the deeper presence remains behind its threshold.
 
 ## Continuity
@@ -152,7 +152,7 @@ Akira looks once toward the buried entrance.
 ### Panel 45
 The group leaves the broken kingdom without the original records.
 
-### Panel 45
+### Panel 46
 The team reaches open ground as the final tremor fades.
 
 ## End-state
