@@ -1,6 +1,6 @@
 # CHAPTER 219 — Beyond the First Boundary — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_219_beyond_the_first_boundary.md` (blob `31fbd504873f04adcfdb0050b2e6b0e716bab54d`)  
+**Source:** `09_EPISODES/chapter_219_beyond_the_first_boundary.md` (blob `1591c5b1f12fbe5c9ceb3490c711143df8589488`)
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
@@ -740,91 +740,91 @@
 ### P41
 1. **Beat / purpose:** Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
-3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work.
+3. **Location / time:** Inhabited pale shelf; narrow path between layered wall and raised stone lip.
+4. **POV / camera:** Wide three-quarter view showing path width, wall, frame and travel direction.
+5. **Composition / blocking:** Shiori leads Akira, Kael and Aoi along the permitted outer approach; portable frame remains outside marked settlement line.
+6. **Identity / references:** Shiori Amane, Akira Kurogane, Kael Veyron and Aoi Akane; approved references and established outfits.
+7. **Pose / action:** Shiori leads the group along the permitted outer approach; the frame stays behind the marked line.
 8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
-9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
+9. **Environment / props:** Portable anchor frame with flexed lower brace; raised stone lip; layered boundary wall.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Shiori Amane. Depict this exact panel beat: Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. The residents remain at their work. Visible: Shiori. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Shiori leading Akira, Kael and Aoi along a narrow outer path beside the layered wall. Their portable anchor frame stays outside the marked settlement line. Make the raised stone lip and limited clearance visible; keep all characters outside the settlement. No escort, interior, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep frame in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry the same flexed frame and group order into P42; keep the settlement line between the group and residents.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P42
 1. **Beat / purpose:** One resident resumes carrying water; the other watches the frame rather than the travelers.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
-3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
-5. **Composition / blocking:** Single readable instant from the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** One resident resumes carrying water. The other watches the frame rather than the travelers.
+3. **Location / time:** Same outer approach bend, beside raised stone lip and boundary wall.
+4. **POV / camera:** Low close view at frame-foot height, with enough background to locate the bend.
+5. **Composition / blocking:** Frame's lower foot caught against raised lip; group halted behind it; nobody forces the brace.
+6. **Identity / references:** Akira, Kael, Shiori and Aoi present only as partial figures where needed; residents remain anonymous.
+7. **Pose / action:** The lower frame foot catches; the group stops before the flexed brace takes further strain.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** portable anchor frame, water cups/channel; no invented signs, symbols or equipment.
+9. **Environment / props:** Portable frame, flexed lower brace, raised stone lip and path surface.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: One resident resumes carrying water. The other watches the frame rather than the travelers.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Depict this exact panel beat: One resident resumes carrying water. The other watches the frame rather than the travelers. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime close view. Show the portable anchor frame's lower foot caught against a raised stone lip at a narrow bend beside the boundary wall. The party has stopped; nobody pulls or forces the damaged brace. Preserve its existing flex. No extra tools, damage, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Carry forward frame from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
+15. **Continuity handoff:** Carry the caught lower foot and stopped group into P43; brace remains flexed, not newly broken.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P43
 1. **Beat / purpose:** Kael looks back toward them, waiting. Neither resident moves to join the group.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
-4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group.
-8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the reaction without adding an emotion.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+4. **POV / camera:** Medium close two-shot from the frame's side; show Kael's reaching hand and Shiori's stop signal.
+5. **Composition / blocking:** Kael reaches toward the lower side of the frame; Shiori raises a clear stopping hand before he lifts. Frame stays caught.
+6. **Identity / references:** Kael Veyron and Shiori Amane; approved references and established outfits.
+7. **Pose / action:** Kael begins to reach under the frame; Shiori signals him to stop before twisting the brace.
+8. **Expression / performance:** Kael attentive; Shiori firm and practical, not panicked.
+9. **Environment / props:** Flexed portable frame and raised stone lip.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Kael Veyron. Depict this exact panel beat: Kael looks back toward the residents and waits for a further gesture. Neither resident moves to join the group. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show Kael beginning to reach under the caught portable frame while Shiori raises one hand to stop him. The flexed lower brace remains under strain; no lifting or twisting occurs. Keep the narrow wall-side path visible. No tools, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Continue the halted frame from P42; Shiori's stop prevents new damage before Akira speaks in P44.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P44
 1. **Beat / purpose:** Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
-3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** boundary marker, layered wall; no invented signs, symbols or equipment.
+3. **Location / time:** Same narrow bend beside the outer boundary wall.
+4. **POV / camera:** Medium close-up on Akira from group side; frame and tight path remain in soft background.
+5. **Composition / blocking:** Akira stands back from the frame, right hand open at his side; no contact with equipment.
+6. **Identity / references:** Akira Kurogane — approved BATCH_01/Akira.png; daily outfit per 04_CHARACTERS/akira_daily_outfit.md.
+7. **Pose / action:** Akira looks from the narrow bend to the caught frame and delivers the line without touching it.
+8. **Expression / performance:** Dry, restrained delivery; slight eye shift, not a broad grin.
+9. **Environment / props:** Portable frame and raised stone lip in background.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: Akira Kurogane. Depict this exact panel beat: Akira studies the obscured cadence marker beyond the wall. The final stroke remains unreadable. Visible: Akira. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime close-up. Akira stands clear of the caught portable frame, right hand open at his side, looking from the narrow bend to the equipment. Give him a restrained dry expression suited to his line. Preserve approved daily outfit and injuries. No hand contact with frame, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry the group's stopped position and Akira's medical restriction into P45; frame remains caught and flexed.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P45
 1. **Beat / purpose:** The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
-3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
-4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
+3. **Location / time:** Broad outer shelf at the mouth of the narrow shelter path; settlement line remains un-crossed.
+4. **POV / camera:** Wide objective view showing group reversing direction and frame returning to broad shelf.
+5. **Composition / blocking:** Shiori directs retreat; Kael and Aoi guide frame without twisting brace; Akira stays clear and follows.
+6. **Identity / references:** Shiori Amane, Kael Veyron, Aoi Akane and Akira Kurogane; approved references and outfits.
+7. **Pose / action:** The group backs the frame out to the broad shelf rather than forcing the damaged brace or splitting up.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+9. **Environment / props:** Portable frame with unchanged flexed brace; broad shelf; narrow path mouth.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Depict this exact panel beat: The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. Visible: Amaya. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime wide panel. Show the party carefully backing the portable frame away from the narrow shelter approach onto the broad outer shelf. Shiori directs; Kael and Aoi guide the frame without twisting it; Akira stays clear. They remain outside the marked settlement line. No entry, escort, new damage or text.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** End with the frame on the broad shelf, not inside the shelter approach; carry this exact position into CH220 P01.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ## End-state lock
