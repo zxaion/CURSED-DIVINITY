@@ -882,3 +882,10 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Sanctuary case:** remains sealed and unmoved. Shorter scrape is reflected in corrected sketch; cause remains unknown. Matte screen remains between Akira and polished arch.
 - **Amaya / CH186:** rejects inaccurate interval copy, tears it, preserves original folded in concealed lining, keeps rejected strip separate, and leaves final stroke blank. Location, captor, route, destination, recipient and speaker remain OPEN / unseen.
 - **No new power, medical clearance, weapon activation, attacker identity or causal link between Amaya's paper scene and sanctuary evidence.**
+
+## 2027-01-02 — CH187–188 checkpoint
+- **Akira / CH187:** two faint metallic ticks sound once from his own sheathed katana. He keeps hands still and reports only hearing the sound. No repeat; gauge no response; no bond, recognition, awakening or activation. Remains seated / medically restricted.
+- **Recovered lunar katana:** remains sealed on padded table; owner, maker, provenance and function unknown. No crest or blade exposure.
+- **Akira / CH188:** cannot visually locate the faint spiritual trace that the gauge registers. Focusing worsens right-hand tremor; Seraphine stops the test. Pulse elevated then settling; vision clears after quiet interval. No diagnosis, new ability or confirmed link to TSUKUYOMI.
+- **Team:** opaque cap returns gauge to baseline; trace no longer under test. Reports kept separate. Reina's ankle strain persists; guardian / sanctuary boundaries unchanged.
+- **Amaya:** CH186 remains latest independent decision, location-opaque; original lunar sheet protected, inaccurate copy rejected, final stroke blank. No link to sanctuary evidence.
