@@ -145,3 +145,55 @@
 - Amaya is not physically present in CH174. Her voice-like impression is not verified communication, presence or memory restoration. Her last independent decision remains CH172 P47–50; check the 178–180 arc plan for the next scheduled independent beat.
 - No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
 - **Script status:** both existing assistant-authored CANON English-master scripts remain unchanged. Visual locks and matrices are production specifications, not story rewrites or artwork approval.
+
+
+## Verified pair audit — Chapters 175–176 (2027-01-02)
+
+### CH175 — The Forgotten Face
+**Verdict: REVISI RINGAN.** Akira's recognition of the false Amaya image gives the chapter a clear emotional objective and readable escalation; production must protect the distinction between sensory image and actual memory.
+
+1. Akira wants to recognize what is wrong with the perfect image of Amaya and hold onto what he genuinely remembers (P01–20, P39–42).
+2. Dream Eater supplies a still, over-bright face and impossible domestic details while Akira's real memory of her exact smile remains incomplete (P05–20).
+3. He steps back, shuts his eyes, searches for the rough seam and finally refuses to ask the faceless image to return (P10, P21–23, P39–42); the cost is accepting that the smile and childhood nickname remain unavailable.
+4. The false kitchen moves from a seemingly perfect reunion to a visibly unstable image that begins splitting, while Akira gains no recovered memory or confirmed clue (P01–20, P39–46).
+5. “You never sat that still” punctures the perfect face with a specific lived observation (P06–10); the faceless Amaya image at P40 is the chapter's strongest visual beat.
+6. The distant scrape and splitting kitchen pull the reader into CH176's immediate danger sequence (P44–46).
+
+**Three largest issues / production fixes**
+- **P05–10:** The perfect face, unblinking eyes and Akira's reaction could be read as a recovered memory or literal Amaya. Keep the image's stillness and reflection/overlay cues visible; it is fabricated sensory content.
+- **P13–20:** The grocery-bag recollection and shifting expressions could merge actual remembered details with the false image. Separate Akira's genuine remembered action from the overlay's impossible timing; do not imply the image restores memory.
+- **P39–46:** The faceless image, silver line and distant scrape may be mistaken for a real message or physical clue. Keep the silver line within the overlay and the scrape unidentified; no Amaya presence or location is established.
+
+**Three strengths to preserve**
+- P07–10: Akira recognizes the false stillness through a personal, ordinary habit rather than a lore explanation.
+- P14–17: the grocery-bag memory gives his objection concrete sibling history.
+- P39–46: refusing to demand the missing face keeps the emotional choice unresolved and earns the transition into the next chapter.
+
+### CH176 — The Last Memory
+**Verdict: REVISI BESAR.** Akira's choice and the chapter's emotional climax work, but the Dream Eater exit does not visibly satisfy the established collapse conditions; the chapter should not be treated as fully panel-ready until that continuity gap is repaired.
+
+1. Akira wants to reach Reina and get the group through the false court without accepting the apparent return of Amaya's missing nickname (P05–25, P27–35).
+2. The overlay combines a false kitchen image, a threatening arch, uncertain floor geometry and Akira's unresolved memory gap; his injured arm also prevents him from lifting the apparent slab (P03–17).
+3. He turns away from the kitchen image, follows Reina's voice, directs Kael by touch and helps the group reach safety (P12–25, P28–35); the emotional cost is leaving the desired sound unresolved and accepting no certainty about the silver line.
+4. The team moves from separate false scenes to the real sanctuary court, but the mechanism that ends the overlay is not fully shown (P33–37).
+5. Akira hears the missing nickname again and deliberately does not turn (P26–30), choosing the living voice over the perfect image.
+6. The group returns to the sanctuary, but Akira's memory remains incomplete and the reason the overlay collapses is unclear (P33–46); the next chapter must carry both the emotional cost and the unresolved mechanic.
+
+**Three largest issues / production fixes**
+- **P02–17:** Reina beneath a fallen arch and Akira's inability to lift it risk depicting physical danger inside the real sanctuary. Keep the entire arch/slab event within the false sensory scene; no real structural damage or new injury.
+- **P15–25:** The tactile seam, broken channel and Kael's leverage can read as physical navigation. Keep these as cross-checks within the overlay; they do not prove the imagined court is physically real.
+- **P33–37:** The hum cuts out at P34, but the script does not show the last viable reflective anchor being covered/broken or otherwise becoming inactive; P36 places the basin cover on the ground. **Impact:** the established Dream Eater rule requires the resonance to stop and viable reflective anchors to be covered/broken; an unexplained collapse weakens the power system's activation/counterplay rules. **Fix required:** revise or clarify the written exit beat so the already-established conditions are visibly satisfied. Do not invent a new technique, actor or cause in the visual lock.
+
+**Three strengths to preserve**
+- P12–14: Akira chooses Reina's voice over the desired image and gives practical instructions rather than a speech.
+- P17–25: the injured arm remains a real limitation; Kael uses leverage and Reina moves herself clear rather than Akira suddenly becoming stronger.
+- P26–30 and P39–46: the missing nickname remains lost, and the final exchange stays emotionally restrained rather than resolving the memory.
+
+### Cross-chapter continuity / production checks
+- CH175–176 are 46 panels each and remain within the 45–70 panel target. Existing English-master scripts are unchanged in this production pass.
+- CH175's kitchen, academy, Glass Reliquary, banquet, archive, map and gauge are false sensory scenes. CH176 P01–34 is also overlay; P35 is the explicit return to the real sanctuary court.
+- Amaya's face, cardigan, smile and voice-like image are false sensory content only. No physical presence, verified communication, memory restoration, location or condition is revealed. Her last independent action remains CH172 P47–50.
+- Akira's medical restrictions and Reina's ankle strain persist. No power activation, transformation, injury recovery, real-world rescue action or combat clearance.
+- Avelune does not appear in CH175–176. Her faction remains OPEN; no new appearance or faction clue is added.
+- No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
+- **Production status:** CH175 visual spec is script-aligned with minor staging cautions. CH176 visual spec is provisional pending narrative repair of P33–37 exit mechanics. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication approval is implied.
