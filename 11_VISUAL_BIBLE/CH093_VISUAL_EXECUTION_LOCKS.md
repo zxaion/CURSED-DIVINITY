@@ -759,7 +759,8 @@
 9. **Environment and props:** Only source-named tablet, route map, scenario sheet, timer, bed, sheet, drawing, scrap or drawer; preserve positions.
 10. **Lighting and palette:** Neutral medical/academy practical lighting; unidentified Amaya room remains restrained and text-locked. No power light.
 11. **Motion and effects:** NONE unless source explicitly describes tremor or screen update.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Add lettering separately; no text rendered in artwork. | DISPLAY TEXT (lettering overlay): "TEAM OBJECTIVE COMPLETE — VICTORY."
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: The display changes to TEAM OBJECTIVE COMPLETE — VICTORY. Visible recurring cast: none; anonymous roles only if stated. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location: Arcane Academy strategy room, text-locked with no invented environment sheet. Background BG-1. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented character design, extra figures, extra props, power effects, transformation, armor, weapon, healing, combat, physical training or readable text. Do not reveal Amaya's location or any recipient.
