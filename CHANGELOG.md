@@ -2025,3 +2025,7 @@
 - Added exact display/document text to Field 12 for screens, historical records and Amaya's private index; text is applied as a separate lettering overlay, not generated into artwork.
 - Corrected off-panel character mentions in Fields 6/13 and refreshed the 405-row visibility matrix, including Amaya's pronoun-led intercut panels.
 - Reverified source SHA, sequential panel IDs, 16-field count, dialogue/display-text coverage and approved character-sheet path agreement.
+
+## 2027-01-01 — Chapter 092–100 dialogue refinement
+- Replaced several overly formal or aphoristic lines in Chapters 093, 095, 096, 097 and 099 with more character-natural wording.
+- Synchronized exact source dialogue, Field 12 and source SHA values. No plot, power mechanic, injury or knowledge boundary changed.
