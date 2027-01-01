@@ -2387,3 +2387,11 @@ Last updated: 2027-01-01
 - English-master scripts remain unchanged. Story audit verdict: REVISI RINGAN for both chapters before artwork.
 - No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval is implied.
 - Next batch: CH159–160. Keep Akira's memory gap and Seraphine's soul-response discontinuity unlinked until a later test supports a cause; Akira remains medically restricted.
+
+
+## 2027-01-02 — CH159–160 production synchronization
+- CH159 The Forgotten Sister and CH160 The Lunar Anomaly remain unchanged CANON English-master scripts, 51 narrative panels each (102 total).
+- Both chapters audited REVISI RINGAN. Six-question audits and panel-specific findings are appended to CH151_160_STORY_AUDIT.md.
+- Added CH159 and CH160 visual execution locks: 51 × 16 fields each (1,632 total), each records exact source script SHA. Added 51-row character visibility matrices for both chapters and a shared text-only environment continuity lock.
+- Akira remains medically restricted. His missing Amaya nickname cadence and Seraphine's detected soul-response discontinuity are separate, source-unknown observations; no causal link, power activation, awakening, diagnosis or Amaya location is established.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
