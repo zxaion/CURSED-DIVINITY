@@ -6,7 +6,7 @@
 |---|---|---|---|
 | P01 | Aoi, Seraphine | New character/Akane aoi.png<br>11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
 | P02 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
-| P03 | Object / environment only | NONE | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
+| P03 | Akira (right hand / notebook crop) | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
 | P04 | Akira | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
 | P05 | Aoi | New character/Akane aoi.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
 | P06 | Aoi | New character/Akane aoi.png | Script-derived crop candidate; verify actual crop and keep off-panel speakers off-panel. |
