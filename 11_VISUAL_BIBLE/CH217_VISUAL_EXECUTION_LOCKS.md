@@ -1,6 +1,6 @@
 # CHAPTER 217 — A Door That Refuses — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_217_a_door_that_refuses.md` (blob `274517e8b8492054c1caa26c8538f54eff57bde2`)  
+**Source:** `09_EPISODES/chapter_217_a_door_that_refuses.md` (blob `08ac5f8dc35b5206a0433aeb9a92b76f9c53ce89`)
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
@@ -778,17 +778,17 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen.
+5. **Composition / blocking:** Small distant figure on far platform; basket silhouette visible at the hip; face unreadable.
+6. **Identity / references:** Anonymous basket-carrying watcher; no name, faction, species, rank or affiliation.
+7. **Pose / action:** The watcher stands near the outer platform with a basket of stone fragments.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+9. **Environment / props:** Basket of stone fragments; pale platform and boundary terrain.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Depict this exact panel beat: A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime with strong indigo-brown lineart. Show one small anonymous figure on the far side near the outer platform, carrying a basket of stone fragments. Keep face and identifying details unreadable. No other figures, symbols, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry the same basket silhouette and far-platform position into P44; identity and affiliation remain unknown.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P44
@@ -796,17 +796,17 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
-5. **Composition / blocking:** A distant, anonymous figure stands on the far side and points toward the narrow side platform. Keep the figure small and separated from the group; do not reveal facial features, clothing insignia or identifying details.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** The figure points toward a narrow side platform. It does not approach the group.
+5. **Composition / blocking:** The same distant watcher points toward the narrow side platform; basket remains at the figure's side.
+6. **Identity / references:** Same anonymous basket-carrying watcher from P43; no identifying details.
+7. **Pose / action:** The watcher points toward the narrow side platform without approaching the group.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+9. **Environment / props:** Basket of stone fragments; side platform and distant boundary.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The figure points toward a narrow side platform. It does not approach the group.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Show one small, distant anonymous figure on the far side pointing toward a narrow side platform, without approaching the group. Keep the face and identifying details unreadable; do not imply a faction or identity. No extra characters, symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show the same small anonymous basket carrier on the far side pointing toward a narrow side platform, basket still at their side. Keep face and identifying details unreadable. No extra figures, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Continue the same far-side figure and basket from P43; lead the eye along the pointing arm to the platform.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P45
@@ -814,17 +814,17 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
-7. **Pose / action:** A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
+5. **Composition / blocking:** Platform fills the frame; separate boundary line and shallow socket are both clearly visible; no one crosses or tests them.
+6. **Identity / references:** No character required in frame; keep the anonymous watcher off-frame.
+7. **Pose / action:** The separate boundary line and shallow socket remain unused.
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
-9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
+9. **Environment / props:** Boundary line, shallow socket and pale stone platform.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Visible characters: no full character; source-required hand / partial limb only. Depict this exact panel beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Vertical 9:16, full-color hand-painted anime environment insert. Clearly show the narrow pale-stone side platform indicated in P44, with a separate boundary line and shallow socket. No one crosses or tests it. No active glow, text, symbols or added figures.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
-15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry the indicated platform from P44; socket remains untouched for CH218 P01.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ## End-state lock
