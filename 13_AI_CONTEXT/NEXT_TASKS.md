@@ -2034,3 +2034,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH159–160 carry-forward: Akira remains medically restricted; the missing nickname cadence and soul-response discontinuity remain unlinked; the first/second thread readings stay separate; no awakening or power activation.
 - Track Amaya's next meaningful independent decision within CH164–166, since her last captivity action was CH158. Preserve location opacity.
 - Verify existing lock/matrix files before creating; no artwork or publication approval implied.
+
+
+## Next production pair — CH163–164
+- Continue with CH163–164 after CH161–162 visual-spec synchronization.
+- Read CH163 and CH164 English-master scripts, CH162 as previous context and CH165 as next context; recheck ledger, canon rules and production approvals.
+- CH163 guardian first emergence is P04; do not foreshadow the exact forms in earlier panels. Preserve CH162 sanctuary geometry and untouched plinth.
+- CH161–162 carry-forward: Second Origin remains an unverified possibility; no TSUKUYOMI awakening or new power. Sanctuary is local Human Realm ruin with no active passage or stable threshold.
+- Akira remains medically restricted. Preserve right-hand tremor and Reina taking his notebook; no training, healing or clearance.
+- Amaya's next meaningful independent action is due within CH164–166 after last action CH158. CH164 is Akira-focused; inspect CH165–166 for the next Amaya beat and maintain location opacity.
+- Verify existing lock/matrix files before creating; no artwork or publication approval implied.
