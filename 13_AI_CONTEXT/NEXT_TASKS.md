@@ -2301,3 +2301,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 5. Akira remains medically restricted with tremor / visual strain / left forearm injury; no power activation, training or combat clearance. Kael gauntlet drained.
 6. Amaya's next meaningful independent decision is due by CH214–216, location opaque; do not add a CH211–212 intercut unless script already establishes it.
 7. Produce six-question audits, 16-field locks, visibility matrices, shared continuity lock and state synchronization. Do not imply artwork or publication approval.
+
+
+## CH211–220 production checkpoint — 2027-01-02
+- [x] Confirmed all ten scripts CH211–220 exist; 45 panels each.
+- [x] Added ten 16-field visual execution lock files (720 fields per chapter).
+- [x] Added 450-row character visibility matrix and shared environment / prop continuity lock.
+- [x] Corrected CH217 P38–40 staging without assigning a cause to Akira's rejection.
+- [x] Consolidated CH219 P41–45 repeated permission / approach beats.
+- [x] Replaced CH220 P41 unsupported generational-age claim with visible layered-maintenance wording.
+- [ ] Expand remaining shorthand panel beats into fully staged, readable scenes and run a final reader-facing audit. Visual locks must not be treated as a substitute for story clarity.
+- [ ] Reconcile remaining panel-level continuity or staging ambiguities before artwork.
+- [ ] Artwork generation, lettering, rendered QC, archive, chapter completion and publication/release remain separate gates.
+- **Next batch:** CH221–230. CH221 was not found in the inspected 09_EPISODES directory; locate or create the next source only after existing CH221 content is available. Read CH220 as prior context, then inspect the actual next script and one following chapter before continuing. Do not invent a chapter-221 premise.
