@@ -649,3 +649,9 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Approved Batch 09 character sheets are present for Aoi Akane (`New character/Akane aoi.png`) and Shiori Amane (`New character/Shiori Amane.png`); earlier TEXT-LOCK ONLY notes based on BATCH_01–08-only inspection are superseded.
 - All ten lock files' embedded source blob SHAs match their current master scripts. Their 720-field structure is present, but spot-checking exposed generic placeholder wording in some fields; do not treat the locks as final-ready solely because their field count and hashes match.
 - CH210 is available; CH221 is absent from the current `09_EPISODES` directory listing. The batch remains REVISI BESAR pending visual-lock QA and final story audit.
+
+
+### CH211–220 — visual-lock specificity update (2027-01-02)
+- All 450 panels now have source-beat-specific composition, identity/reference and image-prompt fields in their 16-field locks.
+- Ten files retain 45 panels / 720 numbered fields each. Approved Batch 09 Shiori and Aoi references are corrected in all locks.
+- This is a production-spec improvement, not a SIAP PANEL verdict. Detailed visual fidelity / continuity QA and final story audit remain open; CH221 is absent.
