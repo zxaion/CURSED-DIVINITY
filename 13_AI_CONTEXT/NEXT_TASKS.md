@@ -2271,3 +2271,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH204 crossing conditions remain separate; Akira is noncombat-only, not medically cleared; Reina remains with Miko and sealed case in Human Realm.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH205–206. Read CH204 as prior context and CH207 as next context. Preserve the separated arrival positions, closed threshold, no guaranteed return route, and CH205's local air / haze observations as environmental effects only; no new power or broad supernatural explanation. CH206 relay mark must remain distinct from registry route notation and must not identify Amaya or establish a destination.
+
+
+## CH205–206 production closeout — 2027-01-02
+- [x] Audited CH205 (45 panels) and CH206 (45 panels); both REVISI RINGAN.
+- [x] Preserved English-master scripts unchanged; exact source blob SHAs embedded in visual locks.
+- [x] Added 16-field visual locks: CH205 720 fields; CH206 720 fields.
+- [x] Added script-derived visibility matrices: 45 rows each.
+- [x] Added shared environment / prop / continuity lock and appended six-question audits, three issues and three strengths per chapter.
+- [x] Synchronized character-state ledger, continuity log, current state, chapter status index, production approvals and changelog.
+- CH205 haze / visual effects remain local observations; no new power or cause. Akira uses left hand for Kael's forearm; medical restriction persists.
+- CH206 relay groove remains physical but function unverified; cadence is not personal signature; scratches' age unknown; second branch unverified.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH207–208. Read CH206 as prior context and CH209 as next context. Preserve CH207's incomplete narrow route marker and possible short interval as unconfirmed; keep it distinct from CH206 relay groove and registry cadence. Akira's SOLARIUS suggestion is refused; no activation, combat or medical clearance. Do not identify the distant shape behind the broken arch. Carry forward the limited Abyss arrival geography, Akira's tremor / visual strain and Kael's drained gauntlet.
