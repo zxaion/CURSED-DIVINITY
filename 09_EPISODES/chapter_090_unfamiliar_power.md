@@ -141,7 +141,7 @@ Elowen looks at the physician.
 **ELOWEN:** Could he have triggered it?
 
 ### Panel 42
-**PHYSICIAN:** We can't tell. It may have started without his intent.
+**PHYSICIAN:** I didn't see you trigger it.
 
 ### Panel 43
 Akira turns his eyes toward them.
@@ -149,7 +149,7 @@ Akira turns his eyes toward them.
 
 ### Panel 44
 The physician lowers the chart.
-**PHYSICIAN:** Then we treat it as unpredictable until we know more.
+**PHYSICIAN:** Then we plan for it to happen again without warning.
 
 ### Panel 45
 The monitor settles, but the gold trace remains faintly visible.
