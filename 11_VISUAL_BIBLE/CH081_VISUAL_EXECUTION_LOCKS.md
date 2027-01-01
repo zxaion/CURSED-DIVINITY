@@ -1,6 +1,6 @@
 # CH081 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_081_the_false_student.md` — SHA `51c46242e1382bd79c542522e5859b1c3352fec0`
+**Source master:** `09_EPISODES/chapter_081_the_false_student.md` — SHA `312018daa7aed1fa5e817317058fb4ef99bbae91`
 **Scope:** 54 narrative panels; exactly 16 fields per panel.
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling.
 **Environment references:** TEXT-LOCK ONLY — no approved recurring academy environment sheet is verified.
