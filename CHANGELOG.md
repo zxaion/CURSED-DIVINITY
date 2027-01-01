@@ -2259,3 +2259,12 @@
 - Preserved repeated registry notation as route evidence only; no personal signal, identity, destination or locator. Preserved CH202 plate pulses without a visible seam, portal or crossing; old station reference is a format only.
 - Appended six-question audits, three principal issues and three strengths per chapter. Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval added.
+
+
+## 2027-01-02 — CH203–204 audit and visual synchronization
+- Audited CH203 (45 panels) and CH204 (45 panels); both REVISI RINGAN. English-master scripts unchanged.
+- Added 16-field visual execution locks (720 fields each) with exact source blob SHAs and script-derived visibility matrices (45 rows each).
+- Added shared CH203–204 environment / prop / continuity lock; recorded missing approved Aoi/Shiori sheets and environment references as TEXT-LOCK ONLY rather than inventing assets.
+- Preserved Amaya's location-opaque independent refusal, the separation of copied format / outline / authentic impression, and the three distinct crossing conditions.
+- Recorded CH204 noncombat-only permission, separated limited arrival zone, and absence of a guaranteed return route.
+- Updated story audit, character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval added.
