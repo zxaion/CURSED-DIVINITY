@@ -5,7 +5,7 @@
 **Panels:** 45; **16-field total:** 720.
 
 ## Scene master
-- Outer shelter and boundary groove at first light; party remains outside inner settlement. Establish a stable axis between party, outer path, boundary wall and residents.
+- Geography: First light on the broad outer shelf beside the narrow shelter approach. The flexed frame remains on the shelf at opening; the resident indicates the wider outer path, and the group begins along it without entering the inner settlement.
 - Akira medically restricted; right-hand tremor, episodic visual strain and left-forearm injury persist. No combat, training, blade handling, strenuous repair or deliberate power activation.
 - Kael's gauntlet remains drained; ordinary movement and handling only.
 - Shiori and Aoi use approved Batch 09 sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`; preserve their supplied identities and outfits exactly.
