@@ -2418,3 +2418,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Replace any placeholder-level panel beats in CH231–240 with fully staged, character-specific drawable scenes before marking the batch production-ready.
 - [ ] Run a full continuity and character-voice pass across CH231–240, including the Quiet Country's limited permissions and the Shadow Guild-style attribution boundary.
 - [ ] Continue with CH241–250 only after CH231–240's scene-level pass is complete.
+
+
+## Saga IV — CH231–240 scene scripting completion (2027-01-02)
+- [x] Replace the generic repeated placeholder beats in CH231–240 with scene-level English-master scripts, specific character actions, dialogue and continuity handoffs.
+- [x] Verify narrative panel counts and sequential numbering: 52, 54, 51, 56, 53, 55, 52, 58, 51, 57 (539 total; all at least 50 and varied).
+- [x] Preserve Akira's medical restrictions, Kael's drained gauntlet and worsening portable-frame brace, limited Quiet Country permissions, and the no-attribution rule for Shadow Guild-style marks.
+- [x] Carry the CH240 historical Cinder Authority trace into the Saga IV continuity record without naming a current culprit or connecting it to Amaya.
+- [ ] Build matching 16-field visual execution locks for CH231–240 only after the source scripts pass the next editorial/continuity check.
+- [ ] Continue CH241–250 under Arc C — Names Under Pressure; use the CH240 historical trace as a lead, not as proof of present-day responsibility.
+- [ ] Preserve the 50–70 operating range with varied counts; no fixed chapter quota and no padding.
