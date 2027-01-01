@@ -2292,3 +2292,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 4. Continue Amaya's independent agency cadence: CH208 is the last meaningful action; next meaningful decision due by CH214–216, location-opaque.
 5. Maintain Akira's medical restriction, right-hand tremor, visual strain and left forearm injury; Kael's gauntlet remains drained.
 6. Produce six-question audits, 16-field locks, visibility matrices, shared continuity lock and state synchronization. Do not imply artwork or publication approval.
+
+## Next production pair — CH211–212
+1. Audit CH211–212 against CH210 ending and CH213 continuation; read canon, approvals, state ledger, exact scripts and matching character/environment refs.
+2. Preserve the obsolete compass bearing, accurate ridge map and mineral seam's limited effect; do not turn the compass into a supernatural locator.
+3. Keep the deliberate footprint pattern distinct from registry cadence and relay marks; do not infer its author or motive.
+4. Maintain the party's limited permission: no settlement entry, no escort, no safe return route.
+5. Akira remains medically restricted with tremor / visual strain / left forearm injury; no power activation, training or combat clearance. Kael gauntlet drained.
+6. Amaya's next meaningful independent decision is due by CH214–216, location opaque; do not add a CH211–212 intercut unless script already establishes it.
+7. Produce six-question audits, 16-field locks, visibility matrices, shared continuity lock and state synchronization. Do not imply artwork or publication approval.
