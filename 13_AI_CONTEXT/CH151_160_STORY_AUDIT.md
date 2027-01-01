@@ -101,3 +101,54 @@
 - Astaroth's statements in CH152 remain his personal framing; no full history of the Creator or Celestial Fracture is confirmed. Edmund's operational motive and the source of his records remain unknown.
 - No new Lunar Authority technique, Stone activation, Threshold Opening, ritual registration, Veil clue, statue event or special-character identity clue.
 - **Per-chapter verdict:** CH151 — REVISI RINGAN, because P06–07 and P12–15 need the physical test/cost to read clearly, and P36–45 must remain unexplained rather than become a hidden signal. CH152 — REVISI RINGAN, because the chamber needs disciplined spatial clarity and P28–32/P42–47 must not overstate the meaning of the slate or sketch. No story or dialogue changes made.
+
+## Pair-level review — CH153–154 (2027-01-01)
+
+### CH153 — The Fallen Seraph
+**Verdict: REVISI RINGAN.**
+1. **What does Amaya want?** She wants to challenge the story Astaroth uses to justify himself and determine what he means by the Stone reaching “beyond the Origins” (P13–28, P41–47).
+2. **What blocks her?** Astaroth controls the conversation and frames his grievance as historical necessity, while Edmund limits what he will disclose and the room remains under their control (P03–12, P18–35).
+3. **What choice does she make, and what does it cost?** She privately rejects Astaroth's word “beyond” and substitutes “interface” in her unfinished sketch (P41–47); the immediate cost is exposure risk if the sketch is found, but no discovery or punishment is confirmed.
+4. **What changes by the end?** Amaya moves from challenging Astaroth aloud to privately defining a more precise working term, while the vibration returns without revealing its source (P41–47).
+5. **What moment will readers remember?** Amaya crosses out “beyond” and writes “interface” (P41–47).
+6. **Why continue to the next chapter?** Astaroth promises a Stone demonstration, and Amaya's chosen wording sets up a conflict between his claim and the actual operation (P35–36; CH154 P01 onward).
+
+**Three largest issues**
+- **P03–12:** Astaroth's history claim risks sounding like objective exposition. **Impact:** readers may accept a one-sided account as canon truth. **Fix:** keep Edmund's disagreement visible and frame every historical assertion as Astaroth's memory or interpretation; do not add corroboration.
+- **P23–28:** “The Stone can reach beyond the Origins” and Amaya's “narrow contact” establish a potentially important capability, but its meaning remains abstract. **Impact:** the exchange can read like terminology without a concrete image. **Fix:** keep the chamber doorway and Amaya's refusal to equate contact with ownership as the visual focus; do not invent a mechanism or demonstrate the power here.
+- **P41–47:** “Interface” is a compelling private correction, but its practical consequence is not yet tested. **Impact:** the chapter's change risks feeling purely semantic. **Fix:** preserve the word as a hypothesis; let a later scene test one observable implication rather than treating it as confirmed terminology.
+
+**Three strengths to preserve**
+- **P13–17:** Amaya's question about who “they” are cuts through Astaroth's abstraction and gives her agency in the exchange.
+- **P20–28:** The argument distinguishes Astaroth's need for Amaya from any claim that he owns her authority.
+- **P41–47:** The private sketch and the crossed-out word create a memorable Amaya-led beat without exposing her location.
+
+### CH154 — The Moon's Refusal
+**Verdict: REVISI RINGAN.**
+1. **What does Amaya want?** She wants to avoid becoming the operator of a forced Covenant test while learning what the metal band and marked line are meant to measure (P01–17, P23–37, P43–49).
+2. **What blocks her?** Iseult enforces the assignment, Astaroth controls the operation, Meridia protects the sealed identity folio, and guards move in when Amaya refuses to approach the marked line (P02–10, P13–30).
+3. **What choice does she make, and what does it cost?** She steps forward before the guards can touch her while explicitly denying that the movement is consent, then keeps the band's open groove as a private clue (P26–30, P42–47); the cost is continued surveillance and the risk that her sketch may be discovered, with no physical harm or punishment established.
+4. **What changes by the end?** Amaya leaves with a more specific observation—the band's groove is open, not circular—while the expected vibration fails to return (P43–49).
+5. **What moment will readers remember?** “Don't mistake walking for consent” as she chooses to move before the guards reach her (P28–30).
+6. **Why continue to the next chapter?** The postponed test and Astaroth's continued preparation lead directly to the bounded Stone demonstration in CH155 (P34–44; CH155 P01 onward).
+
+**Three largest issues**
+- **P01–11:** The open band is introduced as a measuring device, but the script does not show what it measures. **Impact:** it may look like an arbitrary ominous prop. **Fix:** make the open groove visually unmistakable and preserve it as an unresolved instrument; do not assign a function before the script demonstrates one.
+- **P20–30:** Astaroth claims the first test need not harm anyone, while Amaya points to the warden and sealed name; the person under Covenant is not shown here. **Impact:** the moral conflict is clear but the human stakes remain partly off-screen. **Fix:** let the sealed folio and Iseult's silence carry the tension; do not introduce the Bound Witness early or imply consent.
+- **P41–49:** The test is postponed, then the floor vibration disappears. **Impact:** the ending risks implying that the missing beat is caused by the operation, despite no causal evidence. **Fix:** keep P49 quiet and unadorned; do not connect the absent vibration to the band, Stone or Astaroth.
+
+**Three strengths to preserve**
+- **P03–11:** Amaya's short answers make refusal a practical boundary rather than a speech.
+- **P15–18:** The exchange between Amaya and Meridia distinguishes knowledge of a sealed identity from permission to open it.
+- **P26–30:** Amaya moves on her own timing and explicitly refuses the guards' implied interpretation of that movement.
+
+### Shared continuity / production check
+- CH153 has 47 sequential panels; CH154 has 49; both meet the 45–70-panel requirement.
+- Both English-master scripts remain unchanged. New visual locks contain 47 × 16 = 752 and 49 × 16 = 784 fields; visibility matrices contain 47 and 49 script-derived rows.
+- CH153's dark-glass window room, adjoining Stone-chamber doorway and Amaya's holding room remain distinct; facility geography and adjacency are unknown. The reflected view remains unreadable.
+- CH153's “interface” is Amaya's private hypothesis, not a verified Stone term. The floor vibration returns with one missing beat; its cause remains unknown.
+- CH154's metal band has an open inner groove; it is not worn or activated. The sealed identity folio remains away from the Stone. The Bound Witness is not shown or identified in CH154.
+- CH154's test is postponed; no Stone activation, phase-holding, Covenant execution, consent or Threshold Opening occurs. The floor vibration does not return at P49; no cause is established.
+- Astaroth's history remains his personal account. No objective Creator history, new Stone mechanic, Veil clue, statue event, special-character clue, route or Amaya location is revealed.
+- **Amaya thread cadence:** CH151–154 provides continuous independent captivity progression; the next major Amaya decision must continue to be tracked against the 6–8 chapter interval.
+- **No story or dialogue changes made.**
