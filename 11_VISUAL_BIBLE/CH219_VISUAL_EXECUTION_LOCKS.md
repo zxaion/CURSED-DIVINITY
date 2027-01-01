@@ -22,15 +22,15 @@
 2. **Scroll / format:** Tall emphasis panel, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Inhabited pale shelf, outside layered wall and outer shelter. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: The ridge opens onto a broad shelf of pale stone. The group reaches the edge and pauses to take in the inhabited area ahead. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+5. **Composition / blocking:** Wide establishing view from behind and slightly to the side of the four-person party as they reach the ridge edge and pause. Their silhouettes and distinct approved designs anchor the foreground; the inhabited pale shelf and layered wall open ahead. Keep the inner settlement screened by the wall.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Ridge opens onto broad pale shelf;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The ridge opens onto a broad shelf of pale stone. The group reaches the edge and pauses to take in the inhabited area ahead. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show Akira, Kael, Shiori and Aoi reaching the edge of the ridge and pausing in the foreground, seen from a readable rear three-quarter angle. Ahead, reveal the broad pale shelf, layered boundary wall and only the roofs and upper walls beyond it; keep the inner settlement screened. Use all four approved character references and Akira's controlling daily outfit. No residents, extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
