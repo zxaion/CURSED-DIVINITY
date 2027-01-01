@@ -366,3 +366,11 @@
 - **Visual specification:** Added `CH171_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields) and `CH172_VISUAL_EXECUTION_LOCKS.md` (50 × 16 = 800 fields), with exact source script blob SHAs. Added individual 46- and 50-row character visibility matrices and shared environment/prop continuity lock.
 - **Continuity:** CH171's correction is gauge-based; no sensory recovery or power. CH172 attackers remain masked and unnamed; the sealed case remains in team custody. Amaya independently rejects the false endpoint and loses her accurate duplicate while preserving the original; location opacity remains intact.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 173–174 — written and visual production synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH173 has 48 narrative panels and CH174 has 46 (94 total).
+- **Audit verdict:** CH173 — REVISI RINGAN; CH174 — REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in `CH171_180_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH173_VISUAL_EXECUTION_LOCKS.md` (48 × 16 = 768 fields) and `CH174_VISUAL_EXECUTION_LOCKS.md` (46 × 16 = 736 fields), with exact source script blob SHAs. Added individual 48- and 46-row character visibility matrices and shared CH173–174 environment/effect continuity lock.
+- **Continuity:** Avelune's Dream Eater uses prepared reflective anchor plus three-note resonance and remains sensory-only; counterplay and self-orientation cost retained. Her faction remains OPEN. CH174 personal scenes are overlays, not actual travel or physical changes.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
