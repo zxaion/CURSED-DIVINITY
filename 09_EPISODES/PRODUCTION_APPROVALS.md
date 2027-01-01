@@ -258,3 +258,13 @@
 - **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers the speaking cast. No new speaking identity or voice revision is required.
 - **Story audit:** CH145 and CH146 are each REVISI RINGAN before visual production; no narrative revision was made in this synchronization pass.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 147–148 — visual production synchronization (2027-01-01)
+- **Written status:** CH147 and CH148 remain CANON assistant-authored English-master scripts under delegated creative authority; 45 sequential narrative panels each (90 total). No story beat, dialogue, panel order or count was changed.
+- **Visual specification:** `CH147_VISUAL_EXECUTION_LOCKS.md` and `CH148_VISUAL_EXECUTION_LOCKS.md` each contain 45 × 16 = 720 fields and record the exact source master blob SHA.
+- **Visibility:** Individual character visibility matrices contain 45 script-derived crop candidates each. Dialogue-only speaker references are not treated as proof of in-frame visibility.
+- **Environment:** `CH147-148_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is recorded for the staging point or ridge cut.
+- **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` remains sufficient; no new speaking identity or voice revision is required.
+- **Audit:** CH147 and CH148 are each REVISI RINGAN before visual production. No story edits are made in this synchronization pass.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
