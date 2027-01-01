@@ -552,3 +552,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | CH191 | A Click Without a Cause | 45 | REVISI RINGAN | Visual lock + visibility matrix created; master unchanged |
 | CH192 | The Weight of the Seal | 46 | REVISI RINGAN | Visual lock + visibility matrix created; master unchanged |
+
+
+| 193 | The Line She Withheld | 46 | CANON script unchanged | REVISI RINGAN | Visual lock + visibility matrix added | Artwork / lettering / final QC pending |
+| 194 | A Safer Position | 45 | CANON script unchanged | REVISI RINGAN | Visual lock + visibility matrix added | Artwork / lettering / final QC pending |
