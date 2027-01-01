@@ -365,7 +365,7 @@
 | CH218 P43 | Akira | Akira lands hard and catches frame with left hand | Side platform / socket |
 | CH218 P44 | Object / action insert; character visibility not explicit | anchor stone shifts | Side platform / socket |
 | CH218 P45 | Aoi, Unidentified watcher | The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid. | Side platform / socket |
-| CH219 P01 | Object / action insert; character visibility not explicit | Ridge opens onto broad pale shelf | Outer inhabited shelf |
+| CH219 P01 | Akira, Kael, Shiori, Aoi | The four-person party reaches the ridge edge and pauses to view the inhabited shelf | Outer inhabited shelf |
 | CH219 P02 | Object / action insert; character visibility not explicit | low buildings cluster behind a layered boundary wall | Outer inhabited shelf |
 | CH219 P03 | Object / action insert; character visibility not explicit | smoke rises from one roof. | Outer inhabited shelf |
 | CH219 P04 | Kael | Kael scans wall | Outer inhabited shelf |
@@ -410,7 +410,7 @@
 | CH219 P43 | Kael, Resident | Kael looks back toward them, waiting. Neither resident moves to join the group. | Outer inhabited shelf |
 | CH219 P44 | Akira | Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable. | Outer inhabited shelf |
 | CH219 P45 | Object / action insert; character visibility not explicit | The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. | Outer inhabited shelf |
-| CH220 P01 | Resident | At first light, party waits beside outer shelter while resident repairs boundary groove | Outer shelter / boundary groove |
+| CH220 P01 | Akira, Kael, Shiori, Aoi, resident (anonymous) | The party waits beside the outer shelter while the resident repairs the boundary groove from the wall's side | Outer shelter / boundary groove |
 | CH220 P02 | Shiori | Shiori keeps frame out of work space. | Outer shelter / boundary groove |
 | CH220 P03 | Aoi | Aoi presents registry copy without crossing marked line | Outer shelter / boundary groove |
 | CH220 P04 | Resident | resident compares cadence with worn wall mark | Outer shelter / boundary groove |
