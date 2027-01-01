@@ -181,7 +181,7 @@
 | CH086-P40 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
 | CH086-P41 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
 | CH086-P42 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |  Unidentified interior — Amaya parallel thread; exact time not specified. |
-| CH086-P43 | No named recurring character | No recurring-character sheet |  Unidentified interior — Amaya parallel thread; exact time not specified. |
+| CH086-P43 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |  Unidentified interior — Amaya parallel thread; exact time not specified. |
 | CH086-P44 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |  Unidentified interior — Amaya parallel thread; exact time not specified. |
 | CH086-P45 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |  Unidentified interior — Amaya parallel thread; exact time not specified. |
 | CH087-P01 | No named recurring character | No recurring-character sheet |  Internal dreamlike perception — abstract pale plane and dark void; exact time not specified. |
@@ -414,4 +414,4 @@
 - Attach every listed character sheet to the corresponding panel generation.
 - Do not attach a sheet when the character is only mentioned or speaks off-panel.
 - No approved Nao Fujita character sheet was verified; do not depict her.
-- Academy, east-wing service corridor and medical-ward environments remain TEXT-LOCK ONLY until approved environment references are added.
+- Academy, east-wing service corridor, medical-ward and unidentified Amaya-intercut environments remain TEXT-LOCK ONLY until approved environment references are added.
