@@ -1084,3 +1084,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Relay:** one local Cinder relay output is manually isolated; the wider network remains active. No threshold opens and no realm crossing occurs.
 - **Evidence:** the party refuses to publish an incomplete archive as a verdict. It preserves the office, dissent, oath, Fracture Ledger, Edict and route-strip sources separately. The missing witness and second custody path remain unresolved.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## CH281–290 checkpoint — 2027-01-02
+- **Akira:** CH289 experiences a second involuntary recurrence of the narrow first TSUKUYOMI reflected-continuity manifestation during a Boundary Storm. It steadies perception for one breath only; his attempt to hold it longer causes persistent doubled positions in reflections, afterimages and worsened right-hand tremor. CH290's lasting limitation: reflected surfaces are unreliable for navigation, route judgment or positional confirmation until a separately earned recovery/training phase establishes safe limits. Ordinary direct vision remains usable. TSUKUYOMI does not repair the threshold. No further power use, combat, training, strenuous lifting or blade handling; medical restriction remains active.
+- **Shiori / Aoi / Kael:** cross with Akira to the Sanctuary Court in CH290. Four traveler identity references are verified. Kael protects the route marker and helps the unnamed visitor without forcing them to travel.
+- **Kael:** gauntlet remains drained. Portable anchor frame and flexed lower brace remain in the Abyss; not brought through. He preserves the unattributed route strip and accepts personal risk without identifying a former contact.
+- **Miko / Reina Ashford:** remain in the Human Realm and prepare the Sanctuary Court receiving marker. The sealed lunar case remains closed and unactivated. They verify the destination signature; no communication with the Abyss party is implied beyond the matching route cadence.
+- **Reina Kurose:** refuses the echo broker's copy of Tarin's testimony as payment for the old service debt, fulfilling her CH253 commitment. Debt remains unsettled; she stays in the Quiet Country.
+- **Tarin:** remains with family in the Quiet Country. Only the fact that a witness spoke may be carried; name and testimony stay protected.
+- **Unnamed cursed visitor:** remains independent and leaves by the known drainage path with medicine; not part of the four-person crossing.
+- **Route:** CH285 residual CH218 anchor signature fails; physical anchor stone remains with custodian. CH286 verifies a new fixed Origin Anchor at the ridge and a Sanctuary Court destination signature. CH289 storm interrupts the window; CH290 a stable window permits one crossing, then closes.
+- **Equipment:** portable frame remains in Abyss with flexed lower brace; Kael's gauntlet remains drained.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced.
