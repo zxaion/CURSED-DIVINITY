@@ -2630,3 +2630,11 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; tremor, visual strain and left forearm injury persist. Kael's gauntlet remains drained. Aoi / Shiori and Abyss environment references remain TEXT-LOCK ONLY.
 - CH207's incomplete ridge marker / possible window remains distinct from CH206 relay groove and copied registry cadence.
 - Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
+
+## Current production checkpoint — CH207–208 (2027-01-02)
+- CH207 (46 panels) and CH208 (45 panels) audited: both REVISI RINGAN; English master scripts unchanged.
+- Added 16-field visual locks (736 / 720 fields), visibility matrices (46 / 45 rows), and shared environment / prop continuity lock.
+- CH207 marker is distinct from CH206 relay groove; possible interval unconfirmed; no SOLARIUS activation; distant shape unidentified.
+- CH208 preserves separate registry lines and Amaya's independent location-opaque refusal; no identity / condition / destination inference.
+- Akira remains medically restricted; tremor, visual strain and left forearm injury persist; Kael's gauntlet drained.
+- Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
