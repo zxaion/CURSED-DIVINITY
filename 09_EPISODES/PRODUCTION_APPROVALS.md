@@ -276,3 +276,11 @@
 - **Visual specification:** Added one 16-field visual execution lock per narrative panel and one script-derived character-visibility matrix per chapter. Source script blob SHAs are embedded in the locks. Added a shared text-only environment continuity lock; no approved camp environment image was available.
 - **Continuity:** CH149's sensory response remains subjective and limited; no NULL GENESIS activation or personal link to Amaya. CH150 remains an unreliable dream, not memory, prophecy or message; Akira's uninjured appearance is dream-only and his waking injuries persist. CH151 resumes Amaya's independent captivity perspective after the CH144–151 seven-chapter interval.
 - **Artwork approval:** NONE ADDED. No generated artwork, lineart, full-color panels, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 151–152 — visual specification synchronization (2027-01-01)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH151 has 45 panels and CH152 has 47 (92 total).
+- **Audit verdict:** CH151 — REVISI RINGAN; CH152 — REVISI RINGAN before artwork. Panel-level findings are recorded in CH151_160_STORY_AUDIT.md.
+- **Visual specification:** Added 16-field visual locks for all 92 panels, exact source script SHAs, 45- and 47-row character visibility matrices, and a shared text-only environment continuity lock.
+- **Continuity:** Amaya remains location-opaque; the floor vibration is unexplained; the Stone gives no visible response; the three slate fields remain unlabeled; the sketch remains incomplete. No new ability, Stone activation, Threshold Opening, route or destination is established.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
