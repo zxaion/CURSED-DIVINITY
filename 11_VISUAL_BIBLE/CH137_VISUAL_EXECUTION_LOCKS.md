@@ -30,7 +30,7 @@
 
 **11. Motion / effects:** Only physical motion explicitly stated in the beat. No invented power effect, aura, beam, tendril, glow, particles or impact flare.
 
-**12. Dialogue / narration / SFX:** MIO: "He's waiting for the easy exit." Lettering is added separately; render no text in image. Lettering is added separately; render no text in image.
+**12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
 
 **13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. At the channel bend, Daichi's emergency supply pouch is found split open. Daichi: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_03/Daichi Shindou.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
@@ -1254,7 +1254,7 @@
 
 **11. Motion / effects:** Only physical motion explicitly stated in the beat. No invented power effect, aura, beam, tendril, glow, particles or impact flare.
 
-**12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
+**12. Dialogue / narration / SFX:** MIO: "He's waiting for the easy exit." Lettering is added separately; render no text in image.
 
 **13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. MIo: "He's waiting for the easy exit." Mio: `New character/Mio Tachibana.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
