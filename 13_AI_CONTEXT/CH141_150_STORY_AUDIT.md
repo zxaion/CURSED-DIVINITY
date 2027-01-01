@@ -55,3 +55,50 @@
 - Both visual locks record the exact source-master blob SHA. Dialogue in the scripts is retained verbatim in Field 12; no narrative text or dialogue was changed.
 - Environment continuity is text-locked only. Existing CH141–150 voice cards remain sufficient. Visibility matrices are crop candidates, not proof of rendered visibility.
 - No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval is added.
+
+
+## Detailed review — Chapters 143–144
+
+### CH143 — The Unfinished Scripture
+1. **Akira's objective:** Find the missing scripture section and understand how it relates to the custody extract (P01–08, P28–30).
+2. **Obstruction:** The scripture photograph has a torn section, the repeated marks do not match exactly, and Kaito's named line remains partly hidden (P07–10, P18–27).
+3. **Choice and cost:** Akira asks Kaito to show what he actually has; Kaito unfolds and later retains his copy, accepting a small loss of control over a source he had withheld (P13–22, P36–40).
+4. **Change:** The group moves from suspicion about Kaito's withheld source to limited cooperation, but the missing section and identity remain unresolved (P13–27, P36–40).
+5. **Memorable beat:** Aoi asks before flattening Kaito's copy, and the crease still hides the letters (P20–26).
+6. **Next-chapter pull:** The team must reach the upper ruins because the missing page cannot be recovered from the field-station records (P29–35, P41–48).
+
+**Three largest issues to monitor**
+- **P27–29:** Seraphine's refusal to connect the name to the Stone and Akira's question are sound, but the beat risks becoming another abstract limitation exchange. Keep the torn edge and the incomplete letters visually dominant; do not add a new explanation.
+- **P33–35:** Varkesh is invoked as a reason the approaches are unsafe, but the chapter does not show a fresh trace of his proximity. Do not depict a new Varkesh manifestation or imply a confirmed distance; the threat remains inherited from prior events.
+- **P44:** “The team has a dated sign of Amaya's past survival, but no route to her” is a summary statement rather than a concrete drawable action. For visual production, render only a grounded tableau of the separate records and the team's reaction; do not invent narration or a new clue. This is the clearest panel-level drawability weakness.
+
+**Three strengths to preserve**
+- **P18–26:** Kaito's copy is revealed with permission and the missing letters stay missing; the scene changes trust without resolving the mystery.
+- **P31–35:** The collapsed archive and two upper approaches turn the missing-page question into a practical next objective.
+- **P46–48:** Akira asks to go, is given a strict transport-route condition, and accepts without a speech; his medical restriction remains real.
+
+### CH144 — The Road to the Abyss
+1. **Akira's objective:** Choose a viable route toward another surviving record site (P01–16).
+2. **Obstruction:** The eastern route crosses a damaged basin, the western route is longer, supplies are low, and Varkesh remains an unresolved threat (P03–10, P17–22).
+3. **Choice and cost:** Akira chooses the wall route; the group loses time and abandons its remaining safe shelter (P11–16, P42–46).
+4. **Change:** The expedition commits to the longer passage, while Amaya independently preserves a deliberate gap in her copied drawing (P32–41).
+5. **Memorable beat:** Amaya tears away only the copied corner and keeps it beneath her palm while leaving the larger copy incomplete (P33–40).
+6. **Next-chapter pull:** The withheld stroke may determine what the copied drawing can or cannot imply, while the expedition must reach the next record site by the longer route (P37–46).
+
+**Three largest issues to monitor**
+- **P17–19:** Mio watches the ridge, sees no figure and does not use Borrowed Perspective. This is valid restraint, but visually risks repeating earlier watch-and-report beats; preserve the narrow gap and her hand lowering as the action, without manufacturing a sighting.
+- **P20–23:** Seraphine checks Akira's temperature and restricts output/distance. Avoid turning the beat into repetitive medical exposition; the temperature remaining stable is the only new observation.
+- **P29:** The last full water flask is divided between the two people with greatest need, but the script does not name them. Do not assign recipients or invent medical conditions in the visual lock; this is an intentional continuity gap to monitor if later panels refer to who received water.
+
+**Three strengths to preserve**
+- **P11–16:** Akira makes a concrete route decision and accepts the practical trade-off; Reina's immediate fold of the eastern route makes the choice visible.
+- **P24–28:** Kaito finally places his copy in the shared case, a small but concrete change after Chapter 143's guarded handling.
+- **P32–41:** Amaya makes an independent, consequential choice without revealing her location, captor, recipient or plan; this advances her parallel arc seven chapters after CH137.
+
+### Shared continuity / production check
+- CH143 has 48 sequential narrative panels; CH144 has 46. Both remain within the 45–70 requirement.
+- The exact master scripts and dialogue were not changed. The 16-field locks and visibility matrices are production derivatives only; no artwork is generated or approved.
+- CH143's field station continues the CH141–142 setting. CH144's upper-ruin route remains distinct from the buried archive; the expedition does not cross a realm boundary.
+- Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. The separate records remain distinct.
+- CH144 advances Amaya's independent arc after CH137. Her intercut remains unsynchronized and location-opaque.
+- **Per-chapter verdict:** CH143 — REVISI RINGAN before visual production, chiefly because P44 is a summary beat and P27–35 risk abstract repetition. CH144 — REVISI RINGAN before visual production, chiefly because P17–20 risk repeated observation/medical beats and P29 leaves the water recipients unnamed. No story edits are made in this synchronization pass.
