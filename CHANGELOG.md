@@ -2250,3 +2250,12 @@
 - Added CH199–200 environment / prop continuity lock and appended six-question audits, three principal issues and three strengths per chapter.
 - Preserved pre-existing floor crack, intact-stone route and stationary sealed case; restored Amaya's independent location-opaque action in CH200 without inventing the mark's meaning.
 - Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval added.
+
+
+## 2027-01-02 — CH201–202 audit and visual synchronization
+- Audited CH201 (47 panels) and CH202 (46 panels); both REVISI RINGAN. English-master scripts unchanged.
+- Added 16-field visual execution locks (752 and 736 fields) with exact source blob SHAs and character visibility matrices (47 and 46 rows).
+- Added shared environment / instrument / route continuity lock; no verified sanctuary environment image reference was found, so statue-place imagery is explicitly excluded.
+- Preserved repeated registry notation as route evidence only; no personal signal, identity, destination or locator. Preserved CH202 plate pulses without a visible seam, portal or crossing; old station reference is a format only.
+- Appended six-question audits, three principal issues and three strengths per chapter. Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
+- No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval added.
