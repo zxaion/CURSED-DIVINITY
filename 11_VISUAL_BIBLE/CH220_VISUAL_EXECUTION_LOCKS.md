@@ -31,7 +31,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained first-light warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show the anonymous resident repairing the boundary groove from the wall's side of the marked line while Akira, Kael, Shiori and Aoi wait beside the outer shelter on the near side, clearly separated from the work area. Use all four approved character references and Akira's controlling daily outfit; keep residents generic and unnamed. No inner-settlement view, extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P02
@@ -43,13 +43,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori keeps the portable frame outside the resident's work space. She leaves a clear strip of ground between the frame and the wall. Visible: Shiori, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep frame in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P03
@@ -67,7 +67,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi presents the registry copy without crossing the marked line. She holds it open for the resident to inspect. Visible: Aoi, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep registry copy, registry in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P04
@@ -85,7 +85,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident compares the copied cadence with a worn mark on the wall. A finger follows the spacing but does not touch the paper. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep paper in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P05
@@ -97,13 +97,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The spacing matches the copied interval. Aoi watches the resident's finger move from one mark to the next. Visible: Aoi, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P06
@@ -121,7 +121,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The wall mark is older and partly covered by later repairs. Its edges are worn beneath different stones. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P07
@@ -139,7 +139,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section. Visible: Kael. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P08
@@ -151,13 +151,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Different wedges hold the layers in place. Their shapes and materials vary from one repair to another.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Different wedges hold the layers in place. Their shapes and materials vary from one repair to another. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P09
@@ -175,7 +175,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P10
@@ -187,13 +187,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P11
@@ -205,13 +205,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** frame, photographs; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi photographs the three stones in the order the resident placed them. She keeps the wall and the stones in the same frame. Visible: Aoi, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep frame, photographs in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P12
@@ -229,7 +229,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: One mark matches the oldest registry copy. Aoi points to the corresponding spacing without moving the stone. Visible: Aoi. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep registry copy, registry, stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P13
@@ -247,7 +247,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira compares the mark with the relay rubbing in its sleeve. He looks from the photographed stone to the copied interval. Visible: Akira. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P14
@@ -259,13 +259,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The cadence remains visible across different repairs. The marks preserve the spacing even where the wall itself has been rebuilt.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The cadence remains visible across different repairs. The marks preserve the spacing even where the wall itself has been rebuilt. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P15
@@ -277,13 +277,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori looks at the resident and then at the wall.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori looks at the resident and then at the wall. Visible: Shiori, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P16
@@ -301,7 +301,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident shakes their head and points beyond the wall. The gesture indicates that the pattern extends outside the visible settlement. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P17
@@ -313,13 +313,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** No local signature is confirmed. Aoi leaves the source field blank.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: No local signature is confirmed. Aoi leaves the source field blank.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No local signature is confirmed. Aoi leaves the source field blank. Visible: Aoi. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P18
@@ -331,13 +331,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori checks Seraphine's note about shared infrastructure patterns. The note allows for a network-wide cadence without assigning ownership. Visible: Shiori. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P19
@@ -349,13 +349,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi records that limitation beside the photographed marks. She does not identify the settlement as the source.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi records that limitation beside the photographed marks. She does not identify the settlement as the source. Visible: Aoi. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P20
@@ -367,13 +367,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks at the blank destination field in the notes. He leaves Amaya's location unfilled. Visible: Akira, Amaya. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep notes in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P21
@@ -385,13 +385,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael looks along the wall toward the older section.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks along the wall toward the older section. Visible: Kael. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P22
@@ -409,7 +409,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident points to a faded carving set into one of the wall stones. The carving is partly worn away. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P23
@@ -427,7 +427,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The carving shows the wall with a smaller roofline behind it. It depicts an earlier arrangement but carries no readable date. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P24
@@ -445,7 +445,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori records the carving as an undated image. She does not assign it to a named period. Visible: Shiori. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P25
@@ -457,13 +457,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** No calendar mark or founding name appears beside the carving. The age of the settlement remains unknown.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: No calendar mark or founding name appears beside the carving. The age of the settlement remains unknown. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P26
@@ -475,13 +475,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The residents return to their work. The group stays outside the marked line.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained first-light warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show anonymous residents returning to their boundary work while Akira, Kael, Shiori and Aoi remain outside the marked line in the foreground. Keep the inner settlement screened. Use the four approved character references and Akira's controlling daily outfit; residents remain generic and unnamed. No extra figures, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P27
@@ -499,7 +499,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Another resident stacks three stones beside the boundary groove. The stones are placed one above another on a flat base. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P28
@@ -511,13 +511,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The three-stone stack holds. The resident releases it and watches for movement.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The three-stone stack holds. The resident releases it and watches for movement.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The three-stone stack holds. The resident releases it and watches for movement. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P29
@@ -535,7 +535,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: A fourth stone is added to the top. The stack leans and begins to slip. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P30
@@ -553,7 +553,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael catches the loose stone before it rolls away. He holds it clear of the stack and waits. Visible: Kael. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P31
@@ -565,13 +565,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The resident gestures for Kael to return the stone. The gesture is directed toward the base of the stack.
 8. **Expression / performance:** Focused gaze follows the person or direction being signalled; keep the gesture economical.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident gestures for Kael to return the stone. The gesture is directed toward the base of the stack. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P32
@@ -583,13 +583,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P33
@@ -607,7 +607,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident adjusts the base stone and presses it into a more stable position. The upper stones remain aside. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P34
@@ -625,7 +625,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael sets the loose stone back where the resident indicates. He releases it only after the base is steady. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Carry forward stone from the preceding panel in the same relative positions and condition; preserve the established screen axis, character sides, outfits and injuries. Apply only changes explicitly shown here.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P35
@@ -637,13 +637,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The stack holds. The resident checks it with one hand and then withdraws.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The stack holds. The resident checks it with one hand and then withdraws.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The stack holds. The resident checks it with one hand and then withdraws. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P36
@@ -655,13 +655,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows.
 8. **Expression / performance:** A restrained nod with the gaze held on the addressee; no broad smile or extra reaction.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P37
@@ -673,13 +673,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira watches the repaired stack from beside the frame. He remains behind the marked line.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira watches the repaired stack from beside the frame. He remains behind the marked line.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches the repaired stack from beside the frame. He remains behind the marked line. Visible: Akira. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep frame in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P38
@@ -697,7 +697,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The distant cadence marker remains visible beyond the wall. Its final stroke is still too far away to read. Visible: no character; object / environment only. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P39
@@ -709,13 +709,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Akira looks toward the deeper ridge, past the marker. The route beyond remains unverified.
 8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the change without adding an emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** ridge; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira looks toward the deeper ridge, past the marker. The route beyond remains unverified. Visible: Akira. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep ridge in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P40
@@ -733,7 +733,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Akira watches the residents return to their work. Visible: Akira. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep stone in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P41
@@ -751,7 +751,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori records the visible layers of repeated maintenance. She leaves the wall's age undated. Visible: Shiori. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P42
@@ -763,13 +763,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** notes, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Visible: Aoi. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep notes, shelf in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P43
@@ -781,13 +781,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** Kael looks toward the resident.
 8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the change without adding an emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Kael looks toward the resident. Visible: Kael, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P44
@@ -799,13 +799,13 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`; Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`; Shiori Amane — approved `New character/Shiori Amane.png`; Aoi Akane — approved `New character/Akane aoi.png`; residents remain anonymous and unnamed.
 7. **Pose / action:** The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
-9. **Environment / props:** Show only objects explicitly named in this panel beat; preserve their established positions and condition. Add no tools, markers, symbols or equipment.
+9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward.
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The resident points only to the outer path. They do not leave the boundary or offer to guide the group farther inward. Visible: resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ### P45
@@ -823,7 +823,7 @@
 12. **Dialogue / narration / SFX:** NONE Lettering separate; no text in art.
 13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: Shiori accepts the limit. The resident returns to the boundary groove, and the path inward remains unverified. Visible: Shiori, resident. No extra symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No settlement interior, escort, faction, founding name/date, extra character, new symbol, magical effect, Veil, statue, portal, readable text, hand errors or watermark.
-15. **Continuity handoff:** Carry forward the exact location, screen axis, character side, outfit, injury and named prop positions from the preceding panel; change only what this source beat visibly changes. Do not imply a new route, permission, identity, power or causal explanation.
+15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep the source-stated scene elements in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Beat legible; correct character and prop; party stays outside; no unsupported history or access; no text/effects.
 
 ## End-state lock
