@@ -731,10 +731,11 @@
 ### CH099-P37
 1. **Panel ID and story beat:** CH099-P37. No light appears beneath his collarbone.
 2. **Scroll function and format:** Short insert/reaction, approx. 5:4. Vary scroll rhythm.
-3. **Location and time:** Unidentified room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
+3. **Location and time:** Arcane Academy medical observation room; time follows the preceding medical conversation; no weather. Environment TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 4. **POV and camera:** Objective eye-level medium-wide shot. Preserve axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named diagram, citation, sleeve, hand or medical prop. Midground: no named recurring character in source-described relation. Background: one stable location cue. Background level: **BG-3**. Reason: orient the scene. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded shelves and equipment.
-6. **Character identity and appearance:** No named recurring character visible; no invented figure. Amaya appears only in the source-described unidentified room and approved cardigan.
+5. **Composition and blocking:** Foreground: monitor and bed sheet. Midground: Akira Kurogane in the silent exchange described by the source. Background: one stable medical-room cue. Preserve eye-lines and the established room axis. Background level: **BG-2**. Reason: retain the medical context while emphasizing the silence. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded equipment.
+
+6. **Character identity and appearance:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Preserve the source-described pose and outfit. Akira's left forearm remains secured; right-hand tremor remains.
 
 7. **Pose and action:** No light appears beneath his collarbone. One captured instant only; preserve exact prop contact and hand use.
 8. **Expression and performance:** Source-accurate subtext; specific gaze, brows and mouth. No wonder-struck or heroic pose unless explicitly stated.
@@ -742,10 +743,11 @@
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: No light appears beneath his collarbone. Visible cast: none. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Unidentified room, text-locked; no invented environment sheet. Background BG-3. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:**Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: No light appears beneath his collarbone. Visible cast: none. Approved refs: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Location Unidentified room, text-locked; no invented environment sheet. Background BG-3. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
-15. **Continuity handoff:** Previous: Chapter 091 one-time output; Chapters 092–097 establish heat risk, historical references and no control. Current: No light appears beneath his collarbone. Next: next source panel only. Preserve injuries, record custody and knowledge boundaries.
+15. **Continuity handoff:** Previous: the preceding medical-room exchange. Current: the silent beat before the Amaya intercut begins in the next panel. Preserve the same medical location, injury, cast and screen direction.
+
 16. **QC acceptance criteria:** Exact beat/dialogue; approved sheet paths; no invented character/environment; correct injury and document custody; justified BG level; no unapproved power or text.
 
 ### CH099-P38
