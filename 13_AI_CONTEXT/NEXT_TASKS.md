@@ -2108,3 +2108,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
 
 - **Amaya arc timing:** CH172 P47–50 is her latest independent decision. CH173–179 provide no new independent Amaya action; the current CH180 script also contains none. Schedule a meaningful, location-opaque Amaya decision with a concrete consequence by CH180 at the latest, preferably in the CH177–180 batch. Do not treat Akira's false sensory image/voice of Amaya in CH174–176 as Amaya agency or verified communication. Any change to a CANON master script must preserve existing beats and be documented as assistant-authored under delegated authority.
+
+
+## Latest visual-spec batch — CH175–176 (2027-01-02)
+- [x] Read CH174–177 context, active CH175–176 English-master scripts, canon rules, story overview, continuation guide, current character-state ledger, production approvals, CH171–180 audit/voice cards, Avelune dossier and Black Seraphim faction dossier.
+- [x] Preserve CH175 (46 panels) and CH176 (46 panels) English-master scripts unchanged during this production pass.
+- [x] Add 16-field visual locks: CH175 46 × 16 = 736 fields; CH176 46 × 16 = 736 fields; exact source script SHAs embedded.
+- [x] Add script-derived character visibility matrices: 46 rows each, with false Amaya image separated from actual presence and overlay-only staging retained.
+- [x] Add shared CH175–176 environment/prop/effect continuity lock.
+- [x] Append six-question audits, three principal issues and three strengths for each chapter; update character-state ledger and continuity log.
+- [ ] **CH176 narrative repair required:** P33–37 end the Dream Eater without visibly satisfying both established collapse conditions (resonance interruption and removal/disablement of the last viable reflective anchor). P34 cuts the hum; P36 shows the basin cover on the ground. Do not mark CH176 SIAP PANEL or final visual-ready until the written beat is repaired or explicitly reconciled. Do not invent a new technique, actor or cause.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH177–178. Preserve the unresolved CH176 exit-mechanic issue, Akira's medical restrictions, the incomplete childhood nickname, and the fact that Amaya's false image is not agency. No independent Amaya action occurs in CH173–179; a meaningful location-opaque decision with a concrete consequence remains due by CH180 at latest. CH178 does not mention Amaya; CH180's mention only preserves the missing sound and does not count as independent agency.
