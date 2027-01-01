@@ -27,7 +27,7 @@ Themes: family, freedom, destiny, revenge, ethics of creation, sacrifice, identi
 ## Format targets
 - Vertical-scrolling WEBTOON.
 - Exactly 700 numbered main-series chapters across seven sagas.
-- Every main chapter contains 45–70 narrative panels inclusive; choose the count for pacing rather than forcing a fixed target.
+- Every main chapter contains at least 50 narrative panels; current operating range is 50–70. Exact counts vary from chapter to chapter and are selected for pacing, never standardized.
 - English and Indonesian editions share one canon.
 - Side stories, bonus chapters, spin-offs and film companion material are separately identified and excluded from the 700 main chapters.
 
