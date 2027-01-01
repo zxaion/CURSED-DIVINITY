@@ -188,7 +188,7 @@
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Watcher points toward damaged marker farther down ridge;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** damaged lower-shelf marker, visible beyond the platform; establish this as the same marker referenced in P11, P15, P26 and the one-service obligation. Do not invent a symbol, inscription or additional damage.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -206,7 +206,7 @@
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
 7. **Pose / action:** Shiori asks whether marker is the price;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** the same damaged lower-shelf marker indicated in P10 and P11; keep its existing visible damage consistent and do not invent a symbol or inscription.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -278,7 +278,7 @@
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** one future repair service at lower shelf marker.;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** narrow service slate with the single repair line; the damaged lower-shelf marker remains the referenced future work site, not a second prop in this close insert.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -296,7 +296,7 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "One marker. One repair. No open-ended claim.";
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** narrow service slate with the single repair line; the damaged lower-shelf marker is the named future work site, not the object Akira is holding or touching.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** Akira "One marker. One repair. No open-ended claim." Lettering added separately; no embedded text.
@@ -476,7 +476,7 @@
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira studies the damaged marker.;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** the same damaged lower-shelf marker indicated in P10 and P11; keep its existing visible damage consistent and do not invent a symbol or inscription.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -512,7 +512,7 @@
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi copies terms;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
+9. **Environment / props:** narrow service slate and Aoi's group record; keep the slate's single repair line and the lower-shelf marker reference consistent.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
@@ -548,7 +548,7 @@
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Record names only the lower shelf marker and its repair;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
-9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
+9. **Environment / props:** group record showing the one repair entry; the damaged lower-shelf marker is referenced by the entry but is not physically present in this close insert.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
