@@ -2004,3 +2004,9 @@
 - Removed the false Chapter 086 unseen-voice card; Amaya's line is self-directed, matching the source script and continuity ledger.
 - Verified 405/405 panels and matching locks, 6,480 numbered fields, sequential IDs, source SHA matches, exact dialogue/SFX and Field 6/13 sheet-path consistency.
 - No written story beats were changed. No artwork or publication approval is claimed.
+
+
+## 2027-01-01 — Chapters 086–091 dialogue polish
+- Tightened selected medical-scene dialogue to reduce formulaic uncertainty phrasing and bureaucratic wording.
+- Synchronized exact dialogue in Fields 12 and source SHAs for Chapters 086–091 visual locks.
+- No narrative beats, SOLARIUS mechanics, injury costs, medical restrictions or character knowledge boundaries changed.
