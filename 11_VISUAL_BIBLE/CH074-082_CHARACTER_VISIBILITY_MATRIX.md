@@ -1,7 +1,7 @@
 # CHARACTER VISIBILITY MATRIX — CHAPTERS 074–082
 
 **Audit date:** 2027-01-01  
-**Scope:** 454 narrative panels. Source of truth: Field 6 of the matching 16-field chapter visual lock. Field 13 repeats the exact approved sheet paths.
+**Scope:** 458 narrative panels. Source of truth: Field 6 of the matching 16-field chapter visual lock. Field 13 repeats the exact approved sheet paths.
 **Rule:** A character mentioned in dialogue or in a document is not automatically visible. Unnamed students, clerks, security staff, evaluators and the false identity's holder receive no invented character-sheet reference.
 
 ## Panel-by-panel visible cast
@@ -462,9 +462,13 @@
 | CH082-P48 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | Use the exact crop and costume stated in Field 6. |
 | CH082-P49 | Unnamed role / generic insert | — | Unnamed role only; no approved named sheet. |
 | CH082-P50 | Unnamed role / generic insert | — | Unnamed role only; no approved named sheet. |
+| CH081-P51 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Use the exact crop and costume stated in Field 6. |
+| CH081-P52 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Use the exact crop and costume stated in Field 6. |
+| CH081-P53 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Use the exact crop and costume stated in Field 6. |
+| CH081-P54 | Amaya Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png | Use the exact crop and costume stated in Field 6. |
 
 ## Continuity controls
-- Chapter 074 P51–P54 advances Amaya's independent thread: she sends only a partial drawing, keeps the original sketch and leaves the signature field blank. Room, voice, recipient and destination remain unidentified.
+- Chapter 074 P51–P54 advances Amaya's independent thread: she sends only a partial drawing, keeps the original sketch and leaves the signature field blank. Chapter 081 P51–P54 shows her beginning a second copy, then deliberately leaving the covered section incomplete and keeping both sheets separate. No location, recipient or destination is revealed.
 - Natsuki Kisaragi debuts in Chapter 074 as an independent close-range fighter. Counterstep remains learned, fallible footwork and timing, not supernatural speed or guaranteed evasion.
 - Reina Ashford's first on-page appearance is Chapter 040. Chapter 076 continues her established role; she is not a new Saga II debut. Reina Ashford remains distinct from Reina Kurose.
 - Akira's written tactical bracket is separate from the physical tournament. His fine-motor impairment, Eidolon strain and weakened reinforcement remain unresolved; no physical clearance or active demonstration observation is granted.
