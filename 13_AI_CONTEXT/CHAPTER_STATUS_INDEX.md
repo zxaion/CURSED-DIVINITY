@@ -549,3 +549,6 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | CH189 | The Measure of the Enemy | 45 | REVISI RINGAN | Visual lock + visibility matrix created; source unchanged |
 | CH190 | The Boundary We Keep | 46 | REVISI RINGAN | Visual lock + visibility matrix created; source unchanged |
+
+| CH191 | A Click Without a Cause | 45 | REVISI RINGAN | Visual lock + visibility matrix created; master unchanged |
+| CH192 | The Weight of the Seal | 46 | REVISI RINGAN | Visual lock + visibility matrix created; master unchanged |
