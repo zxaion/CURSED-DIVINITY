@@ -2343,3 +2343,15 @@ Last updated: 2027-01-01
 - Resolved all 51 initially ambiguous rows against panel Field 6/13 and crop-specific Visual descriptions. 0 unresolved identity rows remain.
 - 358 rows flag at least one Field 6/Field 13 exact-path attachment gap. These gaps are documented for a later lock reconciliation; no source script, lock, sheet, dialogue or canon was edited.
 - Next matrix batch: Chapters 041–050. Artwork and final rendered-crop QC remain separate gates.
+
+
+## Saga IV checkpoint — Chapters 211–220 (2027-01-01)
+- Ten English-master scripts are present in 09_EPISODES, each with 45 narrative panels (450 total).
+- Akira identifies an Amaya-associated lunar spacing interval in relay evidence, but no date, station, custodian or destination; it is not a locator.
+- A copied footprint trail remains unattributed and separate from the relay cadence. Repeated threshold use is a stability risk.
+- The party reduces cargo, then Akira is rejected by a local threshold. A strained temporary anchor admits him after the party accepts one specific future repair service at the lower shelf marker.
+- Amaya withholds a corrected interval from Astaroth and preserves her original; her scene remains location-opaque.
+- The party reaches an inhabited boundary shelf and observes generations of marker maintenance, but does not enter the inner settlement or gain an escort. The route continues farther inward.
+- Akira remains medically restricted; no power activation, training or combat clearance. Reina, Miko and the sealed lunar case remain in the Human Realm.
+- Story audit verdict: REVISI RINGAN. Visual locks, visibility matrices, artwork, lettering, final QC, archival and release remain pending.
+- Pre-existing roadmap/script conflict: Saga IV roadmap describes SOLARIUS-assisted marker stabilization in Chapter 207, while active Chapter 207 records no SOLARIUS output and a brace-based stabilization. Active episode script followed; reconcile at publisher level.
