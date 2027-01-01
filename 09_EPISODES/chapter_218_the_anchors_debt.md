@@ -8,7 +8,7 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
+The same anonymous basket carrier seen at the far-side platform approaches the side platform. The watcher stops outside the separate boundary line.
 
 ### Panel 02
 A compact anchor stone rests in the watcher's hands. Its surface is worn, with a thin pale line near the base.
