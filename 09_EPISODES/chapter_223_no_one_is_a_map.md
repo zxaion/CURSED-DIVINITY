@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,24 @@ Akira nods. He does not ask again.
 The clerk turns the public index toward the party. A route entry has been crossed out and rewritten.
 
 ### Panel 43
+Kael asks Shiori whether the altered entry is enough to change their route plan.
+
+### Panel 44
+Shiori checks the last confirmed marker on her map. The altered entry lies beyond it.
+
+### Panel 45
+Akira asks whether the woman changed the entry herself. Aoi says they have no reason to assume that.
+
+### Panel 46
+A resident pushes a handcart through the courtyard. The cart stops where the route line is missing.
+
+### Panel 47
+The resident turns the cart around rather than cross the unmarked section.
+
+### Panel 48
+Shiori marks the missing confirmation point, not a destination, on the party's map.
+
+### Panel 43
 The woman points at the changed entry. She says the correction was made after the last water shortage.
 
 ### Panel 44
@@ -143,6 +161,7 @@ She leaves before anyone can ask another question.
 Shiori studies the altered route entry. The change has no witness mark.
 
 ## End-state
+- Expanded chapter length: 51 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
