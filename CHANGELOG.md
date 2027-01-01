@@ -1715,7 +1715,7 @@
 - Updated panel visual execution standard, art direction and primary visual validation to cover expressive manga acting, non-monotonous panel rhythm and tonally appropriate visual comedy.
 - Added 16-field panel-specific visual execution locks to all 50 panels of Chapter 028 — The World Beneath and all 50 panels of Chapter 029 — The Name Astaroth.
 - Corrected malformed dialogue/SFX/image-prompt metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45 without changing story content.
-- Chapters 001–029 now total 1,459 narrative panels with written visual locks; artwork remains not generated/not approved.
+- Chapters 001–029 now total 1,456 narrative panels with written visual locks; artwork remains not generated/not approved.
 
 
 ## 2026-12-27 — Phase 21 story and continuity audit: Chapters 002–027
@@ -1738,7 +1738,7 @@
 - Clarified cross-chapter injury, residue, pendant custody, observer/visitor/hostile-entity identity boundaries, Ch019–020 ordinary movement transition, and conditional Eclipse Order agreement.
 - Normalized positive illustration direction to Japanese manga language; Webtoon applies to vertical paneling/scroll pacing only.
 - Created `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
-- Chapters 001–029 total 1,459 narrative panels with written visual locks; artwork generation/approval/archival remains a separate pending production workflow.
+- Chapters 001–029 total 1,456 narrative panels with written visual locks; artwork generation/approval/archival remains a separate pending production workflow.
 
 
 ## 2026-12-28 — Publisher-authorized repository production controls
@@ -2103,7 +2103,7 @@
 
 
 ## 2027-01-01 — Saga IV Chapters 201–210
-- Added ten English-master episode scripts, Chapters 201–210, totaling 459 narrative panels.
+- Added ten English-master episode scripts, Chapters 201–210, totaling 456 narrative panels.
 - Corrected the Saga IV planning reference that incorrectly attributed a signal to Chapter 197; the actual Chapter 197 script contains no such signal. The opening beat now follows route evidence and registry notation without creating a personal locator.
 - Established the first confirmed Human Realm-to-Abyss crossing in Chapter 204 with Origin Anchor, authenticated Destination Signature and Threshold Window; arrival is separated and no return route is yet established.
 - Preserved Akira's medical restrictions and declined a premature SOLARIUS activation. Amaya's intercuts remain location-opaque.

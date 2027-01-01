@@ -303,7 +303,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 ## Chapters 201–210 — written canon record (2027-01-01)
 | Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
 |---:|---|---|---:|---|---|
-| 201 | The Signal Below | Assistant-authored CANON | 45 | Pending | Pending |
+| 201 | The Signal Below | Assistant-authored CANON | 47 | Pending | Pending |
 | 202 | No Safe Threshold | Assistant-authored CANON | 46 | Pending | Pending |
 | 203 | Three Conditions | Assistant-authored CANON | 45 | Pending | Pending |
 | 204 | The First Lost Step | Assistant-authored CANON | 45 | Pending | Pending |
@@ -313,4 +313,4 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 208 | A Name Misplaced | Assistant-authored CANON | 45 | Pending | Pending |
 | 209 | Watchers at the Margin | Assistant-authored CANON | 45 | Pending | Pending |
 | 210 | Terms of Passage | Assistant-authored CANON | 47 | Pending | Pending |
-- Total: **459 narrative panels**. Story audit: CH201_210_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
+- Total: **456 narrative panels**. Story audit: CH201_210_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.

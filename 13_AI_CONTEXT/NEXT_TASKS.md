@@ -1921,7 +1921,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 
 ## Chapters 201–210 closeout — 2027-01-01
-- [x] Write ten English-master scripts for Chapters 201–210 (459 narrative panels; all within 45–70).
+- [x] Write ten English-master scripts for Chapters 201–210 (456 narrative panels; all within 45–70).
 - [x] Correct the Saga IV roadmap's false reference to a Chapter 197 signal; Chapter 197 contains route-watch logistics only. The scripts use registry route evidence, not a personal signal.
 - [x] Establish and execute a constrained Human Realm-to-Abyss crossing using Origin Anchor, authenticated Destination Signature and Threshold Window.
 - [x] Preserve Akira's medical restriction; reject SOLARIUS output without earned clearance.
