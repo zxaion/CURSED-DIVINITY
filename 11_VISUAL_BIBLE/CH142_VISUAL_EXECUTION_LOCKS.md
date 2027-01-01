@@ -58,7 +58,7 @@
 
 **5. Composition / blocking / crop:** Isolate the stated document, prop or environment detail; do not add a face. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** NONE — no character identity in crop.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Crop is limited to his left hand and transport-board rail; keep his established outfit and injury continuity.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** A small folded strip is visible beneath the token's backing impression. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
@@ -72,7 +72,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue in this panel. Lettering added separately. Do not render words or balloons inside generated art.
 
-**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: A small folded strip is visible beneath the token's backing impression. Visible subject: Object / environment only. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
+**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: A small folded strip is visible beneath the token's backing impression. Visible subject: Akira's left hand and transport-board rail, tight crop; no full-face requirement. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
 
 **14. Negative prompt / prohibitions:** No photorealism, live-action CGI, identity/outfit drift, altered hair or eye color, extra/missing/fused fingers, duplicate props, invented text, readable marks, balloons, captions, logos, watermark, extra symbols, magical glow, location/captor reveal, new character, unsupported evidence or power effect.
 
