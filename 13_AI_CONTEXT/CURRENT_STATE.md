@@ -2736,7 +2736,7 @@ Last updated: 2027-01-01
 
 
 ## Saga IV checkpoint — Chapters 221–230 (2027-01-02)
-- Ten English-master scripts have been created: CH221–230, each with 45 sequential narrative panels (450 total).
+- Ten English-master scripts have been created: CH221–230, with varied sequential narrative panel counts of 52, 54, 51, 56, 53, 55, 52, 58, 51 and 57 (539 total). Every chapter exceeds the 50-panel minimum; no two chapters share the same count.
 - Arc B — The Quiet Country begins with limited supervised settlement entry. Local customs, public name-witness strips, repair-yard practices, a well dispute, a disputed blank resident entry, and a witness's refusal to be reduced to a copied record are introduced.
 - The party remains inside the Quiet Country under limited local supervision. No unrestricted archive access, settlement alliance, escort, safe return route, or verified deeper route is established.
 - CH224 includes an Amaya intercut eight chapters after CH216. It preserves location opacity and adds no captor, route, destination, recipient, or new speaker. Miko remains with Reina and the sealed lunar case in the Human Realm; her brief supply-sorting beat is separate from the Quiet Country scene.
