@@ -208,3 +208,59 @@
 - CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal, realm crossing or special-character identity clue.
 - The Amaya independent thread remains separate and location-opaque; no new Amaya action is inserted in these chapters.
 - Visual locks and matrices are production specifications only, not artwork approval.
+
+## CH197 — A Watch Divided — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The chapter has a clear human focus—turning a strained team into a workable watch—but the opening location jump from CH196 needs a visible bridge, and the watch plan could read more spatially.
+
+1. **Want:** The team wants to secure the relocated case and establish continuous coverage of the arch and inner alcove (P01–05, P19–28, P41–45).
+2. **Obstacle:** The case needs stable wedges and level checks, while Reina's ankle strain and Akira's continuing medical restriction limit who can take a watch position (P02–07, P13–16, P22–35).
+3. **Choice and cost:** Reina insists on contributing but accepts a seated inner-court sightline rather than a mobile shift; Akira is assigned no physical watch duty and must accept the map being taken out of his hands (P22–35).
+4. **Change:** The case begins in the alcove without a shown transfer from CH196; by the end, the wedges, watch positions and route notes are set, and the court is not left unattended (P01–05, P25–28, P41–45).
+5. **Memorable moment:** Reina's “You tied that like it insulted you” and Kael's “It kept moving” make the wedge work feel character-driven (P07–09).
+6. **Next-chapter pull:** The team has established the watch, leaving the unresolved first metallic tick and its relation—or lack of relation—to the case for CH198's controlled observation (P19–24, P41–45; CH198 P01–08).
+
+**Three largest issues**
+- **P01–05:** The case is suddenly inside the alcove, whereas CH196 ends only a few inches past the first floor seam. **Impact:** the move appears to have completed off-panel without a transition. **Fix:** add a short time/transfer bridge to the written sequence before this establishing panel, or explicitly mark the interval; do not fabricate the move in the visual prompt.
+- **P19–28:** The watch assignments are spread across several dialogue beats but lack a single visual layout. **Impact:** readers may not understand which sightline covers the arch and which covers the alcove. **Fix:** use one overhead court plan with two watch zones and then stage each assigned pair against those landmarks.
+- **P29–38:** Akira's “Nothing” assignment, map handoff and water refill sequence risks becoming a repeated caretaking pattern. **Impact:** Miko's kindness and Seraphine's boundary may feel like a checklist. **Fix:** keep the map handoff as the main beat; let the refill remain one quiet, wordless action, with Reina's glance doing the emotional work.
+
+**Three strengths to preserve**
+- **P07–09:** Reina and Kael's exchange gives the practical work a distinct voice and a small laugh without weakening the stakes.
+- **P22–28:** Reina negotiates a role that respects her injury; Kael's assignment is practical, not patronizing.
+- **P29–38:** Seraphine's “Nothing” is a firm medical boundary, while Akira's joke and Reina's look-away create subtext without a speech.
+
+**Continuity / drawability:** Preserve CH196's one-time internal rattle as unexplained and non-repeating; no one links it to the case latch or Akira's katana. Case outer seal stays closed/unchanged; inner latch fractionally raised. The covered reflective disc remains in its separate container. Akira remains seated; right-hand tremor persists; no training, combat, power activation or blade handling. Reina's ankle strain persists; she is seated with support. Kael's gauntlet remains drained. The case-in-alcove opening is a continuity gap against CH196's partial move; do not silently invent the missing transfer. Amaya remains absent; no new independent action is introduced.
+
+## CH198 — No Second Answer — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The chapter's quiet experiment is appropriately restrained and gives no false answer, but one action conflicts with Akira's standing restriction and the distinction between the two sounds needs careful staging.
+
+1. **Want:** Seraphine and the team want to check whether Akira's earlier metallic tick can be observed again under separated, non-contact conditions (P01–12, P17–24).
+2. **Obstacle:** The first tick was brief and unrepeatable; the case and katana must remain separate, and Akira cannot be asked to focus or provoke another event (P02–03, P07–18).
+3. **Choice and cost:** Seraphine ends the test when no second sound occurs, accepting that the team gains no explanation despite the time spent setting up the separation and observation (P17–24, P28–32, P41–45).
+4. **Change:** The test begins with the katana on a padded stand and the sealed case across the court; it ends with no second tick, no gauge response and the cause still unknown (P01–05, P15–21, P31, P41–45).
+5. **Memorable moment:** Akira says, “Excellent. My sword has declined the interview” (P25–27).
+6. **Next-chapter pull:** The test leaves the cause unresolved while the case remains in the alcove; CH199 shifts attention to the physical space around the cradle and the next route (P41–45; CH199 P01–18).
+
+**Three largest issues**
+- **P28–30:** Seraphine returns the sheathed katana and Akira secures it at his side. **Impact:** this reads as Akira handling his weapon while the standing medical restriction says no blade handling. **Fix:** the written action needs reconciliation with the restriction before artwork approval; do not silently change the CANON master or stage an invented workaround in the visual lock.
+- **P01–05 / P20–22:** The distance between the stand and the case is central but only described comparatively. **Impact:** the test may feel vague and the reader cannot compare the setup with the later position. **Fix:** establish a stable overhead court view with both objects, a fixed floor landmark and the map marks; keep exact distance unspecified unless the source gives it.
+- **P17–24 / P41–45:** Several panels repeat that nothing happens and the test is over. **Impact:** the stillness may become redundant. **Fix:** vary the visual information: waiting posture, static gauge, empty sound-space, then the decision to stop; avoid repeating the same empty composition.
+
+**Three strengths to preserve**
+- **P07–12:** Seraphine asks only about the first sound and vibration; Akira reports what he heard without claiming a cause.
+- **P17–24:** The test is passive; no one asks Akira to focus, touch, activate or provoke the katana.
+- **P25–27, P41–45:** Akira's joke gives the quiet chapter a human release, while Seraphine refuses to overstate what the failed repeat means.
+
+**Continuity / drawability:** The personal katana is Akira's own and remains sheathed; the recovered lunar case stays sealed in the alcove across the court. The two objects are kept farther apart than before; gauge remains at baseline; no second tick occurs. No bond, recognition, awakening, activation or causal relation to the earlier latch click is established. The CH196 internal rattle remains separate and unexplained. Akira remains medically restricted; right-hand tremor persists. Reina's ankle strain and Kael's drained gauntlet persist. P30 is a specific restriction conflict requiring written reconciliation before artwork approval. Amaya remains absent and her location/arc is not advanced.
+
+## CH197–198 shared canon / production review
+
+- Both English-master scripts remain unchanged in this production pass.
+- CH197 P01's alcove position is not bridged by CH196's final shown position; this remains a written continuity issue, not a visual prompt license to invent a transfer.
+- CH198 P30 has a medical-restriction conflict: Akira secures his sheathed katana at his side despite the standing no-blade-handling restriction. Reconcile before artwork approval; no silent script edit made.
+- Case outer seal remains closed and unchanged; inner latch fractionally raised. No second sound, gauge response, supernatural mechanism or link to Akira's katana.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal, realm crossing or special-character clue.
+- Amaya's last independent action remains CH193; no independent Amaya action in CH197–198. Her location remains opaque.
+- Visual locks and matrices are production specifications only, not artwork approval.
