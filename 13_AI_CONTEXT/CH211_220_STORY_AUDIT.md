@@ -221,3 +221,26 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - [x] Prompts explicitly prohibit added supernatural effects, symbols, lettering and unsupported figures; anonymous residents / watchers remain unnamed.
 - **Still required before SIAP PANEL:** inspect panel-specific prompts for visual accuracy and source fidelity, verify each source blob SHA again, complete full cross-chapter continuity and voice audit, and list three weakest panels per chapter. Field completeness is not a substitute for human-level panel QA.
 - **Verdict remains REVISI BESAR.** CH221 is absent; no continuation is invented.
+
+
+## Visual-lock QA pass — 2027-01-02
+
+**Scope of this pass:** targeted source-to-lock comparison for staging, visible characters, props and single-panel action. This is a partial visual QA pass, not a full 450-panel approval.
+
+### Applied corrections
+- **CH211 P01, P05–P06:** corrected the open-compass prop state; restored Shiori to P05 and Kael plus Akira to P06, where the script explicitly stages them. Updated the visibility matrix rows.
+- **CH212 P22:** changed the lock from a prop-only insert to the four-person reaction around the trembling bowl; the vibration's source remains unseen. Updated the matrix.
+- **CH216 P40:** corrected the lock to show the four-person group gathering the lighter frame, map and sealed evidence while leaving the tripod behind. Updated the matrix.
+- **CH216 P43:** reduced the visual instruction to one drawable instant—the working copy being torn—while keeping the concealed original and Amaya's location out of view.
+- **CH217 P44:** corrected the distant figure from an invisible insert to a visible anonymous silhouette pointing toward the side platform; identity and affiliation remain unknown.
+- **CH218 P10–P16, P26, P28, P30:** separated the damaged lower-shelf marker from the service slate and group record. The same marker is tracked across its references without inventing a new glyph, inscription, date or extra service.
+- **CH219 P01, P06, P31:** corrected the opening party visibility and resident actions; the group and residents remain separated by the marked line. Updated the visibility matrix and water-container props.
+- **CH220 P01, P26:** corrected staging to show the party waiting outside while anonymous residents continue boundary work. Updated the visibility matrix.
+- **CH211–CH219:** removed repeated generic expression directions where no reaction was specified; preserve source-defined expressions and avoid forcing neutral faces into reaction beats.
+
+### Remaining QA
+- Recheck all 450 panels against source scripts for exact blocking, props, injury continuity, camera axis and source fidelity.
+- Complete a full panel-by-panel pass of the 16 fields; current spot checks do not certify every prompt or identity assignment.
+- Reconcile the CH207 roadmap / active-script SOLARIUS discrepancy separately; no change was made here.
+
+**Gate:** CH211–220 remains **REVISI BESAR**. No artwork, lettering, visual QC, archival or publication approval is implied. No master episode script or PRODUCTION_APPROVALS.md entry was changed in this pass.
