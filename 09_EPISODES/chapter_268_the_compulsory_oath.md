@@ -158,10 +158,7 @@ Kael watches the empty platform. The retrieval unit has not returned.
 Akira remains seated as the group moves toward the ridge entrance.
 
 ### Panel 51
-The oath register stays hidden. Its missing names remain missing.
-
-### Panel 52
-The party leaves with evidence of coercion, not a complete account of the operation.
+The party leaves with evidence of coercion, not a complete account of the operation; the oath register stays hidden and its missing names remain missing.
 
 ## End-state
 - A later station record documents a Compulsory Oath counter-operation and explicitly notes that some refusals were recorded while binding continued.
