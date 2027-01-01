@@ -99,51 +99,75 @@ AKIRA: "I kept telling myself I'd make it up to her."
 No one answers.
 
 ### Panel 31
-Akira closes the notebook.
+The scene cuts to Amaya alone in an unidentified, visually unlocatable room.
 
 ### Panel 32
-The second guardian steps from its alcove.
+She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart.
 
 ### Panel 33
-It places a flat stone token between the team and basin.
+On a fresh scrap, she lays out the three observed beats: registration, command, resistance.
 
 ### Panel 34
-Reina waits for it to move again.
+She leaves the interval between command and resistance blank.
 
 ### Panel 35
-The guardian retreats without a sound.
+Her pencil hovers over the gap; she starts to add a duration, then stops.
 
 ### Panel 36
-Shiori identifies the token as a physical object, not an image.
+Amaya crosses out the unsupported duration before the mark can become a claim.
 
 ### Panel 37
-Kael checks that it is not attached to a mechanism.
+She folds the scrap around the incomplete sequence and keeps it separate from the original.
 
 ### Panel 38
-Akira does not pick it up.
+The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove.
 
 ### Panel 39
-Seraphine asks them to leave the basin inactive.
+Akira closes the notebook.
 
 ### Panel 40
-The group withdraws to the outer step.
+The second guardian steps from its alcove.
 
 ### Panel 41
-Akira stays seated a moment after the others move.
+It places a flat stone token between the team and basin.
 
 ### Panel 42
-He finally stands and follows.
+Reina waits for it to move again.
 
 ### Panel 43
-The trial exposed regret, not forgiveness.
+The guardian retreats without a sound.
 
 ### Panel 44
-The stone token remains where the guardian left it.
+Shiori identifies the token as a physical object, not an image.
 
 ### Panel 45
-Akira asks Shiori to leave the damaged notch untested until the team can measure it safely.
+Kael checks that it is not attached to a mechanism.
 
+### Panel 46
+Akira does not pick it up.
+
+### Panel 47
+Seraphine asks them to leave the basin inactive.
+
+### Panel 48
+The group withdraws to the outer step.
+
+### Panel 49
+Akira stays seated a moment after the others move.
+
+### Panel 50
+He finally stands and follows.
+
+### Panel 51
+The trial exposed regret, not forgiveness.
+
+### Panel 52
+The stone token remains where the guardian left it.
+
+### Panel 53
+Akira asks Shiori to leave the damaged notch untested until the team can measure it safely.
 ## End-state
 - TSUKUYOMI has not awakened; no new Akira ability is gained.
 - Artwork, visual approval, lettering, archival, chapter completion and publication remain separate gates.
 - Matching 16-field visual execution locks and character-visibility matrix are pending.
+- Amaya's location-opaque intercut records the three observed beats of the Stone operation and deliberately leaves the unverified interval blank. She preserves the original separately; no new ability, identity, route or location is revealed.
