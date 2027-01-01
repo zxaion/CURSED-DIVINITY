@@ -2250,3 +2250,13 @@ Last updated: 2027-01-01
 - Chapter 129's king-memory imprint is a limited archive effect, not an Akira ability. Chapter 130 exposes Kaito's withheld copied disposition fragment and fractures the team's trust.
 - Akira's injuries and medical restrictions remain active; no repeat Solar Armor, combat clearance, realm crossing or TSUKUYOMI awakening occurs.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+
+## Current story-development position — 2027-01-01
+- Main written canon extends through Chapter 150.
+- Chapters 141–150 contain 458 narrative panels (45–48 each); written scripts are assistant-authored CANON under delegated authority.
+- Chapter 142 provides credible dated evidence Amaya was alive after abduction, but no present condition, location, captor or route. Chapter 144 advances her separate agency through a deliberate withheld-copy decision.
+- The upper terrace reveals fragments of a later-reduced lunar symbol; Chapter 148's threshold candidate remains closed. Akira's Chapter 149 perception and Chapter 150 dream are not confirmed messages or abilities.
+- Akira remains medically restricted; no deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation.
+- Next writing batch: Chapters 151–160, following the planned Amaya-perspective captivity arc.
+- Visual locks and character visibility matrix for Chapters 141–150 remain pending; artwork and release gates remain separate.

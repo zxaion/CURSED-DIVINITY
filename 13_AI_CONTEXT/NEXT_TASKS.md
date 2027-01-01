@@ -1844,3 +1844,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Complete the next continuity-ledger synchronization and voice-card updates before artwork production.
 - [ ] Artwork, lettering, rendered-panel QC, binary archival, chapter completion and publication remain separate pending gates.
 - **Next writing batch:** Chapters 141–150; continue the Amaya lineage consequence and the search for evidence she is alive, while respecting the Chapter 140 knowledge boundary.
+
+
+## Chapters 141–150 closeout — 2027-01-01
+- [x] Write Chapters 141–150 as English-master assistant-authored CANON (458 narrative panels; 45–48 each).
+- [x] Advance the lunar-lineage investigation and give the team credible dated evidence that Amaya was alive after her abduction, without revealing her present condition or location.
+- [x] Advance Amaya's independent agency in Chapter 144 through deliberate withholding of a copied lunar stroke; no location, captor, route, destination, recipient or additional speaker is revealed.
+- [x] Keep the custody extract, Genesis Scripture, household index, lunar rubbing, Kaito's copied fragment and terrace fragments separate.
+- [x] Preserve Akira's medical restrictions; no deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation.
+- [x] Add story audit and voice cards: `CH141_150_STORY_AUDIT.md`, `CH141_150_CHARACTER_VOICE_CARDS.md`.
+- [ ] Create matching 16-field visual locks for all 458 panels and verify exact character visibility, environment references and source SHA values.
+- [ ] Artwork generation, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
+- **Next writing batch:** Chapters 151–160, beginning the planned Amaya-perspective captivity arc while preserving the reveal controls in her character bible.

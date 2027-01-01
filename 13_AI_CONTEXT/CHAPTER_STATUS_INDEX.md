@@ -205,3 +205,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 140 | The Pure Lunar Bloodline | Assistant-authored CANON | 46 | Pending | Pending |
 
 - Story audit: `13_AI_CONTEXT/CH131_140_STORY_AUDIT.md`. Audit verdict is REVISI RINGAN before visual production; visual locks and visibility matrices are not yet created.
+
+
+## Chapters 141–150 — written script status (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 141 | The Moon's Chosen | Assistant-authored CANON | 45 | Pending | Pending |
+| 142 | A Message from Amaya | Assistant-authored CANON | 46 | Pending | Pending |
+| 143 | The Unfinished Scripture | Assistant-authored CANON | 48 | Pending | Pending |
+| 144 | The Road to the Abyss | Assistant-authored CANON | 46 | Pending | Pending |
+| 145 | The Kingdom That Remembered | Assistant-authored CANON | 46 | Pending | Pending |
+| 146 | The Lunar Records | Assistant-authored CANON | 45 | Pending | Pending |
+| 147 | The Forgotten Moon | Assistant-authored CANON | 45 | Pending | Pending |
+| 148 | A World Beyond the Veil | Assistant-authored CANON | 45 | Pending | Pending |
+| 149 | The Moon's Calling | Assistant-authored CANON | 45 | Pending | Pending |
+| 150 | The Silver Dream | Assistant-authored CANON | 47 | Pending | Pending |
+
+- Story audit: `13_AI_CONTEXT/CH141_150_STORY_AUDIT.md`. Verdict: REVISI RINGAN before visual production; 16-field locks and visibility matrix remain pending.

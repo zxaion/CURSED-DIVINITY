@@ -2139,3 +2139,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 140's surviving comparison supports a Tsukuyomi bloodline connection to Amaya's family line but does not reveal her current condition or location.
 - The archive route collapses; the original tablets remain behind. No realm crossing, deeper-chamber breach, Veil clue or statue event.
 - Visual execution locks and visibility matrices remain pending; artwork and release gates remain separate.
+
+
+## 2027-01-01 — Chapters 141–150
+- Wrote ten English-master scripts (458 narrative panels total; all chapters 45–48 panels).
+- Chapter 142 introduces a custody response extract recovered beneath the black token's backing impression. Its dated subject-response entry and matching family mark provide credible evidence Amaya was alive after abduction; source chain incomplete, current condition and location unknown.
+- Chapter 143 keeps the custody extract, Genesis Scripture and Kaito's copied disposition fragment separate; Kaito shares his copy but the named person remains unidentified.
+- Chapter 144 advances Amaya's independent agency through deliberate withholding of a copied lunar stroke while preserving her original.
+- Chapter 145's broken-circle resemblance to the NULL GENESIS archive label is only a visual/structural comparison; no Akira identity or power conclusion.
+- Chapters 146–147 reveal that later Tsukuyomi records may have reduced an older multi-line symbol; full translation and motive remain unresolved.
+- Chapter 148 maps a closed threshold candidate only; no opening or crossing. Chapter 149's sensory response and Chapter 150's dream are not verified messages or power events.
+- Akira remains medically restricted. No deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation. No Veil character clue, statue event or special-character identity clue.
+- Visual locks and visibility matrices remain pending; artwork and release gates remain separate.

@@ -1,0 +1,49 @@
+# CHAPTERS 141–150 — STORY AUDIT
+
+**Date:** 2027-01-01  
+**Status:** Assistant-authored CANON under delegated creative authority; narrative scripts only.  
+**Total:** 458 narrative panels (141:45, 142:46, 143:48, 144:46, 145:46, 146:45, 147:45, 148:45, 149:45, 150:47).
+
+## Six-question audit
+
+| Chapter | What Akira wants | Obstruction | Choice and cost | What changes | Memorable beat | Why continue |
+|---|---|---|---|---|---|---|
+| 141 | Get a direct answer about Amaya's line (P01–45) | Incomplete lineage notation and Kaito's withheld source (P04–33) | Akira asks for the source rather than accept a prophecy; the team keeps the doubled mark unresolved (P34–45) | The lunar record has layered copying, not a clean message | Kaito admits the older mark wasn't present when he copied the wall (P25–30) | What was copied over, and why? |
+| 142 | Learn whether Amaya survived the abduction (P01–46) | The custody extract has a broken source chain and no current status (P01–34) | Akira accepts a dated sign rather than treating it as a rescue lead; he preserves the strip separately (P35–46) | First credible evidence says Amaya was alive on a date after her abduction | Aoi tells Akira plainly: the dated entry supports that Amaya was alive then (P20–27) | How can the team find her without a location or route? |
+| 143 | Find the missing scripture section and understand the extract (P01–48) | Torn scripture, partial copy and Kaito's incomplete name (P01–30) | Kaito shares his copy; the group keeps all records separate and accepts the missing page remains missing (P31–48) | Trust improves slightly, but no source is authenticated beyond its known limits | Kaito finally unfolds his copied disposition fragment (P10–21) | Can the upper record site supply the missing context? |
+| 144 | Choose a viable route toward more records (P01–46) | Varkesh threat, damaged basin and dwindling supplies (P01–30) | The group takes the longer wall route and leaves shelter; Amaya withholds a copied stroke (P31–46) | The expedition commits to a slower route; Amaya preserves a deliberate gap in her copy | Amaya tears away only the copied corner, keeping the original (P33–40) | What will the withheld stroke prevent? |
+| 145 | Understand the NULL GENESIS resemblance (P01–46) | Four disconnected fragments and a shifting terrace (P04–36) | Akira limits his interpretation; the team withdraws before the terrace shifts again (P37–46) | A structural resemblance is observed, but no identity or power link is confirmed | Akira says the gap may record a relation that failed to hold (P25–29) | What did the missing panel contain? |
+| 146 | Learn what the lunar mark signifies (P01–45) | The fragments lack orientation and the final line (P06–34) | Miko offers a tentative reading; Aoi leaves the blank spaces unfilled (P35–45) | The records suggest a continuity-related role, not a combat gift | “Something that holds a passage steady.” (P17–20) | What does the next line say? |
+| 147 | Determine why later records simplified the Moon Origin (P01–45) | The oldest fragment is damaged and the later chart cites a missing summary (P01–24) | Kaito hands over his copy; Aoi labels the comparison as evidence of later editing, not full correction (P25–45) | The accepted symbol is shown to be a reduced later version | The old crescent has an inner arc erased from the later chart (P03–08) | What was the inner arc meant to preserve? |
+| 148 | Determine whether the boundary is a usable route (P01–45) | Shiori can map the seam but cannot open it; no destination is identified (P01–32) | The group documents the boundary and withdraws (P33–45) | A threshold candidate is established, not a gate or route | Shiori: “I can map the seam. I can't open it.” (P28–32) | What authentic reference would be needed to understand it? |
+| 149 | Understand the lunar response without forcing it (P01–45) | Akira's sensory impression is ambiguous and no active output is detected (P06–35) | He stops testing the sensation and turns away from the ridge (P36–45) | The team accepts a perception event without attributing it to Amaya or a power | The doubled crescent appears only in the water reflection (P06–13) | Is the dream in Chapter 150 meaningful or only fear? |
+| 150 | Hold onto the search after an ambiguous dream (P01–47) | The dream gives no reliable face, words, location or sequence (P01–25) | Akira records it as a dream with no source and chooses evidence-led search (P26–47) | He refuses to convert longing into a factual lead | “DREAM — NO SOURCE.” (P37–39) | What can the team verify next? |
+
+## Continuity and drawability
+
+- **Location:** The expedition remains in the Human Realm. Chapter 148's threshold candidate stays closed; Shiori does not open gates.
+- **Akira:** Medical restriction persists. No training, combat clearance, deliberate SOLARIUS, NULL GENESIS activation, TSUKUYOMI or new transformation. Chapter 149 is a sensory impression with no confirmed source; Chapter 150 is an unreliable dream.
+- **Amaya:** Chapter 142 gives a dated, credible record supporting that she was alive after abduction, not proof of her present condition. Chapter 144 advances her agency through a deliberate decision to withhold a copied stroke. Both remain locationless and unsynchronized.
+- **Evidence:** The black token, custody extract, Genesis Scripture photograph, household index, lunar rubbing, Kaito's copied disposition fragment and upper-terrace fragments remain separate. The custody extract's source chain is incomplete.
+- **Kaito:** He shares his copy in Chapter 143 and places it in the shared case in Chapter 144. The named person and his wider allegiance remain unresolved.
+- **Reina / Kael:** Their prior ankle strain and drained gauntlet persist; neither is restored.
+- **Varkesh:** Does not appear in this batch; his pursuit threat remains unresolved and no new counter is established.
+- **Threshold:** Chapter 148 records a candidate seam only. No opening, destination or crossing.
+- **Veil / hidden character / statues:** No Veil character appearance, identity clue, origin or ability detail; no statue event or special-character clue.
+- **Amaya's Lunar Authority:** No new technique or stage is activated. The chapter's hidden copied-stroke decision is investigative and strategic, not a power use.
+
+## Three strongest elements to preserve
+
+1. **Chapter 142 P20–27:** The evidence answers one painful question while withholding the comforting answer Akira wants; it is a credible, dated sign, not a rescue shortcut.
+2. **Chapter 144 P31–40:** Amaya acts independently and conceals only the copied corner, preserving her original source and agency.
+3. **Chapter 150 P26–47:** Akira labels the dream as unverified and returns to a practical search decision; emotion does not become prophecy.
+
+## Three weakest elements to monitor
+
+1. **Chapter 141 P21–33:** The doubled impression is another partial archive clue; future scenes must turn it into a consequential choice, not another round of comparison.
+2. **Chapter 146 P17–20:** Miko's “holds a passage steady” reading is useful but abstract; next use should demonstrate a consequence rather than restate the phrase.
+3. **Chapter 149 P06–24:** The sensory event risks resembling an unexplained omen; Chapter 150 correctly refuses to validate it, and later chapters must not retroactively turn it into a reliable message without evidence.
+
+## Verdict
+
+**REVISI RINGAN before visual production.** All ten scripts have 45–48 panels and the chapter sequence is coherent. The batch gives Akira a meaningful answer about Amaya's past survival while preserving the unknowns around her present condition and location. Chapter 142's extract must remain “credible evidence” rather than absolute proof until its source chain is corroborated. Visual locks, exact character visibility and environment reference verification remain pending; therefore this batch is not SIAP PANEL.

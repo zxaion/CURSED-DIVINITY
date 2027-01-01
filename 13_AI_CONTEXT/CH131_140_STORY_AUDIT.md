@@ -47,3 +47,7 @@
 ## Verdict
 
 **REVISI RINGAN before visual production.** The ten scripts are sequential and within the 45–70 panel contract. Chapters 131–140 form a coherent escalation and preserve Akira's restrictions, but Chapter 132 and 135 should not be treated as proof of Varkesh's complete mechanics, and Chapter 140's lineage conclusion must remain tied to the surviving comparison rather than omniscient certainty. Visual locks and panel-level visibility verification have not yet been created; therefore the batch is not SIAP PANEL.
+
+
+## Correction — Chapter 140 panel count (2027-01-01)
+- The source script contains 47 sequential narrative panels, not 45 or 46. The script header and batch totals are corrected to 47 and 452 respectively. The earlier count was a metadata error; no story beat was changed.

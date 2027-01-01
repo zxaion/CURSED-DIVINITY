@@ -84,3 +84,10 @@ Amaya's Lunar Authority is an inherited Divine expression from her genuine Tsuku
 **Status: CANON — owner-designated daily outfit reference.** The authoritative clothing specification is 04_CHARACTERS/amaya_daily_outfit.md.
 
 Amaya's default everyday outfit is a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Preserve her established long wavy silver-lavender hair, violet eyes, and dark-violet star-shaped dangling earrings. Keep the formal, coat, and hoodie looks shown in the sheet as separate costume variations; do not blend them into the default look. This clothing decision does not replace existing biographical or story canon.
+
+
+## Chapter 142 — dated custody response (assistant-authored canon, 2027-01-01)
+A custody response extract recovered beneath the backing impression of the black token contains a dated subject-response entry later than Amaya's abduction. Its family-branch mark aligns with the household index, and the surviving pressure stroke is consistent with the available Amaya drawing sample. This is credible evidence that Amaya was alive on the recorded date, but the source chain is incomplete. It does not establish her present condition, exact location, captor, route, destination, or recipient. The extract is not a locator and does not establish a new Lunar Authority technique.
+
+## Chapter 144 — independent agency continuation
+Amaya deliberately withholds one copied lunar stroke while preserving the original drawing. The intercut remains unsynchronized and locationless. No captor, facility, route, destination, recipient or additional speaker is revealed.

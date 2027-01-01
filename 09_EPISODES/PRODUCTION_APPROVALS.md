@@ -119,3 +119,11 @@
 - **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS output, new transformation, realm crossing or deeper-chamber breach. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Kaito is not confirmed as the attackers' informant.
 - **Visual specification:** No 16-field locks or character visibility matrices have yet been added for this batch.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+
+## Chapters 141–150 — written canon record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 458 narrative panels total (45–48 each).
+- **Story scope:** Lunar lineage investigation; a dated custody response extract gives credible evidence Amaya was alive after abduction; Kaito shares his copied disposition fragment; Amaya independently withholds a copied lunar stroke; upper record fragments suggest later reduction of the Tsukuyomi symbol; a closed threshold candidate is mapped; Akira has an unverified sensory impression and dream.
+- **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation. The custody extract's source chain is incomplete and reveals no present condition, location, captor or route. No realm crossing or deeper chamber breach.
+- **Visual specification:** 16-field locks and character visibility matrices have not yet been added for this batch.
+- **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.

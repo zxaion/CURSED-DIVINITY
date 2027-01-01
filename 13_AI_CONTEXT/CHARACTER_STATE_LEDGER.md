@@ -569,3 +569,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Miko / Aoi / Shiori:** Miko identifies only a partial lunar writing family; Aoi preserves source separation and limits the lineage conclusion; Shiori continues local route mapping without opening a gate.
 - **Chapter 140 knowledge:** Akira and the group receive a bounded comparison supporting a Tsukuyomi bloodline connection to Amaya's family line. They do not learn her location, current condition, captor or the full purpose of the inheritance.
 - **No realm crossing, TSUKUYOMI awakening, new Akira transformation, Veil appearance/clue, statue event or special-character identity clue.**
+
+
+## Chapters 141–150 character-state update — 2027-01-01
+- **Akira Kurogane:** Remains medically restricted; no training, combat clearance, deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation. Chapter 149's doubled reflection and missing-beat sensation are an unverified perception event, not a confirmed ability. Chapter 150 is an explicitly unverified dream; Akira records it as such.
+- **Amaya Kurogane:** Chapter 142's recovered custody response extract contains a dated subject-response entry after her abduction. Matching family-branch mark and comparison with a surviving sample make it credible evidence she was alive on that recorded date; the source chain is incomplete and it does not establish her present condition, location, captor or route. In Chapter 144 she deliberately withholds a copied lunar stroke while preserving the original. Her intercuts remain unsynchronized and locationless.
+- **Aoi Akane:** Separates the custody extract from the Genesis Scripture and other record sources; treats the extract as credible but not fully corroborated.
+- **Kaito Fujimori:** Shares his copied disposition fragment in Chapter 143 and places it in the shared case in Chapter 144. The named person and his wider allegiance remain unknown.
+- **Shiori Amane:** Maps a closed threshold candidate in Chapter 148; she cannot open it, identify a destination or establish a route.
+- **Reina / Kael:** Reina's ankle strain and Kael's drained gauntlet remain unresolved.
+- **No realm crossing, new Akira transformation, Veil character clue, statue event or special-character identity clue.**

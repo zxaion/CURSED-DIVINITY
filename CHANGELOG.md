@@ -2064,3 +2064,6 @@
 - Introduced Mio Tachibana and bounded Borrowed Perspective; began Zorielle's off-panel observation without identity details.
 - Updated character-state, chronology, artifact-custody, mystery/payoff, current-state, chapter-status, continuity and next-task records.
 - No artwork, lettering, final visual QC, archival, chapter completion or publication approval was added.
+
+- 2027-01-01: Added Chapters 141–150 (458 narrative panels) as assistant-authored CANON; introduced a dated but incompletely sourced custody response extract supporting Amaya's survival on the recorded date; advanced Amaya's independent agency; preserved Akira's medical and power restrictions. Visual locks and visibility matrices remain pending.
+- 2027-01-01: Corrected Chapter 140's metadata to 47 narrative panels (452 total across Chapters 131–140); no narrative content changed.
