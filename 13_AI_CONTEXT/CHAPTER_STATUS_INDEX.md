@@ -546,3 +546,6 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH188: gauge detects a faint trace Akira cannot visually locate; opaque cap returns gauge to baseline. No diagnosis, TSUKUYOMI connection or new power rule.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
 - **Next pair:** CH189–190. Preserve the sanctuary attack as an interrupted defensive encounter; attacker identities / faction / route remain unknown. Akira stays seated; Reina's ankle strain persists; the disc stays covered and secured.
+
+| CH189 | The Measure of the Enemy | 45 | REVISI RINGAN | Visual lock + visibility matrix created; source unchanged |
+| CH190 | The Boundary We Keep | 46 | REVISI RINGAN | Visual lock + visibility matrix created; source unchanged |
