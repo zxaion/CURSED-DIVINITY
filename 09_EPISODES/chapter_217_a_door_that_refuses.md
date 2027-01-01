@@ -119,13 +119,13 @@ Aoi: "We don't know that. It rejected this crossing condition."
 Kael checks brace alignment
 
 ### Panel 38
-one frame foot sits outside the worn groove
+Close on the lower frame foot: its edge sits outside the worn groove.
 
 ### Panel 39
-Shiori resets it to recorded position.
+Shiori guides the foot back into the groove; the group watches the frame, not Akira.
 
 ### Panel 40
-Gauge rises slightly but no window forms
+The gauge rises slightly. The threshold stays closed; the adjustment explains nothing about the earlier rejection.
 
 ### Panel 41
 Shiori refuses a second forced attempt
