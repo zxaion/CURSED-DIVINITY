@@ -2284,3 +2284,10 @@
 - Updated CH201–210 audit, production approvals, character state ledger, continuity log, current state and next tasks.
 - Preserved CH207 marker / relay distinctions, unconfirmed interval, no SOLARIUS activation and unidentified distant shape; preserved CH208 registry ambiguity and Amaya's location-opaque independent refusal.
 - No artwork, lettering, final visual QC, archival, chapter completion or publication approval.
+
+## 2027-01-02 — CH209–210 production synchronization
+- Audited CH209 (45 panels) and CH210 (47 panels), both REVISI RINGAN; master scripts unchanged.
+- Added CH209 / CH210 16-field visual execution locks and character visibility matrices, plus shared boundary environment / prop continuity lock.
+- Updated CH201–210 audit, production approvals, character state ledger, continuity log, current state, chapter status index and next tasks.
+- Preserved unidentified watchers, pale-stone boundary, limited work-area / sheltered-path permission, Akira's medical restriction and the sealed lunar case in sanctuary court.
+- No artwork, lettering, final visual QC, archival, chapter completion or publication approval.
