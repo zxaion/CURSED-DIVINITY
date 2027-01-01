@@ -958,3 +958,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Shiori:** Crosses first carrying the authenticated destination impression and monitors Akira; approved character sheet not found in inspected BATCH_01–08 folders, so visual spec is TEXT-LOCK ONLY.
 - **Aoi:** Crosses with registry notes and protects the destination impression; approved character sheet not found in inspected BATCH_01–08 folders, so visual spec is TEXT-LOCK ONLY.
 - **Case:** Remains sealed and in the sanctuary court with Reina and Miko; no transfer, opening or Stone activation.
+
+
+## CH205–206 checkpoint — 2027-01-02
+- **Akira:** Remains medically restricted; right-hand tremor, left forearm injury and visual strain persist. CH205 P20 he stops reaching when tremor increases; P39 accepts Kael's forearm with left hand only; P42–43 brief loss of ridge edge resolves after blinking. CH206 P02 crouches while keeping weight off injured side; P16 touches neither groove nor frame; P42–43 right hand shakes and he leaves it open. No training, combat, blade handling or deliberate/repeatable TSUKUYOMI, SOLARIUS or NULL GENESIS activation.
+- **Kael:** Gauntlet remains drained. CH205 P12–15 momentary hand delay resolves on second movement; no diagnosis or supernatural cause. P29 boot slips and he catches ridge; no fall injury. CH206 clears dust and braces / observes only; no power output.
+- **Shiori:** Retains anchor frame and map; monitors Akira and marks local slope / route branches. Approved sheet not found in inspected BATCH_01–08 folders; visual spec remains TEXT-LOCK ONLY.
+- **Aoi:** Retains registry notes, photograph and destination impression; records mark distinction. Approved sheet not found in inspected BATCH_01–08 folders; visual spec remains TEXT-LOCK ONLY.
+- **Relay mark:** Physical groove in movable stone; cadence resembles registry notation but is not a personal signature. Current function unverified; no calibrated instrument. Single air pulse / needle turn are observations only; needle returns to frame. Two scratches' age unknown. Second groove ends at broken lip and remains an unverified branch.
+- **Amaya:** No appearance / new information in CH205–206. CH203 remains latest independent action; no link to relay mark or Abyss route.
+- **Case:** Remains sealed in sanctuary court; no transfer, opening or Stone activation.
