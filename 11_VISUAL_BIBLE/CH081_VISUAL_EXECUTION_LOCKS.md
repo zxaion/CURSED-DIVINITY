@@ -1,7 +1,7 @@
 # CH081 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_081_the_false_student.md` — SHA `2592c5307d9cb392a48e3b4cb258be463e037e68`
-**Scope:** 50 narrative panels; exactly 16 fields per panel.
+**Source master:** `09_EPISODES/chapter_081_the_false_student.md` — SHA `51c46242e1382bd79c542522e5859b1c3352fec0`
+**Scope:** 54 narrative panels; exactly 16 fields per panel.
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling.
 **Environment references:** TEXT-LOCK ONLY — no approved recurring academy environment sheet is verified.
 **Character visibility:** Field 6 lists only visible recurring cast; Field 13 repeats exact sheet paths.
@@ -959,3 +959,81 @@ Elowen Calder: Compact athletic instructor, warm umber skin, short uneven dark-a
 14. **Negative prompt / prohibitions:** No extra named characters, identity/costume drift, invented faction insignia, extra props, incorrect hands, unapproved supernatural effects, readable incidental lettering, dialogue balloons or watermark.
 15. **Continuity handoff:** Carry forward access status, security boundaries, prop custody, screen direction and character knowledge from the previous panel. Do not imply that the missing student has been located, injured or abducted until verified; do not connect access faults to a culprit without evidence.
 16. **QC acceptance criteria:** (1) Only unnamed role(s) only appears. (2) One drawable instant. (3) Exact approved sheet/outfit used where applicable. (4) Background remains BG-1. (5) Door, desk, route and evidence positions match. (6) No unapproved text or effects.
+
+### CH081-P51
+1. **Panel ID and story beat:** CH081-P51. Amaya lays the retained original drawing beside a blank sheet. Narrative purpose: resume her independent thread without revealing the room or recipient.
+2. **Scroll function and format:** Tall transition panel, approx. 4:5; a quiet parallel-story intercut.
+3. **Location and time:** Unidentified interior; exact time and location remain unknown.
+4. **POV and camera:** Objective three-quarter medium shot, slightly above table height; no identifying room landmarks.
+5. **Composition and blocking:** Foreground: original drawing and blank sheet; midground: Amaya seated at the table, left hand near the paper; background: anonymous darkened interior. BG-1; keep the room unidentifiable and reserve negative space.
+6. **Character identity and appearance:** Amaya Kurogane; silver-lavender hair, violet eyes, approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings. Exact reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+7. **Pose and action:** Amaya lays the original drawing beside the blank sheet; capture the instant the paper edges touch the table.
+8. **Expression and performance:** Focused downward gaze, slightly drawn brows, closed mouth; no visible panic.
+9. **Environment and props:** Anonymous table surface, original drawing and blank sheet only; no readable writing or identifying architecture.
+10. **Lighting and palette:** Restrained neutral practical light, soft edge light on the paper; no supernatural glow.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Amaya Kurogane in her exact approved cardigan outfit lays a retained original drawing beside a blank sheet on an anonymous table. Medium three-quarter view, slight high angle, focused downward expression, restrained neutral practical light, anonymous unidentified interior, only the paper props. Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No additional character, voice source, location clue, captor, faction symbol, Veil reference, readable paper text, extra accessories or costume change.
+15. **Continuity handoff:** This follows Amaya's partial-copy decision in Chapter 074. The original remains in her possession; the new blank sheet is separate. Next panel aligns the paper edges.
+16. **QC acceptance criteria:** Amaya identity and violet eyes match sheet; cardigan and star earrings correct; both sheets visible; room remains anonymous; no extra figure or clue.
+
+### CH081-P52
+1. **Panel ID and story beat:** CH081-P52. Amaya aligns the two edges while covering one section of the original with her left palm. Narrative purpose: show the information she refuses to reproduce.
+2. **Scroll function and format:** Short close-up insert, approx. 5:4.
+3. **Location and time:** Same unidentified interior and table as P51.
+4. **POV and camera:** Close-up from table height, three-quarter angle; preserve paper orientation.
+5. **Composition and blocking:** Foreground: two paper edges and Amaya's left palm; midground: cropped cardigan cuff and hands; background: minimal neutral surface. BG-1.
+6. **Character identity and appearance:** Amaya Kurogane; show only hands, cardigan cuffs and a cropped portion of her approved outfit. Exact reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+7. **Pose and action:** Left palm covers one section of the original while the right hand aligns the blank sheet; capture the exact contact.
+8. **Expression and performance:** Face not visible; expression NONE.
+9. **Environment and props:** Original drawing, blank sheet and table; no readable content, no extra tools.
+10. **Lighting and palette:** Soft neutral practical light, clear paper texture, restrained contrast.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE.
+13. **Image-generation prompt:** Full-color Japanese manga close-up of Amaya's hands aligning two sheets of paper on an anonymous table. Her left palm deliberately covers one section of the original; right hand aligns the blank sheet. Show approved lavender cardigan cuffs and the exact Amaya reference sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. No readable writing, no extra props, no other person.
+14. **Negative prompt / prohibitions:** No text, symbols, added marks, additional hands, incorrect finger count, identity drift, extra objects or identifying room detail.
+15. **Continuity handoff:** P51 established original and blank sheet side by side. P52 covers one section; P53 shows Amaya stopping the copy before that section is filled.
+16. **QC acceptance criteria:** Correct left/right hand use; covered section stays hidden; paper orientation matches P51; cardigan cuff matches sheet; no readable text.
+
+### CH081-P53
+1. **Panel ID and story beat:** CH081-P53. Amaya begins a second copy, then stops before filling the covered section. Narrative purpose: make her refusal an observable decision.
+2. **Scroll function and format:** Standard vertical panel, approx. 3:4.
+3. **Location and time:** Same unidentified interior and table as P51–P52.
+4. **POV and camera:** Over-table medium close-up; keep the blank copy and Amaya's stopping hand in the same frame.
+5. **Composition and blocking:** Foreground: incomplete copy; midground: Amaya's right hand holding position above the unfinished area; background: cropped cardigan and anonymous interior. BG-1.
+6. **Character identity and appearance:** Amaya Kurogane; silver-lavender hair and violet eyes if face is shown; approved cardigan outfit. Exact reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+7. **Pose and action:** Her hand stops above the blank section before making another mark; do not depict the mark being completed.
+8. **Expression and performance:** Quietly resolved gaze fixed on the blank area; lips closed, no theatrical distress.
+9. **Environment and props:** Two paper sheets and table only; the original remains partly covered or just beyond the copy.
+10. **Lighting and palette:** Restrained neutral practical light; the blank area remains clearly readable.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE.
+13. **Image-generation prompt:** Full-color Japanese manga medium close-up of Amaya stopping her hand above an unfinished second copy of a drawing. Her face is quietly resolved, not frightened; approved lavender cardigan and silver-lavender hair, violet eyes. Anonymous interior, table and two sheets only. Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. No text or additional symbols.
+14. **Negative prompt / prohibitions:** Do not fill the blank section; no new clue, symbol, text, other character, supernatural effect or room identifier.
+15. **Continuity handoff:** P52's covered section remains unverified. P53 stops the second copy before reproducing it; P54 keeps the incomplete copy separate from the original.
+16. **QC acceptance criteria:** Hand stops before the blank area; original/copy remain distinct; face and outfit match sheet; no new marks or text.
+
+### CH081-P54
+1. **Panel ID and story beat:** CH081-P54. Amaya folds the incomplete copy separately from the original and slips both out of sight. Narrative purpose: close her parallel beat with a concrete choice.
+2. **Scroll function and format:** Tall quiet closing panel, approx. 4:5.
+3. **Location and time:** Same unidentified interior; do not reveal destination or room identity.
+4. **POV and camera:** Medium side view at table height; preserve paper-to-cardigan movement.
+5. **Composition and blocking:** Foreground: folded incomplete copy and original; midground: Amaya's hands and cardigan lining; background: anonymous darkened interior. BG-1.
+6. **Character identity and appearance:** Amaya Kurogane; approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes and dark-violet star earrings. Exact reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+7. **Pose and action:** Amaya folds the incomplete copy separately, then slips both sheets out of sight; capture the moment the two folded papers remain visibly distinct.
+8. **Expression and performance:** Face may be cropped; if visible, calm focused eyes and closed mouth.
+9. **Environment and props:** Anonymous table and cardigan lining only; no bag, door, signage or additional object.
+10. **Lighting and palette:** Soft neutral practical light, subdued lavender and charcoal palette.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling. Amaya in her exact approved lavender cardigan folds an incomplete paper copy separately from the original and slips both out of sight. Medium side view, hands and cardigan lining clear, anonymous interior, soft neutral light. Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. No text, no additional person, no symbols.
+14. **Negative prompt / prohibitions:** No room identity, captor, recipient, route, destination, Veil, faction insignia, extra papers, text or supernatural effect.
+15. **Continuity handoff:** The original remains separate from the incomplete copy; both leave the tabletop in Amaya's possession. The next chapter's Akira-facing events do not reveal this scene.
+16. **QC acceptance criteria:** Two sheets remain visibly distinct; both are concealed by Amaya; approved outfit and hands correct; no extra character or location clue.
+
+## End-state / QA
+- 54/54 panels represented.
+- Every panel has exactly 16 numbered fields.
+- Chapter 081 Amaya intercut remains separate from Kanda's evidence thread.
+- No location, recipient, route, destination, captor or Veil clue is revealed.
