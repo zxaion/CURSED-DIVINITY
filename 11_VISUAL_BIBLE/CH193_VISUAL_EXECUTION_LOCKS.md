@@ -1153,7 +1153,7 @@
 
 **7. Pose / action / hand use:** Capture only this instant: A guard moves into the edge of the frame. Specify the hand actually performing the action; no extra reach, contact or movement. Natural anatomy, clear fingers, believable balance.
 
-**8. Expression / performance:** Amaya: brief, decisive, withholding; Astaroth: controlled pressure, minimal visible reaction. Use eye-line and stillness, not emotional labels.
+**8. Expression / performance:** No face or readable expression; the guard remains a partial edge-of-frame presence.
 
 **9. Environment / props:** Ritual copy, original hidden in lining, table edge, writing tool, stone weight, folded corner; no fourth interval content. BG level chosen to support the beat; omit unrelated detail. No visible architecture, insignia, windows, route, exterior, named facility or identifying geography. Original lunar sheet stays concealed in its lining; ritual copy stays separate and ends with Astaroth.
 
