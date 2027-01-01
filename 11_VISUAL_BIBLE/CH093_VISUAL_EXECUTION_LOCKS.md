@@ -1,13 +1,13 @@
 # CH093 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_093_the_first_victory.md` — SHA `9ab6753d3d36c2dac8581ec8fc4a74870ff78ca6`
+**Source master:** `09_EPISODES/chapter_093_the_first_victory.md` — SHA `9e42c87b64722b7ff84f005e679852737bedefcf`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Continuity boundary:** Akira remains medically restricted. No combat, physical training, ability use or medical recovery. Amaya's location and recipient remain unknown.
 **Reference policy:** Exact approved character sheet paths only. No environment reference is verified; locations are TEXT-LOCK ONLY.
 
 ### CH093-P01
-1. **Panel ID and story beat:** CH093-P01. The physician reviews a one-page request beside Akira's bed. The screen on the bedside tablet is dark.
+1. **Panel ID and story beat:** CH093-P01. The physician reviews the overnight temperature trace before the strategy-session request. The screen on the bedside tablet is dark.
 2. **Scroll function and format:** Tall anchor, approx. 4:5. Vary panel height.
 3. **Location and time:** Arcane Academy medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 4. **POV and camera:** Objective eye-level medium-wide shot.
