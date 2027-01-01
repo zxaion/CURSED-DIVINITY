@@ -95,10 +95,10 @@ Akira studies the words he crossed out. He doesn't ask to restore them.
 Aoi adds a note that the Black Seraphim retrieval unit removed one fragment and that the second custody path is unknown.
 
 ### Panel 30
-Kael asks whether the unit's internal disagreement is confirmed. Aoi says only the source of the disagreement is known to the party through observation? She pauses, then deletes the line.
+Aoi writes the one detail the party directly witnessed: the Black Seraphim unit removed one archive fragment.
 
 ### Panel 31
-**AOI:** "We didn't witness that room. We can't include it as party evidence."
+She leaves the fragment's contents, destination and the unit's internal decisions out of the summary.
 
 ### Panel 32
 Shiori nods. **SHIORI:** "Keep it out."
