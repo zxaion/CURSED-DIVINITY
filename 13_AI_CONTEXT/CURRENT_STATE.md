@@ -2829,3 +2829,19 @@ Last updated: 2027-01-01
 - CH280 the party leaves the station with corroborated but incomplete evidence of Astaroth's former office, dissent, Compulsory Oaths, a partial fracture link and restrictions consistent with the Closed-Gate Edict. The party remains in the Abyss.
 - Akira remains medically restricted with delayed right-hand fine control after NULL TRACE; no further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## Saga IV checkpoint — Chapters 281–290 (2027-01-02)
+- CH281–290 are scene-level English-master scripts with varied sequential panel counts: 51, 54, 58, 56, 53, 57, 57, 52, 58 and 54 (550 total; all at least 50 and variable).
+- CH281 the natural Threshold Window begins narrowing. The old temporary anchor signature is no longer stable; the portable frame's flexed brace cannot replace it.
+- CH282 the party chooses the safer, evidence-poor return route over the unverified second custody path. CH283 Tarin permits the party to carry only the fact that a witness spoke, not their name or testimony.
+- CH284 Reina Kurose refuses the echo broker's copy as payment for her old debt, fulfills her personal promise and delays departure to tell Tarin directly. The old debt remains unsettled.
+- CH285 the residual signature from the CH218 temporary anchor fails; the physical stone remains with its custodian. The original route record still exists but cannot be reused from the current origin.
+- CH286 a new route is assembled from a verified fixed Origin Anchor at the ridge base, a verified Sanctuary Court destination signature, and a pending Threshold Window. Miko and Reina Ashford prepare the destination side in the Human Realm with the sealed lunar case untouched; this adapts the roadmap's Seraphine/Miko beat because Seraphine's current location is not established.
+- CH287 Kael holds the route marker during a gust and helps the unnamed cursed visitor recover medicine without forcing them to join. The rope is only a temporary brace, not an anchor.
+- CH288 four traveler identity references are verified: Akira, Shiori, Aoi and Kael. The visitor is not included because they did not agree to travel.
+- CH289 a Boundary Storm destabilizes the route. Akira's first TSUKUYOMI reflected-continuity manifestation recurs involuntarily for one breath; he tries to hold it longer, causing doubled reflected positions, persistent afterimages and worsened right-hand tremor. TSUKUYOMI does not repair the threshold.
+- CH290 the four travelers cross to the Sanctuary Court using the new verified route. The route closes behind them. Akira's lasting limitation is now active: reflected surfaces are unreliable for navigation and route judgment; ordinary direct vision remains usable. No further TSUKUYOMI use until a separately earned recovery/training phase establishes safe limits.
+- The Cinder evidence returns with the party, still incomplete and source-separated. The portable anchor frame remains in the Abyss; its lower brace is still flexed. Kael's gauntlet remains drained.
+- Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened and unactivated. The four-person party returns to the Human Realm.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced.
