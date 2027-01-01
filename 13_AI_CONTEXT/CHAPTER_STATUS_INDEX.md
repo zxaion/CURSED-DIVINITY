@@ -413,4 +413,5 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Pair-level audit: REVISI RINGAN for each chapter; see CH151_160_STORY_AUDIT.md.
 - Environment continuity: text-only; sloped lunar ruin, survey objects, cracked plate, sanctuary wall, low arch, dry moon-shaped channels and untouched plinth are locked.
 - Shiori voice card added in CH161_170_CHARACTER_VOICE_CARDS.md.
+- **Arc pacing warning:** CH164–170 currently contain no independent Amaya scene; next meaningful Amaya decision/consequence must be restored by CH166 at the latest.
 - No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
