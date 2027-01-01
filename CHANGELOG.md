@@ -2224,3 +2224,5 @@
 - Audited CH193 (46 panels) and CH194 (45 panels); both REVISI RINGAN. English master scripts unchanged.
 - Added 16-field visual execution locks (91 panels total) and character visibility matrices (46 / 45 rows).
 - Added six-question audits, continuity findings and next-batch handoff. No artwork or publication approval implied.
+
+- Added `13_AI_CONTEXT/CH191_200_CHARACTER_VOICE_CARDS.md` for Amaya, Astaroth and the sanctuary team; unnamed CH193 guard remains without an invented voice or identity.
