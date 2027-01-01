@@ -268,3 +268,11 @@
 - **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` remains sufficient; no new speaking identity or voice revision is required.
 - **Audit:** CH147 and CH148 are each REVISI RINGAN before visual production. No story edits are made in this synchronization pass.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 149–150 — written canon and visual-spec synchronization (2027-01-01)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH149 has 45 narrative panels and CH150 has 47 (92 total).
+- **Audit verdict:** CH149 — REVISI RINGAN before artwork; CH150 — REVISI RINGAN before artwork. Findings and panel references are recorded in `13_AI_CONTEXT/CH141_150_STORY_AUDIT.md`.
+- **Visual specification:** Added one 16-field visual execution lock per narrative panel and one script-derived character-visibility matrix per chapter. Source script blob SHAs are embedded in the locks. Added a shared text-only environment continuity lock; no approved camp environment image was available.
+- **Continuity:** CH149's sensory response remains subjective and limited; no NULL GENESIS activation or personal link to Amaya. CH150 remains an unreliable dream, not memory, prophecy or message; Akira's uninjured appearance is dream-only and his waking injuries persist. CH151 resumes Amaya's independent captivity perspective after the CH144–151 seven-chapter interval.
+- **Artwork approval:** NONE ADDED. No generated artwork, lineart, full-color panels, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
