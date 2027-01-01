@@ -8,139 +8,145 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-Kael wedges staff beneath loose ceiling stone
+At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line.
 
 ### Panel 02
-stone shifts
+The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place.
 
 ### Panel 03
-Shiori: "No one sleeps under that side."
+Shiori points toward the opposite side of the shelter, away from the unstable ceiling.  
+**Shiori:** "No one sleeps under that side."
 
 ### Panel 04
-Three low ledges ring cold hearth
+Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in.
 
 ### Panel 05
-one ledge cracked
+One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone.
 
 ### Panel 06
-Shiori keeps entrance clear.
+Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through.
 
 ### Panel 07
-Aoi finds shallow bowls
+Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim.
 
 ### Panel 08
-one split base
+The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together.
 
 ### Panel 09
-Kael clears grit from drainage groove.
+Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge.
 
 ### Panel 10
-Thin water thread emerges
+A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen.
 
 ### Panel 11
-mineral dust clouds it
+Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit.
 
 ### Panel 12
-Aoi checks nearly spent charcoal filter.
+Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe.
 
 ### Panel 13
-Kael breaks charcoal
+Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel.
 
 ### Panel 14
-Akira holds cloth with left hand
+Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth.
 
 ### Panel 15
-right hand trembles.
+The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left.
 
 ### Panel 16
-Shiori moves heavy basket away
+Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove.
 
 ### Panel 17
-Akira: "I can supervise charcoal."
+Akira watches Kael sort the charcoal pieces.  
+**Akira:** "I can supervise charcoal."
 
 ### Panel 18
-Kael: "A prestigious post."
+Kael glances over without stopping his work.  
+**Kael:** "A prestigious post."
 
 ### Panel 19
-Filter rigged above channel
+The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it.
 
 ### Panel 20
-Aoi collects first run
+Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow.
 
 ### Panel 21
-Shiori marks water untreated.
+Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl.
 
 ### Panel 22
-Low vibration crosses wall
+A low vibration travels through the shelter wall. The bowl's surface trembles, and everyone looks toward the stone.
 
 ### Panel 23
-dust falls from ceiling seam
+Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up.
 
 ### Panel 24
-entrance marker stays fixed.
+The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it.
 
 ### Panel 25
-Kael braces loose stone with wood wedge
+Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone.
 
 ### Panel 26
-wedge holds under pressure
+The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement.
 
 ### Panel 27
-Shiori warns nobody to lean.
+Shiori raises a hand toward the group and keeps everyone back from the braced section.  
+**Shiori:** "Nobody lean on it."
 
 ### Panel 28
-Akira moves map and evidence sleeve
+Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry.
 
 ### Panel 29
-Aoi checks grooves
+Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger.
 
 ### Panel 30
-drainage cuts, not symbols.
+The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols.
 
 ### Panel 31
-Kael points to narrow ledge
+Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it.
 
 ### Panel 32
-Kael: "That might hold a person. Not the frame."
+Kael looks from the ledge to the anchor frame waiting outside.  
+**Kael:** "That might hold a person. Not the frame."
 
 ### Panel 33
-Shiori assigns places.
+Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall.
 
 ### Panel 34
-Akira sits near wall
+Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him.
 
 ### Panel 35
-covered compass beside him
+The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure.
 
 ### Panel 36
-he leaves it wrapped.
+Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped.
 
 ### Panel 37
-Pale light crosses ridge outside
+Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter.
 
 ### Panel 38
-Kael moves to entrance
+Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover.
 
 ### Panel 39
-Shiori stops him.
+Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out.
 
 ### Panel 40
-Shiori: "We don't know what made it."
+Shiori keeps her gaze on the pale light beyond the entrance.  
+**Shiori:** "We don't know what made it."
 
 ### Panel 41
-group waits
+The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl.
 
 ### Panel 42
-dust settles.
+The dust settles along the floor and the ledge. No further vibration follows.
 
 ### Panel 43
-Aoi rechecks entrance marker
+Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker.
 
 ### Panel 44
-position unchanged
+The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes.
 
 ### Panel 45
-she records temporary stability only.
+Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe.
 
 ## End-state
 - The compass bearing is obsolete; the map still describes the ridge accurately. The compass is covered and not used as route authority.
