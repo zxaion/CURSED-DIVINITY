@@ -287,3 +287,7 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - Final structural check: 10/10 chapters have 45 panels and 720 fields; 450/450 action and motion fields; no generic camera fallback, generic prop fallback, neutral-expression fallback, missing prompt-visibility line or missing continuity handoff detected; all 10 source hashes match.
 - **Limit:** this is source-to-lock text QA, not rendered-art QC. Camera and performance instructions still require visual confirmation during panel rendering. Story clarity / six-question reader audit and the final verdict review remain open.
 - No master episode script, dialogue, production approval entry, power rule or canon event was changed. Batch verdict remains **REVISI BESAR**.
+
+### Boundary verification — 2027-01-02
+- Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
+- Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
