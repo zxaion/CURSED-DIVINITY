@@ -2697,3 +2697,9 @@ Last updated: 2027-01-01
 - CH213 cadence remains non-locating network evidence; CH214 copied prints remain unattributed and separate from relay cadence; CH215 watcher remains anonymous and no safe crossing interval is established.
 - No master script, dialogue, approval register or canon premise changed. Remaining visual QA covers expression, props, camera axis, outfit/injury, continuity handoff and complete prompt accuracy.
 - Batch remains REVISI BESAR; no artwork or publisher approval is implied.
+## 2027-01-02 — CH211–220 action / motion lock synchronization
+- Completed source-grounded Pose / action and Motion / effects fields across all 450 panels in CH211–220.
+- Re-verified every master-script / lock pair: 45 source panels, 45 lock panels, 720 numbered fields, 45 action fields and 45 motion fields per chapter; all source blob hashes match; no dialogue text remains in action fields.
+- Preserved all current canon constraints: Amaya's CH216 scene stays location-opaque; CH217 rejection cause stays unknown; CH218 retains one repair obligation; CH219–220 remain outside-settlement approach only.
+- Remaining QA is the other visual-lock dimensions: expression, props/environment, camera axis, injury/outfit, continuity handoff and complete image-prompt fidelity.
+- Story verdict remains REVISI BESAR. No artwork, lettering, visual QC, archive, chapter completion or publication approval is implied.
