@@ -2362,3 +2362,9 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue the remaining full visual-lock QA: expression, environment / props, camera axis, injury / outfit, spatial handoff and exact prompt fidelity.
 - [ ] Complete final reader-facing audit, including six one-sentence answers with panel evidence, continuity, repetition, voice, Amaya cadence and three weakest panels per chapter.
 - [ ] Keep REVISI BESAR until final evidence supports a lower verdict. CH221 is absent; do not invent a continuation.
+### CH211–212 expression / prop QA — 2027-01-02
+- [x] Refine 80 repeated expression fallbacks into task-focused performance cues without invented emotions.
+- [x] Replace 59 generic prop fallbacks with continuity-aware no-new-prop instructions.
+- [x] Correct CH212 P01 / P02 / P25 loose-ceiling-stone prop wording.
+- [ ] Continue source-to-lock QA for expression, props, camera axis, injury / outfit and handoffs across CH213–220.
+- [ ] Complete final reader-facing six-question audit and three weakest-panel review per chapter; retain REVISI BESAR until evidence supports a change.
