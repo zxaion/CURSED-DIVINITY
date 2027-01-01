@@ -455,3 +455,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH169 script: 46 panels; CH170 script: 47 panels. Their existing CANON script status is unchanged.
 - CH169/170 visual locks and visibility matrices have now been added; pair audit and continuity updates are recorded in the relevant 13_AI_CONTEXT files.
 - This targeted verification does not claim a fresh recursive inventory of all 700 chapter paths or any artwork/release approval.
+
+
+## Verified repository update — Chapters 171–172 (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 171 | The Moon's Balance | Existing assistant-authored CANON; unchanged | 46 | Complete — 46 × 16 = 736 fields | Complete — 46 rows | Pending |
+| 172 | The Black Seraphim's Arrival | Existing assistant-authored CANON; unchanged | 50 | Complete — 50 × 16 = 800 fields | Complete — 50 rows | Pending |
+- Pair audit: REVISI RINGAN for both chapters; see `CH171_180_STORY_AUDIT.md`.
+- Shared environment continuity: CH171–172; sanctuary geometry, props, guardian response, sealed case and Amaya's separate record scene are locked.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
