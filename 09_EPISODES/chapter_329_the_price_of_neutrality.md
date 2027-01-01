@@ -1,189 +1,183 @@
 # CHAPTER 329 — The Price of Neutrality
 
-**Saga:** V — The Divine War
-**Arc:** B — Sixfold Dissent
-**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
+**Saga:** V — The Divine War  
+**Arc:** B — Sixfold Dissent  
+**Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
 **Narrative panel count:** 55
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The room settles around the matter: A sealed offer promises the party safe passage if it stays silent about Quiet Country closures.
+A courier places a sealed envelope on the table between Akira and Kael. No sender is written on its face.
 
 ### Panel 02
-A delegate points to the practical consequence: A sealed offer promises the party safe passage if it stays silent about Quiet Country closures.
+Kael doesn't touch it. “Who carried this?”
 
 ### Panel 03
-A second voice challenges the first account: A sealed offer promises the party safe passage if it stays silent about Quiet Country closures.
+The courier says, “I was paid to deliver it. I wasn't given a name.”
 
 ### Panel 04
-The clerk or keeper brings the relevant page forward: A sealed offer promises the party safe passage if it stays silent about Quiet Country closures.
+Akira looks at the seal. “And the payment?”
 
 ### Panel 05
-The exchange changes the terms of the discussion: A sealed offer promises the party safe passage if it stays silent about Quiet Country closures.
+“Already settled.”
 
 ### Panel 06
-The room settles around the matter: Kael questions the seal's issuer and refuses to merge the offer with his route strip.
+Kael moves the envelope away from his own papers. His sealed route strip remains inside its separate sleeve.
 
 ### Panel 07
-A delegate points to the practical consequence: Kael questions the seal's issuer and refuses to merge the offer with his route strip.
+“Don't put that beside the strip,” he says.
 
 ### Panel 08
-A second voice challenges the first account: Kael questions the seal's issuer and refuses to merge the offer with his route strip.
+Akira studies the envelope's edge. “You think they're connected?”
 
 ### Panel 09
-The clerk or keeper brings the relevant page forward: Kael questions the seal's issuer and refuses to merge the offer with his route strip.
+“I think I don't know. That's why they stay apart.”
 
 ### Panel 10
-The exchange changes the terms of the discussion: Kael questions the seal's issuer and refuses to merge the offer with his route strip.
+The courier slides a small key across the table. “The offer says the passage opens if you accept.”
 
 ### Panel 11
-The room settles around the matter: The silence clause covers broadly defined unverified local harm.
+Akira breaks the seal. Inside is a short agreement and a simple corridor sketch.
 
 ### Panel 12
-A delegate points to the practical consequence: The silence clause covers broadly defined unverified local harm.
+The first clause promises safe passage for the group through a restricted corridor.
 
 ### Panel 13
-A second voice challenges the first account: The silence clause covers broadly defined unverified local harm.
+The second clause requires silence about closures in Quiet Country.
 
 ### Panel 14
-The clerk or keeper brings the relevant page forward: The silence clause covers broadly defined unverified local harm.
+Shiori reads over Akira's shoulder. “How long does the silence last?”
 
 ### Panel 15
-The exchange changes the terms of the discussion: The silence clause covers broadly defined unverified local harm.
+She finds the phrase: **UNTIL ALL DISPUTED CONDITIONS ARE RESOLVED**.
 
 ### Panel 16
-The room settles around the matter: Shiori asks what happens to residents who use the corridor after the party.
+“That's not a date,” Shiori says.
 
 ### Panel 17
-A delegate points to the practical consequence: Shiori asks what happens to residents who use the corridor after the party.
+The courier shrugs. “It's the wording I was told to deliver.”
 
 ### Panel 18
-A second voice challenges the first account: Shiori asks what happens to residents who use the corridor after the party.
+Akira turns to the final page. The agreement also bars them from sharing unverified reports of local harm.
 
 ### Panel 19
-The clerk or keeper brings the relevant page forward: Shiori asks what happens to residents who use the corridor after the party.
+“Who decides what's unverified?” Renji asks from the doorway.
 
 ### Panel 20
-The exchange changes the terms of the discussion: Shiori asks what happens to residents who use the corridor after the party.
+The courier points to the blank authority field. “The receiving office.”
 
 ### Panel 21
-The room settles around the matter: The courier says those residents are outside the agreement.
+Renji enters and reads the clause again. “So the office that benefits from silence decides what counts.”
 
 ### Panel 22
-A delegate points to the practical consequence: The courier says those residents are outside the agreement.
+The courier answers, “I don't write the terms.”
 
 ### Panel 23
-A second voice challenges the first account: The courier says those residents are outside the agreement.
+Shiori taps the corridor sketch. “What happens to the people who use this passage after us?”
 
 ### Panel 24
-The clerk or keeper brings the relevant page forward: The courier says those residents are outside the agreement.
+“They aren't covered,” the courier says.
 
 ### Panel 25
-The exchange changes the terms of the discussion: The courier says those residents are outside the agreement.
+Shiori looks up. “Then the passage is safe for us, and the danger stays for everyone else.”
 
 ### Panel 26
-The room settles around the matter: Renji asks Akira what refusing the offer will cost.
+Kael examines the key without picking it up. “No issuer. No custodian. No expiry.”
 
 ### Panel 27
-A delegate points to the practical consequence: Renji asks Akira what refusing the offer will cost.
+Akira asks, “Can the courier tell us who controls the corridor?”
 
 ### Panel 28
-A second voice challenges the first account: Renji asks Akira what refusing the offer will cost.
+“No,” Kael says. “And the paper doesn't answer it.”
 
 ### Panel 29
-The clerk or keeper brings the relevant page forward: Renji asks Akira what refusing the offer will cost.
+The courier shifts toward the door. “You have until the next bell.”
 
 ### Panel 30
-The exchange changes the terms of the discussion: Renji asks Akira what refusing the offer will cost.
+Renji asks, “What happens after the bell?”
 
 ### Panel 31
-The room settles around the matter: Akira recognizes the safer passage and inspection opportunity he would lose.
+“The offer expires.”
 
 ### Panel 32
-A delegate points to the practical consequence: Akira recognizes the safer passage and inspection opportunity he would lose.
+Akira glances at the corridor sketch again. The marked route would save them a difficult detour.
 
 ### Panel 33
-A second voice challenges the first account: Akira recognizes the safer passage and inspection opportunity he would lose.
+Shiori sees where he is looking. “It would get us through.”
 
 ### Panel 34
-The clerk or keeper brings the relevant page forward: Akira recognizes the safer passage and inspection opportunity he would lose.
+Kael says, “And it would leave the next traveller outside the agreement.”
 
 ### Panel 35
-The exchange changes the terms of the discussion: Akira recognizes the safer passage and inspection opportunity he would lose.
+Renji doesn't soften it. “If you refuse, you lose the passage. If you accept, you help bury the closures.”
 
 ### Panel 36
-The room settles around the matter: Reina says Quiet Country residents must not be used as leverage without consent.
+Akira folds the agreement along its existing crease. The corridor line disappears inside the fold.
 
 ### Panel 37
-A delegate points to the practical consequence: Reina says Quiet Country residents must not be used as leverage without consent.
+The courier puts a hand out. “I need an answer.”
 
 ### Panel 38
-A second voice challenges the first account: Reina says Quiet Country residents must not be used as leverage without consent.
+Akira places the unsigned agreement on the table. “No.”
 
 ### Panel 39
-The clerk or keeper brings the relevant page forward: Reina says Quiet Country residents must not be used as leverage without consent.
+The courier doesn't take it. “You understand the passage won't be offered twice?”
 
 ### Panel 40
-The exchange changes the terms of the discussion: Reina says Quiet Country residents must not be used as leverage without consent.
+“Then it won't,” Akira replies.
 
 ### Panel 41
-The room settles around the matter: Akira rejects the offer and writes that no silence deal can bind affected residents.
+The courier retrieves the key. The envelope remains on the table.
 
 ### Panel 42
-A delegate points to the practical consequence: Akira rejects the offer and writes that no silence deal can bind affected residents.
+Shiori looks at the corridor sketch. “We could've been through by morning.”
 
 ### Panel 43
-A second voice challenges the first account: Akira rejects the offer and writes that no silence deal can bind affected residents.
+Akira doesn't answer. He watches the courier leave with the key.
 
 ### Panel 44
-The clerk or keeper brings the relevant page forward: Akira rejects the offer and writes that no silence deal can bind affected residents.
+Renji asks, “Was that easy?”
 
 ### Panel 45
-The exchange changes the terms of the discussion: Akira rejects the offer and writes that no silence deal can bind affected residents.
+Akira turns the folded paper over. “No.”
 
 ### Panel 46
-The room settles around the matter: The party loses private passage; the local closure review remains open.
+Kael slides the envelope into a clear evidence sleeve, separate from the route strip and Cinder case.
 
 ### Panel 47
-A delegate points to the practical consequence: The party loses private passage; the local closure review remains open.
+The courier's blank receipt remains on the table. The delivery line is signed; the sender line is empty.
 
 ### Panel 48
-A second voice challenges the first account: The party loses private passage; the local closure review remains open.
+Shiori takes the public route map and traces the longer corridor with one finger.
 
 ### Panel 49
-The clerk or keeper brings the relevant page forward: The party loses private passage; the local closure review remains open.
+The detour crosses a marked inspection point. Its status is still pending.
 
 ### Panel 50
-The exchange changes the terms of the discussion: The party loses private passage; the local closure review remains open.
+Akira takes the map, then stops before touching the sealed case beside it. “We'll need the inspection result.”
 
 ### Panel 51
-Elsewhere, in an unidentified room, Amaya receives a narrow strip slipped beneath a door.
-
+Renji looks at the unsigned agreement. “You gave up a safe passage for people who may never know.”
 
 ### Panel 52
-She compares its pulse interval with the working scrap she hid separately; the new mark does not align.
-
+Akira folds the map and hands it back to Shiori. “They don't need to know who refused.”
 
 ### Panel 53
-Amaya folds the strip inward, keeping the two measurements apart instead of correcting either one.
-
+Kael checks the sleeve label. It records only the envelope's arrival and the absence of an issuer.
 
 ### Panel 54
-She moves the working scrap to a third seam and leaves the new strip where it can be found.
-
+The group leaves by the public route. The corridor key is gone; the longer way remains.
 
 ### Panel 55
-Before returning to her task, she checks that the older original remains concealed and untouched.
-
+On the table, the unsigned silence clause lies open beneath the empty sender line.
 
 ## End-state
-- The chapter's decisions, evidence limits and jurisdiction boundaries remain as shown; no realm is treated as politically or morally uniform.
-- Akira's reflected-perception limitation, right-hand impairment and left-forearm medical restriction persist. No power use, combat, training, strenuous lifting or blade handling occurs.
-- Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss. His route strip remains sealed and separate from the Cinder case.
-- The sealed lunar case remains closed and unactivated. Amaya's actual location, captor, route, destination and recipient remain unknown.
-- Renji Takamura is an independent order-first ideological rival, not a realm delegate, faction subordinate or presumed Astaroth loyalist. His invitation source remains private and unresolved.
-- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation is introduced.
+- The chapter's decision is limited to the visible terms and outcomes recorded in the scene; no unstated agreement or operating authority is implied.
+- Akira remains physically inactive; no combat, training, power use or injury change occurs.
+- Renji remains an independent advocate with no realm seat or voting authority.
+- Kael's route strip remains sealed and separate from the Cinder case; the Quiet Country offer is not merged with either.
+- No new ability, faction allegiance, Veil clue, Amaya location clue, Stone activation or statue event is introduced.
 
 ## Continuity handoff
-- CH330 continues from the political and personal state established here.
+- Existing local authorities remain in place. The competing proposals and the Custodian vote remain unresolved beyond the recorded result.
