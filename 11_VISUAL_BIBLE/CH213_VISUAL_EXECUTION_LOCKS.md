@@ -57,11 +57,11 @@
 1. **Beat / purpose:** crescent shares spacing interval.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
+4. **POV / camera:** Oblique close insert at the paper plane; show the crescent and comparison interval with enough page edge to preserve their relationship.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / evidence insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy.
-8. **Expression / performance:** Tight crop on Akira's eyes as they settle on the crescent mark; keep the reaction small and readable, with no added emotion.
+8. **Expression / performance:** Keep faces out of frame; emphasize the crescent mark and the matching spacing interval without adding a character reaction.
 9. **Environment / props:** registry copy, rubbing; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy.
@@ -70,6 +70,7 @@
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Preserve the established location, screen axis, character sides, outfits and injuries. Keep registry copy, rubbing in the exact positions and condition shown in this panel; add no implied travel, permission, identity, power or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
+
 
 ### P04
 1. **Beat / purpose:** Akira: "That one. The gap between strokes."; preserve exact beat, add no cause or clue.
