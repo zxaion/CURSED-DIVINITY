@@ -2151,3 +2151,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Update character-state ledger, continuity log and current state.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** CH183–184. Preserve sealed-case ambiguity, unknown fleck origin, no weapon opening, and no unsupported attacker attribution. Keep Amaya's CH186 action location-opaque; do not invent an earlier scene to disguise the 14-chapter interval.
+
+
+## CH183–184 visual production closeout — 2027-01-02
+- [x] Read active CH183–184 scripts with CH182 / CH185 context and current canon, voice and continuity boundaries.
+- [x] Preserve CH183 (46 panels) and CH184 (46 panels) English-master scripts unchanged.
+- [x] Add 16-field visual locks: CH183 46 × 16 = 736; CH184 46 × 16 = 736; exact source script SHAs embedded.
+- [x] Add script-derived character visibility matrices: 46 rows each.
+- [x] Add shared sanctuary case / residue environment continuity lock.
+- [x] Append six-question audits, three principal issues and three strengths for both chapters.
+- [x] Update character-state ledger, continuity log and current state.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** CH185–186. Preserve CH185 false positive as ordinary perception error, not TSUKUYOMI. CH186 is Amaya's next independent action; keep location opacity and the existing consequential choice. Do not invent identifying surroundings, captor, route, recipient or link to the sanctuary case. Record the 14-chapter agency gap; do not disguise it with invented scenes.
