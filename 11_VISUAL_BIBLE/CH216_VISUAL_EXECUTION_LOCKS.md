@@ -778,15 +778,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Amaya intercut; location and route opaque. Date/weather unestablished.
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
-5. **Composition / blocking:** Single readable instant from the source beat: In an unseen room, Amaya compares the working copy with the concealed original. She aligns the altered interval, then tears the working copy across that section. Preserve the established camera axis and scene-master background level.
+5. **Composition / blocking:** Freeze the decisive instant as Amaya tears the working copy across the altered interval. The concealed original remains fully out of view; keep the room's architecture and location unreadable. The prior comparison is conveyed by the aligned papers, not by adding a second action to the pose.
 6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
-7. **Pose / action:** Amaya compares the working copy with the concealed original, then tears the working copy across the altered interval.;
+7. **Pose / action:** Amaya's hands are parting the working copy along the altered interval; the concealed original is not visible.
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: In an unseen room, Amaya compares the working copy with the concealed original. She aligns the altered interval, then tears the working copy across that section. Visible characters: Amaya. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, restrained cool shadows and warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show Amaya Kurogane at the exact instant she tears the working copy across its altered interval. Frame only the working copy and her hands clearly; keep the concealed original fully out of view and the room unidentifiable. Use her approved character sheet. No other visible character, no location clues, symbols, supernatural effects, readable text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. Keep Amaya setting opaque and original concealed.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
