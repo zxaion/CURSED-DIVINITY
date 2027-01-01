@@ -235,3 +235,11 @@ At Chapter 420:
 - CH309 Kael identifies a procedural resemblance between the Ash Register route-service sequence and the utility annex marker: divided custody components and later activation check. Different hardware and filing codes prevent attribution; copied, brokered or shared-intermediary use remain alternatives.
 - CH310 separates local oversight failure, brokerable procedural reuse and observed Black Seraphim retrieval. The evidence does not establish one conspiracy, shared operator or faction-wide responsibility. A temporary alternate corridor protects utility workers while the annex remains sealed.
 - Saga V Arc A closes with the Sixfold Notice being prepared; the next arc must preserve competing interests and internal disagreement among the six realms.
+
+## Script execution checkpoint — CH311–320 (2027-01-02)
+- Arc A scripts are now written as English-master scene sequences: CH311 50, CH312 52, CH313 54, CH314 51, CH315 55, CH316 53, CH317 55, CH318 55, CH319 55 and CH320 55 panels.
+- Sixfold Notice is delivered to six realm offices, each retaining distinct jurisdiction and objections. The assembly at CH320 recesses without emergency authority or coalition vote.
+- Amaya advances independently at CH313, eight chapters after CH305, while her location, captor, route, destination and recipient remain unknown.
+- CH314 identifies an outside-window notation but does not prove a crossing. CH315–316 show a limited Human Realm service disruption and evacuation without confirming supernatural causation.
+- CH317–318 restore the refusal column omitted from a Compulsory Oaths excerpt; coercion remains documented and the broadcast's source/editor remain unknown.
+- CH319's failure map preserves unsupported causal gaps. CH320 closes Arc A. Arc B — Sixfold Dissent begins CH321.
