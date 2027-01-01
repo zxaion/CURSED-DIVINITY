@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The compass lies open in Kael's palm as its needle whips around the dial. The group has stopped on the ridge; the narrow track and pale stone boundary remain behind them. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The compass lies open in Kael's palm as its needle whips around the dial. The group has stopped on the ridge; the narrow track and pale stone boundary remain behind them.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** open compass in Kael's palm; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori drops into a crouch and pins the ridge map against a flat stone with two fingertips. A corner keeps lifting in the wind. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori drops into a crouch and pins the ridge map against a flat stone with two fingertips. A corner keeps lifting in the wind.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** ridge map; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori drops into a crouch and pins the ridge map against a flat stone with two fingertips. A corner keeps lifting in the wind.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Shiori's fingertips trace the ridge contour on the map in the foreground while her lifted gaze aligns with the real ridge rising beyond it. Keep both map and matching landform readable in one composition; Shiori is visibly present.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** She traces the ridge line on the map, then looks up to the actual rise in front of them. The two contours meet cleanly.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** The compass needle is foregrounded pointing back along the track; Kael and Akira turn their heads toward the empty path behind the group. Keep both characters visibly staged and the empty track readable between the ridge rocks.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The compass needle abruptly settles toward the track behind the group. Kael and Akira both turn to look, but the path is empty.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The compass needle abruptly settles toward the track behind the group. Kael and Akira both turn to look, but the path is empty.
@@ -133,7 +133,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi brings the registry ring beside the compass without touching either instrument to the ground. She checks the ring's markings against the compass casing. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi brings the registry ring beside the compass without touching either instrument to the ground. She checks the ring's markings against the compass casing.
-8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi brings the registry ring beside the compass without touching either instrument to the ground. She checks the ring's markings against the compass casing.
@@ -151,7 +151,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael rotates the casing a quarter turn, then another. His thumb stays on the rim; he does not force the needle. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael rotates the casing a quarter turn, then another. His thumb stays on the rim; he does not force the needle.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael rotates the casing a quarter turn, then another. His thumb stays on the rim; he does not force the needle.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The mapped destination symbol sits beyond a broken boundary line. The compass points toward the old mark, not toward any visible feature ahead. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The mapped destination symbol sits beyond a broken boundary line. The compass points toward the old mark, not toward any visible feature ahead.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The mapped destination symbol sits beyond a broken boundary line. The compass points toward the old mark, not toward any visible feature ahead.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori draws one firm line through the old destination mark. She leaves the surrounding ridge contour untouched. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori draws one firm line through the old destination mark. She leaves the surrounding ridge contour untouched.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori draws one firm line through the old destination mark. She leaves the surrounding ridge contour untouched.
@@ -277,7 +277,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: At the map's margin, she writes no replacement. The blank field remains open beside the crossed-out destination. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** At the map's margin, she writes no replacement. The blank field remains open beside the crossed-out destination.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: At the map's margin, she writes no replacement. The blank field remains open beside the crossed-out destination.
@@ -313,7 +313,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The visible prints belong to the group: their own recent tread patterns overlap near the stopping point. No second set approaches from the rear. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The visible prints belong to the group: their own recent tread patterns overlap near the stopping point. No second set approaches from the rear.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The visible prints belong to the group: their own recent tread patterns overlap near the stopping point. No second set approaches from the rear.
@@ -331,7 +331,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael straightens and looks back along the empty track. No pursuer appears between the rocks or along the ridge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael straightens and looks back along the empty track. No pursuer appears between the rocks or along the ridge.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael straightens and looks back along the empty track. No pursuer appears between the rocks or along the ridge.
@@ -385,7 +385,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The needle shifts a small amount, trembles, then stops. It does not swing toward a new destination. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The needle shifts a small amount, trembles, then stops. It does not swing toward a new destination.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The needle shifts a small amount, trembles, then stops. It does not swing toward a new destination.
@@ -439,7 +439,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The compass gives no repeatable bearing while the frame remains in view. Its needle drifts, then returns toward the obsolete mark. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The compass gives no repeatable bearing while the frame remains in view. Its needle drifts, then returns toward the obsolete mark.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The compass gives no repeatable bearing while the frame remains in view. Its needle drifts, then returns toward the obsolete mark.
@@ -511,7 +511,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael wraps the compass in cloth, folding the fabric over the glass and casing. He secures the bundle without looking at the dial again. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael wraps the compass in cloth, folding the fabric over the glass and casing. He secures the bundle without looking at the dial again.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The track narrows at a shallow shelter entrance cut into the ridge. Its low roof and uneven floor are visible from outside. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The track narrows at a shallow shelter entrance cut into the ridge. Its low roof and uneven floor are visible from outside.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -583,7 +583,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael and Shiori turn the anchor frame sideways to judge the available clearance. They pause before committing it to the opening. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael and Shiori turn the anchor frame sideways to judge the available clearance. They pause before committing it to the opening.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -637,7 +637,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The wall's contour and the shelter's position match the mapped ridge. Aoi marks the location as a match, not as a route beyond it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The wall's contour and the shelter's position match the mapped ridge. Aoi marks the location as a match, not as a route beyond it.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The wall's contour and the shelter's position match the mapped ridge. Aoi marks the location as a match, not as a route beyond it.
@@ -655,7 +655,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The map shows no onward destination from this point. Shiori scans the blank margin, then looks through the narrow entrance. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The map shows no onward destination from this point. Shiori scans the blank margin, then looks through the narrow entrance.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -673,7 +673,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks the shelter as a possible rest point on the map. She does not draw a route past it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Shiori marks the shelter as a possible rest point on the map. She does not draw a route past it.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori marks the shelter as a possible rest point on the map. She does not draw a route past it.
@@ -709,7 +709,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: A hollow sound answers from beneath the stone. Kael freezes with the staff still touching the floor. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A hollow sound answers from beneath the stone. Kael freezes with the staff still touching the floor.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Fine dust sifts from a crack in the ceiling above the entrance. A few grains catch on the dark stone below. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Fine dust sifts from a crack in the ceiling above the entrance. A few grains catch on the dark stone below.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira steps backward from the entrance, careful not to cross the loose section. His eyes stay on the ceiling crack. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Akira steps backward from the entrance, careful not to cross the loose section. His eyes stay on the ceiling crack.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira steps backward from the entrance, careful not to cross the loose section. His eyes stay on the ceiling crack.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The wrapped compass rests beside the map, untouched. The group remains against the solid wall while dust continues to settle near the entrance. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The wrapped compass rests beside the map, untouched. The group remains against the solid wall while dust continues to settle near the entrance.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The wrapped compass rests beside the map, untouched. The group remains against the solid wall while dust continues to settle near the entrance.
