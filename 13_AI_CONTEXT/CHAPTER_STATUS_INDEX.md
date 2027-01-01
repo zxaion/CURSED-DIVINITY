@@ -560,3 +560,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 | 195 | The Empty Cradle | 46 | REVISI RINGAN | 16-field visual lock + 46-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
 | 196 | The First Lift | 47 | REVISI RINGAN | 16-field visual lock + 47-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
+
+
+| 197 | A Watch Divided | 45 | REVISI RINGAN | 16-field visual lock + 45-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
+| 198 | No Second Answer | 45 | REVISI RINGAN | 16-field visual lock + 45-row visibility matrix created; master unchanged | Artwork / lettering / final QC pending |
