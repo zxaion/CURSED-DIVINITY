@@ -457,3 +457,58 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 5. Preserve CH216's Amaya intercut, Akira's medical restrictions, the single CH218 service debt, the separate evidence categories and all unresolved mysteries.
 
 **Stage boundary:** This report completes Stage 1. No master script or dialogue has been revised. Stage 2 must wait for the publisher's authorization to restructure the flagged scenes.
+
+# Stage 2 revision record — CH217–220 — 2027-01-02
+
+**Publisher response:** “Usulan.” The proposed character details were used as **USULAN**: Akira answers the setback with restrained dry / formal sarcasm; Kael's instinct to help is redirected by Shiori's practical stop, then he handles the frame carefully along the permitted outer path. These are scene-level choices, not canon-foundation changes.
+
+## Before → after
+- **CH217 P43–45 → CH218 P01:** Before, a distant figure points to the platform, then a watcher with a basket appears without a visual bridge. After, CH217 P43–44 establishes a distant basket carrier, and CH218 P01 continues the same basket silhouette approaching the platform. The person remains anonymous.
+- **CH219 P41–45:** Before, the group reaches the outer shelter approach, then repeats that residents do not escort them. After, the narrow path catches the flexed frame at a raised stone lip (P41–42); Kael begins to lift it but Shiori stops him before twisting the brace (P43); Akira gives the dry line, “The path has formally declined our equipment” (P44); the group backs the frame to the broad shelf and gives up the shelter approach for now (P45).
+- **CH220 P01, P41–45:** Before, the party waits beside the shelter, asks for an escort, is refused and ends with the same inward-route limitation. After, P01 carries forward the frame on the broad shelf; the resident points only to the outer path and returns to work (P41); Shiori chooses the wider path over the narrow shelter approach (P42); Kael guides the frame along it without twisting the brace (P43); Akira accepts the limited direction (P44); the party begins along the outer path and records only the visible stretch (P45).
+
+## Revised six-question audit
+
+### CH219 — The Narrow Approach
+1. **Akira's want:** Akira wants the group to use the permitted outer approach and keep moving toward a route that may eventually lead toward Amaya (P34–40).
+2. **Obstacle:** The narrow path and raised stone lip catch the flexed portable frame before the group can reach the shelter approach (P41–43).
+3. **Choice and price:** The group backs the frame onto the broad shelf rather than twisting its damaged brace or splitting up, giving up the shelter approach for now (P43–45).
+4. **End-state change:** The group has tested the permitted approach and learned the damaged frame cannot safely pass that bend; the frame remains flexed on the broad shelf and the shelter is not reached (P41–45).
+5. **Memorable moment:** Akira's “The path has formally declined our equipment” gives the setback a brief character-specific release without dismissing the practical danger (P44).
+6. **Next-chapter pull:** The group must find a way to keep moving with the damaged frame while remaining outside the settlement boundary (P45).
+
+**Revised chapter verdict: REVISI RINGAN.** The permission now produces a physical consequence and a costly choice; the scene no longer repeats the no-escort result.
+
+### CH220 — The Wider Outer Path
+1. **Akira's want:** Akira wants to keep the search moving by finding a usable direction beyond the inhabited shelf without claiming an unverified inward route (P38–45).
+2. **Obstacle:** The shelter approach is too narrow for the damaged frame, and the resident will indicate only the outer path rather than guide the group inward (P41–43).
+3. **Choice and price:** The group accepts the limited direction and takes the wider outer path, giving up any immediate attempt to reach the inner settlement or obtain an escort (P42–45).
+4. **End-state change:** The party moves from the broad shelf onto the wider outer path and maps only the stretch visible from the boundary; the inner route remains unknown (P43–45).
+5. **Memorable moment:** Kael carefully guiding the flexed frame along the wider path turns the earlier failed approach into a practical consequence rather than a reset (P43).
+6. **Next-chapter pull:** The group is moving again, but the path beyond the visible stretch and any safe return remain unknown (P45).
+
+**Revised chapter verdict: REVISI RINGAN.** The refusal is now a boundary on the route, not the whole ending; the group makes its own next move without gaining access or help.
+
+## Stage 2 continuity and canon recheck
+- CH219 P45 returns the frame to the broad outer shelf. CH220 P01 opens at the same shelf at first light; no unshown travel or time jump is implied beyond the stated overnight interval.
+- The frame's lower brace remains flexed; the raised lip catches the foot but does not cause a new break. CH220 P43 moves the frame carefully without repairing or twisting it.
+- Akira remains medically restricted. He does not touch or lift the frame, and his right hand remains open. His dry line is dialogue only, not an action clearance.
+- Kael's gauntlet remains drained; all frame handling is ordinary leverage. Shiori's stop in CH219 P43 prevents a risky lift.
+- CH217–218 establish the same basket carrier across the chapter boundary, but the watcher remains anonymous and unidentified.
+- Residents stay behind the marked boundary. The outer path indication is not an escort, settlement-entry permission, alliance or safe return route.
+- The CH218 single lower-shelf repair service remains exactly one obligation, unpaid; the anchor stone remains retained and unavailable for reuse.
+- Amaya remains location-opaque; relay cadence remains infrastructure evidence, not a personal locator. No Veil clue, power, statue event, faction or new supernatural mechanism is added.
+- No direct canon conflict found. Production approvals contain no approval entry for CH217–220; no existing approved chapter/dialogue was altered.
+
+## Three weakest panels in this revision
+1. **CH219 P42:** The raised stone lip is a new physical detail and needs to be established clearly in the wide staging of P41; otherwise the obstruction may feel introduced only to force a retreat.
+2. **CH219 P43:** Shiori's stop is necessary and readable, but it risks feeling procedural unless the hand position clearly interrupts Kael before he lifts or twists the brace.
+3. **CH220 P44:** Akira's line communicates the decision, but it is slightly more explanatory than the best of his dry remarks; the visual turn toward the outer path must carry most of the meaning.
+
+## Revision impact and remaining work
+- **USULAN scene details added:** raised stone lip at the narrow shelter bend; wider outer path; Akira's dry formal line. These affect CH219–220 local staging only.
+- **Cross-chapter impact:** CH217 P43–44 and CH218 P01 share one anonymous basket carrier; CH219 P45 and CH220 P01 share the broad-shelf frame position and overnight transition.
+- **Files updated:** CH217–220 master scripts; CH217–220 visual execution locks; CH211–220 character visibility matrix; character-state ledger; current state, next tasks and continuity log.
+- **Not changed:** production approvals, CH216 Amaya sequence, any previously approved dialogue, power rules, Veil restrictions, anchor debt, medical restrictions or chapter count.
+- **Batch verdict after Stage 2: REVISI RINGAN.** CH211–218 remain REVISI RINGAN; CH219–220 are now REVISI RINGAN. Remaining mild repetition in CH213–214 can be considered in a later polish pass, but it no longer blocks the batch structurally.
+- This remains text-level story / visual-lock work. Artwork, lettering, rendered QC, archive and publication are separate gates.
