@@ -125,7 +125,7 @@ Elowen looks at the trace.
 
 ### Panel 36
 The physician shakes their head.
-**PHYSICIAN:** We know it appeared. We don't know what controls it.
+**PHYSICIAN:** It showed up. We still can't make it happen on purpose.
 
 ### Panel 37
 Akira's right fingers twitch against the sheet.
