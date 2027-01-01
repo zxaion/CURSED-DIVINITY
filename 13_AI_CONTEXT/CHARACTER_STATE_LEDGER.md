@@ -974,3 +974,12 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - CH207 distant shape behind broken arch remains unidentified; no faction, species, Veil, motive or route inference.
 - CH208: Aoi keeps two registry lines separate; displaced final stroke and correction do not establish full identity or current condition. Akira withdraws hand when tremor appears and team rejects entry as destination signature.
 - CH208 Amaya independently compares defective copy with concealed original lunar sheet, sets copy aside and refuses Astaroth's request for explanation. Location, captor, route, destination and recipient remain unknown. Next meaningful agency beat after CH208 should occur by CH214–216 at latest (6–8 chapter cadence).
+
+## CH209–210 — 2027-01-02 checkpoint
+- Three local watchers remain unidentified; distinguishing visible traits only: wrapped ankle, basket of stone fragments, narrow staff with worn grip. No faction/species/name/allegiance.
+- CH209 party remains outside pale-stone boundary; anchor frame stays on party side; no invitation.
+- CH210 one displaced boundary stone repaired under observation: Kael uses leverage, Shiori aligns, Aoi records, basket carrier adds wedge. Akira remains behind frame and does not handle stones/tools.
+- Permission is limited to approach one narrow sheltered path; no settlement entry, escort, alliance or safe return route. Copy with source marked is accepted; original impression not surrendered.
+- Arrival route no longer visible from ridge; no disappearance or time shift. Sealed lunar case remains in sanctuary court, far behind; no transfer/opening.
+- Akira medical restriction, right-hand tremor, visual strain and left forearm injury persist. Kael's gauntlet drained.
+- Amaya has no intercut in CH209–210. Her last meaningful independent decision was CH208; next due by CH214–216, location opaque.
