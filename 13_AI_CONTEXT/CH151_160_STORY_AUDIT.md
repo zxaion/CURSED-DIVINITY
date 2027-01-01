@@ -262,3 +262,59 @@
 - The CH158 voice-like impression passes through a separate lunar relic, not Moonveil Pendant playback. No clear words, identifiable speaker, source or location are established.
 - No new ability beyond the already established Lunar Authority intervention is added. No Veil clue, statue event, special-character clue, Amaya location, facility route or captor identity is revealed.
 - English-master scripts remain unchanged. No artwork or publication approval is implied.
+
+
+## Pair-level review — CH159–160 (2027-01-02)
+
+### CH159 — The Forgotten Sister
+**Verdict: REVISI RINGAN.** The chapter has a clear emotional objective and visible consequence, but its final route-review beats can be compressed in a later story pass if authorized. The CANON script is retained unchanged in this production synchronization.
+
+1. **What does Akira want?** He wants to recover the sound and cadence of Amaya using his childhood nickname, not merely remember that she said it (P04–05, P16–20).
+2. **What blocks him?** The sensory detail will not return, repeated effort produces a sharp headache, and his injured hand/forearm remain a practical limitation during the review (P17–19, P25–31, P41–44).
+3. **What choice does he make, and what does it cost?** He tries to force the recollection despite Seraphine's warning, then stops after the headache and records the gap separately as unverified; the immediate cost is pain and a more explicit awareness of what he cannot retrieve (P25–27, P31–32, P45–46).
+4. **What changes by the end?** The breakfast scene remains accessible but its familiar vocal cadence is absent, and Akira has written that absence down without claiming a cause (P36–37, P45–51).
+5. **What moment will readers remember?** “I know she said it. I can't hear it.” gives the loss a concrete, intimate form (P20).
+6. **Why continue to the next chapter?** Akira's unexplained sensory gap is now a question the team can examine, while the dated custody extract still offers no current location for Amaya (P33–42, P49–51; CH160 P01 onward).
+
+**Three largest issues**
+- **P16–24:** The scene/cadence distinction is important but mostly verbal. **Impact:** readers may interpret the memory as generally fading rather than one missing sensory feature. **Fix:** preserve a brief visual contrast between the intact breakfast scene and absent sound; do not add a flashback, audible voice or new memory mechanic.
+- **P33–42:** Aoi's note and the custody extract establish evidence limits in quick succession. **Impact:** the scene risks becoming a documentation exchange instead of Akira's personal setback. **Fix:** keep the extract visibly separate from Akira's personal report and let his reaction carry the beat; do not upgrade the dated entry into proof of Amaya's present condition or location.
+- **P43–51:** The team resumes route work, Akira writes the gap, then asks for the next map. **Impact:** the final sequence has a practical return but several panels repeat the same reset. **Fix:** in a future authorized narrative revision, combine one administrative beat and retain the final request for the map; no script edit made here.
+
+**Three strengths to preserve**
+- **P04–06 / P16–20:** The missing sound is specific, personal and understandable without a supernatural explanation.
+- **P25–32:** Akira ignores advice, pays for it, and Reina responds through practical action rather than a speech.
+- **P39–42:** The dated custody record stays within its evidentiary limit; Akira's disappointment is allowed to remain.
+
+### CH160 — The Lunar Anomaly
+**Verdict: REVISI RINGAN.** Seraphine's caution and the separation of readings protect the mystery, while the test needs precise visual treatment so readers understand what changes without mistaking it for an awakening or a link to Amaya.
+
+1. **What does Seraphine want?** She wants to characterize the irregular response beside Akira's wrist without pushing the test into a stronger reaction (P01–11, P14–17).
+2. **What blocks her?** The measuring thread reacts unevenly across references, the source and timing of the discontinuity are unknown, and Akira presses for another test before the first readings are compared (P03–17, P23–26).
+3. **What choice does she make, and what does it cost?** Seraphine stops the test before intensification, keeps the two readings separate and refuses a further attempt; the cost is that the group must proceed with partial information and no immediate answer for Akira (P09–11, P23–30).
+4. **What changes by the end?** An unexplained soul-response discontinuity is documented as two distinct readings, while no active ability, awakening, cause or Amaya connection is confirmed (P15–17, P29–34, P45–51).
+5. **What moment will readers remember?** The thread catches and slips, then Seraphine stops the test rather than chase a stronger response (P09–11).
+6. **Why continue to the next chapter?** The team still needs to compare the partial readings and reassess Akira before travel, leaving the anomaly unresolved alongside the separate memory gap (P29–34, P40–51; CH161 P01 onward).
+
+**Three largest issues**
+- **P03–10:** The measuring thread's response is visually abstract. **Impact:** an unclear effect could be mistaken for a power activation. **Fix:** depict only a physical thread changing tension/position beside the wrist; no aura, symbol, energy beam, glow or source reveal.
+- **P12–21:** Akira asks about the memory and Amaya, while Seraphine refuses to connect the data. **Impact:** juxtaposition may imply a causal link despite the dialogue. **Fix:** keep the custody extract in its own sleeve, thread readings at the equipment surface, and avoid matching visual motifs or shared glow.
+- **P41–51:** Rest, route continuation, reflection, angle change and reassessment occupy many beats. **Impact:** the ending risks feeling like procedural notes. **Fix:** preserve the tremor as the personal reason Akira stops arguing, and keep the reflection brief and ordinary; do not turn it into a signal or message.
+
+**Three strengths to preserve**
+- **P09–13:** Seraphine stops the test and directly rejects an unsupported link.
+- **P23–30:** Akira's impatience meets a reasoned refusal; the two readings remain separate.
+- **P37–48:** The custody extract and soul-response notes remain physically separate, and the reflection is not treated as a signal.
+
+### Shared continuity / production check
+- CH159 and CH160 each contain 51 sequential narrative panels (102 total); both meet the 45–70 requirement.
+- Both English-master scripts remain unchanged. Added 51 × 16 = 816 fields per chapter (1,632 total) and one 51-row script-derived visibility matrix per chapter.
+- Akira remains medically restricted: left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. Keep the injured arm supported; no training, combat, deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation, healing or clearance.
+- CH159's breakfast scene is a remembered scene with one absent sensory detail. It is not an objective flashback, recovered audio, external message or proof of memory alteration. Cause remains unverified.
+- The custody extract supports only its dated entry; it does not establish Amaya's current condition, location, route or captor.
+- CH160's measuring thread is an examination aid; its origin and complete mechanism are not defined. The readings remain unstable/partial and source-unknown. No awakening, lost power, new ability or repeatable technique is established.
+- The CH159 memory gap and CH160 soul-response discontinuity remain separate observations. No causal relationship to each other, Amaya, the Eternal Soul Stone, the lunar relic or NULL GENESIS is established.
+- No Veil clue, statue event, special-character identity clue, realm crossing or new location is introduced.
+- Amaya's last active captivity chapter in this batch is CH158. Track the next meaningful independent Amaya decision within the CH164–166 window; do not reveal her location or connect her to Akira's anomalies without evidence.
+- Existing CH151_160_CHARACTER_VOICE_CARDS.md remains sufficient; no new speaking character or voice card is required.
+- **Per-chapter verdict:** CH159 — REVISI RINGAN; CH160 — REVISI RINGAN. No narrative or dialogue revisions were made in this production pass.
