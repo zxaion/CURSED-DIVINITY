@@ -2428,3 +2428,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Build matching 16-field visual execution locks for CH231–240 only after the source scripts pass the next editorial/continuity check.
 - [ ] Continue CH241–250 under Arc C — Names Under Pressure; use the CH240 historical trace as a lead, not as proof of present-day responsibility.
 - [ ] Preserve the 50–70 operating range with varied counts; no fixed chapter quota and no padding.
+
+
+## Saga IV — CH241–250 scene scripting completion (2027-01-02)
+- [x] Write CH241–250 as scene-level English-master scripts with varied panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 55 and 57 (543 total; all sequential, at least 50, and varied).
+- [x] Advance Amaya's independent thread in CH241 with a location-opaque decision, preserving the concealed original and revealing no captor, route, destination or recipient.
+- [x] Keep the CH240 sealed-record permission intact; no second inspection, copying or removal.
+- [x] Define the Name-Eater's observed trigger, anchor, effect, range, finite tag cost and counterplay without granting permanent identity erasure.
+- [x] Carry forward Akira's deliberate CH250 NULL SIGHT use as a breach of medical restriction with sensory overload, doubled afterimages and worsened right-hand tremor.
+- [ ] Run scene-level continuity and character-voice pass across CH241–250, especially the echo broker's provenance, Tarin's family, the Name-Eater's finite tag rule and Akira's CH250 cost.
+- [ ] Continue CH251–260 under Arc C; CH251 may use NULL TRACE only as a brief interruption of the one narrow relation identified in CH250, with its established cost and no permanent disabling of the Name-Eater.
+- [ ] Preserve varied 50–70 panel counts; no padding and no fixed quota.
