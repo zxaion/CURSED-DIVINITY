@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,21 @@ The Human representative will not accept a protocol without civilian access.
 
 ### Panel 50
 The assembly recesses; the six doors close separately, and the Accord's fracture becomes public.
+
+### Panel 51
+The chair leaves the emergency motion on the table without calling a vote.
+
+### Panel 52
+The Human delegate requests a written schedule for the next assembly.
+
+### Panel 53
+The Cursed representative asks that community observers be allowed to attend.
+
+### Panel 54
+The Divine delegation takes its proposed central registry back unopened.
+
+### Panel 55
+The clerk records the recess as a failure to agree, not a rejection of every form of cooperation.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
