@@ -2300,3 +2300,13 @@
 - Reconciled Aoi Akane and Shiori Amane to approved Batch 09 character sheets; updated all ten visual locks, matrix and environment lock.
 - Synchronized story audit, character state ledger, continuity log, current state, next tasks and chapter status index.
 - Story batch remains REVISI BESAR pending full scene-level script expansion and final reader-facing audit. Artwork, lettering, rendered QC, archival and publication remain separate pending gates.
+
+
+## 2027-01-02 — Saga V CH301–310 scene scripting
+- Added ten English-master scene-level scripts for CH301–310 with varied sequential narrative panel counts: 56, 53, 59, 51, 57, 54, 52, 58, 55 and 60 (555 total; all within the creator's 50–70 rule).
+- CH301 records the returned Cinder case under restricted custody; missing archive components remain distinct gaps. CH302 finds a responding Human Realm route marker without opening a threshold or establishing a crossing.
+- CH303 independently compares permitted copies: three entries match; one altered page and a missing custody signature remain unresolved. CH304 confirms a local seal renewal without a required witness chain, with operator and cause unknown.
+- CH305 introduces a public collective accusation against Abyss inhabitants as unverified political messaging and advances Amaya's independent, location-opaque thread eight chapters after CH297.
+- CH306–308 protect an unnamed municipal worker's private first-hand account; their identity, original carbon copy and testimony are not published. A public-safe summary receives only limited review.
+- CH309–310 separate procedural resemblance, local oversight failure and observed Black Seraphim retrieval; no unified conspiracy, shared operator or faction-wide blame is established. A temporary alternate corridor protects utility workers while the annex remains sealed.
+- Updated Saga V roadmap implementation note, Character State Ledger, Continuity Log, Current State and Next Tasks. No artwork, visual-lock approval, lettering, final visual QC, archival or publication approval added.
