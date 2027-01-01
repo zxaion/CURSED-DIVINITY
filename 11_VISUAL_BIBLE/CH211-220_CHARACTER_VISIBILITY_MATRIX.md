@@ -71,7 +71,7 @@
 | CH212 P19 | Object / action insert; character visibility not explicit | Filter rigged above channel | Abyss ridge / shelter |
 | CH212 P20 | Aoi | Aoi collects first run | Abyss ridge / shelter |
 | CH212 P21 | Shiori | Shiori marks water untreated. | Abyss ridge / shelter |
-| CH212 P22 | Object / action insert; character visibility not explicit | Low vibration crosses wall | Abyss ridge / shelter |
+| CH212 P22 | Akira, Kael, Shiori, Aoi | Bowl surface trembles as the four-person group turns toward the shelter wall | Abyss ridge / narrow shelter |
 | CH212 P23 | Object / action insert; character visibility not explicit | dust falls from ceiling seam | Abyss ridge / shelter |
 | CH212 P24 | Object / action insert; character visibility not explicit | entrance marker stays fixed. | Abyss ridge / shelter |
 | CH212 P25 | Kael | Kael braces loose stone with wood wedge | Abyss ridge / shelter |
