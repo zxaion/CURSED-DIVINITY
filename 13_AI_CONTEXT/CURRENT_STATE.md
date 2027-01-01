@@ -2530,3 +2530,12 @@ Last updated: 2027-01-01
 - CH186 Amaya rejects unsupported interval, preserves original and leaves final stroke blank; location opacity remains intact.
 - No artwork, lettering, rendered-panel QC, binary archival, chapter completion or publication/release approval implied.
 - **Next pair:** CH187–188. Preserve CH187's two faint metallic ticks from Akira's sheathed katana as an unexplained observation only; no bond, recognition, awakening or activation. Recheck CH188 source and carry-forward.
+
+## Latest production checkpoint — CH187–188 (2027-01-02)
+- CH187 — A Blade Kept Quiet: 46 panels; REVISI RINGAN; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- CH188 — The Weak Trace: 46 panels; REVISI RINGAN; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English master scripts unchanged; exact source SHAs embedded. Added shared sanctuary / prop continuity lock.
+- CH187: two faint metallic ticks from Akira's own sheathed katana occur once; no repeat or gauge response. Recovered lunar weapon stays sealed; no bond / recognition / activation.
+- CH188: gauge detects a faint trace Akira cannot visually locate; opaque cap returns gauge to baseline. No diagnosis, TSUKUYOMI connection or new power rule.
+- No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
+- **Next pair:** CH189–190. Preserve the sanctuary attack as an interrupted defensive encounter; attacker identities / faction / route remain unknown. Akira stays seated; Reina's ankle strain persists; the disc stays covered and secured.
