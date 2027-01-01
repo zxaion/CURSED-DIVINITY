@@ -442,3 +442,9 @@
 - CH189 (45 panels) and CH190 (46 panels) audited; both receive REVISI RINGAN.
 - English master scripts remain unchanged. Assistant-authored 16-field visual locks and script-derived visibility matrices are synchronized to source blob SHAs.
 - Shared sanctuary / prop continuity lock added. This records production constraints only and does not approve artwork, lettering, final visual QC, archival, chapter completion or publication.
+
+## CH191–192 — production-spec synchronization (2027-01-02)
+- CH191 (45 panels) and CH192 (46 panels) audited; both receive REVISI RINGAN.
+- English master scripts remain unchanged. Assistant-authored 16-field visual locks and script-derived visibility matrices are synchronized to exact source blob SHAs.
+- Shared sanctuary / prop continuity lock added. The case remains sealed and unmoved; the latch / katana sounds remain separate and unresolved.
+- Approval is limited to audit and visual-spec synchronization. Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
