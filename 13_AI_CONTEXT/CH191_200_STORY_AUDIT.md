@@ -153,3 +153,58 @@
 - CH194 does not move or open the case, test the latch, alter the seal, connect the katana tick to the click, or activate any power.
 - CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event or special-character clue.
 - Existing English master scripts remain unchanged. The visual locks and matrices are production documents, not narrative revisions or artwork approval.
+
+## CH195 — The Empty Cradle — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The chapter has a clear practical objective and a test that genuinely changes the team's readiness, but the weighted-load sequence needs sharper staging and a safer reading of Reina's ankle.
+
+1. **Akira / team want:** The team wants to finish a stable empty cradle and confirm the route before approaching the sealed case, while Akira contributes from his chair (P09–21, P32–46).
+2. **Obstacle:** One support block rocks, the rear rail crowds the wall, and a side block slips under the sandbag test; Reina's ankle remains strained (P09–13, P16–18, P24–30).
+3. **Choice and cost:** The team corrects the supports with two wedges and repeats the weighted test; Reina catches the rolling sandbag despite her ankle strain, then is not assigned a lifting role beyond guiding (P27–31, P35–44).
+4. **Change:** The cradle moves from an unstable assembly to a level-tested empty platform, while the case remains untouched and nobody approaches it (P09–13, P24–31, P45–46).
+5. **Memorable moment:** Reina's “It passed. I didn't.” punctures the test with a dry admission that her ankle is still the weak point (P04–08).
+6. **Next-chapter pull:** The empty cradle has passed its final level check, so the team can attempt the first controlled lift under assigned positions and a seal watch (P37–46; CH196 P01–16).
+
+**Three largest issues**
+- **P24–31:** The weighted test, side-block slip, Reina catching the sandbag, reset and second wedge form a dense mechanical chain. **Impact:** readers may lose which support failed and what changed. **Fix:** show one wide cradle layout before the test; isolate the slipping side block and catch in a clean action insert; make the second wedge visibly distinct from the first.
+- **P27–28:** Reina catches the sandbag while her ankle strain persists. **Impact:** the image could imply she suddenly has full mobility or is taking an unsafe load. **Fix:** keep her feet planted and show an upper-body catch only; no lunge, run, twist or impact on the injured ankle.
+- **P37–44:** The four corner assignments, seal observer, route caller and monitor role arrive in consecutive panels. **Impact:** the setup can read like a roster rather than a scene. **Fix:** stage the assignments in one overhead composition with four corner markers, then use one reaction / task insert per distinct role.
+
+**Three strengths to preserve**
+- **P04–08:** Reina's dry line is memorable and exposes the gap between the board passing and her ankle not passing.
+- **P09–18:** The cradle's defects are physical and legible; Akira's observation from his chair lets him contribute without violating his restrictions.
+- **P24–31, P45–46:** The failed weighted test matters; the second test earns the final pass, and the case is still not approached.
+
+**Continuity / drawability:** CH194's empty-cradle condition is respected; no one approaches or moves the case. Keep the case in its original court position, outer seal closed, inner latch fractionally raised. The four corner assignments are Kael front-left, Shiori front-right, Miko rear-left and Reina rear-right; Aoi watches the seal; Akira calls the route from the map; Seraphine monitors the team. Akira remains seated and medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. Amaya does not appear; her next independent beat is not advanced here.
+
+## CH196 — The First Lift — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The first lift has a readable stop condition and a strong interruption, but the movement geography and the transition into CH197 need one explicit continuity bridge.
+
+1. **Akira / team want:** The team wants to transfer the sealed case onto the tested cradle and begin the local move while keeping the seal under observation (P01–16, P22–30).
+2. **Obstacle:** The inner latch remains fractionally raised, the case must stay level, the board bridge must hold, and Reina's ankle begins to tighten during the move (P02–08, P18–19, P27–34).
+3. **Choice and cost:** The team starts the lift, pauses when Reina signals pain, redistributes the rear support, and stops again at a single unexplained internal rattle; progress is limited to the first floor seam (P11–21, P32–44).
+4. **Change:** The case moves from its original floor support onto the tested cradle and advances only a few inches; it remains sealed, level and under watch (P11–16, P20–25, P29–30, P38–47).
+5. **Memorable moment:** The single internal rattle makes everyone stop at once, and it does not repeat (P40–44).
+6. **Next-chapter pull:** The case is now on the cradle but the relocation is not visibly complete; CH197 must establish how it reaches the inner alcove without implying an unshown jump or changing the seal state (P38–47; CH197 P01–05).
+
+**Three largest issues**
+- **P11–21:** The lift, rail insertion, seal watch, settling and level check are a multi-person operation that may be hard to read in close crops. **Impact:** the reader may not understand which side rises and where the rail goes. **Fix:** establish all four corner positions in one wide panel; use a low side view for the fractional lift and a separate insert for the rail entering beneath the support.
+- **P29–30 / P38–39:** The cradle advances a few inches, but its wheels do not move and the rails slide on the floor. **Impact:** the mechanism may look physically contradictory if the rails are not visibly the floor-contacting runners. **Fix:** show the cradle as a non-wheeled sled with two long floor-contact rails; no wheels, rollers or hidden dolly.
+- **P38–47 → CH197 P01:** CH196 ends with the case only past the first floor seam and “the move complete for now,” while CH197 opens with it already inside the alcove. **Impact:** the destination appears reached off-panel without a transition. **Fix:** repair the CH197 opening with a concise, drawable transfer bridge or explicitly stage the omitted movement before its first watch beat; preserve the same case orientation and seal. Do not silently add that movement to CH196.
+
+**Three strengths to preserve**
+- **P05–08, P32–35:** Reina states a stop condition and the team obeys immediately; her injury affects the operation rather than disappearing.
+- **P13–25:** Aoi's seal watch, level check and gauge baseline make the transfer feel controlled without explaining away the case.
+- **P40–44:** The one-time internal rattle is an effective interruption; it remains unexplained and does not repeat.
+
+**Continuity / drawability:** The case is lifted only after CH195's empty cradle passes its final test. It settles onto the cradle, then moves only a few inches past the first floor seam. Outer seal remains unchanged; inner latch remains fractionally raised; gauge remains baseline. The internal rattle occurs once and does not repeat. Akira remains seated, hands away from the case, medically restricted; Reina's ankle strain persists; Kael's gauntlet remains drained. No case opening, weapon exposure, power activation, realm crossing or new mechanism is established.
+
+## CH195–196 shared canon / production review
+
+- No direct canon conflict found in the written outcomes. Both English-master scripts remain unchanged.
+- CH195's test condition is satisfied before CH196 approaches or lifts the case.
+- CH196's final location is not yet the alcove; CH197's opening therefore requires a continuity bridge in the next batch.
+- CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal, realm crossing or special-character identity clue.
+- The Amaya independent thread remains separate and location-opaque; no new Amaya action is inserted in these chapters.
+- Visual locks and matrices are production specifications only, not artwork approval.
