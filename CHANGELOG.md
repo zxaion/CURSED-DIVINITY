@@ -2291,3 +2291,12 @@
 - Updated CH201–210 audit, production approvals, character state ledger, continuity log, current state, chapter status index and next tasks.
 - Preserved unidentified watchers, pale-stone boundary, limited work-area / sheltered-path permission, Akira's medical restriction and the sealed lunar case in sanctuary court.
 - No artwork, lettering, final visual QC, archival, chapter completion or publication approval.
+
+
+## 2027-01-02 — CH211–220 production pass
+- Added ten 16-field visual execution lock documents for CH211–220 (450 panels / 7,200 fields).
+- Added 450-row character visibility matrix, shared environment / prop continuity lock and character voice / performance cards.
+- Corrected CH217 P38–40 threshold staging, CH219 P41–45 repeated approach beats and CH220 P41 unsupported generational-age wording.
+- Reconciled Aoi Akane and Shiori Amane to approved Batch 09 character sheets; updated all ten visual locks, matrix and environment lock.
+- Synchronized story audit, character state ledger, continuity log, current state, next tasks and chapter status index.
+- Story batch remains REVISI BESAR pending full scene-level script expansion and final reader-facing audit. Artwork, lettering, rendered QC, archival and publication remain separate pending gates.
