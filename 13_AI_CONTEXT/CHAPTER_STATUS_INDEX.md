@@ -1,11 +1,11 @@
 # CHAPTER STATUS INDEX — MAIN SERIES
 
-**Last checked:** 2027-01-01 — Chapters 074–082 written canon and visual-lock closeout synchronized  
+**Last checked:** 2027-01-01 — Chapters 083–091 closeout synchronized; Chapter 081 Amaya intercut added  
 **Scope:** Main-series numbered chapters 001–700.  
 **Important:** This is a repository-presence and evidence index, not an approval register.
 
 ## Repository coverage snapshot
-- **Chapter script files present in `09_EPISODES/`:** Chapters 001–084.
+- **Chapter script files present in `09_EPISODES/`:** Chapters 001–091.
 - **Chapter script files not currently present in that directory:** Chapters 085–700.
 - **Archive:** `09_EPISODES/ARCHIVE/` contains superseded/archived production material; archived files do not replace the active chapter source unless explicitly designated.
 - **Main chapter length rule:** 45–70 narrative panels inclusive. Do not infer that every file has been re-counted in this index.
@@ -15,7 +15,7 @@
 | Chapter range | Saga allocation | Script-file presence | Production status |
 |---|---|---|---|
 | 001–060 | Saga I — The Broken Moon | Files 001–060 present | Per-chapter status must be checked in source, tracker, and approval log. |
-| 061–084 | Saga II — Arcane Academy | Files 061–084 present | Per-chapter status must be checked in source, tracker, and approval log. |
+| 061–091 | Saga II — Arcane Academy | Files 061–091 present | Chapters 083–091 assistant-authored CANON; artwork and release gates separate. |
 | 085–100 | Saga II — Arcane Academy | No active script file found in `09_EPISODES/` at index date | Not started / status unverified; do not infer. |
 | 101–200 | Saga III — The Lost Kingdom | No active script file found in `09_EPISODES/` at index date | Not started / status unverified; roadmap and architecture may exist separately. |
 | 201–300 | Saga IV — Abyssal Descent | No active script file found in `09_EPISODES/` at index date | Roadmap/architecture is separate from episode scripts. |
@@ -121,9 +121,9 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 ## Verified written and visual-specification closeout — Chapters 074–082 (2027-01-01)
 - **Active scripts:** Chapters 074–082 remain present in 09_EPISODES.
 - **Written status:** Assistant-authored CANON under delegated story-development authority; this is not artwork or publisher approval.
-- **Narrative panels:** Chapter 074 54; Chapters 075–082 50 each; 454 sequential panels total.
-- **Visual specifications:** Nine matching 16-field execution-lock files cover 454/454 panels (7,264 fields). Panel sequence, field grouping, source SHA, Field 6/13 and character-sheet paths were verified.
-- **Visibility:** The 454-row character matrix distinguishes visible recurring cast from unnamed roles and prop-only inserts. Academy locations remain text-locked because no approved environment sheet is verified.
+- **Narrative panels:** Chapters 074 and 081 54 each; Chapters 075–080 and 082 50 each; 458 sequential panels total.
+- **Visual specifications:** Nine matching 16-field execution-lock files cover 458/458 panels (7,328 fields). Panel sequence, field grouping, source SHA, Field 6/13 and character-sheet paths were verified.
+- **Visibility:** The 458-row character matrix distinguishes visible recurring cast from unnamed roles and prop-only inserts. Academy locations remain text-locked because no approved environment sheet is verified.
 - **Continuity:** Akira remains restricted and unclassified; the written tactical bracket does not grant physical clearance. Reina Ashford's first on-page appearance remains Chapter 040. Amaya's Chapter 074 partial-copy decision preserves the original and does not identify the recipient or destination. Kanda's intermediary/final recipient remain unknown; Nao Fujita remains unaccounted for.
 - **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
 
