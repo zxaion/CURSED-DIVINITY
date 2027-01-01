@@ -19,7 +19,7 @@
 
 **5. Composition / blocking / background:** Stage only Shiori where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Shiori examines the stone token on a cloth outside the court. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -33,7 +33,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori examines the stone token on a cloth outside the court. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori examines the stone token on a cloth outside the court. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -53,7 +53,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: A shallow groove crosses its center. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -67,7 +67,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: A shallow groove crosses its center. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: A shallow groove crosses its center. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -87,7 +87,7 @@
 
 **5. Composition / blocking / background:** Stage only Miko where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Miko recognizes the groove as the spacing pattern reversed. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -101,7 +101,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Miko recognizes the groove as the spacing pattern reversed. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Miko recognizes the groove as the spacing pattern reversed. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -121,7 +121,7 @@
 
 **5. Composition / blocking / background:** Stage only Aoi where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Aoi records the comparison. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -135,7 +135,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records the comparison. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records the comparison. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -155,7 +155,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Seraphine says it may be a key, marker or measuring piece. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -169,7 +169,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine says it may be a key, marker or measuring piece. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine says it may be a key, marker or measuring piece. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -189,7 +189,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Kael asks what they can safely test. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -203,7 +203,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Kael asks what they can safely test. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Kael asks what they can safely test. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -223,7 +223,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: SHIORI: "Only the measurement." Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -237,7 +237,7 @@
 
 **12. Exact dialogue / narration / SFX:** SHIORI: "Only the measurement." If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: SHIORI: "Only the measurement." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: SHIORI: "Only the measurement." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -257,7 +257,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: She aligns the token with the western rim. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -271,7 +271,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: She aligns the token with the western rim. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: She aligns the token with the western rim. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -291,7 +291,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The groove fits the first notch, not the damaged second. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -305,7 +305,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The groove fits the first notch, not the damaged second. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The groove fits the first notch, not the damaged second. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -325,7 +325,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The basin brightens when the token reaches the first notch. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -339,7 +339,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The basin brightens when the token reaches the first notch. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The basin brightens when the token reaches the first notch. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -359,7 +359,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira steps back from the channel. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -373,7 +373,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira steps back from the channel. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira steps back from the channel. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -393,7 +393,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Family scenes appear across the basin surface. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -407,7 +407,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Family scenes appear across the basin surface. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Family scenes appear across the basin surface. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -427,7 +427,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The images move faster than before. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -441,7 +441,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The images move faster than before. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The images move faster than before. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -461,7 +461,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira recognizes the kitchen, stairwell and hallway. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -475,7 +475,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira recognizes the kitchen, stairwell and hallway. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira recognizes the kitchen, stairwell and hallway. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -495,7 +495,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Each image lasts only a moment. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -509,7 +509,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Each image lasts only a moment. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Each image lasts only a moment. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -529,7 +529,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: He tries to follow them with his eyes. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -543,7 +543,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He tries to follow them with his eyes. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He tries to follow them with his eyes. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -563,7 +563,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: His breathing becomes uneven. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -577,7 +577,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: His breathing becomes uneven. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: His breathing becomes uneven. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -597,7 +597,7 @@
 
 **5. Composition / blocking / background:** Stage only Reina where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Reina moves between Akira and the basin. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -611,7 +611,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Reina moves between Akira and the basin. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Reina moves between Akira and the basin. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -631,7 +631,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: REINA: "Stop chasing it." Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -645,7 +645,7 @@
 
 **12. Exact dialogue / narration / SFX:** REINA: "Stop chasing it." If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: REINA: "Stop chasing it." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: REINA: "Stop chasing it." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -665,7 +665,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: AKIRA: "I can't tell which one's next." Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -679,7 +679,7 @@
 
 **12. Exact dialogue / narration / SFX:** AKIRA: "I can't tell which one's next." If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: AKIRA: "I can't tell which one's next." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: AKIRA: "I can't tell which one's next." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -699,7 +699,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Seraphine asks Shiori to remove the token. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -713,7 +713,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine asks Shiori to remove the token. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine asks Shiori to remove the token. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -733,7 +733,7 @@
 
 **5. Composition / blocking / background:** Stage only Shiori where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Shiori lifts it straight up; the basin goes dark. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -747,7 +747,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori lifts it straight up; the basin goes dark. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori lifts it straight up; the basin goes dark. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -767,7 +767,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira blinks and looks toward the arch. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -781,7 +781,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira blinks and looks toward the arch. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira blinks and looks toward the arch. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -801,7 +801,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: He remembers the images, but their order is confused. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -815,7 +815,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He remembers the images, but their order is confused. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He remembers the images, but their order is confused. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -835,7 +835,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: He can still recall the events independently. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -849,7 +849,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He can still recall the events independently. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He can still recall the events independently. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -869,7 +869,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Seraphine calls it short-lived sequencing strain, not memory loss. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -883,7 +883,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine calls it short-lived sequencing strain, not memory loss. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine calls it short-lived sequencing strain, not memory loss. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -903,7 +903,7 @@
 
 **5. Composition / blocking / background:** Stage only Aoi where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Aoi records the observed effect without diagnosing a cause. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -917,7 +917,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records the observed effect without diagnosing a cause. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records the observed effect without diagnosing a cause. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -937,7 +937,7 @@
 
 **5. Composition / blocking / background:** Stage only Miko where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Miko asks whether the token should be sealed away. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -951,7 +951,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Miko asks whether the token should be sealed away. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Miko asks whether the token should be sealed away. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -971,7 +971,7 @@
 
 **5. Composition / blocking / background:** Stage only Shiori where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Shiori wraps it in the cloth. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -985,7 +985,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori wraps it in the cloth. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Shiori wraps it in the cloth. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Shiori: New character/Shiori Amane.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1005,7 +1005,7 @@
 
 **5. Composition / blocking / background:** Stage only Kael where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Kael checks the court channels. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1019,7 +1019,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Kael checks the court channels. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Kael checks the court channels. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1039,7 +1039,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Nothing remains active. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1053,7 +1053,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Nothing remains active. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Nothing remains active. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1073,7 +1073,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira recounts the sequence and mixes the stairwell with the kitchen. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1087,7 +1087,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira recounts the sequence and mixes the stairwell with the kitchen. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira recounts the sequence and mixes the stairwell with the kitchen. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1107,7 +1107,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: He stops before forcing the order. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1121,7 +1121,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He stops before forcing the order. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He stops before forcing the order. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1141,7 +1141,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: AKIRA: "Write down what I said. Don't fill the gaps." Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1155,7 +1155,7 @@
 
 **12. Exact dialogue / narration / SFX:** AKIRA: "Write down what I said. Don't fill the gaps." If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: AKIRA: "Write down what I said. Don't fill the gaps." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: AKIRA: "Write down what I said. Don't fill the gaps." Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1175,7 +1175,7 @@
 
 **5. Composition / blocking / background:** Stage only Aoi where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Aoi records his account verbatim. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1189,7 +1189,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records his account verbatim. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Aoi records his account verbatim. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Aoi: New character/Akane aoi.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1209,7 +1209,7 @@
 
 **5. Composition / blocking / background:** Stage only Reina where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Reina gives him the water flask. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1223,7 +1223,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Reina gives him the water flask. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Reina gives him the water flask. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1243,7 +1243,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: He drinks and sits on the outer step. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1257,7 +1257,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He drinks and sits on the outer step. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: He drinks and sits on the outer step. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1277,7 +1277,7 @@
 
 **5. Composition / blocking / background:** Stage only Seraphine where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-3: court geometry or spatial relation is necessary. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: Seraphine recommends no more basin tests today. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1291,7 +1291,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine recommends no more basin tests today. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-3. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Seraphine recommends no more basin tests today. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1311,7 +1311,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira agrees without argument. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1325,7 +1325,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira agrees without argument. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira agrees without argument. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1345,7 +1345,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The team marks the effect as temporary sequence confusion. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1359,7 +1359,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The team marks the effect as temporary sequence confusion. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The team marks the effect as temporary sequence confusion. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1379,7 +1379,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: No memory is confirmed lost or restored. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1393,7 +1393,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: No memory is confirmed lost or restored. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: No memory is confirmed lost or restored. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1413,7 +1413,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The token is secured apart from the lunar plate and survey copies. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1427,7 +1427,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The token is secured apart from the lunar plate and survey copies. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The token is secured apart from the lunar plate and survey copies. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1447,7 +1447,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The cost is strain and uncertainty, not a new power. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1461,7 +1461,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The cost is strain and uncertainty, not a new power. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The cost is strain and uncertainty, not a new power. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1481,7 +1481,7 @@
 
 **5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1: close prop/reaction carries the beat. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **7. Pose / action / hands / contact / weight:** Capture only: The wrapped token is placed in a separate padded sleeve, away from the recovered blade. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1495,7 +1495,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The wrapped token is placed in a separate padded sleeve, away from the recovered blade. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE. Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-1. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: The wrapped token is placed in a separate padded sleeve, away from the recovered blade. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
@@ -1515,7 +1515,7 @@
 
 **5. Composition / blocking / background:** Stage only Akira where their actions are explicit; keep hand, prop and gaze relationship legible. Background level BG-2: limited landmarks maintain blocking. Continuity anchors: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Keep focal action readable; no decorative clutter.
 
-**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Use the exact approved sheet for face, hair, eyes, proportions and outfit. No alternate design, invented accessory or unlisted visible character. Akira's current approved daily outfit remains authoritative.
+**6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **7. Pose / action / hands / contact / weight:** Capture only: Akira asks Aoi to keep the sequence notes beside, not inside, his personal notebook. Show anatomically clear hands and actual contact points. No added movement, touch or reaction. Akira remains medically restricted; do not stage strenuous movement or deliberate power output.
 
@@ -1529,7 +1529,7 @@
 
 **12. Exact dialogue / narration / SFX:** NONE — no exact dialogue in this panel. If none, NONE. Keep lettering separate from generated art; no balloons, captions, readable writing, logos or embedded SFX.
 
-**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira asks Aoi to keep the sequence notes beside, not inside, his personal notebook. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png Expressive manga acting, strong indigo-brown lineart, two-step cel shadows, dry-brush edges, gouache-like environment, cool blue-violet shadows and warm bounce light. Background level BG-2. No embedded text, speech balloons, captions, SFX, logo or watermark.
+**13. Self-contained image-generation prompt:** Original full-color hand-painted anime comic, Japanese manga visual language, vertical Webtoon panel, 9:16. Depict exactly one instant: Akira asks Aoi to keep the sequence notes beside, not inside, his personal notebook. Location and continuity: Lunar Sanctuary, Human Realm, morning; outer step and western rim remain fixed. Token handling occurs on a cloth outside the court; basin remains across the court. Anchor: Keep token, cloth, western rim, first notch, damaged second notch, basin, outer step and wrapped blade case distinct. Visible approved character refs: Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
 **14. Negative prompt / prohibitions:** No extra character, action, prop, symbol, mechanism, diagnosis, power, memory restoration/loss, external message, portal, realm crossing, Veil clue, special-character clue, Amaya appearance/location clue, aura, transformation, readable lettering, watermark or speech balloon. No healing, medical clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 
