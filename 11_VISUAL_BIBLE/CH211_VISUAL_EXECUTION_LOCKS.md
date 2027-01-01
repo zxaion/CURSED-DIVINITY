@@ -1,6 +1,6 @@
 # CHAPTER 211 — The Broken Compass — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_211_the_broken_compass.md` (blob `4fc1545e317cb845ca655acb06d28e08a296ea47`)  
+**Source:** `09_EPISODES/chapter_211_the_broken_compass.md` (blob `3e9ed992bd9b5bf470a213dc11c547a36a774623`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
