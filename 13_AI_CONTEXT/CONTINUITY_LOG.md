@@ -2620,3 +2620,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The one CH218 lower-shelf repair service remains unpaid and unchanged. Amaya remains location-opaque; relay cadence is not a personal locator.
 - Updated 15 rows in the 450-row visibility matrix and synced affected lock fields; CH217–220 locks retain 45 panels / 720 fields and current source hashes.
 - Stage 2 batch verdict: REVISI RINGAN. No approved chapter/dialogue, production approval entry, power rule, Veil restriction or canon foundation changed.
+
+
+## CH221–230 continuity additions — 2027-01-02
+- CH221 entry is supervised and limited; the party remains subject to local boundary customs. The public shelter and cistern are distinct from the inner settlement records.
+- CH222 name strips require a spoken name and a present witness mark; copied strips preserve claims but do not prove current presence or detect supernatural identity.
+- CH223 the unnamed local resident refuses to be treated as a guide; Shiori removes an unverified route note. No resident identity or route is acquired.
+- CH224 Miko and Reina Ashford remain in the Human Realm with the sealed case; Amaya's intercut remains location-opaque and independent.
+- CH225 repair-yard markers and the outer relay cadence remain distinct. No marker activation, power effect, or origin identification occurs.
+- CH226 a one-day resident-only side-lane trial reduces the immediate well dispute; the outer route remains under review and is not open to the party.
+- CH227 the blank ledger line remains disputed; the unnamed worker's status and location remain unknown.
+- CH228 Aoi protects the witness's choice not to have testimony copied; a temporary water-share hold is agreed without identifying the worker.
+- CH229 Reina Kurose debuts separately from Reina Ashford. The old broker service slip is voluntary and exploitable through wording; no mind control, faction link, or Astaroth connection is established.
+- CH230 the party signs a separate, limited consultation agreement with a pre-consultation exit clause. It does not settle or assume the broker's earlier debt.
+- No changes to Akira's medical restriction, Kael's drained gauntlet, the frame's flexed brace, the CH218 service debt, Amaya's protected information, Veil restrictions, or power progression.
