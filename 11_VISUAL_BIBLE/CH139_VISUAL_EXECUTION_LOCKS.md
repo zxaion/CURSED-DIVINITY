@@ -2,7 +2,7 @@
 
 **Status:** CANON script-aligned production specification; artwork and publication remain separate gates.
 **Source script:** `09_EPISODES/chapter_139_a_memory_of_the_moon.md`
-**Source blob SHA:** `64041354d24e7bd30cd77db9c94ba5b2d779788d`
+**Source blob SHA:** `536cb9f111174417ab4ae42f9a2c3a3a4e918c1e`
 **Narrative panels:** 46
 **Format/style:** Vertical Webtoon, variable panel heights and scroll rhythm; Japanese manga visual language; full-color polished hand-painted anime illustration, confident indigo-brown lineart, expressive individual faces, two-step cel shading, painterly anime-film backgrounds and paper grain. No rendered text, balloons, captions, logos, UI words, signage or SFX.
 
