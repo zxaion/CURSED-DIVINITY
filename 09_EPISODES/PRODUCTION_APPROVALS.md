@@ -411,3 +411,13 @@
 - **Continuity:** CH181 afterimage is residual symptom, not a second TSUKUYOMI manifestation. CH182's board / matte tile / blocked sightline interrupt the reflected line in this observed scene only; no universal counter. Akira remains medically restricted; katana sheathed; recovered weapon sealed; guardian remains in western alcove. CH182 fleck inert and origin-unknown.
 - **Amaya:** CH186 remains the next location-opaque decision; interval from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve the scripted action and location opacity.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 183–184 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH183 and CH184 each have 46 narrative panels (92 total).
+- **Audit verdict:** CH183 — REVISI RINGAN; CH184 — REVISI RINGAN. Six-question audits, three principal issues and three strengths are recorded in `13_AI_CONTEXT/CH181_190_STORY_AUDIT.md`.
+- **Visual specification:** Added CH183 / CH184 16-field visual execution locks, each 46 × 16 = 736 fields with exact source script blob SHAs; added individual 46-row character visibility matrices and shared case / residue environment continuity lock.
+- **Continuity:** Case shifted less than a handspan; strap angle changed; seal closed but not certified untouched; latch untouched. Dark coating crescent, CH182 fleck, CH179 disc fragments and prepared reflective film remain distinct. CH184 ordinary notes / taps have no effect and do not recreate prepared three-note resonance.
+- **Akira:** medically restricted; right-hand tremor worsens in CH184; katana sheathed; recovered weapon sealed. No power activation, training, combat or medical clearance.
+- **Amaya:** CH186 remains next location-opaque independent action; 14-chapter interval from CH172 exceeds 6–8 target. Preserve CH186's scripted choice and do not invent location details.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
