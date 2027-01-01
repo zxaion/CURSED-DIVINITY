@@ -150,15 +150,15 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 089 | The Golden Awakening | Classic Radiance appears around Akira's wrist during one supervised observation; he cannot regulate intensity and the team ends the attempt. |
 | 090 | Unfamiliar Power | An involuntary flare nearly overwhelms Akira; attention shift and environmental cooling help it subside, but neither is proven as a universal counter. |
 | 091 | The Solar Strike | In one seated, non-contact medical observation, Akira produces a sub-second, approximately one-metre Radiant Edge that cuts a pre-scored ceramic strip; repeat use is not authorized. |
-| 092 | The Burning Limit | Overheating becomes a serious risk. |
-| 093 | The First Victory | Akira defeats the enemy with help from his team. |
-| 094 | The Aftermath | Akira must recover from the battle. |
-| 095 | The Sun's Secret | Seraphine discovers records concerning Solarius. |
-| 096 | A New Classification | The Eclipse Order cannot classify Akira's transformation. |
-| 097 | The Solar Test | Akira undergoes controlled ability testing. |
-| 098 | The Second Form | Early clues point toward Solar Armor. |
-| 099 | Beyond the First Awakening | Akira learns that SOLARIUS has multiple stages. |
-| 100 | The First Sun | Akira accepts that the first awakening is only the beginning. |
+| 092 | The Burning Limit | A further heat rise occurs without visible output; the medical team treats overheating as a serious risk and forbids another output attempt. |
+| 093 | The First Victory | Akira's team wins a seated, non-contact tactical simulation through shared route reading and coordination after his initial assumption is corrected. |
+| 094 | The Aftermath | The team win does not erase Akira's medical limits or the cost of his earlier rescue; Amaya privately records only what she can verify. |
+| 095 | The Sun's Secret | Seraphine finds damaged historical references to SOLARIUS and CLASSIC RADIANCE; the subject and source chain remain unknown. |
+| 096 | A New Classification | The academy leaves Akira unclassified; the historical SOLARIUS term is not assigned as his formal path or ability class. |
+| 097 | The Solar Test | A passive recognition check records one early warmth sensation and a small thermal trace change without visible output or Radiant Edge. |
+| 098 | The Second Form | A damaged second accession shows an outer contour and an incomplete SOLAR… label; Solar Armor remains a tentative reading, not a manifested form. |
+| 099 | Beyond the First Awakening | Separate incomplete accessions suggest more than one SOLARIUS configuration; exact stage count and sequence remain unknown. Amaya privately sets the objective to find the complete source. |
+| 100 | The First Sun | Akira accepts that SOLARIUS is not mastered and chooses to pursue safe control only after medical review. |
 
 **Milestone — SOLARIUS:** Target window Chapters 70–100; current planned first awakening Chapter 088. Classic Radiance awakens first. Solar Armor is not immediately mastered and must be earned later.
 
