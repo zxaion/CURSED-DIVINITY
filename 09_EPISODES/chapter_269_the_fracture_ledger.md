@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** D — The Cinder Testament  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 57
+**Narrative panel count:** 59
 
 ## Panel-by-panel production script
 
@@ -176,6 +176,12 @@ No one follows the missing line into the dark station hall.
 The evidence remains incomplete, but the counter-operation is no longer separate from the fracture record.
 
 ### Panel 57
+Aoi compares the torn center with the two custody references. Neither identifies the missing line.
+
+### Panel 58
+She writes "relation unknown" beneath the sequence, leaving the cause field blank.
+
+### Panel 59
 The party leaves the station with a sequence, not a verdict.
 
 ## End-state
