@@ -130,7 +130,7 @@ The active Chapter 008 file was re-fetched and checked after the staged revision
 ## Chapters 074–082 written-script and visual-lock update — 2027-01-01
 - The active header panel count for Chapter 074 is now 54 after the four-panel Amaya intercut; Chapters 075–082 remain 50 panels each.
 - Chapters 074–082 are assistant-authored CANON for written story under delegated authority. This does not alter the artwork tracker or establish publisher chapter completion.
-- Nine separate 16-field visual-lock files cover 454/454 panels (7,264 fields). The per-panel character visibility matrix contains 454 rows. Source SHAs, sequential IDs, exact field count and Field 6/13 character-sheet references were verified.
+- Nine separate 16-field visual-lock files cover 458/458 panels (7,328 fields). The per-panel character visibility matrix contains 454 rows. Source SHAs, sequential IDs, exact field count and Field 6/13 character-sheet references were verified.
 - No artwork approval, lettering completion, final visual QC, binary archival or chapter-level completion approval is added. The existing artwork evidence summary for Chapters 003–084 remains unchanged.
 - This update does not convert the entire 001–084 range into a fully re-audited production manifest; only Chapters 074–082 received the described panel/lock verification in this pass.
 
