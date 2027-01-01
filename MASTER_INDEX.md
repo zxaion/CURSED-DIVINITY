@@ -557,3 +557,18 @@
 - Preserved Chapter 002's current 54-panel publisher-approved version and Chapter 026's valid 55-panel structure. Chapter 003 remains DRAFT.
 - Japanese manga is the illustration/character-acting language; Webtoon applies only to vertical panel layout and scroll pacing.
 - Next visual rebuild pair: Chapters 030–031. Artwork, lettering, per-panel reference attachment, visual QC, publisher approval and asset archival remain separate gates.
+
+## Active written-script and visual-specification range — Chapters 083–091
+- [Chapter 083 — The Sealed Hall](09_EPISODES/chapter_083_the_sealed_hall.md)
+- [Chapter 084 — Protect Them](09_EPISODES/chapter_084_protect_them.md)
+- [Chapter 085 — The Price of Strength](09_EPISODES/chapter_085_the_price_of_strength.md)
+- [Chapter 086 — The Failing Light](09_EPISODES/chapter_086_the_failing_light.md)
+- [Chapter 087 — The First Origin](09_EPISODES/chapter_087_the_first_origin.md)
+- [Chapter 088 — SOLARIUS](09_EPISODES/chapter_088_solarius.md)
+- [Chapter 089 — The Golden Awakening](09_EPISODES/chapter_089_the_golden_awakening.md)
+- [Chapter 090 — Unfamiliar Power](09_EPISODES/chapter_090_unfamiliar_power.md)
+- [Chapter 091 — The Solar Strike](09_EPISODES/chapter_091_the_solar_strike.md)
+- [Character Visibility Matrix — Chapters 083–091](11_VISUAL_BIBLE/CH083-091_CHARACTER_VISIBILITY_MATRIX.md)
+- [Character Voice Cards — Chapters 083–091](13_AI_CONTEXT/CH083_091_CHARACTER_VOICE_CARDS.md)
+- [Visual Execution Locks — Chapters 083–091](11_VISUAL_BIBLE/CH083_VISUAL_EXECUTION_LOCKS.md)
+- [SOLARIUS first-awakening limits](05_POWER_SYSTEM/eidolon_system.md)
