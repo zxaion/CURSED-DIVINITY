@@ -2,7 +2,7 @@
 
 **Status:** CANON script-aligned production specification; artwork and publication remain separate gates.
 **Source script:** `09_EPISODES/chapter_137_the_cost_of_victory.md`
-**Source blob SHA:** `eba4628f5001b32c6356964d4dc080ceddc9eb37`
+**Source blob SHA:** `210b484b8726f439780e46a9401142507afe000e`
 **Narrative panels:** 46
 **Format/style:** Vertical Webtoon, 9:16; Japanese manga visual language; full-color hand-painted anime illustration, confident indigo-brown lineart, two-step cel shading, painterly gouache environment and paper grain. No text, balloons, captions, logos, UI words, or SFX embedded in generated art.
 
@@ -30,7 +30,7 @@
 
 **11. Motion / effects:** Only physical motion explicitly stated in the beat. No invented power effect, aura, beam, tendril, glow, particles or impact flare.
 
-**12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
+**12. Dialogue / narration / SFX:** MIO: "He's waiting for the easy exit." Lettering is added separately; render no text in image. Lettering is added separately; render no text in image.
 
 **13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. At the channel bend, Daichi's emergency supply pouch is found split open. Daichi: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_03/Daichi Shindou.png`. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
@@ -948,7 +948,7 @@
 
 **11. Motion / effects:** Only physical motion explicitly stated in the beat. No invented power effect, aura, beam, tendril, glow, particles or impact flare.
 
-**12. Dialogue / narration / SFX:** NONE — no explicit dialogue/narration/SFX in this panel. Lettering is added separately; render no text in image.
+**12. Dialogue / narration / SFX:** AMAYA writes: "COPY CANNOT CARRY THE CURVE." Add as separate lettering over the drawing; do not render text in the generated image. Lettering is added separately; render no text in image.
 
 **13. Image-generation prompt:** Original full-color hand-painted anime comic panel, Japanese manga visual language; vertical Webtoon scroll paneling, 9:16. She writes: COPY CANNOT CARRY THE CURVE. NONE — object/environment crop unless the panel text explicitly establishes a visible figure.. Precise anatomy and hand placement, expressive manga acting, indigo-brown lineart, two-step cel shadows, painterly gouache environment, paper grain, controlled cool shadows and warm bounce. Follow the approved character sheets. No embedded text or balloons.
 
