@@ -58,7 +58,7 @@
 
 **5. Composition / blocking / crop:** Isolate the stated document, prop or environment detail; do not add a face. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Crop is limited to his left hand and transport-board rail; keep his established outfit and injury continuity.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** NONE — object-only close crop of the folded strip and token backing. No character identity is required. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** A small folded strip is visible beneath the token's backing impression. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
@@ -416,9 +416,9 @@
 
 **4. POV / camera / shot / axis:** Objective camera unless a close detail is required; eye-level 35–50mm feel for people, macro close-up for paper/marks. Preserve table-to-doorway axis: table foreground/midground, doorway beyond; do not reverse screen direction without an explicit establishing transition.
 
-**5. Composition / blocking / crop:** Isolate the stated document, prop or environment detail; do not add a face. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
+**5. Composition / blocking / crop:** Tight crop on Akira's left hand gripping the transport-board rail; no face required. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** NONE — no character identity in crop.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Hand/rail crop only; preserve current outfit and medical continuity. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** His left hand grips the rail. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
@@ -432,7 +432,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue in this panel. Lettering added separately. Do not render words or balloons inside generated art.
 
-**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: His left hand grips the rail. Visible subject: Object / environment only. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
+**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: His left hand grips the rail. Visible subject: Akira's left hand and transport-board rail; tight crop, no face required. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
 
 **14. Negative prompt / prohibitions:** No photorealism, live-action CGI, identity/outfit drift, altered hair or eye color, extra/missing/fused fingers, duplicate props, invented text, readable marks, balloons, captions, logos, watermark, extra symbols, magical glow, location/captor reveal, new character, unsupported evidence or power effect.
 
@@ -704,9 +704,9 @@
 
 **4. POV / camera / shot / axis:** Objective camera unless a close detail is required; eye-level 35–50mm feel for people, macro close-up for paper/marks. Preserve table-to-doorway axis: table foreground/midground, doorway beyond; do not reverse screen direction without an explicit establishing transition.
 
-**5. Composition / blocking / crop:** Isolate the stated document, prop or environment detail; do not add a face. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
+**5. Composition / blocking / crop:** Aoi's hand and the response column occupy the frame; crop tightly to avoid invented readable writing. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** NONE — no character identity in crop.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** Aoi: `New character/Akane aoi.png`. Hand/document crop; no full-face requirement. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** She checks the response column. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
@@ -720,7 +720,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue in this panel. Lettering added separately. Do not render words or balloons inside generated art.
 
-**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: She checks the response column. Visible subject: Object / environment only. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
+**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: She checks the response column. Visible subject: Aoi's hand checking the response column; keep marks abstract and unreadable. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
 
 **14. Negative prompt / prohibitions:** No photorealism, live-action CGI, identity/outfit drift, altered hair or eye color, extra/missing/fused fingers, duplicate props, invented text, readable marks, balloons, captions, logos, watermark, extra symbols, magical glow, location/captor reveal, new character, unsupported evidence or power effect.
 
@@ -1604,9 +1604,9 @@
 
 **4. POV / camera / shot / axis:** Objective camera unless a close detail is required; eye-level 35–50mm feel for people, macro close-up for paper/marks. Preserve table-to-doorway axis: table foreground/midground, doorway beyond; do not reverse screen direction without an explicit establishing transition.
 
-**5. Composition / blocking / crop:** Frame Kael only where needed for the stated action; use hand/face/prop inserts when the beat is a detail. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
+**5. Composition / blocking / crop:** Exterior-facing view or empty doorway/field-station edge; Kael remains off-panel as the voice source. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** Kael: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png`. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** NONE — Kael is an off-panel voice; do not show him. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** Outside, Kael calls that the perimeter is clear. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
@@ -1620,7 +1620,7 @@
 
 **12. Dialogue / narration / SFX:** NONE — no explicit dialogue in this panel. Lettering added separately. Do not render words or balloons inside generated art.
 
-**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: Outside, Kael calls that the perimeter is clear. Visible subject: Kael. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
+**13. Self-contained image prompt:** Original full-color hand-painted Japanese manga-influenced Webtoon illustration, vertical 9:16, confident indigo-brown lineart, expressive natural anatomy, two-step cel shading, dry-brush edges, painterly environment and paper grain. Depict exactly: Outside, Kael calls that the perimeter is clear. Visible subject: empty exterior/doorway view; Kael remains off-panel. Match the approved character sheet paths in Field 6, preserve the field-station axis and exact props, capture one instant, reserve lettering-safe space. No text or lettering.
 
 **14. Negative prompt / prohibitions:** No photorealism, live-action CGI, identity/outfit drift, altered hair or eye color, extra/missing/fused fingers, duplicate props, invented text, readable marks, balloons, captions, logos, watermark, extra symbols, magical glow, location/captor reveal, new character, unsupported evidence or power effect.
 
