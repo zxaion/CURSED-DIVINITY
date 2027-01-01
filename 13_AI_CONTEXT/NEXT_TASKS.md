@@ -2481,3 +2481,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Run scene-level continuity and voice pass across CH271–280, especially Cinder Trace provenance, Black Seraphim unit scope, the missing witness, and Kael's personal admission.
 - [ ] Begin CH281–290 under Arc E — The Cost of Return; establish the narrowing Threshold Window and verify each traveler's anchor references, destination signature and return plan before any realm crossing.
 - [ ] Preserve Akira's post-NULL TRACE impairment and Kael's equipment damage; no instant recovery or unearned repair.
+
+
+## Saga IV — CH281–290 return arc completion (2027-01-02)
+- [x] Write CH281–290 as scene-level English-master scripts with varied panel counts: 51, 54, 58, 56, 53, 57, 57, 52, 58 and 54 (550 total; sequential and all at least 50).
+- [x] Preserve route requirements: verified Origin Anchor, verified destination signature, and stable Threshold Window; no realm crossing before all three are ready.
+- [x] Let the old CH218 residual anchor signature fail without recovering the physical stone from its custodian.
+- [x] Respect Tarin's witness terms and Reina Kurose's limited promise; old debt remains unsettled.
+- [x] Verify four individual traveler references; the unnamed visitor does not join without consent.
+- [x] Record CH289's second involuntary TSUKUYOMI reflected-continuity manifestation and lasting reflected-perception limitation in both the power system and operating-limits file.
+- [x] CH290 returns Akira, Shiori, Aoi and Kael to the Sanctuary Court; route closes behind them. Portable frame remains in the Abyss.
+- [ ] Run scene-level continuity and character-voice pass across CH281–290, especially anchor failure, Miko/Reina destination preparation, the visitor's autonomy and Akira's lasting TSUKUYOMI limitation.
+- [ ] Begin Saga V / CH301–310 with the party back in the Human Realm, carrying incomplete Cinder evidence and lasting consequences. Do not assume Akira has recovered or that the route can be reused.
+- [ ] Maintain varied 50–70 narrative panel counts; no padding.
