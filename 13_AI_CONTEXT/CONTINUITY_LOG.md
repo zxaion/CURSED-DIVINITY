@@ -2343,3 +2343,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira's separate sheathed katana gives two faint metallic ticks at CH170 P15 and P22. Seraphine's gauge detects no output. No bond, recognition, awakening, activation or cause.
 - Akira remains medically restricted; CH170 P34 is a brief right-hand tremor only, not a diagnosis or confirmed worsening. No weapon handling/drawing, power activation, training, combat or clearance.
 - Amaya remains off-panel in CH169–170. Her next meaningful independent decision/consequence remains due by CH172–174, location-opaque.
+
+
+## CH171–172 continuity checkpoint — 2027-01-02
+- CH171's two survey curves align at their ends; central gap remains. The interrupted line is a boundary, not a route. Gauge and Akira's perception are distinct; he corrects his channel choice through the instrument, not restored sensing.
+- CH171 stones, weighted cord, pebbles, survey curves, cabinet sketch, gauge, marked boundary and sealed case remain separate props. Court tremor shifts the case slightly; Kael catches it. Akira stops at the marked line and declines another test.
+- CH172 attackers remain masked and unnamed. Three black-feathered darts strike the arch; one remains for Shiori to photograph. Hooked cord, dark disc/casing and sealed lunar case are separate.
+- Guardian blocks the lit route but does not strike. Dark disc produces a brief pressure pulse; guardian channel dims. Reina's ankle remains strained; she stumbles but stays upright and Kael supports her for one step.
+- Case remains sealed and in team custody. Aoi recognizes the disc casing's black-feather mark from an earlier Black Seraphim token; the attackers' identities and information source remain unknown.
+- Amaya CH172 P47–50: original and duplicate are separate; false clean endpoint appears only on duplicate. She refuses to reproduce it, scrapes away her own tracing and keeps original untouched; accurate duplicate/tracing is lost. Scene remains location-opaque and unconnected to the sanctuary.
+- Akira remains medically restricted; no combat, training, blade handling, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
