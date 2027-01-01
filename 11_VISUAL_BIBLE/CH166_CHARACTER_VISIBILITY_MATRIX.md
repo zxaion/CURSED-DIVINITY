@@ -17,7 +17,7 @@
 | P09 | Akira, Aoi | Amaya, Reina, Kael, Miko, Shiori, Seraphine | Aoi asks if he wants the image stopped. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; New character/Akane aoi.png |
 | P10 | Akira | Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Akira shakes his head once. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P11 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Amaya stands alone beside the half-closed door. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
-| P12 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Her expression is distorted by the basin. | No character sheet |
+| P12 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Her expression is distorted by the basin. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
 | P13 | Akira | Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Akira's fingers curl around the notebook. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P14 | Reina | Akira, Amaya, Kael, Miko, Aoi, Shiori, Seraphine | Reina steps nearer, outside the channel. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png |
 | P15 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | REINA: "You can look away." | No character sheet |
@@ -37,13 +37,13 @@
 | P29 | Akira | Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | AKIRA: "I kept telling myself I'd make it up to her." | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P30 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | No one answers. | No character sheet |
 | P31 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | The scene cuts to Amaya alone in an unidentified, visually unlocatable room. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
-| P32 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart. | No character sheet |
-| P33 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | On a fresh scrap, she lays out the three observed beats: registration, command, resistance. | No character sheet |
-| P34 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She leaves the interval between command and resistance blank. | No character sheet |
-| P35 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Her pencil hovers over the gap; she starts to add a duration, then stops. | No character sheet |
+| P32 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She unfolds the separate notes she kept after the Stone operation; the original and copied spacing remain apart. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P33 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | On a fresh scrap, she lays out the three observed beats: registration, command, resistance. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P34 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She leaves the interval between command and resistance blank. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P35 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Her pencil hovers over the gap; she starts to add a duration, then stops. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
 | P36 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Amaya crosses out the unsupported duration before the mark can become a claim. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
-| P37 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She folds the scrap around the incomplete sequence and keeps it separate from the original. | No character sheet |
-| P38 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove. | No character sheet |
+| P37 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | She folds the scrap around the incomplete sequence and keeps it separate from the original. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
+| P38 | Amaya | Akira, Reina, Kael, Miko, Aoi, Shiori, Seraphine | The original stays concealed; the new note preserves what she witnessed and nothing she cannot prove. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png |
 | P39 | Akira | Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | Akira closes the notebook. | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |
 | P40 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | The second guardian steps from its alcove. | No character sheet |
 | P41 | None confirmed | Akira, Amaya, Reina, Kael, Miko, Aoi, Shiori, Seraphine | It places a flat stone token between the team and basin. | No character sheet |
