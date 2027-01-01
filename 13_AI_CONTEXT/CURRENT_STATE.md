@@ -2269,3 +2269,13 @@ Last updated: 2027-01-01
 - Akira has an unexplained sensory memory gap; Seraphine detects an incomplete soul-response anomaly without identifying its cause. Akira remains medically restricted and has not awakened TSUKUYOMI.
 - Next writing batch: Chapters 161–170, continuing the sanctuary approach and memory trial. TSUKUYOMI's first awakening remains planned for Chapter 180.
 - Visual locks and character visibility matrices for Chapters 141–160 remain pending; artwork and release gates remain separate.
+
+## Chapters 161–170 — 2027-01-01
+- [x] Ten English-master scripts committed as assistant-authored CANON under delegated authority (456 narrative panels).
+- [x] Story audit and character voice cards added.
+- [x] Character-state and continuity records synchronized.
+- [ ] Revise the basin-trial repetition before visual production.
+- [ ] Matching 16-field visual locks and character visibility matrices remain pending.
+- [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** Chapters 171–180, preserving the Chapter 180 TSUKUYOMI milestone.
+

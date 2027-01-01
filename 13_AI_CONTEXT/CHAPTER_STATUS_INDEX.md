@@ -239,3 +239,12 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 160 | The Lunar Anomaly | Assistant-authored CANON | 51 | Pending | Pending |
 
 - Total: **478 narrative panels**. Story audit: `13_AI_CONTEXT/CH151_160_STORY_AUDIT.md`; verdict REVISI RINGAN before visual production. Matching 16-field locks and character visibility matrices remain pending.
+
+## Chapters 161–170 — written canon record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON English-master scripts; 456 narrative panels.
+- **Story scope:** The second lunar reading leads to a local sanctuary; three guardians permit limited observation; the basin displays Akira's personal memories; Amaya's withheld stroke yields a concrete spacing match; a stone token causes temporary sequence confusion; Akira temporarily cannot perceive one weak spiritual trace; a sheathed lunar katana is recovered and coincides with two faint metallic ticks from Akira's own sheathed katana.
+- **Continuity:** No realm crossing, TSUKUYOMI awakening, new Akira ability, medical clearance, Veil clue, statue event or Amaya location reveal. Chapter 159–160 anomalies remain causally separate from sanctuary events.
+- **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
+- **Story audit:** REVISI BESAR before visual production; see CH161_170_STORY_AUDIT.md.
+- **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+

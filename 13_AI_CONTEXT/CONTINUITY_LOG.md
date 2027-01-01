@@ -2162,3 +2162,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 158's voice-like impression is not Moonveil Pendant playback and supplies no identifiable source, words or speaker.
 - Akira reports a sensory memory gap; Seraphine detects an unexplained soul-response discontinuity. No causal link is established. Akira remains medically restricted; no transformation or deliberate power activation.
 - No realm crossing, Veil character clue, statue event or special-character identity clue. Visual locks, matrices, artwork and release gates remain pending.
+
+## Chapters 161–170 continuity update — 2027-01-01
+
+- The sanctuary is a local Human Realm ruin; its court has no demonstrated realm boundary or active passage.
+- The lunar guardians' demonstrated response is limited to survey placement and crossing a marked floor line. They do not attack or speak.
+- The basin displays personal scenes but does not establish objective truth, diagnose Akira or explain the Chapter 159–160 anomalies.
+- The stone token causes brief confusion in scene order during the display; no memory is confirmed lost, restored or consumed.
+- Akira's temporary inability to perceive one weak trace remains unexplained; Seraphine's instrument can still detect it.
+- Amaya's copied lunar spacing matches one sanctuary interval; this is geometric correspondence only, not proof of a shared mechanism or location.
+- A sheathed katana is recovered from the cabinet. Its provenance and function remain unknown. Akira's own sheathed katana gives two faint metallic ticks during proximity; no output, draw or ability activation occurs.
+- Akira remains medically restricted. TSUKUYOMI's first awakening remains planned for Chapter 180.
+

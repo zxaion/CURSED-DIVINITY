@@ -589,3 +589,15 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Bound Witness:** Resists the forced Covenant during Lunar Alignment. Remains bound, exhausted and in danger; identity and fate remain withheld.
 - **Akira Kurogane:** Reports inability to recall the sound of Amaya's childhood nickname while retaining the scene's visual/contextual memory. Cause remains unknown. Seraphine detects an irregular soul-response discontinuity but cannot link it to the memory gap, Amaya or the Stone. Akira remains medically restricted with no new ability or transformation.
 - **No Threshold Opening, Nameless Subject manifestation, realm crossing, Veil clue, statue event or Amaya location reveal.**
+
+## Chapters 161–170 character-state update — 2027-01-01
+
+- **Akira Kurogane:** Remains medically restricted with unresolved injury and right-hand fine-motor impairment. No training, combat clearance, deliberate power activation, SOLARIUS repeat, NULL GENESIS or TSUKUYOMI awakening. The sanctuary basin displays personal scenes but does not establish the cause of the Chapter 159–160 anomalies. Chapter 167 produces temporary confusion in the order of recalled scenes; the events remain individually accessible. Chapter 168 records inability to perceive one weak trace that Seraphine's instrument can detect; duration and cause remain unknown.
+- **Amaya Kurogane:** No direct appearance or new dialogue. Her previously withheld lunar-stroke copy provides one practical spacing comparison in Chapter 165, matching a measured interval on the sanctuary's western rim. This does not identify her location, captor, route, destination or message recipient.
+- **Shiori Amane:** Maps the second lunar reading, identifies the local sanctuary court and establishes one measurable correspondence between Amaya's copied spacing and a stone notch. She does not infer function from geometry.
+- **Aoi Akane:** Keeps the sanctuary, basin display, memory-sequence strain, perception mismatch and weapon reaction as separate observations.
+- **Seraphine Noctis:** Detects residual sanctuary activity and a weak spiritual trace; she does not diagnose Akira's memory or perception changes.
+- **Reina Ashford / Kael Veyron / Miko:** Assist with guarded movement, safe object handling and partial script recognition. No injury recovery or new power is established for them.
+- **Lunar guardians:** Three unmarked stone figures respond to survey placement and boundary crossing. They allow limited observation; identity, motive and full operating rules remain unknown.
+- **Recovered lunar weapon:** A sheathed katana is removed from a sanctuary cabinet and kept sealed. Provenance, function and owner remain unknown. Akira's own sheathed katana produces two faint metallic ticks during proximity; no measurable output or activation occurs.
+

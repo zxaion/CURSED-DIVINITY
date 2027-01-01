@@ -1869,3 +1869,17 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Create matching 16-field visual locks and verify panel-level character visibility, environments and source SHA values.
 - [ ] Artwork generation, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
 - **Next writing batch:** Chapters 161–170, continuing the sanctuary approach and memory trial while keeping TSUKUYOMI unawakened until Chapter 180.
+
+## Chapters 161–170 closeout — 2027-01-01
+
+- [x] Write Chapters 161–170 as English-master assistant-authored CANON (456 narrative panels; 45–48 each).
+- [x] Discover the local Moonlit Sanctuary and introduce bounded, non-hostile Lunar Guardian behavior.
+- [x] Advance Akira's memory trial through personal scenes, with temporary sequence confusion but no confirmed memory loss or restoration.
+- [x] Give Amaya's withheld lunar stroke one concrete geometric test without revealing protected information.
+- [x] Recover a sheathed lunar weapon; preserve unknown provenance and avoid any power activation.
+- [x] Add story audit and character voice cards: CH161_170_STORY_AUDIT.md and CH161_170_CHARACTER_VOICE_CARDS.md.
+- [ ] Revise the repeated basin sequence identified by the story audit before visual production.
+- [ ] Create matching 16-field visual locks and panel-level character visibility matrices after the story revision.
+- [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
+- **Next writing batch:** Chapters 171–180. Continue the balance lesson and Black Seraphim pressure while preserving the planned first TSUKUYOMI awakening at Chapter 180; do not accelerate the awakening.
+

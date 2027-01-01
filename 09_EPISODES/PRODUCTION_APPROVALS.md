@@ -135,3 +135,11 @@
 - **Continuity:** The Bound Witness remains bound and endangered; Memory and True Name components remain registered; no Threshold Opening or manifestation. Amaya's intervention does not sever the Covenant. Akira remains medically restricted and gains no transformation. No location reveal, realm crossing, Veil clue or statue event.
 - **Visual specification:** Matching 16-field locks and character visibility matrices have not yet been created.
 - **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+
+## Chapters 161–170 — written script record (2027-01-01)
+
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 456 narrative panels total.
+- **Story audit:** REVISI BESAR before visual production.
+- **Artwork approval:** NONE ADDED. No creator approval is implied for generated artwork, lettering/layout, final visual QC, binary archival, chapter completion or publication/release.
+- **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
+
