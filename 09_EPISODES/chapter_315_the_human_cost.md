@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,21 @@ The conduit remains sealed; no threshold appears.
 
 ### Panel 50
 A paper notice is taped to the door with a contact number for affected residents.
+
+### Panel 51
+A resident returns to ask whether the closed storage units will affect tomorrow's deliveries.
+
+### Panel 52
+The supervisor gives a time for the next update, not a reopening promise.
+
+### Panel 53
+Reina writes the time on the public notice where everyone can see it.
+
+### Panel 54
+A technician photographs the isolated service panel for the utility office.
+
+### Panel 55
+The residents leave with the contact number and no guarantee beyond the next review.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
