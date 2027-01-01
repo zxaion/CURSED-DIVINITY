@@ -774,7 +774,7 @@
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
 
 ### P43
-1. **Beat / purpose:** Figure appears on far side; preserve exact beat, add no cause or clue.
+1. **Beat / purpose:** Distant anonymous basket carrier appears near the far-side platform.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
@@ -784,15 +784,15 @@
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** Basket of stone fragments; pale platform and boundary terrain.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
+11. **Motion / effects:** Static distant appearance; basket remains visible; no added effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime with strong indigo-brown lineart. Show one small anonymous figure on the far side near the outer platform, carrying a basket of stone fragments. Keep face and identifying details unreadable. No other figures, symbols, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Carry the same basket silhouette and far-platform position into P44; identity and affiliation remain unknown.
-16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
+16. **QC:** Basket carrier legible as a distant anonymous figure; no identity or affiliation cues.
 
 ### P44
-1. **Beat / purpose:** it points toward a narrow side platform; preserve exact beat, add no cause or clue.
+1. **Beat / purpose:** The same basket-carrying watcher points toward the side platform.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
@@ -802,15 +802,15 @@
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** Basket of stone fragments; side platform and distant boundary.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: The figure points toward a narrow side platform. It does not approach the group.
+11. **Motion / effects:** One restrained pointing gesture; no approach or effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime. Show the same small anonymous basket carrier on the far side pointing toward a narrow side platform, basket still at their side. Keep face and identifying details unreadable. No extra figures, text or effects.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Continue the same far-side figure and basket from P43; lead the eye along the pointing arm to the platform.
-16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
+16. **QC:** Same watcher and basket as P43; pointing direction clear; identity hidden.
 
 ### P45
-1. **Beat / purpose:** platform has separate boundary line and socket.; preserve exact beat, add no cause or clue.
+1. **Beat / purpose:** Show the separate boundary line and unused socket on the indicated platform.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
@@ -820,12 +820,12 @@
 8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** Boundary line, shallow socket and pale stone platform.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
-11. **Motion / effects:** Restrained motion only as stated in the source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
+11. **Motion / effects:** Static environment beat; no activation, glow or added effects.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
 13. **Image prompt:** Vertical 9:16, full-color hand-painted anime environment insert. Clearly show the narrow pale-stone side platform indicated in P44, with a separate boundary line and shallow socket. No one crosses or tests it. No active glow, text, symbols or added figures.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Carry the indicated platform from P44; socket remains untouched for CH218 P01.
-16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
+16. **QC:** Boundary line and socket clearly visible; no crossing or testing.
 
 ## End-state lock
 Preserve source end-state and unresolved questions. This specification is not proof of generated artwork or publisher approval.
