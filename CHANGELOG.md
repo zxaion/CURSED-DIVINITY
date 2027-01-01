@@ -1981,7 +1981,7 @@
 - Tightened dialogue in Chapters 074, 075, 078, 079 and 082; preserved the written-only tactical bracket, fallible Counterstep, equipment-storage failure and academy security sequence.
 - Preserved Akira's unresolved NULL TRACE costs and all medical restrictions; no physical tournament participation, ability repeat or clearance is added.
 - Preserved Shunpei Kanda's verified identity under the false student name Itsuki Arai while leaving his intermediary, final recipient and faction membership unresolved. Nao Fujita remains unaccounted for at Chapter 082's end.
-- Created nine 16-field visual-lock files for 454/454 panels (7,264 fields), with exact per-panel visible-cast references, selective BG-0–BG-3 levels and source SHA synchronization.
+- Created nine 16-field visual-lock files for 458/458 panels (7,328 fields), with exact per-panel visible-cast references, selective BG-0–BG-3 levels and source SHA synchronization.
 - Added the Chapter 074–082 character visibility matrix and voice cards; rebuilt Chapter 074–082 rows in the 071–084 asset dependency map.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release approval remain separate pending gates.
 
