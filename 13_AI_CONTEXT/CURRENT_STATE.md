@@ -2405,3 +2405,13 @@ Last updated: 2027-01-01
 - Second Origin remains an unverified survey possibility, not a lineage, route, transformation or power. Sanctuary remains a local Human Realm ruin with no active passage or stable threshold. Guardians first emerge in CH163 P04.
 - Akira's medical restrictions persist. No training, healing, clearance, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Amaya remains off-panel through CH162. Review of CH164–170 reveals no independent scene; the gap from CH158 reaches 12 chapters. A meaningful Amaya decision/consequence must be restored by CH166 at the latest before locking CH165–166.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## 2027-01-02 — CH163–164 production synchronization
+- CH163 “The Lunar Guardians” and CH164 “The Trial of Memory” remain unchanged CANON English-master scripts; 48 and 45 narrative panels respectively.
+- Both chapters audited REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in CH159_170_STORY_AUDIT.md.
+- Added 16-field visual execution locks: CH163 48 × 16 = 768 fields; CH164 45 × 16 = 720 fields (1,488 total), with exact source script SHAs. Added 48- and 45-row script-derived character visibility matrices and shared text-only environment continuity lock.
+- CH163 guardians first emerge at P04; their identity, origin, motive and full operating rules remain unknown. CH164 basin displays silent personal scenes with unknown source and selection rule; no Amaya location or objective recording is established.
+- Akira remains medically restricted; no healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation. Amaya has no independent action in CH163–164; restore a meaningful independent decision/consequence by CH166 at latest, keeping her location opaque.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+- **Next visual-spec pair:** CH165–166. Resolve the Amaya parallel-arc gap in CH166 before locking its panels; preserve all existing canon and approvals.
