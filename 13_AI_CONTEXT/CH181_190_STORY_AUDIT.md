@@ -197,3 +197,47 @@
 - P24–30: changing “FAILED” to “UNSUPPORTED” is a specific, memorable act of intellectual restraint.
 
 **Continuity / canon:** CH185 false positive is an ordinary perception error, not TSUKUYOMI. Akira remains seated and medically restricted; no power response or clearance. The sealed case remains closed; the corrected scrape only changes watch position. CH186 is a location-opaque independent Amaya action; no captor, route, destination, recipient, speaker, landmark or link to the sanctuary case is introduced. The 14-chapter interval from CH172 P47–50 to CH186 remains recorded as an overdue cadence gap, not repaired by inventing an earlier scene.
+
+## CH187–188 story audit — 2027-01-02
+
+### CH187 — A Blade Kept Quiet
+**Verdict: REVISI RINGAN.** The central restraint works: two metallic ticks are heard from Akira's own sheathed katana, but nothing proves a relationship to the recovered weapon. The chapter's repeated non-activation confirmations can be reduced in visual emphasis without changing the master script.
+
+1. **Akira wants:** He wants to know whether the two weapons reacted to each other after the ticks (P13–22).
+2. **Obstacle:** The sound comes from his own sheathed katana, does not repeat, and the gauge shows no response; the recovered weapon remains sealed and its provenance unknown (P13–20, P39–45).
+3. **Choice and cost:** Akira keeps his hands still, does not reach for the recovered weapon, and accepts being turned away from it; he gives up direct inspection and the sound remains unexplained (P15–16, P32–38, P45).
+4. **Change:** The case remains sealed, but the team now has one isolated observation from Akira's own sheath; no mechanism or connection is established (P01–12, P13–26, P39–46).
+5. **Memorable moment:** Two faint ticks make everyone turn toward Akira, who keeps both hands still (P13–16).
+6. **Next-chapter pull:** The ticks remain unexplained, while CH188 introduces a separate instrument / perception mismatch without confirming a common cause (P45–46; CH188 P01–13).
+
+**Three largest issues**
+- **P05–12:** Seal comparison, no crest, weight reading and recording are all sequential inspection beats. **Impact:** the opening risks feeling like an inventory checklist. **Fix:** vary framing and let the case's unbroken seal and weight be distinct visual information; do not add a provenance clue.
+- **P13–20:** The ticks, collective turn, non-repeat and gauge check are close together. **Impact:** repeated confirmation may blunt the sound's surprise. **Fix:** use a silent reaction pause and one restrained gauge insert; preserve the exact one-time sound.
+- **P39–46:** Sealed case, sheathed katana, no resonance, no activation, unexplained ticks and quiet repeat the same negative result. **Impact:** ending overstates the boundary. **Fix:** let the separated weapons and final silence carry the unresolved beat; do not alter script dialogue or state.
+
+**Three strengths to preserve**
+- P13–16: a tiny sound causes a group reaction while Akira deliberately keeps his hands still.
+- P21–26: Aoi's exact wording and Akira's short answer resist overclaiming.
+- P32–38: Akira does not reach; Reina changes his chair orientation and he accepts the boundary without a speech.
+
+### CH188 — The Weak Trace
+**Verdict: REVISI RINGAN.** The chapter presents a clear mismatch between the instrument and Akira's perception, and Seraphine refuses a premature diagnosis. The repeated gauge / trace checks risk becoming procedural repetition.
+
+1. **Akira wants:** He wants to locate the trace the gauge detects and later understand whether TSUKUYOMI caused him to miss it (P02–11, P34–35).
+2. **Obstacle:** The gauge registers the trace, but Akira cannot visually locate it; focusing harder worsens his tremor and Seraphine stops the test (P03–18).
+3. **Choice and cost:** Akira looks away when told to stop; the test ends with the difference unresolved, while his pulse is elevated and his eyes need time to clear (P14–17, P23–32, P41–46).
+4. **Change:** The marker is capped, the gauge returns to baseline, and Akira's vision clears after rest; the trace / perception mismatch remains unexplained (P23–25, P41–46).
+5. **Memorable moment:** Akira points to empty space while the instrument clearly registers the trace (P03–06).
+6. **Next-chapter pull:** The unanswered mismatch remains separate from TSUKUYOMI, and the next chapter's external threat tests the team's physical response rather than resolving this sensory question (P34–46; CH189 P01–18).
+
+**Three largest issues**
+- **P03–11:** Gauge registration, empty-space point, squint, marker movement and continued miss repeat the same result. **Impact:** the reader may understand the mismatch before the sequence ends. **Fix:** vary shot scale and make marker movement show a new spatial fact rather than repeat the same gauge close-up.
+- **P18–25:** The gauge continues, floor seam is checked, reports are written, then the test ends and cap returns baseline. **Impact:** several procedural confirmations crowd the decisive interruption. **Fix:** make the cap / baseline change the visual endpoint; avoid duplicating gauge framing.
+- **P31–46:** Pulse, non-diagnosis, TSUKUYOMI question, separated reports, removed marker and several final baseline / vision checks are stacked. **Impact:** the chapter closes with too many summaries. **Fix:** prioritize Seraphine's refusal to connect causes and Akira's vision clearing; keep the remaining scripted facts but reduce redundant visual emphasis.
+
+**Three strengths to preserve**
+- P03–06: instrument reading and Akira's empty-space point make the central contradiction immediately drawable.
+- P14–17: Akira's tremor visibly worsens when he strains; Seraphine interrupts rather than diagnosing.
+- P34–36: Akira asks about TSUKUYOMI and Seraphine refuses to infer a connection; reports remain separate.
+
+**Continuity / canon:** CH187 recovered lunar katana remains sealed and of unknown owner, maker, provenance and function. Akira's own katana remains sheathed; two faint ticks occur once, do not repeat, and produce no gauge response. No bond, recognition, awakening or activation. CH188 trace is instrument-detectable but imperceptible to Akira in this test; opaque cap returns gauge to baseline. No sensory diagnosis or new power rule. Do not connect this mismatch to CH159–160 memory / soul-response anomalies or TSUKUYOMI. Akira remains medically restricted; right-hand tremor and left-forearm injury persist. Reina's ankle strain persists. Amaya's CH186 decision remains independent and location-opaque; no new Amaya scene or linkage. CH176 Dream Eater exit-mechanic defect remains unresolved. CH189 next-context script is a sanctuary attack beat; no attacker identity or route is established.
