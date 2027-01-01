@@ -51,7 +51,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -85,7 +85,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -119,7 +119,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -153,7 +153,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Seraphine only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Seraphine only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png
 
@@ -187,7 +187,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -221,7 +221,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -255,7 +255,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -289,7 +289,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -323,7 +323,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -357,7 +357,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -391,7 +391,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -425,7 +425,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Aoi only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Aoi only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
@@ -459,7 +459,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
@@ -493,7 +493,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -527,7 +527,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Kael only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Kael only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Kael: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png
 
@@ -561,7 +561,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -595,7 +595,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Miko only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Miko only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png
 
@@ -629,7 +629,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -663,7 +663,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
@@ -697,7 +697,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -731,7 +731,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -765,7 +765,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -799,7 +799,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -867,7 +867,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -901,7 +901,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -935,7 +935,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -969,7 +969,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Reina only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Reina only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png
 
@@ -1037,7 +1037,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -1071,7 +1071,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Seraphine only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Seraphine only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Seraphine: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png
 
@@ -1105,7 +1105,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -1139,7 +1139,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -1173,7 +1173,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Aoi only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Aoi only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Aoi: New character/Akane aoi.png
 
@@ -1207,7 +1207,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Miko only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Miko only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Miko: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png
 
@@ -1241,7 +1241,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Shiori only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Shiori: New character/Shiori Amane.png
 
@@ -1275,7 +1275,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -1309,7 +1309,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -1343,7 +1343,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -1377,7 +1377,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -1411,7 +1411,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Frame Akira only where their action is explicitly staged; keep hand, prop and gaze relationship legible. Background level BG-2; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png
 
@@ -1479,7 +1479,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
@@ -1513,7 +1513,7 @@
 
 **4. POV / camera / shot / axis:** Choose a clear close, medium or establishing view for the exact beat. Preserve court axis from arch to basin/western rim; keep screen direction stable across adjacent panels. Avoid repeating the same basin-wide view.
 
-**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-3; preserve the established court axis and lettering-safe negative space.
+**5. Composition / blocking / background:** Object, surface, instrument or environmental crop; dialogue-only speakers remain off-panel. Background level BG-1; preserve the established court axis and lettering-safe negative space.
 
 **6. Character identity / exact approved references:** No recurring character visibly confirmed; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
