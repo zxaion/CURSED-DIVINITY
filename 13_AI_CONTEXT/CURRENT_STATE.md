@@ -2575,3 +2575,13 @@ Last updated: 2027-01-01
 - Outer seal remains closed/unchanged; inner latch fractionally raised; gauge baseline. Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist.
 - CH197's opening location (case already in inner alcove) requires a visible continuity bridge because CH196 ends only a few inches past the first floor seam.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
+
+
+## Chapters 197–198 — 2027-01-02 production synchronization
+- CH197 — A Watch Divided: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH198 — No Second Answer: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- English-master scripts unchanged; exact source blob SHAs embedded in both visual locks.
+- CH197 opens with case already in alcove despite CH196 ending only a few inches past first floor seam; transfer interval remains a written continuity gap and is not fabricated in art.
+- CH198 passive test produces no second katana tick and no gauge response. P30 has Akira secure his sheath at his side, conflicting with no-blade-handling restriction; flagged for written reconciliation.
+- Case remains sealed; outer seal closed/unchanged; inner latch fractionally raised. Reina's ankle strain and Kael's drained gauntlet persist.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
