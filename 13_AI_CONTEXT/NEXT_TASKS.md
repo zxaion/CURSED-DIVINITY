@@ -2258,3 +2258,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
 - [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next pair:** CH203–204. Read CH202 as prior context and CH205 as next context. Preserve CH203's authentic stone impression as distinct from the CH202 format copy; keep the crossing's Origin Anchor, authenticated Destination Signature and brief Threshold Window separate. Akira's travel permission remains noncombat-only and is not medical clearance; Reina stays behind with Miko and the sealed case; the arrival zone separates travelers. Amaya's CH203 P30–38 scene remains location-opaque and unrelated to the sanctuary case.
+
+
+## CH203–204 production closeout — 2027-01-02
+- [x] Audited CH203 (45 panels) and CH204 (45 panels); both REVISI RINGAN.
+- [x] Preserved English-master scripts unchanged and embedded exact source blob SHAs in visual locks.
+- [x] Added 16-field visual locks: CH203 720 fields; CH204 720 fields.
+- [x] Added script-derived character visibility matrices: 45 rows each.
+- [x] Added shared environment / prop / continuity lock and appended six-question audits, three issues and three strengths per chapter.
+- [x] Synchronized character-state ledger, continuity log, current state, chapter status index, production approvals and changelog.
+- CH203 Amaya's action remains independent and location-opaque; authentic destination impression first appears at P40, distinct from copied format / outline.
+- CH204 crossing conditions remain separate; Akira is noncombat-only, not medically cleared; Reina remains with Miko and sealed case in Human Realm.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH205–206. Read CH204 as prior context and CH207 as next context. Preserve the separated arrival positions, closed threshold, no guaranteed return route, and CH205's local air / haze observations as environmental effects only; no new power or broad supernatural explanation. CH206 relay mark must remain distinct from registry route notation and must not identify Amaya or establish a destination.
