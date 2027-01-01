@@ -8,7 +8,7 @@
 - Outer shelter and boundary groove at first light; party remains outside inner settlement. Establish a stable axis between party, outer path, boundary wall and residents.
 - Akira medically restricted; right-hand tremor, episodic visual strain and left-forearm injury persist. No combat, training, blade handling, strenuous repair or deliberate power activation.
 - Kael's gauntlet remains drained; ordinary movement and handling only.
-- Shiori / Aoi are text-lock only; no facial or costume specifics may be invented.
+- Shiori and Aoi use approved Batch 09 sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`; preserve their supplied identities and outfits exactly.
 - Residents anonymous; no faction, species, rank, allegiance, founding identity or motive inference.
 - No Veil clue, statue, portal, new power, Stone activation, Amaya locator, safe return route or settlement-entry permission.
 - Style: Full-color Japanese manga visual language, vertical Webtoon scroll, hand-painted anime, strong indigo-brown lineart, two-step cel shadow, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache backgrounds, subtle paper grain.
