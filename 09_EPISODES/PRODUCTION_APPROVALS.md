@@ -248,3 +248,13 @@
 - **Environment:** `CH143-144_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is available for the field station, upper-ruin route/shelter or Amaya's separate work surface.
 - **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers all speakers; no new speaking identity or voice revision is required.
 - **Artwork approval:** NONE ADDED. No artwork generation, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 145–146 — visual production synchronization (2027-01-01)
+- **Written status:** CH145 and CH146 remain CANON assistant-authored English-master scripts under delegated creative authority; 46 and 45 sequential narrative panels respectively (91 total). No story beat, dialogue, panel order or count was changed.
+- **Visual specification:** `CH145_VISUAL_EXECUTION_LOCKS.md` contains 46 × 16 = 736 fields; `CH146_VISUAL_EXECUTION_LOCKS.md` contains 45 × 16 = 720 fields. Both record the exact source master blob SHA.
+- **Visibility:** Individual matrices contain 46 and 45 script-derived crop candidates. Dialogue-only speaker mentions are not treated as proof of in-frame visibility.
+- **Environment:** `CH145-146_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved artwork exists for the upper-ruin terrace or sheltered staging point.
+- **Voice guidance:** Existing `CH141_150_CHARACTER_VOICE_CARDS.md` covers the speaking cast. No new speaking identity or voice revision is required.
+- **Story audit:** CH145 and CH146 are each REVISI RINGAN before visual production; no narrative revision was made in this synchronization pass.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
