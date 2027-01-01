@@ -2008,3 +2008,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Record story audit, character-state and continuity checkpoints.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** Process CH155–156. Preserve CH155's bounded ordinary Nullification (one constructed ward condition, eight heartbeats, other protections active) as distinct from the later Threefold Offering ritual; track the cost of Edmund's chosen memory without conflating it with the ritual Memory component.
+
+## Next visual-spec batch — CH157–158 (2027-01-02)
+- [x] CH155–156 source scripts checked and preserved unchanged.
+- [x] Add matching 16-field visual locks: CH155 46 panels / 736 fields; CH156 48 panels / 768 fields.
+- [x] Add script-derived character visibility matrices: 46 and 48 rows.
+- [x] Add shared text-only environment continuity lock.
+- [x] Record story audit, character-state and continuity checkpoints.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** Process CH157–158. Keep the Threefold Offering Memory participant distinct from the Bound Witness; do not conflate Edmund's CH155 mentor-memory cost with the ritual Memory component. Preserve Amaya's bounded counterphase intervention and its immediate precision cost in CH158; it does not sever the Covenant or release the Witness.
