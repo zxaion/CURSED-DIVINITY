@@ -393,3 +393,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 158 | A Voice from the Past | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
 - Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
 - Environment continuity: text-only; Stone chamber geometry, register/folio placement, Bound Witness anonymity, Amaya's holding room and separate lunar relic are locked without approved artwork.
+
+
+## Chapters 159–160 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 159 | The Forgotten Sister | Assistant-authored CANON; unchanged | 51 | Complete — 51 × 16 fields | Complete — 51 rows | Pending |
+| 160 | The Lunar Anomaly | Assistant-authored CANON; unchanged | 51 | Complete — 51 × 16 fields | Complete — 51 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter; see CH151_160_STORY_AUDIT.md.
+- Environment continuity: text-only; temporary staging room, separate custody extract/notebook/readings, measuring thread and equipment-glass reflection are locked without approved artwork.
+- No story/dialogue edits, artwork approval, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
