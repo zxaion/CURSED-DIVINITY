@@ -1147,9 +1147,9 @@
 
 **4. POV / camera:** close insert or medium reaction shot; keep only the relevant prop and one spatial cue; eye-level or overhead only as needed; maintain established screen direction and axis.
 
-**5. Composition / blocking:** Prioritize Unnamed guard; use clean foreground / midground separation, readable hand-to-prop relation, and lettering-safe negative space. Do not imply actions absent from the beat.
+**5. Composition / blocking:** Keep the unnamed guard partial at the frame edge; do not reveal identifying features. Preserve Amaya's position outside the guard's implied path.
 
-**6. Character identity / exact references:** Unnamed guard. Match approved face, hair, eye color, proportions, outfit, accessories and footwear exactly; no redesign. Amaya's eyes are violet; silver-lavender hair. Akira's approved daily outfit applies if visible.
+**6. Character identity / exact references:** Unnamed guard only; no approved individual identity reference. Keep the figure partial and non-identifying; no face, insignia, distinctive costume or rank.
 
 **7. Pose / action / hand use:** Capture only this instant: A guard moves into the edge of the frame. Specify the hand actually performing the action; no extra reach, contact or movement. Natural anatomy, clear fingers, believable balance.
 
