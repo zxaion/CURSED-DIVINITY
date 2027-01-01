@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** C — Names Under Pressure  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 51
+**Narrative panel count:** 50
 
 ## Panel-by-panel production script
 
@@ -152,12 +152,9 @@ Kael looks toward the outer lane. **KAEL:** "It's not much."
 Akira answers without looking up. **AKIRA:** "It's what we have."
 
 ### Panel 49
-The group packs the permitted notes separately from the sealed and unverified material.
+The group packs the permitted notes separately from the sealed and unverified material. The shelter light dims; no one opens the evidence case.
 
 ### Panel 50
-The shelter light dims. No one opens the evidence case.
-
-### Panel 51
 Akira leaves the pale-haired impression behind the closed sleeve and keeps the partial index.
 
 ## End-state
