@@ -140,7 +140,7 @@ Kael asks for an escort
 resident points only to outer path.
 
 ### Panel 45
-Shiori accepts the limit
+Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
