@@ -2,7 +2,7 @@
 
 **Saga:** V — The Divine War
 **Arc:** B — Sixfold Dissent
-**Status:** CANON — assistant-authored under delegated creative authority; publisher review and artwork gates remain separate
+**Status:** DRAFT — scene scaffold; requires full dialogue, blocking and panel-by-panel dramatic rewrite before canon promotion or visual production.
 **Narrative panel count:** 53
 
 ## Panel-by-panel production script
