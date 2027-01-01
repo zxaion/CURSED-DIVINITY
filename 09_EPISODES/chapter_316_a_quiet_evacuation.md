@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 53
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,15 @@ Rain washes away the last strip of tape.
 
 ### Panel 50
 The residents are safe for tonight; tomorrow remains unsettled.
+
+### Panel 51
+The older resident asks Miko to check that the cat's carrier latch is secure.
+
+### Panel 52
+Miko checks it and hands the carrier back without keeping hold.
+
+### Panel 53
+The supervisor confirms the isolated line will stay off overnight.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
