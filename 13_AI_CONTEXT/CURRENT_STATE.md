@@ -2645,3 +2645,16 @@ Last updated: 2027-01-01
 - Three watchers remain unidentified; group remains outside pale boundary. CH210 permits repair work and approach to one narrow sheltered path only; no settlement entry.
 - Akira remains medically restricted and does not perform repair work; Kael's gauntlet remains drained. Lunar case remains far behind in sanctuary court.
 - Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
+
+
+## Current production checkpoint — CH211–220 (2027-01-02)
+- CH211–220 scripts exist at 45 panels each (450 narrative panels total).
+- Added ten 16-field visual execution lock files: 45 × 16 = 720 fields per chapter.
+- Added CH211-220_CHARACTER_VISIBILITY_MATRIX.md (450 script-derived rows) and CH211-220_ENVIRONMENT_CONTINUITY_LOCK.md.
+- Targeted English-master corrections were applied to CH217 P38–40, CH219 P41–45 and CH220 P41. No other dialogue was changed in this pass.
+- CH217's rejection cause remains unresolved after the frame foot is aligned; CH218's obligation remains one repair at the lower shelf marker; CH219–220 grant outer-shelter approach only, not settlement entry or escort.
+- Amaya's CH216 P43–45 decision remains location-opaque; she destroys her working comparison copy and loses its measurements while preserving the concealed original.
+- Aoi / Shiori visual appearance remains TEXT-LOCK ONLY because matching sheets were not found in inspected folders. Anonymous watchers and residents remain generic.
+- Story verdict remains REVISI BESAR pending a full scene-expansion / final audit pass. Visual specification is complete as a documentation layer, not artwork.
+- CH221 was not found in the inspected episode directory; no following-chapter continuity has been invented.
+- Artwork generation, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
