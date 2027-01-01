@@ -46,4 +46,12 @@
 
 ## Verdict
 
-**REVISI RINGAN before visual production.** All ten scripts have 45–48 panels and the chapter sequence is coherent. The batch gives Akira a meaningful answer about Amaya's past survival while preserving the unknowns around her present condition and location. Chapter 142's extract must remain “credible evidence” rather than absolute proof until its source chain is corroborated. Visual locks, exact character visibility and environment reference verification remain pending; therefore this batch is not SIAP PANEL.
+**REVISI RINGAN before visual production.** All ten scripts have 45–48 panels and the chapter sequence is coherent. The batch gives Akira a meaningful answer about Amaya's past survival while preserving the unknowns around her present condition and location. Chapter 142's extract must remain “credible evidence” rather than absolute proof until its source chain is corroborated. Visual locks and script-derived visibility matrices now exist for CH141–144; environment references remain text-only and rendered crop visibility is unverified. The written-story verdict remains REVISI RINGAN, not SIAP PANEL.
+
+
+## CH143–144 production synchronization (2027-01-01)
+- CH143: 48 sequential panels; 48 matching 16-field visual locks (768 fields) and 48 visibility-matrix rows.
+- CH144: 46 sequential panels; 46 matching 16-field visual locks (736 fields) and 46 visibility-matrix rows.
+- Both visual locks record the exact source-master blob SHA. Dialogue in the scripts is retained verbatim in Field 12; no narrative text or dialogue was changed.
+- Environment continuity is text-locked only. Existing CH141–150 voice cards remain sufficient. Visibility matrices are crop candidates, not proof of rendered visibility.
+- No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval is added.
