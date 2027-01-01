@@ -114,7 +114,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The wall mark is older and partly covered by later repairs. Its edges are worn beneath different stones. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The wall mark is older and partly covered by later repairs. Its edges are worn beneath different stones.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -132,7 +132,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael notices several distinct stone layers along the wall. He follows their joins from the lower course to the repaired section.
@@ -150,7 +150,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Different wedges hold the layers in place. Their shapes and materials vary from one repair to another. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Different wedges hold the layers in place. Their shapes and materials vary from one repair to another.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -168,7 +168,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The resident brings three boundary stones from beneath a nearby bench. Each stone is set down separately on the outer side.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -186,7 +186,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Each stone carries a different repair mark. The marks are visible but do not provide a date or a maker's name.
@@ -258,7 +258,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The cadence remains visible across different repairs. The marks preserve the spacing even where the wall itself has been rebuilt. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The cadence remains visible across different repairs. The marks preserve the spacing even where the wall itself has been rebuilt.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -420,7 +420,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The carving shows the wall with a smaller roofline behind it. It depicts an earlier arrangement but carries no readable date. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The carving shows the wall with a smaller roofline behind it. It depicts an earlier arrangement but carries no readable date.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The carving shows the wall with a smaller roofline behind it. It depicts an earlier arrangement but carries no readable date.
@@ -456,7 +456,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: No calendar mark or founding name appears beside the carving. The age of the settlement remains unknown. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** No calendar mark or founding name appears beside the carving. The age of the settlement remains unknown.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -474,7 +474,7 @@
 5. **Composition / blocking:** Residents return to their ordinary work along the boundary groove while Akira, Kael, Shiori and Aoi remain together on the outer side of the marked line. Preserve a clear spatial separation; no one crosses into the inner settlement.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The residents return to their work. The group stays outside the marked line.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -528,7 +528,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A fourth stone is added to the top. The stack leans and begins to slip. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** A fourth stone is added to the top. The stack leans and begins to slip.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** boundary stones; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A fourth stone is added to the top. The stack leans and begins to slip.
@@ -582,7 +582,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Kael pauses with the stone in his hands and looks to the resident for placement direction. He does not decide where it should go.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -654,7 +654,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The resident gives Kael a brief nod. The small repair is accepted, but no wider invitation follows.
@@ -690,7 +690,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The distant cadence marker remains visible beyond the wall. Its final stroke is still too far away to read. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** The distant cadence marker remains visible beyond the wall. Its final stroke is still too far away to read.
-8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** layered wall; no invented symbols, signs or architecture.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -762,7 +762,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No full character is staged; show only a source-required hand or partial limb if the action needs it. Do not add faces, silhouettes or background figures.
 7. **Pose / action:** Aoi notes that the layered boundary system has no single controlling anchor visible from the outer shelf. She does not infer how the inner boundary works.
-8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
+8. **Expression / performance:** Keep faces out of frame; show only a source-required hand or partial limb when the action needs it, with no added figure or identifying detail.
 9. **Environment / props:** notes, shelf; preserve source-stated placement and condition, with no additional equipment or symbols.
 10. **Lighting / palette:** First-light diffuse cool mineral illumination, blue-violet shadows, restrained warm bounce; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
