@@ -110,7 +110,7 @@ The nurse checks his temperature and pulse.
 
 ### Panel 32
 The physician reviews the cut on the ceramic strip.
-**PHYSICIAN:** A narrow, directed output. One event.
+**PHYSICIAN:** It stayed narrow. We got one clean cut.
 
 ### Panel 33
 Akira looks at his palm.
@@ -122,7 +122,7 @@ Elowen answers before the physician.
 
 ### Panel 35
 The physician moves the divided strip away.
-**PHYSICIAN:** We don't know the safe limit. One event is enough.
+**PHYSICIAN:** We don't know where it stops. We're done for today.
 
 ### Panel 36
 Akira leans back, exhausted.
@@ -132,7 +132,7 @@ The physician writes a provisional note: RADIANT EDGE — OBSERVED ONCE.
 
 ### Panel 38
 Elowen reads the note.
-**ELOWEN:** That's a description. Don't turn it into permission.
+**ELOWEN:** Write it down. He still isn't cleared.
 
 ### Panel 39
 The physician nods and marks the observation closed.
@@ -151,7 +151,7 @@ The monitor trace returns toward baseline.
 
 ### Panel 44
 Elowen closes the restriction sheet.
-**ELOWEN:** No more tests until the medical review.
+**ELOWEN:** That's the last test until the review.
 
 ### Panel 45
 The two halves of the ceramic strip rest apart on the tray.
