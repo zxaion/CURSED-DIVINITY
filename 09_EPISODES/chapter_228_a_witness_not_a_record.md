@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 58
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,45 @@ Shiori asks whether the party gained a record. Aoi says they gained a person wil
 Akira looks at the empty witness line on the clerk's form.
 
 ### Panel 43
+The resident asks the clerk to repeat the proposed wording before the groups arrive.
+
+### Panel 44
+The clerk reads a sentence that calls the worker an absent claimant.
+
+### Panel 45
+The resident interrupts. They say they never called the worker absent.
+
+### Panel 46
+Aoi asks the clerk to remove that word. The clerk hesitates, then crosses it out.
+
+### Panel 47
+The resident points to the empty space where the word stood.
+
+### Panel 48
+They say that is how a small assumption becomes an official fact.
+
+### Panel 49
+Shiori looks toward the waiting groups. She tells the clerk the hearing can begin without a prepared conclusion.
+
+### Panel 50
+The water group arrives carrying a ledger board. The marker group arrives without one.
+
+### Panel 51
+Neither group brings the worker's name.
+
+### Panel 52
+The resident speaks while both groups remain standing.
+
+### Panel 53
+When the resident finishes, the water group asks for time to check its own share list.
+
+### Panel 54
+The marker group does not object to the temporary hold, but refuses to call it payment.
+
+### Panel 55
+Aoi lets the silence stand. The resident leaves before anyone can ask for another statement.
+
+### Panel 43
 He says, "We don't get to keep every answer."
 
 ### Panel 44
@@ -143,6 +182,7 @@ The clerk folds the unsigned form and carries it away. The resident leaves witho
 Aoi replies, "We don't get to keep the witness, either."
 
 ## End-state
+- Expanded chapter length: 58 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
