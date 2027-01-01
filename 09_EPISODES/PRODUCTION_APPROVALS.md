@@ -383,3 +383,12 @@
 - **Continuity exception:** CH176 P33–37 do not visibly satisfy the established Dream Eater exit condition: the hum ends at P34, but the last viable reflective anchor is not shown covered/broken/disabled, and P36 places the basin cover on the ground. CH176 visual lock is provisional until narrative repair/reconciliation.
 - **Character boundaries:** Amaya's CH175–176 image is false sensory content only; no real presence, communication, location or memory restoration. Akira remains medically restricted; Reina's ankle strain persists.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 177–178 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH177 has 47 narrative panels and CH178 has 45 (92 total).
+- **Audit verdict:** CH177 — REVISI BESAR; CH178 — REVISI RINGAN. Six-question audits, three principal issues and three strengths are recorded in 13_AI_CONTEXT/CH171_180_STORY_AUDIT.md.
+- **Visual specification:** Added CH177_VISUAL_EXECUTION_LOCKS.md (47 × 16 = 752 fields) and CH178_VISUAL_EXECUTION_LOCKS.md (45 × 16 = 720 fields), with exact source script blob SHAs. Added 47- and 45-row character visibility matrices and shared CH177-178 environment/effect continuity lock.
+- **Continuity:** Lunar response remains involuntary and unstable; Akira's injuries and right-hand tremor persist; katana remains sheathed and recovered blade sealed. No controlled transformation, medical clearance, combat or weapon activation.
+- **Open story issues:** CH176 P33–37 Dream Eater exit mechanic remains unresolved. Amaya has no independent action in CH177–180; CH172 P47–50 remains her last meaningful decision, so a location-opaque decision/consequence is overdue.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
