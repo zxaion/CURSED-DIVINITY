@@ -43,3 +43,58 @@
 - Lock the Chapter 189 court geography before visual production.
 - Keep all three evidence tracks separate: TSUKUYOMI perception, Amaya's lunar copy, and the sealed weapon/case.
 - No visual locks or artwork approvals are added by this batch.
+
+
+## Verified pair audit — Chapters 181–182 (2027-01-02)
+
+### CH181 — The Afterimage
+**Verdict: REVISI RINGAN.** The afterimage remains a symptom rather than a second activation, and Akira's decision to withdraw his request gives the chapter a clear character beat; repeated measurement and closing confirmations soften the forward momentum.
+
+1. Akira wants to understand whether the doubled vision is a return of the false seam and asks to test the response once more (P03–07, P14).
+2. The residual visual disturbance, trembling right hand and Seraphine's safety boundary prevent a repeat test (P03–05, P15–16).
+3. He withdraws the request after seeing his trembling fingers, accepting rest and the possibility that the event cannot be reproduced; the cost is leaving the ability unexplained and remaining dependent on support (P14–16, P34–37).
+4. The chapter moves from an intrusive afterimage and request for another test to a covered basin, no active gauge response and no returning afterimage (P03–16, P23–24, P44–45).
+5. “A decisive victory for laundry” is the memorable character beat, releasing tension without changing the serious limits (P25–27).
+6. The covered surface and blocked sightline set up CH182's physical cross-check, while the faint smear remains untouched (P39–45; CH182 P01–18).
+
+**Three largest issues / production fixes**
+- **P08–13:** symptom classification, case check, cloth placement, lamp movement, notes and gauge reading stack confirmation beats. **Impact:** the opening repeats the prior chapter's measurement rhythm. **Fix:** vary shot scale and make each check carry distinct information; preserve the master.
+- **P17–22, P28–32:** seam marking, distance measurement, sightline test, labeling and footprint check form another observation chain. **Impact:** procedural activity competes with Akira's choice. **Fix:** prioritize spatial inserts and reactions; keep sightline testing visually distinct.
+- **P39–45:** photograph, smear, refusal to lift cloth, instruction and final note restate that the afterimage does not return. **Impact:** the ending overconfirms the result. **Fix:** let the covered basin and untouched smear carry the uncertainty; avoid redundant gauge close-ups.
+
+**Three strengths to preserve**
+- P03–07: brief double vision eases when Akira follows Seraphine's voice.
+- P14–16: Akira withdraws the request himself after seeing his tremor.
+- P23–27: the covered basin stays quiet; the laundry joke releases tension without granting control.
+
+### CH182 — The Broken Surface
+**Verdict: REVISI RINGAN.** The physical cross-check clearly separates a real crack from the false seam, but the chapter repeats the blocked-reflection result and closing checks.
+
+1. Akira wants to understand whether the first false seam depended on the polished surface while remaining seated and restricted (P05–18, P23–26).
+2. The reflected line disappears when the board, viewing angle and matte tile interrupt the surface; Seraphine warns against generalizing (P09–17).
+3. Akira observes from his seat and asks about the black fleck rather than approaching it; the cost is continued uncertainty about the anomaly and fleck's origin (P23–26, P31–37, P41–42).
+4. Two physical cracks are documented while the false reflected seam remains absent; the damaged approach is closed without disturbing the stone (P01–04, P19–22, P28–45).
+5. The distinction between the real hairline crack and yesterday's false seam is the memorable beat (P01–04).
+6. The inert fleck and unexplained second crack leave a bounded material question leading into CH183's case inspection, without proving attacker involvement (P19–22, P31–37; CH183 P01–16).
+
+**Three largest issues / production fixes**
+- **P09–18:** board, alternate angle, matte tile, eye check and recording repeat the interruption result. **Impact:** the test feels redundant. **Fix:** vary composition and make each interruption visually distinct; do not claim a universal counter.
+- **P19–22, P31–37:** second crack and fleck trigger repeated questions and non-attribution. **Impact:** uncertainty can feel bureaucratic. **Fix:** make material difference and inert test visible; keep dialogue short and avoid a common-source implication.
+- **P38–45:** closure, cord, map, untouched stone, water, gauge and cloud shadow repeat the secured state. **Impact:** the ending loses force. **Fix:** let the visible crack carry the final image.
+
+**Three strengths to preserve**
+- P01–04: real crack is distinguished immediately from the earlier false seam.
+- P09–17: board and matte tile interrupt the visible reflection; Akira's eyes show no response.
+- P31–37: Miko points instead of extracting the fleck; its origin remains unknown.
+
+### Cross-chapter continuity / production checks
+- CH181 and CH182 each contain 45 narrative panels, within the 45–70 requirement; both English-master scripts remain unchanged.
+- CH181 afterimage is residual symptom, not a second TSUKUYOMI manifestation. No new activation, violet iris ring, hand lines, aura or controlled output.
+- CH182 board / matte tile / blocked sightline interrupt the visible reflected line in this scene only; no universal counter is established. P17 shows no eye response.
+- Akira remains medically restricted; left-forearm injury and right-hand fine-motor impairment / tremor persist. No healing, training, combat, blade handling, NULL GENESIS, SOLARIUS or repeat TSUKUYOMI activation.
+- Akira's katana remains sheathed; recovered lunar weapon remains sealed and of unknown provenance. Reina's ankle strain persists; Kael supports Akira without pulling him up.
+- Basin cloth is not lifted; lower-edge smear is not examined. CH182 black fleck remains in the crack, inert under the stated test; origin unknown and not linked to earlier black film / disc fragments.
+- Guardian remains in the western alcove. No new attacker, faction, route, information source, portal, realm crossing, statue event or Veil clue.
+- CH176 P33–37 Dream Eater exit-mechanic defect remains unresolved.
+- Amaya's next independent action remains scheduled in CH186. Gap from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve CH186 and location opacity; do not fabricate agency in Akira's memory or link her to sanctuary anomalies.
+- Visual locks and matrices are script-derived, not final rendered-image confirmation or artwork / lettering / publication approval.
