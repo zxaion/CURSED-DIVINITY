@@ -163,13 +163,13 @@ Akira glances at the outer path, then turns away from it.
 ### Panel 52
 The older resident writes the trial hours on a board beside the well.
 
-### Panel 43
+### Panel 53
 At the shelter entrance, a child runs back to the well and retrieves the empty jar.
 
-### Panel 44
+### Panel 54
 The child returns the empty jar to the well rim and watches the two groups separate without agreeing on the outer path.
 
-### Panel 45
+### Panel 55
 The broken marker plate is still on the rim. No one has claimed responsibility.
 
 ## End-state
