@@ -2260,3 +2260,12 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; no deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation.
 - Next writing batch: Chapters 151–160, following the planned Amaya-perspective captivity arc.
 - Visual locks and character visibility matrix for Chapters 141–150 remain pending; artwork and release gates remain separate.
+
+
+## Current story-development position — 2027-01-01
+- Main written canon extends through Chapter 160.
+- Chapters 151–160 contain 478 narrative panels; English-master scripts are assistant-authored CANON under delegated authority.
+- Amaya has disrupted the first verified Threefold Offering operation before Threshold Opening, but the Bound Witness remains bound and the registered components remain unresolved.
+- Akira has an unexplained sensory memory gap; Seraphine detects an incomplete soul-response anomaly without identifying its cause. Akira remains medically restricted and has not awakened TSUKUYOMI.
+- Next writing batch: Chapters 161–170, continuing the sanctuary approach and memory trial. TSUKUYOMI's first awakening remains planned for Chapter 180.
+- Visual locks and character visibility matrices for Chapters 141–160 remain pending; artwork and release gates remain separate.

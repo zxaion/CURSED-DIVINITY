@@ -1856,3 +1856,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Create matching 16-field visual locks for all 458 panels and verify exact character visibility, environment references and source SHA values.
 - [ ] Artwork generation, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
 - **Next writing batch:** Chapters 151–160, beginning the planned Amaya-perspective captivity arc while preserving the reveal controls in her character bible.
+
+
+## Chapters 151–160 closeout — 2027-01-01
+- [x] Write Chapters 151–160 as English-master assistant-authored CANON (478 narrative panels; 45–51 each).
+- [x] Begin Amaya's captivity POV and advance her independent investigation and refusal.
+- [x] Depict the first verified Stone operation with bounded ordinary Nullification and a distinct Threefold Offering sequence.
+- [x] Preserve the Bound Witness's resistance and unresolved danger; Amaya's intervention stalls the threshold without severing the Covenant.
+- [x] Keep Astaroth's Chapter 153 account as partial personal perspective, not objective cosmological truth.
+- [x] Introduce Akira's sensory memory gap and Seraphine's incomplete reading without asserting a cause or new power.
+- [x] Add story audit and character voice cards: `CH151_160_STORY_AUDIT.md`, `CH151_160_CHARACTER_VOICE_CARDS.md`.
+- [ ] Create matching 16-field visual locks and verify panel-level character visibility, environments and source SHA values.
+- [ ] Artwork generation, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
+- **Next writing batch:** Chapters 161–170, continuing the sanctuary approach and memory trial while keeping TSUKUYOMI unawakened until Chapter 180.

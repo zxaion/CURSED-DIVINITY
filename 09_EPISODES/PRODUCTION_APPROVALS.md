@@ -127,3 +127,11 @@
 - **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation. The custody extract's source chain is incomplete and reveals no present condition, location, captor or route. No realm crossing or deeper chamber breach.
 - **Visual specification:** 16-field locks and character visibility matrices have not yet been added for this batch.
 - **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+
+## Chapters 151–160 — written canon record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON English-master scripts; 478 narrative panels total (45–51 per chapter).
+- **Story scope:** Amaya's captivity perspective; Astaroth's partial personal history; bounded ordinary Stone Nullification; Threefold Offering registration and failed awakening sequence; Amaya's costly threshold intervention; Akira's unexplained sensory memory gap and Seraphine's incomplete soul-response reading.
+- **Continuity:** The Bound Witness remains bound and endangered; Memory and True Name components remain registered; no Threshold Opening or manifestation. Amaya's intervention does not sever the Covenant. Akira remains medically restricted and gains no transformation. No location reveal, realm crossing, Veil clue or statue event.
+- **Visual specification:** Matching 16-field locks and character visibility matrices have not yet been created.
+- **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.

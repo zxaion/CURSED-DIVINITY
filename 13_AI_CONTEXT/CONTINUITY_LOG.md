@@ -2151,3 +2151,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 148 maps a closed threshold candidate only; no opening or crossing. Chapter 149's sensory response and Chapter 150's dream are not verified messages or power events.
 - Akira remains medically restricted. No deliberate SOLARIUS, NULL GENESIS or TSUKUYOMI activation. No Veil character clue, statue event or special-character identity clue.
 - Visual locks and visibility matrices remain pending; artwork and release gates remain separate.
+
+
+## 2027-01-01 — Chapters 151–160
+- Amaya's captivity is shown through location-opaque scenes; she investigates the Stone and lunar records without revealing the facility, captor route or destination.
+- Chapter 153 provides only Astaroth's partial personal account and ideology, not an objective full history of the Creator or Fracture.
+- Chapter 155 demonstrates one ordinary Stone Nullification: one constructed ward condition is suspended for eight heartbeats; other protections remain active, and Edmund cannot consciously retrieve the memory he offered.
+- Chapters 157–158 depict the first verified Threefold Offering operation: Memory, True Name and forced Soul Covenant are separately registered; the Bound Witness resists; Amaya constrains the threshold phase before Threshold Opening. No manifestation occurs and the Witness remains bound.
+- Amaya's intervention has immediate precision cost and cannot be repeated during that confrontation; it does not erase components or sever the Covenant.
+- Chapter 158's voice-like impression is not Moonveil Pendant playback and supplies no identifiable source, words or speaker.
+- Akira reports a sensory memory gap; Seraphine detects an unexplained soul-response discontinuity. No causal link is established. Akira remains medically restricted; no transformation or deliberate power activation.
+- No realm crossing, Veil character clue, statue event or special-character identity clue. Visual locks, matrices, artwork and release gates remain pending.

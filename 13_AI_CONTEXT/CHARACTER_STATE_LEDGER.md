@@ -579,3 +579,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Shiori Amane:** Maps a closed threshold candidate in Chapter 148; she cannot open it, identify a destination or establish a route.
 - **Reina / Kael:** Reina's ankle strain and Kael's drained gauntlet remain unresolved.
 - **No realm crossing, new Akira transformation, Veil character clue, statue event or special-character identity clue.**
+
+
+## Chapters 151–160 character-state update — 2027-01-01
+- **Amaya Kurogane:** In a location-opaque captivity sequence, she studies the Eternal Soul Stone and old lunar records. She identifies a phase discrepancy in the forced Soul Covenant configuration and uses Lunar Authority to constrain the threshold before Threshold Opening. The intervention disrupts her precision and cannot be repeated during that confrontation. She does not sever the Covenant or free the Bound Witness. A separate, unclear voice-like impression occurs through another lunar relic; it is not Moonveil Pendant playback and yields no identifiable source or words.
+- **Astaroth:** Gives a partial personal account of his grievance with the Creator; his statements remain perspective and ideology, not objective full history. He continues the Stone operation after the bounded Nullification test.
+- **Edmund Kalt:** Uses one personally meaningful memory for an ordinary Stone activation; he cannot consciously retrieve it afterward. He records the bounded Nullification and the later ritual instability distinctly.
+- **Iseult Draven / Meridia Vask:** Iseult enforces the defined forced Covenant. Meridia verifies the True Name reference but does not certify consent. Neither can claim stable obedience.
+- **Bound Witness:** Resists the forced Covenant during Lunar Alignment. Remains bound, exhausted and in danger; identity and fate remain withheld.
+- **Akira Kurogane:** Reports inability to recall the sound of Amaya's childhood nickname while retaining the scene's visual/contextual memory. Cause remains unknown. Seraphine detects an irregular soul-response discontinuity but cannot link it to the memory gap, Amaya or the Stone. Akira remains medically restricted with no new ability or transformation.
+- **No Threshold Opening, Nameless Subject manifestation, realm crossing, Veil clue, statue event or Amaya location reveal.**

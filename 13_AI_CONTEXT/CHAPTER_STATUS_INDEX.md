@@ -222,3 +222,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 150 | The Silver Dream | Assistant-authored CANON | 47 | Pending | Pending |
 
 - Story audit: `13_AI_CONTEXT/CH141_150_STORY_AUDIT.md`. Verdict: REVISI RINGAN before visual production; 16-field locks and visibility matrix remain pending.
+
+
+## Chapters 151–160 — written script status (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 151 | The Captive Princess | Assistant-authored CANON | 45 | Pending | Pending |
+| 152 | The Prison of Stars | Assistant-authored CANON | 47 | Pending | Pending |
+| 153 | The Fallen Seraph | Assistant-authored CANON | 47 | Pending | Pending |
+| 154 | The Moon's Refusal | Assistant-authored CANON | 49 | Pending | Pending |
+| 155 | The Eternal Soul Stone | Assistant-authored CANON | 46 | Pending | Pending |
+| 156 | The Memory Keeper | Assistant-authored CANON | 48 | Pending | Pending |
+| 157 | The Bloodline's Secret | Assistant-authored CANON | 49 | Pending | Pending |
+| 158 | A Voice from the Past | Assistant-authored CANON | 45 | Pending | Pending |
+| 159 | The Forgotten Sister | Assistant-authored CANON | 51 | Pending | Pending |
+| 160 | The Lunar Anomaly | Assistant-authored CANON | 51 | Pending | Pending |
+
+- Total: **478 narrative panels**. Story audit: `13_AI_CONTEXT/CH151_160_STORY_AUDIT.md`; verdict REVISI RINGAN before visual production. Matching 16-field locks and character visibility matrices remain pending.

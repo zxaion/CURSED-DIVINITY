@@ -2067,3 +2067,6 @@
 
 - 2027-01-01: Added Chapters 141–150 (458 narrative panels) as assistant-authored CANON; introduced a dated but incompletely sourced custody response extract supporting Amaya's survival on the recorded date; advanced Amaya's independent agency; preserved Akira's medical and power restrictions. Visual locks and visibility matrices remain pending.
 - 2027-01-01: Corrected Chapter 140's metadata to 47 narrative panels (452 total across Chapters 131–140); no narrative content changed.
+
+
+- 2027-01-01: Added Chapters 151–160 (478 narrative panels) as assistant-authored CANON. Amaya's captivity arc now includes the first verified bounded Stone Nullification and the failed Threefold Offering operation; her threshold intervention carries a precision cost and does not free the Bound Witness. Akira's memory gap and Seraphine's incomplete soul-response reading remain unexplained. Visual locks, artwork and release gates remain pending.
