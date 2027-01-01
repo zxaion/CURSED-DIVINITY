@@ -937,3 +937,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Reina / Kael:** Reina's ankle remains supported; strain persists. Kael's gauntlet remains drained; no recovery or ability use.
 - **Amaya:** CH200 P41–44 restores an independent location-opaque action seven chapters after CH193. She adds one short mark beside the empty interval, leaves the line incomplete and closes the page. Meaning and consequence remain unspecified; do not render a decipherable code or connect her scene to sanctuary evidence.
 - **No new power, weapon activation, medical clearance, attacker identity, Stone mechanism, Veil clue, statue event or realm crossing.**
+
+
+## CH201–202 checkpoint — 2027-01-02
+- **Akira:** Remains seated and medically restricted; right-hand tremor and left-forearm injury persist. CH202 P13–14 shows a limited left-hand movement to close the trembling right hand; this is not recovery, clearance or a power event. No combat, training, deliberate power activation or weapon handling.
+- **Case:** Remains level on the padded cradle in the sanctuary inner alcove; outer seal closed and unchanged; inner latch fractionally raised. It is not moved, opened or activated.
+- **Route evidence:** CH201 repeated notation is copied route evidence only; cadence is observed and source unknown. No person, faction, destination, custodian or locator is identified. Instrument gives no reading on route papers; local marker calibration is positive.
+- **Boundary test:** CH202 detection plate shows steady local response, then uneven pulses at the copied registry mark and differing patterns at three candidate positions. No visible seam, gate, portal, Threshold Window or crossing. Old station reference gives a signature format only; no authentic signature or current custodian.
+- **Team:** Reina's ankle remains supported; Kael's gauntlet remains drained. No recovery or ability output.
+- **Amaya:** No intercut in CH201–202. Next scripted location-opaque scene is CH203 P30–38; it is separate from the sanctuary case and route papers.
+- **Open issues:** CH197 alcove transfer gap and CH198 P30 sheath-handling restriction conflict remain unresolved. No new power, Veil clue, statue event or realm crossing.
