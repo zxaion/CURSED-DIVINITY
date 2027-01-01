@@ -24,6 +24,12 @@ The owner delegated story creation and all remaining development phases to the a
 - Full structural contract: `08_STORY_ARCS/700_chapter_master_series_architecture.md`.
 
 ## Active execution queue
+
+### Chapter 002–003 visual continuity repair — 2027-01-01
+- [x] Chapter 002 door/helper/apartment blocking/observer sleeve corrections applied.
+- [x] Chapter 003 bread/list/fridge note/container/observer sleeve corrections applied.
+- [ ] Artwork generation, lettering, visual QC and release approval remain separate gates.
+
 ### Workstream A — Canon and mystery architecture
 - [x] Complete author-side truth for the First Creator, Seven Origins, Celestial Fracture, Broken Moon mechanism, and Amaya's pendant/clue.
 - [x] Complete Eternal Soul Stone history, offering costs, limits, recovery rules, and long-term consequences without contradicting its operating architecture.

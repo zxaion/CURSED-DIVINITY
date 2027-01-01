@@ -646,3 +646,9 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Reina Ashford / Miko:** Remain in the Human Realm with the sealed lunar case; Reina's ankle strain remains unresolved.
 - **Quiet Country:** An inhabited boundary shelf is observed; its residents maintain layered markers. No settlement entry, escort or alliance is granted.
 - **Anchor obligation:** The unnamed custodian lends a temporary anchor in exchange for one future repair service at the lower shelf marker. The obligation is recorded and unpaid; no additional debt is implied.
+
+
+## 2027-01-01 — Chapter 002–003 production continuity update
+- Chapter 002: teacher enters and leaves door open at P24; olive-green-sweater invitation classmate helps at P25; teacher holds door open again before the controlled test at P26. Cabinet and table/desk positions stay fixed; Amaya's chair remains within reach of the drawer. P52 observer hand has a plain neutral dark sleeve.
+- Chapter 003: one bread heel; one shopping list transfers counter P01 to table P19; refrigerator note is household schedule; closed food container remains on table after P36; observer sleeve plain neutral dark.
+- No injury, knowledge, power-stage, pendant-custody or relationship-state change.

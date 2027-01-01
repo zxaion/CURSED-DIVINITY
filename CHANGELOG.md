@@ -2147,3 +2147,9 @@
 - Introduced an inhabited boundary shelf through multi-generation maintenance evidence; inner settlement access and escort remain ungranted.
 - Added story audit and voice cards; updated continuity, character state, chronology, custody, chapter status, continuation guide and master index.
 - Visual locks, visibility matrices, artwork, lettering, final QC, archival and release remain pending.
+
+
+## 2027-01-01 — Chapter 002–003 visual-continuity repair (assistant-authored under delegated authority)
+- Chapter 002 retains 54 panels and original dialogue; P01–P02 are untouched. P24 leaves the classroom door open after teacher entry; P25's helper is the earlier invitation classmate in the olive-green sweater; P26 shows the teacher holding the door open again before releasing it for the controlled test. P39–P48 preserve fixed cabinet/table positions and Amaya's chair within reach of the drawer. P52 shows only an anonymous hand in a plain neutral dark sleeve.
+- Chapter 003 retains 50 panels and original dialogue. The single bread heel is named consistently; the one shopping list moves from counter (P01) to table (P19); the separate refrigerator note is the household schedule; the closed food container remains on the table after P36; the anonymous observer's only clothing detail is a plain neutral dark sleeve.
+- Image prompts use an original digital hand-painted anime identity. No new character, faction, lore, power, injury, knowledge state or pendant event is introduced. Artwork, lettering, visual QC and release remain separate gates.
