@@ -140,7 +140,7 @@ Amaya overlays Astaroth's copied mark on her concealed original
 the copied line drifts from the source.
 
 ### Panel 45
-She tears away the false correction but keeps the original sheet
+Astaroth waits for the corrected interval; Amaya gives him none, folds the original inward, and hides it beneath the table board.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
