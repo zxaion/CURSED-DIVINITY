@@ -2303,3 +2303,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira's right-hand tremor persists; Reina takes his notebook and he carries the map. Medical restrictions remain unresolved. No training, healing, clearance or power activation.
 - CH163 guardians first emerge in CH163 P04. Do not depict, silhouette or foreshadow their exact forms in CH161–162.
 - Amaya has no intercut in CH161–162; last independent action remains CH158. CH164–170 scripts currently contain no independent Amaya scene; the 12-chapter gap exceeds the 6–8 chapter pacing target. Restore a meaningful independent decision/consequence by CH166 at the latest; preserve location opacity and do not connect her to the Second Origin.
+
+
+## CH163–164 continuity checkpoint — 2027-01-02
+- CH163 guardians first emerge in P04, not earlier. Three smooth-faced stone figures have crescent chest plates and no weapons; no identity, builder, origin, language, faction or motive is established.
+- CH163's floor-channel light is a narrow pale line and stops before the team. The gauge remains steady. Guardian movements are observable actions, not proof of a complete rule, hostile intent or formal permission.
+- CH163's survey copies and old sketch remain separate. The third guardian aligns sheets by their corners; the small gap remains unexplained. Shiori marks the copy position before Kael retrieves it.
+- CH164 plinth opens after Shiori places both survey copies beside it; a shallow basin rises. The mechanism and activation cause remain unknown; no power output or deliberate activation by Shiori.
+- Basin images are silent and source-unknown: Kurogane kitchen with Amaya's empty chair, rainy school corridor, and stairwell/Amaya's umbrella. Akira recognizes them but does not recover the reason for the argument. They are not objective recordings, external messages or proof of Amaya's current location.
+- Akira does not touch the basin; group remains outside floor channels. Basin dims and remains dark. No additional image is forced.
+- CH164 rim mark resembles CH161 interrupted circle; no common maker, function, route, builder or power link. Miko reads a sequence boundary, not a word.
+- Akira's left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain persist. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- Amaya has no independent scene in CH163–164; last independent action remains CH158. Restore meaningful independent decision/consequence by CH166 without revealing location, route or destination.
