@@ -39,7 +39,7 @@
 1. **Beat / purpose:** they lead toward obsolete compass bearing; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The prints angle toward the obsolete compass bearing. The path itself remains open, but the impressions form a deliberate-looking line across the grit.
@@ -93,7 +93,7 @@
 1. **Beat / purpose:** Akira compares boots; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks down at the print, then at the group's footwear. He compares the visible soles without moving closer. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks down at the print, then at the group's footwear. He compares the visible soles without moving closer.
@@ -111,7 +111,7 @@
 1. **Beat / purpose:** none has that pattern.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: None of the group's boots has the split-heel pattern. Kael checks his own tread and steps back from the impression. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** None of the group's boots has the split-heel pattern. Kael checks his own tread and steps back from the impression.
@@ -147,7 +147,7 @@
 1. **Beat / purpose:** depth matches first; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The second print has nearly the same depth as the first. Aoi records the measurement without brushing away the surrounding grit. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** The second print has nearly the same depth as the first. Aoi records the measurement without brushing away the surrounding grit.
@@ -165,7 +165,7 @@
 1. **Beat / purpose:** Kael finds third with same angle.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael finds a third impression farther along the line. Its heel is turned at the same angle as the first two. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael finds a third impression farther along the line. Its heel is turned at the same angle as the first two.
@@ -201,7 +201,7 @@
 1. **Beat / purpose:** Akira checks gaps; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the gaps between the impressions. His gaze moves from one heel to the next. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira studies the gaps between the impressions. His gaze moves from one heel to the next.
@@ -219,7 +219,7 @@
 1. **Beat / purpose:** each interval repeats almost exactly.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The intervals repeat with near-identical spacing. Akira keeps his hands at his sides and does not step into the line. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** The intervals repeat with near-identical spacing. Akira keeps his hands at his sides and does not step into the line.
@@ -237,7 +237,7 @@
 1. **Beat / purpose:** Shiori checks slope; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the slope beside the prints. She sights along the ground from the side rather than standing over the impressions. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks the slope beside the prints. She sights along the ground from the side rather than standing over the impressions.
@@ -255,7 +255,7 @@
 1. **Beat / purpose:** ground level; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The section is nearly level. Loose grit lies across the same shallow plane around each print. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The section is nearly level. Loose grit lies across the same shallow plane around each print.
@@ -273,7 +273,7 @@
 1. **Beat / purpose:** natural pressure cannot explain uniform depth.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori compares the depth readings with the ground profile. Natural pressure alone does not account for the uniform depth, but she does not name a maker. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori compares the depth readings with the ground profile. Natural pressure alone does not account for the uniform depth, but she does not name a maker.
@@ -291,7 +291,7 @@
 1. **Beat / purpose:** Aoi photographs trail; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the trail from the side, then from above. She keeps the full line and its relation to the ridge in frame. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi photographs the trail from the side, then from above. She keeps the full line and its relation to the ridge in frame.
@@ -309,7 +309,7 @@
 1. **Beat / purpose:** Seraphine's notes contain no active-residue reading; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** She checks Seraphine's notes for an active-residue reading. The notes contain no such reading for this trail.
@@ -327,7 +327,7 @@
 1. **Beat / purpose:** no source confirmed.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi closes the notes. No source is confirmed by the photographs or the available records. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi closes the notes. No source is confirmed by the photographs or the available records.
@@ -345,7 +345,7 @@
 1. **Beat / purpose:** Kael finds scrape crossing heel impression; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael notices a scrape crossing the heel of one impression. He points to the overlap without touching the grit.
@@ -363,7 +363,7 @@
 1. **Beat / purpose:** Akira points to overlap; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira leans slightly to see the crossing line. The scrape cuts across the pressed heel rather than following its edge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira leans slightly to see the crossing line. The scrape cuts across the pressed heel rather than following its edge.
@@ -381,7 +381,7 @@
 1. **Beat / purpose:** scrape came later.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The overlap places the scrape later than the heel impression. Akira indicates the order with two short gestures. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** The overlap places the scrape later than the heel impression. Akira indicates the order with two short gestures.
@@ -399,7 +399,7 @@
 1. **Beat / purpose:** Shiori records deliberate alteration as possible; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori writes “possible deliberate alteration” beside the photograph reference. She does not mark the trail as a confirmed trap. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori writes “possible deliberate alteration” beside the photograph reference. She does not mark the trail as a confirmed trap.
@@ -417,7 +417,7 @@
 1. **Beat / purpose:** author unknown; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: The author field remains blank. Aoi leaves it that way rather than assigning a person or group. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** The author field remains blank. Aoi leaves it that way rather than assigning a person or group.
@@ -471,7 +471,7 @@
 1. **Beat / purpose:** Aoi photographs both; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the marker and wedge together, then takes a second image showing the first print in relation to them. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi photographs the marker and wedge together, then takes a second image showing the first print in relation to them.
@@ -489,7 +489,7 @@
 1. **Beat / purpose:** no readable name appears.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The marker carries no readable name. Its turned face offers no identifying mark to the group. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The marker carries no readable name. Its turned face offers no identifying mark to the group.
@@ -525,7 +525,7 @@
 1. **Beat / purpose:** no matching interval appears; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No matching interval appears between the copied prints and the relay cadence. The two patterns remain distinct.
@@ -543,7 +543,7 @@
 1. **Beat / purpose:** evidence stays separate.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi files the print photographs separately from the relay rubbing. She closes one sleeve before opening the other.
@@ -561,7 +561,7 @@
 1. **Beat / purpose:** Akira: "Keep those separate. We don't have a connection."; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira watches her separate the sleeves. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira watches her separate the sleeves.
@@ -579,7 +579,7 @@
 1. **Beat / purpose:** Kael checks behind; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael turns to check the ridge behind them. He scans the open track and the rocks along its edge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael turns to check the ridge behind them. He scans the open track and the rocks along its edge.
@@ -597,7 +597,7 @@
 1. **Beat / purpose:** no one follows.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: No one follows the group. Kael sees no movement on the track and turns back toward the prints. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** No one follows the group. Kael sees no movement on the track and turns back toward the prints.
@@ -615,7 +615,7 @@
 1. **Beat / purpose:** Shiori asks if trail is bait; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks along the line toward the obsolete bearing. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori looks along the line toward the obsolete bearing.
@@ -633,7 +633,7 @@
 1. **Beat / purpose:** Kael says it may divert travelers; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline toward the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael studies the turned marker and the repeated heel pattern. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael studies the turned marker and the repeated heel pattern.
@@ -651,7 +651,7 @@
 1. **Beat / purpose:** he cannot name maker.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He looks over the broken lip beyond the last impression. He cannot name who made the trail or why. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** He looks over the broken lip beyond the last impression. He cannot name who made the trail or why.
@@ -669,7 +669,7 @@
 1. **Beat / purpose:** Akira looks at old bearing; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira glances toward the old compass bearing, then back to the prints. The wrapped compass remains with the group. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira glances toward the old compass bearing, then back to the prints. The wrapped compass remains with the group.
@@ -705,7 +705,7 @@
 1. **Beat / purpose:** Aoi seals photos; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Close three-quarter insert at the working surface or hand height; retain the character's approach side and the prop's orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi seals the print photographs in their own sleeve. She keeps the relay material separate. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi seals the print photographs in their own sleeve. She keeps the relay material separate.
@@ -723,7 +723,7 @@
 1. **Beat / purpose:** Shiori orders trail untouched; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori signals that nobody should touch or follow the impressions. The group holds its position until Kael clears the alternate line. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori signals that nobody should touch or follow the impressions. The group holds its position until Kael clears the alternate line.
@@ -777,7 +777,7 @@
 1. **Beat / purpose:** no passage lies beyond; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; include enough ledge or ground edge to preserve spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Below the lip, no visible passage continues from the print line. The view offers no safe route down. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Below the lip, no visible passage continues from the print line. The view offers no safe route down.
@@ -795,7 +795,7 @@
 1. **Beat / purpose:** team returns to ridge.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
+4. **POV / camera:** Wide objective view from the established side of the ridge; preserve the group's travel direction and foreground/background order.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael turns back toward the ridge. Shiori leads the group away from the broken lip. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Kael turns back toward the ridge. Shiori leads the group away from the broken lip.
