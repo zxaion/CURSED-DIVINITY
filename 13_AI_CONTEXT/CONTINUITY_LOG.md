@@ -2414,3 +2414,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains medically restricted; right-hand tremor worsens by CH184 P33–35; left forearm injury persists. Katana sheathed; recovered lunar weapon sealed. Reina's ankle strain persists; guardian remains in western alcove.
 - CH176 Dream Eater exit defect remains open. Attacker identity, faction, route and information source remain unknown. Amaya CH186 remains location-opaque; 14-chapter gap from CH172 exceeds target cadence.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+## CH185–186 continuity lock — 2027-01-02
+- CH185's floor line is a shallow ordinary grout seam; false positive only, no TSUKUYOMI response, transformed eyes or supernatural afterimage.
+- Akira stays seated; matte screen blocks view toward polished arch. Headache eases after rest; right-hand impairment/tremor and medical restrictions persist. No power activation or clearance.
+- CH185 case stays closed and unmoved; corrected scrape is shorter than first chalk mark and changes watch position only. Gauge still; water untouched. Kael first watch, Reina second; Reina's ankle strain persists.
+- CH186's original lunar sheet remains intact and returns to its concealed lining; partial copy stays blank at final stroke; rejected strip remains separate. Margin note changes from “SECOND INTERVAL FAILED” to “SECOND INTERVAL UNSUPPORTED”.
+- CH186 remains location-opaque: no architecture, signage, map, external landmark, captor, speaker, route, destination or recipient. Unseen shadow source is not identified.
+- Amaya's decision is independent of the sanctuary case and Akira's TSUKUYOMI. The 14-chapter gap after CH172 P47–50 is retained as a cadence issue, not concealed by invented scenes.
