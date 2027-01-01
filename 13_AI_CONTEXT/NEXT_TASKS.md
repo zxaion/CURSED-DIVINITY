@@ -2392,3 +2392,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Record three major problems, three strengths, canon conflicts and revision plan in `CH211_220_STORY_AUDIT.md`.
 - [ ] Stage 2: restructure CH219 P41–45 and CH220 P41–45; clarify CH217–218 anonymous figure blocking; compress repetitive evidence-recording beats. Do not start until publisher authorizes the Stage 2 revision.
 - [ ] CH221 remains absent from the inspected `09_EPISODES` directory; do not invent its premise.
+
+### CH217–220 Stage 2 — 2027-01-02
+- [x] Clarify anonymous basket-carrier continuity from CH217 P43–44 to CH218 P01 without revealing identity.
+- [x] Restructure CH219 P41–45 around the narrow approach catching the flexed frame and the group's costly retreat to the broad shelf.
+- [x] Restructure CH220 P01 and P41–45 so the group chooses the wider outer path and resumes movement without gaining escort or settlement access.
+- [x] Update CH217–220 visual locks, source hashes and 15 affected visibility-matrix rows.
+- [x] Update character-state ledger and continuity handoff; preserve Akira's restrictions, Kael's drained gauntlet, the one CH218 repair service and all unresolved mysteries.
+- [x] Re-audit CH219–220; revised batch verdict is REVISI RINGAN.
+- [ ] Later polish pass: consider compressing repeated evidence-recording beats in CH213–214; do not alter evidence categories or Amaya cadence.
+- [ ] CH221 remains absent from the inspected episode directory; do not invent its premise.
+- Artwork generation, lettering, rendered QC, archive and publication remain separate gates.
