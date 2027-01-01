@@ -1,6 +1,6 @@
 # CH088 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `7cc25ea555d313c2f1296a6e500fa3bed93de59e`
+**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `21c4d59b4514a9d826b00e248283079cd0b3dc8b`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
