@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 57
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,42 @@ Shiori folds the map along the visible route line. She does not extend it past t
 Akira says, "At least this one has an exit."
 
 ### Panel 43
+The broker asks the clerk to read the consultation limit aloud before unlocking the cabinet.
+
+### Panel 44
+The clerk confirms that only public route pages may be opened.
+
+### Panel 45
+Aoi asks whether the page images can be copied. The clerk says written page references are allowed, but no photographs.
+
+### Panel 46
+Kael steps back from the cabinet so the clerk can keep the pages in view.
+
+### Panel 47
+Shiori reads the first route entry aloud. The clerk turns the page only after she finishes.
+
+### Panel 48
+One page has a torn corner where its date should be.
+
+### Panel 49
+Aoi notes the missing date without trying to reconstruct it.
+
+### Panel 50
+The broker asks whether the missing date invalidates the public notice. The clerk says it cannot be decided from this copy.
+
+### Panel 51
+Akira asks whether the keeper can inspect the physical marker. The clerk says that request must be made separately.
+
+### Panel 52
+Shiori writes the keeper inspection as a condition, not an appointment.
+
+### Panel 53
+The broker reads the condition and initials the margin.
+
+### Panel 54
+Before they leave, the clerk places a blank notice board over the empty frame. No route is written on it.
+
+### Panel 43
 The broker looks at the signed page in his hand. He does not answer.
 
 ### Panel 44
@@ -143,6 +179,7 @@ Aoi checks both signatures against the spoken terms. Neither copy contains a pen
 From the covered lane, someone removes a public route notice and leaves the board bare.
 
 ## End-state
+- Expanded chapter length: 57 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
