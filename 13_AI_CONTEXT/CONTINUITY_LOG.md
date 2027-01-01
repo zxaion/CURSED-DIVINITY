@@ -2361,3 +2361,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH174: actual location remains sanctuary court; apartment, academy, Glass Reliquary, banquet, archive, map and gauge are false sensory scenes. No physical travel or portal.
 - Akira's bandage/injury persists even when absent from reflection. Amaya's voice-like impression contains no formed words; missing childhood nickname remains unresolved. Silver seam/line is unverified, not a route or real clue.
 - Reina's ankle strain persists. No medical recovery, power activation, Veil clue, statue event, special-character clue or realm crossing.
+
+
+## Chapters 175–176 continuity lock (2027-01-02)
+- CH175 personal kitchen, academy stands, Glass Reliquary corridor, banquet, archive, map and gauge scenes are sensory overlays; no physical travel or memory restoration.
+- CH176 P01–34 remains false sanctuary/kitchen overlay. The arch, slab, floor movement, channels, seam and silver line do not physically alter the actual court. CH176 P35 is the explicit return to the real sanctuary.
+- Amaya's image is fabricated sensory content only. Her exact smile and childhood nickname remain unavailable; no communication, current location or condition is established.
+- Akira's medical restrictions persist; Reina's ankle strain persists. No new injury or recovery. Sealed weapon case remains sealed beside the plinth after the return.
+- **Unresolved mechanic:** CH176 P34's hum cuts out, but P36 shows the basin cover on the ground and no final reflective-anchor removal/disablement is staged. The established Dream Eater collapse condition is therefore not fully shown. Keep the visual specification provisional; do not invent a new cause or actor.
