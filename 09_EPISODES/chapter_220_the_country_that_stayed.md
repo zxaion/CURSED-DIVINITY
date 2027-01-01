@@ -128,7 +128,7 @@ he looks toward the deeper ridge.
 Akira: "They keep this place standing one stone at a time."
 
 ### Panel 41
-Shiori records multi-generation maintenance evidence.
+Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated.
 
 ### Panel 42
 Aoi notes layered boundary system has no single controlling anchor
