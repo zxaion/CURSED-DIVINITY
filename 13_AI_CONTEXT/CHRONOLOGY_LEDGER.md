@@ -127,7 +127,7 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-083:** Chapter 083 — E-3 remains automatically sealed during an unresolved east-wing structural review. Nao Fujita remains unaccounted for; no location or condition is established.
 - **C-084:** Chapter 084 — Akira identifies a public route-summary ambiguity and helps staff separate student evacuation markers from staff-only access. He remains behind the medical/restricted boundary.
 - **C-085:** Chapter 085 — Akira crosses the uncleared service corridor boundary to reach a trapped student. A falling support brace causes a serious left-forearm injury and blunt impact trauma. The student is rescued; Akira is transported for urgent medical assessment.
-- **C-086:** Chapter 086 — Under medical observation, Akira experiences unexplained amber/gold light and heat traces. In a separate Amaya intercut, she preserves the original drawing after sending a partial copy; an unseen voice remains unidentified.
+- **C-086:** Chapter 086 — Under medical observation, Akira experiences unexplained amber/gold light and heat traces. In a separate Amaya intercut, she preserves the original drawing after sending a partial copy and speaks to herself; no additional speaker appears.
 - **C-087:** Chapter 087 — Akira experiences an internal/dreamlike perception of a solar symbol. No voice, entity, explanation or in-world classification appears.
 - **C-088:** Chapter 088 — First SOLARIUS awakening: incomplete Classic Radiance, body-close amber/gold output, uncontrolled duration and heat rise.
 - **C-089:** Chapter 089 — Classic Radiance appears during a supervised observation; Akira cannot regulate intensity and the team ends the attempt.
