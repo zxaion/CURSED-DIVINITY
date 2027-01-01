@@ -8,139 +8,142 @@
 ## Panel-by-panel production script
 
 ### Panel 01
-Threshold sits between pale stone faces
+A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage.
 
 ### Panel 02
-Shiori checks frame feet
+Shiori checks the anchor frame's feet against the stone. She keeps the frame stationary while inspecting each contact point.
 
 ### Panel 03
-Aoi reads the authenticated destination signature.
+Aoi holds the authenticated destination signature beside the frame's reading. She checks the recorded marks before anyone approaches the boundary.
 
 ### Panel 04
-Kael braces frame
+Kael braces the frame from the near side, keeping his weight low and his drained gauntlet inactive.
 
 ### Panel 05
-a brief window forms
+A brief window forms across the boundary. Its edge becomes visible from one stone face to the other.
 
 ### Panel 06
-Shiori crosses and reaches far marker.
+Shiori steps through first and reaches the far marker. She turns back without moving the marker.
 
 ### Panel 07
-Kael follows with frame
+Kael follows while maintaining his hold on the frame. The frame advances only as far as the opening allows.
 
 ### Panel 08
-boundary flickers around lower brace
+The boundary flickers around the lower brace. Kael pauses as the light wavers along the frame's edge.
 
 ### Panel 09
-he steadies it without forcing passage.
+He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief.
 
 ### Panel 10
-Aoi crosses with evidence sleeve
+Aoi crosses with the evidence sleeve held close against her body. She keeps the sleeve clear of the frame.
 
 ### Panel 11
-Akira approaches last
+Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal.
 
 ### Panel 12
-Shiori guides him along the marked line.
+Shiori gestures along the marked line from the far side. Akira follows the indicated line without touching the frame.
 
 ### Panel 13
-Boundary brightens at Akira's step
+As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening.
 
 ### Panel 14
-it folds inward and pushes him back
+The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him.
 
 ### Panel 15
-he catches himself with left hand.
+Akira catches himself with his left hand against the stone. His right hand stays away from the wall.
 
 ### Panel 16
-Akira's right-hand tremor worsens briefly
+His right-hand tremor briefly worsens. He draws the hand closer to his side without closing it.
 
 ### Panel 17
-he keeps the hand open
+Akira keeps the right hand open and waits for the tremor to ease. He does not reach toward the boundary again.
 
 ### Panel 18
-Akira: "I didn't touch it."
+Akira looks at the line, then toward the others.  
+**Akira:** "I didn't touch it."
 
 ### Panel 19
-Kael checks threshold edge
+Kael checks the threshold edge from the far side. He does not step back through or disturb the boundary.
 
 ### Panel 20
-marker intact
+The marker remains intact. Kael checks its visible edges and finds no fresh break.
 
 ### Panel 21
-no physical obstruction explains the rejection.
+Shiori scans the stone around Akira's position. No physical obstruction is visible that explains the rejection.
 
 ### Panel 22
-Aoi compares receiving signature with frame reading
+Aoi compares the receiving signature with the frame reading. She keeps the two references aligned for a direct check.
 
 ### Panel 23
-signature matches record
+The signature matches the recorded destination entry. Aoi points to the corresponding marks in both references.
 
 ### Panel 24
-response to Akira does not.
+The threshold's response to Akira does not match the expected passage. Aoi records the difference without assigning a cause.
 
 ### Panel 25
-Shiori asks Akira to step back
+Shiori gestures for Akira to step farther back from the line. Her expression is firm, not alarmed.
 
 ### Panel 26
-he does
+Akira obeys and moves away from the boundary. He keeps his left hand close to his side.
 
 ### Panel 27
-boundary settles
+The boundary settles after he withdraws. The opening remains closed.
 
 ### Panel 28
-the other three remain across.
+Shiori, Kael and Aoi remain on the far side. Akira stands alone on the near side, with the frame between them.
 
 ### Panel 29
-Kael offers to move frame closer
+Kael looks at the frame and offers to move it closer. He waits for Shiori's response rather than shifting it himself.
 
 ### Panel 30
-Shiori refuses to alter anchor during active window
+Shiori refuses to alter the anchor while the window is active. She keeps one hand near the frame but does not adjust it.
 
 ### Panel 31
-window closes.
+The brief window closes. The boundary returns to its earlier faint state.
 
 ### Panel 32
-Aoi checks Akira for injury
+Aoi checks Akira from across the closed boundary. She looks for any visible injury before returning to the gauge.
 
 ### Panel 33
-no new mark appears
+No new mark appears on Akira. He remains standing on the near side.
 
 ### Panel 34
-Akira remains on near side.
+Akira looks from his hands to the closed boundary. He does not attempt another step.
 
 ### Panel 35
-Akira: "So it doesn't like my entry."
+Akira glances toward the others.  
+**Akira:** "So it doesn't like my entry."
 
 ### Panel 36
-Aoi: "We don't know that. It rejected this crossing condition."
+Aoi keeps her eyes on the readings.  
+**Aoi:** "We don't know that. It rejected this crossing condition."
 
 ### Panel 37
-Kael checks brace alignment
+Kael checks the frame's lower brace after the window has closed. He follows the brace down to its contact point.
 
 ### Panel 38
-Close on the lower frame foot: its edge sits outside the worn groove.
+A close view shows the lower frame foot sitting just outside the worn groove in the stone. The edge is visibly misaligned.
 
 ### Panel 39
-Shiori guides the foot back into the groove; the group watches the frame, not Akira.
+Shiori guides the foot back into the groove. The others watch the frame; no one treats the adjustment as an answer to Akira's rejection.
 
 ### Panel 40
-The gauge rises slightly. The threshold stays closed; the adjustment explains nothing about the earlier rejection.
+The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained.
 
 ### Panel 41
-Shiori refuses a second forced attempt
+Shiori signals that there will be no second forced attempt. Kael keeps the frame in place.
 
 ### Panel 42
-Akira waits.
+Akira waits on the near side, away from the boundary. His right hand remains open.
 
 ### Panel 43
-Figure appears on far side
+A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen.
 
 ### Panel 44
-it points toward a narrow side platform
+The figure points toward a narrow side platform. It does not approach the group.
 
 ### Panel 45
-platform has separate boundary line and socket.
+A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
 
 ## End-state
 - Shiori, Kael and Aoi have crossed the brief window; Akira remains on the near side after the threshold rejects his passage. The frame's lower foot was found outside its worn groove, but resetting it does not establish a viable window.
