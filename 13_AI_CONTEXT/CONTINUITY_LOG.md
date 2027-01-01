@@ -2535,3 +2535,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH210 P43 arrival route is no longer visible from ridge; this is ordinary blocked sightline, not disappearance or time displacement. P44 sealed lunar case remains far behind in sanctuary court; no transfer or opening.
 - Akira medical restriction, right-hand tremor, visual strain and left forearm injury persist; no power activation or combat/training clearance. Kael gauntlet remains drained.
 - Amaya absent CH209–210; next meaningful independent decision due CH214–216, location opaque.
+
+
+## CH211–220 continuity / visual lock checkpoint — 2027-01-02
+- CH211 compass bearing remains obsolete; ridge map remains accurate; mineral seam causes only slight non-repeatable shift. Compass is wrapped and not a supernatural locator.
+- CH212 shelter remains narrow and temporarily stabilized; first water run is marked untreated. Low vibration / pale light are unexplained local observations, not a new power or passage.
+- CH213 relay cadence resembles Amaya's lunar cadence but has no date, custodian, station or destination; it is infrastructure evidence, not a personal locator.
+- CH214 copied footprints are deliberate-looking but unattributed; no match to relay cadence; trail ends at broken lip. Evidence threads remain separate.
+- CH215 threshold scars show repeated-use stability risk; no safe recovery interval / passage guarantee. Watcher remains unidentified.
+- CH216 tripod and cracked clamp are discarded; frame remains flexed. Amaya destroys her working comparison record and loses measurements while keeping concealed original; location remains opaque.
+- CH217 Akira is rejected; cause remains unknown. P38 shows lower frame foot outside worn groove; P39 realigns it; P40 gauge rises slightly but threshold remains closed. Alignment is not established as rejection cause.
+- CH218 exactly one future service: repair of lower shelf marker. No deadline or additional claim. Anchor stone is strained and retained by custodian after use; no reuse.
+- CH219–220 party remains outside inner settlement. Only outer-shelter approach is permitted; no escort, alliance, settlement entry or safe return route. Residents / watcher remain unidentified. Layered repairs have no established age or founding name.
+- Added ten 16-field visual locks, 450-row visibility matrix and shared environment / prop continuity lock. Shiori / Aoi sheets and Abyss environment imagery were not verified in inspected folders; text-only fallback used.
+- CH221 was not found in inspected episode directory. No next-chapter plot or continuity invented.
