@@ -2661,3 +2661,7 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The third name slip remains locked under keeper control. The echo broker's second pale-haired impression remains with the broker. Tarin and family remain in the settlement.
 - Kael's gauntlet remains drained; portable anchor frame lower brace remains flexed. The service passage is closed and cannot be used as a route without later repair and explicit permission.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced; Amaya's actual location remains opaque.
+
+
+### CH249 Amaya cadence correction — 2027-01-02
+- CH249 is 60 panels after adding Amaya's location-opaque independent decision. She preserves a torn register corner with two different ink-pressure strokes beneath an erased line; the second hand remains unidentified. The action is eight chapters after CH241 and does not reveal her location or introduce a new Lunar Authority technique.
