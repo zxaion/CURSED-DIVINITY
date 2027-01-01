@@ -2226,3 +2226,11 @@
 - Added six-question audits, continuity findings and next-batch handoff. No artwork or publication approval implied.
 
 - Added `13_AI_CONTEXT/CH191_200_CHARACTER_VOICE_CARDS.md` for Amaya, Astaroth and the sanctuary team; unnamed CH193 guard remains without an invented voice or identity.
+
+
+## 2027-01-02 — CH195–196 audit and visual synchronization
+- Audited CH195 (46 panels) and CH196 (47 panels); both REVISI RINGAN. English master scripts unchanged.
+- Added panel-specific 16-field visual locks (1,488 total fields) with exact source script SHAs and script-derived visibility matrices (46 / 47 rows).
+- Added CH195–196 environment / prop continuity lock; empty cradle test precedes case approach, case remains sealed, and one unexplained internal rattle stops CH196 movement.
+- Recorded CH197 transition gap: CH196 ends only a few inches past first floor seam; CH197 opens with case in alcove. Next pair must bridge visibly.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval implied.
