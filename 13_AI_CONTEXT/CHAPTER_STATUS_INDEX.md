@@ -465,3 +465,14 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - Pair audit: REVISI RINGAN for both chapters; see `CH171_180_STORY_AUDIT.md`.
 - Shared environment continuity: CH171–172; sanctuary geometry, props, guardian response, sealed case and Amaya's separate record scene are locked.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
+
+
+## Latest completed visual-spec pair — CH173–174 (2027-01-02)
+- CH173 — The Dream Eater: 48 panels; REVISI RINGAN; 16-field locks 48 × 16 = 768 fields; visibility matrix 48 rows.
+- CH174 — The False Reality: 46 panels; REVISI RINGAN; 16-field locks 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English-master scripts unchanged; source blob SHAs embedded in each lock.
+- Added shared environment/effect continuity lock. Avelune's Dream Eater remains a bounded sensory overlay requiring reflective sightline plus three-note resonance; counterplay is covering/breaking reflective anchors and disrupting resonance. Avelune's sensory orientation destabilizes; faction OPEN.
+- CH174 scenes are false sensory overlays, not physical travel or reality change. Akira's missing childhood nickname remains unresolved; no verified Amaya communication or presence.
+- Akira remains medically restricted; Reina's ankle strain persists. No power activation, medical clearance or combat.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+- **Next pair:** CH175–176. Preserve overlay limits, unknown Avelune affiliation, Akira's missing sound and the separate Amaya thread; check Amaya's 178–180 independent beat timing before advancing.
