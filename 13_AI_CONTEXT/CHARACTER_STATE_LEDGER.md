@@ -928,3 +928,12 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Team:** Reina remains seated with ankle supported; strain persists. Kael's gauntlet remains drained. Covered reflective disc stays in separate container.
 - **Amaya:** No independent action in CH197–198; latest independent action remains CH193, location-opaque.
 - **Mystery boundaries:** No second katana tick, no gauge response, no bond/recognition/awakening, no cause inferred. CH196 internal rattle remains separate and unexplained.
+
+
+## CH199–200 checkpoint — 2027-01-02
+- **Akira:** Remains seated and medically restricted; right-hand tremor and left forearm injury persist. CH199 calls the longer route from the map; no case handling, blade handling, training, combat or power activation. CH200 chooses the archive approach and remains seated. CH198 P30 sheath-handling conflict remains unresolved.
+- **Case / cradle:** Case remains level on padded cradle in inner alcove; outer seal closed and unchanged; inner latch slightly raised. CH199 case does not move again. CH200 seal photograph shows no visible change; no second latch click or katana tick.
+- **Floor / route:** Hairline crack is pre-existing and matched to earlier floor sketch; it is not new damage. The selected longer route stays on intact stone and avoids the cracked section.
+- **Reina / Kael:** Reina's ankle remains supported; strain persists. Kael's gauntlet remains drained; no recovery or ability use.
+- **Amaya:** CH200 P41–44 restores an independent location-opaque action seven chapters after CH193. She adds one short mark beside the empty interval, leaves the line incomplete and closes the page. Meaning and consequence remain unspecified; do not render a decipherable code or connect her scene to sanctuary evidence.
+- **No new power, weapon activation, medical clearance, attacker identity, Stone mechanism, Veil clue, statue event or realm crossing.**
