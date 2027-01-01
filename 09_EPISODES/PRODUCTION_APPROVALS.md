@@ -333,3 +333,11 @@
 - **Continuity:** Guardians first emerge in CH163 P04; their identity and full operating rules remain unknown. CH164 basin displays silent personal scenes with unknown source/selection rule; no objective recording or Amaya location is established. Akira's medical restrictions persist.
 - **Amaya arc:** No independent Amaya action in CH163–164; last independent scene remains CH158. Restore a meaningful independent decision/consequence by CH166 at latest, preserving location opacity.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 165–166 — written and visual production synchronization (2027-01-02)
+- **Written status:** CH165 retained unchanged at 45 narrative panels. CH166 updated from 45 to 53 panels by adding an eight-panel independent Amaya intercut at P31–P38. This is an assistant-authored continuity repair under the owner's standing delegated creative authority; no creator approval is claimed.
+- **Audit verdict:** CH165 — REVISI RINGAN; CH166 — REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH161_170_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH165_VISUAL_EXECUTION_LOCKS.md` (45 × 16 = 720 fields) and `CH166_VISUAL_EXECUTION_LOCKS.md` (53 × 16 = 848 fields), with exact source script blob SHAs. Added 45- and 53-row character visibility matrices and shared text-only environment continuity lock.
+- **Amaya continuity:** CH166's location-opaque intercut records registration, command and resistance from her prior observation. The interval remains blank; no timing mechanic, new technique, captor, location, route, destination or recipient is established.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
