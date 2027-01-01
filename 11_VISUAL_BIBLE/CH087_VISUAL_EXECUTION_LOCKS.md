@@ -1,6 +1,6 @@
 # CH087 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_087_the_first_origin.md` — SHA `e4095a77d6394ef18208e928256e707b95a45dfe`
+**Source master:** `09_EPISODES/chapter_087_the_first_origin.md` — SHA `1ad8e4269ac37f87acc32ad812f2a38629e506fa`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
