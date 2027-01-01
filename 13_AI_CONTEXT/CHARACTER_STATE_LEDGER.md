@@ -748,3 +748,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Iseult Draven:** Activates and repeats the defined Covenant clause; the Bound Witness resists, and the second attempt fails to complete its intended action after Amaya's phase intervention.
 - **Bound Witness:** Remains anonymous, resists the forced Covenant action, is visibly exhausted after CH158, and remains bound. No consent, release, True Name disclosure or protected-person identity is established.
 - **Threefold Offering:** Memory, True Name reference and Soul Covenant are separately recognized/registered. Recognition is not consent or stable execution. Threshold does not open; no manifestation occurs.
+
+
+## Chapters 159–160 character-state update — 2027-01-02
+- **Akira Kurogane:** In CH159 he can recall the breakfast scene and that Amaya used his childhood nickname, but cannot retrieve its sound/cadence. Forcing the recollection causes a sharp headache; he stops and records the gap as unverified. In CH160 he participates in a limited examination while keeping his injured arm supported. He remains medically restricted; left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. No training, combat, healing, medical clearance, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- **Seraphine Noctis:** Observes uneven measuring-thread responses beside Akira's wrist, stops before intensification, and keeps two readings separate as unstable and partial. She cannot identify the source or determine whether the discontinuity is recent or newly detectable. No diagnosis or ability confirmation.
+- **Aoi Akane:** Keeps the dated custody extract and Akira's personal sensory report in separate evidence categories. The extract supports only its dated entry; no current Amaya location or condition is established.
+- **Reina Ashford:** Moves papers away when Akira is about to crush the page; her ankle strain remains unresolved unless a later scene explicitly changes it.
+- **Kael Veyron:** Shifts the equipment case closer during CH160; no gauntlet recharge, repair or output is established.
+- **Miko:** Stops teasing when Akira describes the missing cadence; no new knowledge or ability.
+- **Anomalies:** CH159's missing vocal cadence and CH160's soul-response discontinuity are separate observations. No causal link, shared source, Amaya connection, Stone connection, lunar-relic connection or NULL GENESIS connection is established.
+- **Location / objects:** Both chapters use the team's temporary Human Realm staging point. Custody extract, personal notebook, separate memory-gap page, measuring thread, two secured readings, equipment case and route map remain distinct. No named facility or new route is established.
