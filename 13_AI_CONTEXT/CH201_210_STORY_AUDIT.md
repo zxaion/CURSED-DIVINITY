@@ -277,3 +277,63 @@
 - Akira remains medically restricted; tremor, visual strain and left forearm injury persist. Kael's gauntlet remains drained.
 - Aoi / Shiori and Abyss environment references remain TEXT-LOCK ONLY where no matching approved asset was verified in inspected folders.
 - Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
+
+## CH209 — Watchers At The Margin — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Pertemuan pertama punya ketegangan yang terbaca lewat jarak dan gerak kecil. Tidak ada alasan menyusun ulang alur, tetapi staging batas harus sangat presisi agar gestur watcher tidak terbaca sebagai izin masuk.
+
+1. **Apa yang diinginkan tokoh utama?** Akira ingin mengetahui apakah kelompok dapat melanjutkan perjalanan tanpa menyerahkan registry impression atau memaksa melewati batas (P27–30).
+2. **Apa atau siapa yang menghalangi?** Tiga watcher menjaga pale-stone boundary dan tidak menjelaskan arti marker maupun status jalur (P02–03, P14–17, P28–31).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira mundur satu langkah dan kelompok menunjukkan dokumen dari sisi mereka tanpa menyerahkan atau melintasi batas; mereka tetap tidak memperoleh izin masuk (P24, P27–34, P42–45).
+4. **Apa yang berbeda di akhir dibanding awal?** Kelompok memahami frame harus tetap di sisi mereka dan batas dipelihara secara lokal, tetapi belum mendapat undangan (P32–45).
+5. **Momen mana yang akan diingat pembaca?** Flat stone diletakkan pada batas tanpa nama terbaca, lalu watcher yang cedera sedikit meringis (P36–40).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Tidak adanya undangan memaksa Akira mencari bentuk tawaran yang tidak mengambil alih milik komunitas (P42–45; CH210 P08–19).
+
+**Tiga masalah terbesar**
+- **P02–03:** Tiga watcher muncul sebagai figur tanpa identitas. Dampak: jika desain terlalu khas, pembaca bisa menyimpulkan spesies atau faksi. Perbaikan: siluet dan pakaian biasa; hanya tiga ciri yang memang disebut—ankle wrap, basket, narrow staff—yang membedakan mereka.
+- **P28–34:** Watcher mendekat hanya untuk melihat seal, lalu mengarahkan frame ke tanah. Dampak: jarak batas bisa rancu atau terlihat dilanggar. Perbaikan: pertahankan watcher di sisi jauh; Aoi tetap di sisi dekat; frame bergerak menjauh dari garis, tidak pernah melintasinya.
+- **P40–41:** Akira melihat watcher meringis lalu mengalihkan pandangan ke rute. Dampak: dapat terbaca sebagai sikap tidak peduli atau sebagai diagnosis cedera. Perbaikan: tampilkan satu reaksi singkat tanpa close-up grafis; jangan beri label medis atau tambahan dialog.
+
+**Tiga kekuatan yang jangan diubah**
+- P04–13: Kael menurunkan tangan dari knife hilt dan Shiori menyatakan mereka tidak akan melintasi batas; ketegangan tanpa eskalasi.
+- P19–22: Akira memperhatikan kaki dan benda yang dibawa watcher; pengamatan praktis tanpa klaim tentang identitas.
+- P36–45: flat stone tanpa nama, tidak ada undangan, dan kelompok tetap di luar garis.
+
+**Kontinuitas / drawability:** Tiga watcher harus konsisten: wrapped ankle, basket of stone fragments, narrow staff with worn grip. Frame tetap di sisi kelompok; pale-stone line memisahkan dua kelompok. Flat stone tidak memiliki tulisan atau simbol yang dapat dibaca. Tidak ada senjata terangkat, crossing, faction reveal atau settlement interior.
+
+**Konflik kanon:** Tidak ada konflik fondasi. Watchers tetap unidentified local observers. Tidak ada identitas, spesies, faksi, aliansi atau kesimpulan moral kolektif.
+
+## CH210 — Terms Of Passage — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Chapter memberi hasil yang diperoleh melalui kerja nyata dan batas yang dinegosiasikan. Paling penting adalah menjaga skala izin: satu jalur terlindung untuk didekati, bukan izin masuk settlement atau bantuan mencari Amaya.
+
+1. **Apa yang diinginkan tokoh utama?** Akira ingin menukar kerja yang berguna dengan kesempatan melanjutkan perjalanan, tanpa menyerahkan kepemilikan registry (P03–16).
+2. **Apa atau siapa yang menghalangi?** Watcher menolak registry copy sebagai tawaran awal dan hanya mengizinkan kelompok mendekati area batu rusak (P13–19).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira menawarkan kerja; Kael, Shiori dan Aoi membantu memperbaiki satu batu di bawah pengawasan, sementara Akira tetap di belakang frame; kelompok menerima akses yang sangat terbatas (P20–27, P30–40).
+4. **Apa yang berbeda di akhir dibanding awal?** Satu bagian batas kembali tersambung, copy dengan sumber ditandai diterima, dan kelompok boleh mendekati satu sheltered path tanpa masuk settlement (P27–40).
+5. **Momen mana yang akan diingat pembaca?** “We can offer work. Not ownership.” (P10), diikuti kerja memperbaiki batu yang benar-benar mengubah garis batas (P22–27).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Jalur kedatangan sudah tak terlihat dan tidak ada janji bantuan untuk menemukan Amaya (P42–47).
+
+**Tiga masalah terbesar**
+- **P17–22:** Watcher memberi akses ke work area dan panel 22 menyebut “the group repairs”. Dampak: ilustrasi bisa salah menggambarkan Akira melewati batas atau mengangkat batu meski ia masih dibatasi medis. Perbaikan: Akira tetap di belakang frame; hanya Kael, Shiori dan Aoi mengerjakan tugas sesuai panel berikutnya, di bawah pengawasan watcher.
+- **P30–40:** One finger dan narrow sheltered path dapat terbaca sebagai izin masuk luas. Dampak: pembaca mungkin mengira kelompok diterima ke settlement. Perbaikan: satu jalur pendek, tanpa gerbang terbuka atau sambutan; kelompok hanya mendekati mulut path.
+- **P43–44:** Jalur kedatangan tak terlihat lalu lunar case disebut jauh di sanctuary court. Dampak: cut dapat terasa seperti perpindahan lokasi atau case tiba-tiba berada dekat. Perbaikan: P43 tetap POV dari ridge dengan route tertutup pandangan; P44 hanya insert kontinuitas terpisah / visual memory, bukan cutaway yang menyiratkan case dibawa.
+
+**Tiga kekuatan yang jangan diubah**
+- P08–16: tawaran kerja menggantikan klaim kepemilikan; Akira menutup sleeve sebelum menunjuk batu.
+- P22–27: kerja fisik memperbaiki satu batu dan basket carrier ikut menambah wedge; hasilnya terlihat.
+- P30–40: izin dibatasi satu sheltered path, bukan settlement entry.
+
+**Kontinuitas / drawability:** P22 hanya satu displaced boundary stone. Kael memakai leverage, Shiori menyelaraskan batu, Aoi mencatat before/after, basket carrier menaruh wedge. Akira tidak melakukan kerja fisik dan tetap di belakang frame. Copy diletakkan pada batu yang telah diperbaiki; original impression tidak diserahkan. Case tetap jauh di sanctuary court. Arrival route tidak terlihat dari ridge; bukan berarti hilang secara supernatural.
+
+**Konflik kanon:** Tidak ada konflik fondasi. Batas izin harus tetap lokal dan terbatas. Tidak ada aliansi, settlement membership, escort, safe return route atau janji bantuan untuk Amaya.
+
+## CH209–210 shared production review
+- English master scripts unchanged: CH209 45 panels; CH210 47 panels.
+- Added 16-field locks: CH209 720 fields; CH210 752 fields. Added visibility matrices: 45 and 47 rows. Exact source blob SHAs embedded.
+- Three watchers remain unidentified; only wrapped ankle, basket of stone fragments and narrow staff distinguish them. No faction/species/name/allegiance.
+- Group remains outside pale boundary. Anchor frame stays on group side. CH210 permits work-area approach, repair of one displaced stone, and approach to one narrow sheltered path only; no settlement entry.
+- Akira remains medically restricted, with right-hand tremor, visual strain and left forearm injury. He does not perform repair work or activate any power. Kael's gauntlet remains drained.
+- CH210 route arrival becomes visually obscured; no time shift, disappearance or return route. Sealed lunar case remains far behind in sanctuary court; no transfer/opening.
+- Amaya does not appear in CH209–210. Her last meaningful decision was CH208; next independent decision due by CH214–216, with location opaque.
+- Artwork, lettering, rendered-crop QC, archival, chapter completion and publication remain separate gates.
