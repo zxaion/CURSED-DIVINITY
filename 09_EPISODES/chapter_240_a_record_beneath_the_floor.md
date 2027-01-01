@@ -2,7 +2,7 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
+**Status:** DRAFT — initial scene map; not production-ready  
 **Narrative panel count:** 57
 
 ## Panel-by-panel production script
