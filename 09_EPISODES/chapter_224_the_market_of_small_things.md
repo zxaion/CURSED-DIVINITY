@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 56
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,39 @@ She asks the vendor who removed it. The vendor points toward the covered lane bu
 Akira looks down the lane. A resident closes a shutter before the group reaches it.
 
 ### Panel 43
+A vendor weighs a handful of bent nails against a small brass pin.
+
+### Panel 44
+The scale tips. The vendor removes one nail and tries again.
+
+### Panel 45
+Akira watches the exchange, then asks whether the pin is used for route tags.
+
+### Panel 46
+The vendor says it can hold a tag in place. It cannot tell anyone where the tag belongs.
+
+### Panel 47
+Aoi examines a discarded tag. Its string has been cut cleanly, not torn.
+
+### Panel 48
+The vendor refuses to guess who cut it. They take the tag back and place it under the counter.
+
+### Panel 49
+Kael offers to help move a crate, then remembers his drained gauntlet and leaves it untouched.
+
+### Panel 50
+Shiori pays for water with the agreed coin rather than barter for a route answer.
+
+### Panel 51
+The vendor returns one coin because the jar seal is cracked.
+
+### Panel 52
+Akira accepts the smaller jar. He does not argue over the measure.
+
+### Panel 53
+The group leaves the stall with water, but no verified route information.
+
+### Panel 43
 Elsewhere, Amaya sits beyond the reader's identifiable view. She separates a fresh working copy from a concealed original.
 
 ### Panel 44
@@ -143,6 +176,7 @@ She places the working copy beside a cup, studies one line, then turns the page 
 Amaya slides the concealed original deeper beneath the folded cloth and leaves the working copy untouched for now.
 
 ## End-state
+- Expanded chapter length: 56 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
