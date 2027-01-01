@@ -729,3 +729,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Unnamed guards:** Move closer in CH154 P28; remain anonymous and generic.
 - **Stone / operation:** CH153–154 show no Stone activation, phase-holding, Covenant execution or Threshold Opening. The metal band's inner groove remains open; its function is unknown.
 - **Floor vibration:** Returns in CH153 P45 with the missing beat, then does not return in CH154 P48–49. No causal link to the band, Stone, operation or any person is established.
+
+## Chapters 155–156 character-state update — 2027-01-02
+- **Edmund Kalt:** Offers a chosen memory of a mentor's correction to the Eternal Soul Stone. The sound leaves his conscious reach; he cannot retrieve it in CH155 P45–46. The memory remains his personal cost and is not the Memory component of the later Threefold Offering. No mentor identity or flashback is established.
+- **Amaya Kurogane:** Arrives after the CH155 Nullification test, asks Edmund what it took, and observes that the ward boundary remembers its condition but not the pause. In CH156 she selects the least damaged lunar-record page, compares one ink gap to the Stone floor marks, senses pressure then a pause (not a message), privately recognizes a marginal mark resembling the incomplete phase notation from her pendant, and copies only visible spacing. She hides the folded copy and earlier sketch separately; one interval is longer and marked with a notch. She remains captive; location and route remain unknown.
+- **Astaroth:** Observes the bounded CH155 test and orders preparation for the next operation. No new power or Stone mechanic is demonstrated by him.
+- **Meridia Vask:** Confirms the ward boundary, records Edmund's offering as accepted rather than recovered, and reseals the identity folio. No folio content is revealed.
+- **Iseult Draven:** Checks the Covenant register's empty slot in CH155. No participant consent or Covenant execution occurs in CH155–156.
+- **Unidentified second participant:** Seen only behind the CH155 partition with head lowered and trembling hands. Identity, relationship, condition, gender, age and later role remain unknown. Do not merge with CH157 participants.
+- **Stone / Nullification:** One constructed ward-rejection condition along one marked line is suspended for eight heartbeats; all other protections remain active. Edmund does not cross. The condition returns at the eighth beat. This bounded ordinary Nullification is distinct from the Threefold Offering.
+- **Amaya's records:** CH156's copied sheet preserves visible spacing only, not the marginal mark. The mark's resemblance to pendant notation is not proof of shared source, decoded meaning or activation.
