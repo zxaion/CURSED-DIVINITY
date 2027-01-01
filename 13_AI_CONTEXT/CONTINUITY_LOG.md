@@ -2333,3 +2333,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya has no new scene in CH167–168; next independent decision/consequence remains due by CH172–174, preserving location opacity.
 - Akira remains medically restricted; no healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - Verdicts: CH167 REVISI RINGAN; CH168 REVISI RINGAN. Artwork, lettering, rendered QC and publication remain separate.
+
+
+## CH169–170 continuity checkpoint — 2027-01-02
+- CH169's narrow cabinet is in the western wall foundation and has no visible mechanism. Recovered object is a wrapped, sheathed sword-shaped object; its owner, maker, provenance and function remain unknown.
+- Miko identifies only the word for moon on the wrapping. No additional inscription is readable.
+- CH169 P40–41: Reina takes the padded case handle, not the weapon hilt. Akira does not touch the wrapping.
+- CH170's recovered blade has a dark wooden hilt, plain guard, crescent engraving and intact unmarked sheath. The crescent follows the interrupted curve visually; this is not proof of identity or origin.
+- Akira's separate sheathed katana gives two faint metallic ticks at CH170 P15 and P22. Seraphine's gauge detects no output. No bond, recognition, awakening, activation or cause.
+- Akira remains medically restricted; CH170 P34 is a brief right-hand tremor only, not a diagnosis or confirmed worsening. No weapon handling/drawing, power activation, training, combat or clearance.
+- Amaya remains off-panel in CH169–170. Her next meaningful independent decision/consequence remains due by CH172–174, location-opaque.
