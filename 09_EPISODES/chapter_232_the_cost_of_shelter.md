@@ -2,186 +2,185 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 54
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The keeper offers shelter only if the party contributes practical labor to the damaged boundary.
+At the shelter entrance, the keeper sets a cracked brace on the floor between the party and the door.
 
 ### Panel 02
-A pause exposes a disagreement the group had been avoiding.
+**KEEPER:** "One night. You help with the boundary before dusk."
 
 ### Panel 03
-The next step is negotiated in front of the people who will bear its consequences.
+Shiori looks at the brace. **SHIORI:** "What needs doing?"
 
 ### Panel 04
-The result is limited; the group records only what they can directly support.
+**KEEPER:** "The east drain is pulling the marker bed loose. We need hands, not promises."
 
 ### Panel 05
-A character makes a small choice that costs time, comfort, or credibility.
+Akira remains seated, his left forearm supported. **AKIRA:** "I can supervise from a chair."
 
 ### Panel 06
-The scene shifts to the person most affected by the decision.
+The keeper looks at him, then at the others. **KEEPER:** "A chair doesn't hold a stone."
 
 ### Panel 07
-The visible consequence forces the group to revise its plan.
+**AKIRA:** "It can hold an opinion. Mine's excellent."
 
 ### Panel 08
-A close view catches the small physical detail before anyone comments.
+Aoi gives him a flat look. **AOI:** "Keep it to one opinion at a time."
 
 ### Panel 09
-One member of the group challenges the assumption behind the last observation.
+Kael tests the strap on his drained gauntlet. The dead indicator stays dark.
 
 ### Panel 10
-A local resident interrupts with a practical concern that changes the immediate task.
+He leaves the gauntlet fastened but inactive. **KAEL:** "I can work without it."
 
 ### Panel 11
-The action is tested against the actual material, and the first attempt does not work.
+The keeper points to the damaged brace. **KEEPER:** "Then start by carrying that to the east drain."
 
 ### Panel 12
-A pause exposes a disagreement the group had been avoiding.
+Kael lifts it with both hands. The portable frame at his side shifts; its lower brace flexes visibly.
 
 ### Panel 13
-The next step is negotiated in front of the people who will bear its consequences.
+Shiori catches the frame's strap before it drags against the stone. **SHIORI:** "Not with that."
 
 ### Panel 14
-The result is limited; the group records only what they can directly support.
+Kael lowers the brace. **KAEL:** "I know."
 
 ### Panel 15
-A character makes a small choice that costs time, comfort, or credibility.
+A resident passing with a basket stops. **RESIDENT:** "You break the frame, you pay for the frame."
 
 ### Panel 16
-The scene shifts to the person most affected by the decision.
+**KAEL:** "I heard you the first time."
 
 ### Panel 17
-The visible consequence forces the group to revise its plan.
+The resident keeps walking. Kael watches the frame settle against the wall.
 
 ### Panel 18
-A close view catches the small physical detail before anyone comments.
+Aoi asks the keeper for a list of tasks. He points toward the drain, the marker bed, and a stack of split wedges.
 
 ### Panel 19
-One member of the group challenges the assumption behind the last observation.
+**KEEPER:** "The drain first. Water under the bed will loosen the whole post."
 
 ### Panel 20
-A local resident interrupts with a practical concern that changes the immediate task.
+Shiori divides the work: Aoi sorts wedges, Kael clears loose gravel, and she checks the drain channel with the keeper.
 
 ### Panel 21
-The action is tested against the actual material, and the first attempt does not work.
+Akira asks for the measurements before anyone moves the marker. The keeper hands him a rough wooden gauge.
 
 ### Panel 22
-A pause exposes a disagreement the group had been avoiding.
+Akira sets the gauge across his knees. **AKIRA:** "I can call the spacing. Don't ask me to hold it."
 
 ### Panel 23
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "I wasn't going to."
 
 ### Panel 24
-The result is limited; the group records only what they can directly support.
+At the drain, Shiori lifts a flat cover stone with the keeper's help. Water seeps through a split seam.
 
 ### Panel 25
-A character makes a small choice that costs time, comfort, or credibility.
+Kael kneels and pulls loose gravel away by hand. He stops when the ground shifts under his boot.
 
 ### Panel 26
-The scene shifts to the person most affected by the decision.
+**KAEL:** "The bed's hollow on this side."
 
 ### Panel 27
-The visible consequence forces the group to revise its plan.
+The keeper presses the soil with a short probe. It sinks farther than expected.
 
 ### Panel 28
-A close view catches the small physical detail before anyone comments.
+**KEEPER:** "Then we don't wedge the post yet."
 
 ### Panel 29
-One member of the group challenges the assumption behind the last observation.
+Aoi sorts the split wedges by thickness. One is visibly warped.
 
 ### Panel 30
-A local resident interrupts with a practical concern that changes the immediate task.
+**AOI:** "This one's no good."
 
 ### Panel 31
-The action is tested against the actual material, and the first attempt does not work.
+A resident reaches for it. **RESIDENT:** "It held last season."
 
 ### Panel 32
-A pause exposes a disagreement the group had been avoiding.
+**AOI:** "It won't hold this seam."
 
 ### Panel 33
-The next step is negotiated in front of the people who will bear its consequences.
+The resident snatches the wedge back. **RESIDENT:** "You don't know what it cost."
 
 ### Panel 34
-The result is limited; the group records only what they can directly support.
+Aoi sets the other wedges down. She doesn't argue.
 
 ### Panel 35
-A character makes a small choice that costs time, comfort, or credibility.
+Shiori returns with a length of drain lining. The keeper shows her where the seam has pulled apart.
 
 ### Panel 36
-The scene shifts to the person most affected by the decision.
+**SHIORI:** "We can patch the channel. The post still needs a new bed."
 
 ### Panel 37
-The visible consequence forces the group to revise its plan.
+**KEEPER:** "The new bed needs stone. The storehouse won't release any until the next count."
 
 ### Panel 38
-A close view catches the small physical detail before anyone comments.
+Kael looks toward the marker. **KAEL:** "Then the post stays loose."
 
 ### Panel 39
-One member of the group challenges the assumption behind the last observation.
+**KEEPER:** "Unless someone finds a safe way to brace it until then."
 
 ### Panel 40
-A local resident interrupts with a practical concern that changes the immediate task.
+Akira studies the gauge and the drawn measurements. **AKIRA:** "The split wedges are too thick. Cut the lining into a shallow fold."
 
 ### Panel 41
-The action is tested against the actual material, and the first attempt does not work.
+The keeper frowns. **KEEPER:** "That isn't what the lining is for."
 
 ### Panel 42
-A pause exposes a disagreement the group had been avoiding.
+**AKIRA:** "Then don't use it. I'm offering a measurement, not a miracle."
 
 ### Panel 43
-The next step is negotiated in front of the people who will bear its consequences.
+Shiori checks the channel depth against the gauge. The fold would divert water but cannot support the post.
 
 ### Panel 44
-The result is limited; the group records only what they can directly support.
+**SHIORI:** "It keeps the bed dry. It doesn't replace the stone."
 
 ### Panel 45
-A character makes a small choice that costs time, comfort, or credibility.
+The keeper considers the channel, then nods once. **KEEPER:** "We'll try the drain. The post waits."
 
 ### Panel 46
-The scene shifts to the person most affected by the decision.
+Kael and the resident hold the lining while Shiori fastens its edge into the channel.
 
 ### Panel 47
-The visible consequence forces the group to revise its plan.
+Aoi feeds the narrow wedges beneath the lining. The water changes direction and runs toward the open ditch.
 
 ### Panel 48
-A close view catches the small physical detail before anyone comments.
+The resident watches the flow, then quietly retrieves the warped wedge from the ground.
 
 ### Panel 49
-One member of the group challenges the assumption behind the last observation.
+**RESIDENT:** "My brother cut that one."
 
 ### Panel 50
-A local resident interrupts with a practical concern that changes the immediate task.
+Aoi looks at the wedge. **AOI:** "Then keep it. Just don't put it under the post."
 
 ### Panel 51
-The action is tested against the actual material, and the first attempt does not work.
+The keeper checks the dry side of the marker bed. The soil has stopped darkening, but the post still leans.
 
 ### Panel 52
-A pause exposes a disagreement the group had been avoiding.
+He opens the shelter door. **KEEPER:** "One night. You earned that much."
 
 ### Panel 53
-The next step is negotiated in front of the people who will bear its consequences.
+Kael rests the unused brace beside the wall, careful not to lean it against his damaged frame.
 
 ### Panel 54
-The shelter door opens for the party. A worker points to tomorrow's unfinished marker.
+Inside, Akira shifts the wooden gauge off his knees. Outside, the crooked marker remains waiting for stone.
 
 ## End-state
-- The keeper offers shelter only if the party contributes practical labor to the damaged boundary.
-- Akira is restricted to seated sorting and verbal coordination; he cannot lift or handle tools.
-- Kael works with the drained gauntlet unavailable; he uses ordinary tools and strains the flexed portable frame only within safe limits.
-- Shiori and Aoi disagree over which repair matters most; local workers make the final allocation.
-- The party earns one night's continued shelter, not passage or archive access.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- The party earns one additional night in the public shelter through practical work, not a general alliance or unrestricted passage.
+- Shiori, Aoi and Kael contribute within their established limits; Akira contributes measurements and coordination while remaining medically restricted.
+- The east drain is temporarily redirected, but the marker bed remains unstable and the post is not repaired.
+- The warped wedge belongs to a resident's brother; Aoi refuses to discard it but prevents its use in the unsafe repair.
+- Kael's gauntlet remains drained and unused; the portable anchor frame's lower brace remains flexed.
+- Akira performs no strenuous lifting, combat, training, blade handling or deliberate power activation.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- The keeper's shelter offer is fulfilled for one night only; it does not grant archive access, route passage, or an escort.
+- The drain patch is temporary. The marker still requires proper stone and a later repair.
+- The party's labor does not settle the broker's old debt or expand the Chapter 230 agreement.
+- The damaged outer marker from CH231 remains under keeper control and is not altered in this chapter.
