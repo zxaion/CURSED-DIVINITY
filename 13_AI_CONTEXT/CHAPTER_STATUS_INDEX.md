@@ -655,3 +655,23 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - All 450 panels now have source-beat-specific composition, identity/reference and image-prompt fields in their 16-field locks.
 - Ten files retain 45 panels / 720 numbered fields each. Approved Batch 09 Shiori and Aoi references are corrected in all locks.
 - This is a production-spec improvement, not a SIAP PANEL verdict. Detailed visual fidelity / continuity QA and final story audit remain open; CH221 is absent.
+
+
+## Saga V — CH321–330 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 321 | Six Seats, No Unity | 50 | Assistant-authored script; publisher review separate | Pending |
+| 322 | The Human Demand | 52 | Scene-level script; assistant-authored canon | Pending |
+| 323 | The Spirit's Objection | 54 | Scene-level script; assistant-authored canon | Pending |
+| 324 | The Cursed Petition | 51 | Scene-level script; assistant-authored canon | Pending |
+| 325 | The Divine Defense | 55 | Scene-level script; assistant-authored canon | Pending |
+| 326 | The Abyssal Condition | 53 | Scene-level script; assistant-authored canon | Pending |
+| 327 | The Lost Record | 55 | Scene-level script; assistant-authored canon | Pending |
+| 328 | The Closed Session | 55 | Scene-level script; assistant-authored canon | Pending |
+| 329 | The Price of Neutrality | 55 | Scene-level script; assistant-authored canon | Pending |
+| 330 | The Custodians' Split | 55 | Scene-level script; assistant-authored canon | Pending |
+
+- CH322–330 were expanded from repetitive scaffolds and panel-heading counts were verified against declared totals.
+- CH329 retains Amaya's independent, location-opaque measurement beat.
+- CH330 vote does not restore central emergency command; existing local authorities remain in place.
+- This checkpoint does not constitute a chapter-by-chapter story audit, visual-lock approval, artwork QC, lettering approval, archival completion or publication approval.
