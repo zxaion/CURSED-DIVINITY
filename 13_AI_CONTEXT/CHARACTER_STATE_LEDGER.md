@@ -1002,3 +1002,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Frame / route:** CH219 P42 frame foot catches on a raised stone lip at the narrow shelter approach; no new break occurs. P45 returns it to the broad outer shelf with the brace still flexed. CH220 opens at that shelf; party begins along the wider outer path. No settlement entry, escort, safe return route or verified inward route is gained.
 - **Residents:** Remain anonymous and on their side of the marked line. Their indication of the outer path is not an escort or invitation inward.
 - No power rule, injury state, Amaya information, Veil clue, faction identity, anchor debt or canon foundation changes.
+
+
+## CH221–230 checkpoint — 2027-01-02
+- **Akira:** Remains medically restricted with right-hand tremor, visual strain and left-forearm injury. No combat, training, blade handling, strenuous lifting or deliberate power activation. His role in CH229–230 is negotiation and scrutiny, not physical intervention.
+- **Kael:** Gauntlet remains drained. No supernatural output or heavy lifting. He observes the public index and recognizes a cut pattern as resembling a method he has encountered, without identifying its maker or assigning responsibility to the Shadow Guild.
+- **Shiori:** Retains route map and oversight of the party's limited movement. Her mapping remains confined to physically visible / confirmed paths; no gate-opening ability or unrestricted access is established.
+- **Aoi:** Retains registry sleeve and photographs. CH228 she protects a resident's testimony by not recording it during the first hearing; no name or current status is extracted.
+- **Miko / Reina Ashford:** Remain in the Human Realm with the sealed lunar case. CH224's brief intercut does not move them or the case.
+- **Amaya:** CH224 advances her independent thread eight chapters after CH216. She keeps the concealed original protected; no location, captor, route, destination or recipient is revealed.
+- **Reina Kurose:** Debuts in CH229. Independent contract manipulator, no confirmed faction membership, distinct from Reina Ashford. Her pressure depends on voluntary agreement wording and loopholes; no absolute mind control or coercive supernatural override is shown.
+- **Quiet Country residents:** The resident who repaired the well cover remains unnamed; the missing worker's identity, current location and status remain unknown. The public blank entry is a discrepancy, not proof of disappearance or death.
+- **Broker agreement:** The old broker–Kurose service slip remains unsettled. CH230 creates a separate limited party–broker agreement: one supervised public-index consultation and one conditional notice correction after keeper inspection; either side may withdraw before consultation without fee or service owed. The party does not assume the old debt.
+- **Equipment / route:** Portable anchor frame remains flexed; no repair occurs. One CH218 lower-shelf marker repair obligation remains outstanding. No safe return route or verified deeper route is established.
