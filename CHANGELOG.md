@@ -2137,3 +2137,13 @@
 - Mapped recurring characters to approved sheet paths, anonymous roles to text-lock-only status, and partial crops to their visible extent. Resolved all text-derived identity ambiguities against panel Field 6/13; 0 unresolved rows remain.
 - Documented 358 panel-level exact-path attachment gaps between Field 6/Field 13 and the approved sheet paths; no source lock was edited.
 - Updated the audit inventory and roadmap. Artwork, lettering, rendered-crop QC, archival and publication/release remain separate gates.
+
+
+## 2027-01-01 — Saga IV Chapters 211–220
+- Added ten English-master episode scripts, 45 narrative panels each (450 total).
+- Advanced route evidence without treating the Amaya-associated cadence as a locator; kept copied footprints separate.
+- Established repeated-threshold risk, cargo reduction, Akira's unexplained passage rejection, and one specific recorded future service for temporary-anchor use.
+- Advanced Amaya's independent resistance in Chapter 216 while preserving location opacity.
+- Introduced an inhabited boundary shelf through multi-generation maintenance evidence; inner settlement access and escort remain ungranted.
+- Added story audit and voice cards; updated continuity, character state, chronology, custody, chapter status, continuation guide and master index.
+- Visual locks, visibility matrices, artwork, lettering, final QC, archival and release remain pending.
