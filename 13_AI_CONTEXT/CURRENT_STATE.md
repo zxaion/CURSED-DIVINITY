@@ -2690,3 +2690,10 @@ Last updated: 2027-01-01
 - Clarified CH218's damaged lower-shelf marker versus the service slate and the group's written service record.
 - Updated the CH211–220 character visibility matrix for corrected panel staging.
 - CH211–220 remains REVISI BESAR. Full 450-panel visual QA, complete drawability review, artwork, lettering and release gates remain open. See CH211_220_STORY_AUDIT.md.
+## 2027-01-02 — CH213–215 detailed source-to-lock QA
+- Re-read CH213–215 master scripts and their matching visual locks: 135 panels total.
+- All three locks now have source-grounded Pose / action and Motion / effects fields for every panel; dialogue text is kept out of the action field.
+- Verified each chapter has 45 source panels, 45 lock panels and 720 numbered fields; embedded source SHA matches the current master script.
+- CH213 cadence remains non-locating network evidence; CH214 copied prints remain unattributed and separate from relay cadence; CH215 watcher remains anonymous and no safe crossing interval is established.
+- No master script, dialogue, approval register or canon premise changed. Remaining visual QA covers expression, props, camera axis, outfit/injury, continuity handoff and complete prompt accuracy.
+- Batch remains REVISI BESAR; no artwork or publisher approval is implied.
