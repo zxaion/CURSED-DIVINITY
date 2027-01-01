@@ -2486,3 +2486,14 @@ Last updated: 2027-01-01
 - CH176 Dream Eater exit-mechanic defect remains open. CH177–178 do not resolve it.
 - Amaya has no independent action in CH177–180; the next location-opaque decision with concrete consequence is overdue and must be prioritized in the next story-authoring pass.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## 2027-01-02 — CH179–180 visual production synchronization
+- CH179 “The Violet Moon” and CH180 “TSUKUYOMI” remain unchanged CANON English-master scripts; 47 and 45 narrative panels respectively.
+- Audit verdicts: CH179 — REVISI RINGAN; CH180 — REVISI RINGAN. Six-question audits, three principal issues and three strengths per chapter are appended to CH171_180_STORY_AUDIT.md.
+- Added 16-field visual locks: CH179 47 × 16 = 752 fields; CH180 45 × 16 = 720 fields. Added 47- and 45-row visibility matrices and shared CH179–180 environment/effect continuity lock.
+- Added first-observation TSUKUYOMI boundaries to 05_POWER_SYSTEM/eidolon_system.md: one nearby reflected false-continuity perception, present tactile contact anchor, one brief observation, visual doubling / fatigue / worsened tremor, no repeat on command; deeper source remains OPEN.
+- CH179 violet iris ring is transient. CH180 is a limited first manifestation, not a mastered/full transformation. Akira remains medically restricted; katana sheathed, recovered weapon sealed.
+- CH176 Dream Eater exit-mechanic defect remains unresolved.
+- Amaya's next independent action is in CH186, but the interval from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve location opacity and continue tracking her agency.
+- No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
