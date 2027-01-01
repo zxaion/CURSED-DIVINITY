@@ -2100,3 +2100,11 @@
 - Followed the Chapter 190 latch event without inventing a connection to Akira's sheathed katana; the case remains sealed and is relocated within the sanctuary court.
 - Advanced Amaya's independent resistance in Chapter 193 and Chapter 200 without revealing protected location or recipient information.
 - No artwork, visual-lock or publication approval was added.
+
+
+## 2027-01-01 — Saga IV Chapters 201–210
+- Added ten English-master episode scripts, Chapters 201–210, totaling 459 narrative panels.
+- Corrected the Saga IV planning reference that incorrectly attributed a signal to Chapter 197; the actual Chapter 197 script contains no such signal. The opening beat now follows route evidence and registry notation without creating a personal locator.
+- Established the first confirmed Human Realm-to-Abyss crossing in Chapter 204 with Origin Anchor, authenticated Destination Signature and Threshold Window; arrival is separated and no return route is yet established.
+- Preserved Akira's medical restrictions and declined a premature SOLARIUS activation. Amaya's intercuts remain location-opaque.
+- Added story audit and voice cards. Visual locks, artwork, lettering, final QC and release remain pending.

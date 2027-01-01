@@ -18,7 +18,7 @@ Saga IV is a pressure test of identity, responsibility, and the cost of survival
 ## 3. Main character movements
 
 ### Akira Kurogane
-- Enters with a rescue objective and a signal he initially wants to treat as a direct lead.
+- Enters with a rescue objective and route evidence he initially wants to treat as a direct lead.
 - Learns that evidence of Amaya's presence is not proof of her exact location.
 - Uses NULL GENESIS selectively and at cost; no new stage is automatically unlocked in this saga.
 - Uses SOLARIUS and TSUKUYOMI as distinct, imperfect tools. Solar output can stabilize a marker briefly but draws attention; lunar perception can clarify a relation but cannot repair a route.

@@ -9,7 +9,7 @@
 
 **Emotional movement:** resolve → pressure and compromise → accountability and changed priorities.
 
-**Entry condition:** At Chapter 200, Akira and Amaya are near one another through an emerging route/signal, but no reunion is forced. Astaroth's threat is escalating. The signal is evidence of a connection, not a precise locator.
+**Entry condition:** At Chapter 200, the team has route papers and an unresolved archive objective; no personal signal from Chapter 197 is established. Astaroth's threat is escalating. Route notation is evidence about infrastructure, not a precise locator for Amaya.
 
 **Exit condition:** The group leaves the Abyss with lasting consequences and verified evidence that changes the strategic meaning of Astaroth's history and the Veil Accord. They have not solved the Stone, restored the old order, or completed the rescue conflict.
 
@@ -33,7 +33,7 @@
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
-| 201 | The Signal Below | Akira compares the signal from Chapter 197 with the route evidence; the signal proves connection, not Amaya's exact position. |
+| 201 | The Signal Below | Akira compares the route evidence from the sanctuary records; the repeated registry cadence describes infrastructure, not Amaya's exact position. |
 | 202 | No Safe Threshold | Seraphine identifies instability around the candidate crossing; the group cannot enter on impulse. |
 | 203 | Three Conditions | The team secures an Origin Anchor, verifies a Destination Signature, and waits for a viable Threshold Window. |
 | 204 | The First Lost Step | The crossing succeeds but separates the group within a limited arrival zone; no time displacement occurs. |

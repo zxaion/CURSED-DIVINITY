@@ -2305,3 +2305,11 @@ Last updated: 2027-01-01
 - **Continuity:** Akira remains medically restricted; no repeatable TSUKUYOMI, SOLARIUS, NULL GENESIS, training or combat clearance. The case remains sealed, unidentified and of unknown provenance. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Amaya's location, captor, route, destination and recipient remain undisclosed.
 - **Visual specification:** Matching 16-field locks and visibility matrices remain pending.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## 2027-01-01 — Saga IV opening batch
+- [x] Chapters 201–210 authored as English-master CANON scripts (459 panels).
+- [x] First constrained Abyss crossing established with all three route requirements; no return route or time displacement implied.
+- [x] Corrected roadmap continuity: Chapter 197 has no signal; the Chapter 201 lead is registry route evidence.
+- [x] Akira remains medically restricted; no SOLARIUS activation.
+- [ ] Story audit follow-up, visual locks, visibility matrices, artwork, lettering and release remain pending.
