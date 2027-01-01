@@ -2277,3 +2277,10 @@
 - Preserved CH205 local haze / air observations and transient visual strain without adding a supernatural cause or power.
 - Preserved CH206 physical relay groove, unverified function, cadence-not-signature distinction, unknown scratch age and unverified second branch.
 - Synchronized story audit, character-state ledger, continuity log, current state, next tasks, chapter status index, production approvals and changelog. No artwork or publication approval added.
+
+## 2027-01-02 — CH207–208 production synchronization
+- Audited CH207 (46 panels) and CH208 (45 panels), both REVISI RINGAN; master scripts unchanged.
+- Added CH207 / CH208 16-field visual execution locks and character visibility matrices, plus shared environment / prop continuity lock.
+- Updated CH201–210 audit, production approvals, character state ledger, continuity log, current state and next tasks.
+- Preserved CH207 marker / relay distinctions, unconfirmed interval, no SOLARIUS activation and unidentified distant shape; preserved CH208 registry ambiguity and Amaya's location-opaque independent refusal.
+- No artwork, lettering, final visual QC, archival, chapter completion or publication approval.
