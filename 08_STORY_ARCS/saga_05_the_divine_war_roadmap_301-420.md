@@ -221,3 +221,17 @@ At Chapter 420:
 - Amaya has exercised independent threshold agency at a meaningful cost;
 - the party has an actionable lead toward deeper Tsukuyomi records;
 - the Stone's final purpose, custody, and the Nameless Subject's response remain unresolved.
+
+
+### CH301–310 continuity implementation note — 2027-01-02
+- CH301 enters the returned Cinder case into restricted custody, confirms visible seals against departure notes, and keeps the missing central ledger line, removed route leaf and unidentified witness as separate gaps. Kael's unattributed route strip remains separate.
+- CH302 finds a route marker responding in a Human Realm municipal utility annex. It produces a brief blue line but no threshold, destination signature or crossing. The recent groove handling is observed; operator and motive remain unknown.
+- CH303 Miko compares script forms and Seraphine independently compares permitted copies against a Sanctuary Court registry facsimile. Three entries match; one altered page and a missing custody signature remain unresolved. No full chain of custody is claimed.
+- CH304 a local Custodian confirms a route seal was renewed without the required witness chain. The operator field is blank; omission, lost paperwork and deliberate bypass remain possible. The utility annex stays sealed pending local inspection.
+- CH305 a public notice blames Abyss inhabitants collectively and falsely describes the Cinder archive as complete. It is political messaging, not verified evidence. Amaya advances her independent thread eight chapters after CH297 through a location-opaque preservation action; no captor, route, destination or recipient is revealed.
+- CH306 an unnamed municipal maintenance worker gives a bounded first-hand account that the second groove was absent at the prior inspection and appeared by the next morning. The worker saw an unmarked cart leave but did not see its operator. Their original carbon copy remains with them; no identity or testimony is published.
+- CH307 the local Custodian refuses the underlying renewal log because it belongs to a municipal office outside their jurisdiction. A clerk's remark about a request not to circulate the missing signature remains unverified and unattributed.
+- CH308 the party protects the worker rather than attaching their private account to a public rebuttal. A public-safe summary of three authenticated entries and the narrow local finding is submitted for limited review only.
+- CH309 Kael identifies a procedural resemblance between the Ash Register route-service sequence and the utility annex marker: divided custody components and later activation check. Different hardware and filing codes prevent attribution; copied, brokered or shared-intermediary use remain alternatives.
+- CH310 separates local oversight failure, brokerable procedural reuse and observed Black Seraphim retrieval. The evidence does not establish one conspiracy, shared operator or faction-wide responsibility. A temporary alternate corridor protects utility workers while the annex remains sealed.
+- Saga V Arc A closes with the Sixfold Notice being prepared; the next arc must preserve competing interests and internal disagreement among the six realms.
