@@ -2,7 +2,7 @@
 
 **Source:** chapter_185_the_cost_of_looking.md — 45 panels. Script-derived candidate visibility; final crop visibility requires artwork QC.
 
-| Panel | Visible characters | Dialogue | Crop / focal note |
+| Panel | Visible characters | Quoted dialogue | Crop / focal note |
 |---|---|---|---|
 | P01 | Seraphine | No | tight evidence / hand insert |
 | P02 | Seraphine; Akira | No | medium character action |
@@ -33,7 +33,7 @@
 | P27 | Akira | No | reaction / environmental detail |
 | P28 | Kael; Akira | No | tight evidence / hand insert |
 | P29 | Akira | No | medium character action |
-| P30 | Akira | Yes | reaction / environmental detail |
+| P30 | Akira | No | reaction / environmental detail |
 | P31 | Shiori | No | tight evidence / hand insert |
 | P32 | Reina | No | medium character action |
 | P33 | Kael | No | reaction / environmental detail |
@@ -42,7 +42,7 @@
 | P36 | Seraphine; Akira | No | reaction / environmental detail |
 | P37 | Akira | No | tight evidence / hand insert |
 | P38 | Reina | No | medium character action |
-| P39 | Akira; Reina | No | reaction / environmental detail |
+| P39 | Akira; Reina | Yes | reaction / environmental detail |
 | P40 | Reina | No | tight evidence / hand insert |
 | P41 | Seraphine; Akira | No | medium character action |
 | P42 | No character required — gauge insert | No | reaction / environmental detail |
