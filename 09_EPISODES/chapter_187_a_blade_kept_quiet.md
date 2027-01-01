@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** Lunar Legacy  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** A Blade Kept Quiet.
 
 ## Panel-by-panel production script
