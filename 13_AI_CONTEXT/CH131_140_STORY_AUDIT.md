@@ -65,4 +65,4 @@
 
 
 ## Correction — Chapter 140 panel count (2027-01-01)
-- The source script contains 47 sequential narrative panels, not 45 or 46. The script header and batch totals are corrected to 47 and 452 respectively. The earlier count was a metadata error; no story beat was changed.
+- The source script contains 47 sequential narrative panels, not 45 or 46. The script header is corrected to 47; the reconciled CH131–140 batch total is 458 narrative panels. The earlier count was a metadata error; no story beat was changed.
