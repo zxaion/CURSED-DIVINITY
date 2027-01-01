@@ -2268,3 +2268,12 @@
 - Preserved Amaya's location-opaque independent refusal, the separation of copied format / outline / authentic impression, and the three distinct crossing conditions.
 - Recorded CH204 noncombat-only permission, separated limited arrival zone, and absence of a guaranteed return route.
 - Updated story audit, character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval added.
+
+
+## 2027-01-02 — CH205–206 audit and visual synchronization
+- Audited CH205 (45 panels) and CH206 (45 panels); both REVISI RINGAN. English master scripts unchanged.
+- Added 16-field visual execution locks (720 fields each) with exact source blob SHAs and script-derived 45-row character visibility matrices.
+- Added shared environment / prop / continuity lock; recorded missing Aoi / Shiori sheets and Abyss environment image as TEXT-LOCK ONLY.
+- Preserved CH205 local haze / air observations and transient visual strain without adding a supernatural cause or power.
+- Preserved CH206 physical relay groove, unverified function, cadence-not-signature distinction, unknown scratch age and unverified second branch.
+- Synchronized story audit, character-state ledger, continuity log, current state, next tasks, chapter status index, production approvals and changelog. No artwork or publication approval added.
