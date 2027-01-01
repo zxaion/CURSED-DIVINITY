@@ -292,3 +292,10 @@
 - **Continuity:** Astaroth's history remains personal interpretation; Amaya's “interface” is a private hypothesis; the metal band's groove remains open and unexplained; the CH154 test is postponed; no Stone activation or Threshold Opening occurs.
 - **Voice guidance:** Existing CH151_160_CHARACTER_VOICE_CARDS.md covers Amaya, Astaroth, Edmund, Iseult and Meridia. No new speaking identity or voice card is required.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+## Chapters 155–156 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH155 has 46 panels and CH156 has 48 (94 total).
+- **Audit verdict:** CH155 — REVISI RINGAN; CH156 — REVISI RINGAN before artwork. Findings are recorded in 13_AI_CONTEXT/CH151_160_STORY_AUDIT.md.
+- **Visual specification:** Added 16-field visual locks for all 94 panels, exact source script blob SHAs, 46- and 48-row character visibility matrices, and a shared text-only environment continuity lock.
+- **Continuity:** CH155 ordinary Nullification suspends one ward condition along one line for eight heartbeats; Edmund's chosen mentor memory is inaccessible and distinct from CH157's Threefold Offering Memory component. CH156's copied spacing omits the marginal mark; the mark only resembles pendant notation.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
