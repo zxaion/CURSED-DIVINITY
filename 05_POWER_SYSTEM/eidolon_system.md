@@ -120,4 +120,15 @@ This entry records only Akira's first unstable manifestation in Chapter 180 and 
 - **Failure / practical prevention:** The observed output ends when Akira withdraws tactile contact. Covering the reflective surface or blocking its sightline prevents the same reflected image from remaining available for observation in the follow-through checks; these are practical scene conditions, not proof of a universal supernatural counter.
 - **Continuity:** Akira's own katana remains sheathed; the recovered lunar weapon remains sealed and unlinked. The violet iris ring is transient and does not change his normal deep-black eye color.
 
-All later TSUKUYOMI forms, techniques, activation methods, costs, counters, combinations and mastery remain OPEN until separately earned and documented.
+
+
+### TSUKUYOMI — second involuntary recurrence and lasting limitation (CH289)
+- CH289 records a second involuntary recurrence of the same narrow reflected-continuity perception under a Boundary Storm; this is not voluntary activation, a new technique or a mastered form.
+- **Trigger:** A shallow reflection shows two false positions of an unstable Threshold Window while Akira attends to the real physical anchor.
+- **Output:** One breath of clearer separation between the reflected false seam and the real anchor position. It steadies perception only; it cannot repair or open a threshold.
+- **Cost:** Persistent doubled positions in reflected surfaces, visual afterimages and worsened right-hand tremor after Akira attempts to hold the perception beyond one breath.
+- **Lasting limit:** Until a separately earned recovery/training phase establishes safe limits, reflected surfaces are unreliable for Akira's navigation, route judgment or positional confirmation. Ordinary direct vision remains usable.
+- **Counterplay:** Break the reflected sightline, turn away from the reflective surface, and use direct physical markers and independent observers. Do not ask Akira to sustain or repeat the perception.
+- **Continuity:** CH290's route crossing is completed by verified physical and registry components, not by TSUKUYOMI. The reflected-perception limitation persists after crossing.
+
+All later TSUKUYOMI forms, techniques, activation methods, costs, counters, combinations and mastery remain OPEN until separately earned and documented.All later TSUKUYOMI forms, techniques, activation methods, costs, counters, combinations and mastery remain OPEN until separately earned and documented.
