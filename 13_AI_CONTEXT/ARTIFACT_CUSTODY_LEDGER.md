@@ -104,4 +104,4 @@ The original Genesis Scripture fragment and all original tablets remain in the r
 | Damaged tripod and clamp | Left behind at the Chapter 216 ledge, tied together as discarded equipment rather than a cache. | Whether the items remain recoverable |
 | Temporary anchor stone | Lent by an unnamed local custodian in Chapter 218; removed from socket and retained by custodian after crossing. | Custodian identity and anchor's prior history |
 | Anchor service obligation | Aoi keeps a copy of slate entry and custodian impression; one future repair at the lower shelf marker is accepted and remains unpaid. | Exact future service date and visual identifier for marker |
-| Quiet Country cadence copy | Aoi leaves a clearly marked copy with an outer-shelter resident in Chapter 220; original rubbing remains with the party. | Whether residents will consult or preserve the copy |
+| Quiet Country cadence copy | Aoi presents a clearly marked copy to an outer-shelter resident for comparison in Chapter 220, then retains it; original rubbing remains with the party. | Whether residents will consult or preserve the copy |
