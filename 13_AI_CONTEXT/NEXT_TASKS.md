@@ -2017,3 +2017,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Record story audit, character-state and continuity checkpoints.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** Process CH157–158. Keep the Threefold Offering Memory participant distinct from the Bound Witness; do not conflate Edmund's CH155 mentor-memory cost with the ritual Memory component. Preserve Amaya's bounded counterphase intervention and its immediate precision cost in CH158; it does not sever the Covenant or release the Witness.
+
+## Next visual-spec batch — CH159–160 (2027-01-02)
+- [x] CH157–158 source scripts checked and preserved unchanged.
+- [x] Add matching 16-field visual locks: CH157 49 panels / 784 fields; CH158 45 panels / 720 fields.
+- [x] Add script-derived character visibility matrices: 49 and 45 rows.
+- [x] Add shared text-only environment continuity lock.
+- [x] Record story audit, character-state and continuity checkpoints.
+- [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** Process CH159–160. Preserve Akira's unresolved memory gap, his medical restrictions, and the separation between personal recollection and the Stone ritual. Do not attribute his missing cadence to the Stone, Amaya, the lunar relic or a new ability without evidence.
