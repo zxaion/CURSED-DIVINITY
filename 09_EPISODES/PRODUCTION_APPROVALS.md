@@ -518,3 +518,10 @@
 - Added shared CH207–208 environment / prop continuity lock. CH207 marker remains distinct from CH206 relay groove / cadence / photograph; possible short interval is unconfirmed and no SOLARIUS output occurs. Distant shape behind broken arch remains unidentified.
 - CH208 preserves two separate registry lines and Amaya's independent location-opaque refusal; P41 is treated as metaphor, not proof of a person's identity or condition.
 - Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+## Chapters 209–210 — audit and visual-spec synchronization (2027-01-02)
+- CH209 (45 panels) and CH210 (47 panels) audited; both REVISI RINGAN. English master scripts unchanged.
+- Added 16-field visual locks: CH209 720 fields; CH210 752 fields. Added visibility matrices: 45 and 47 rows; exact source blob SHAs embedded.
+- Added shared boundary environment / prop continuity lock. Three watchers remain unidentified. Party stays outside pale line; anchor frame remains on party side. CH210 grants work-area approach and one narrow sheltered path only; no settlement entry.
+- Akira remains medically restricted and does not perform repair work; Kael's gauntlet remains drained. Sealed lunar case remains far behind in sanctuary court.
+- Artwork, lettering, rendered QC, archival, chapter completion and publication/release remain separate gates.
