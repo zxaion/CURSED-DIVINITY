@@ -170,13 +170,13 @@ The projected accusation is gone, but copies remain on other boards.
 Aoi adds the public version to the misinformation log, not the evidence index.
 
 ### Panel 55
-Akira looks at the sealed case. **AKIRA:** "They used our silence."
+Cut to an unidentified room. Amaya lays the latest pulse strip beside the earlier marks on her concealed register fragment.
 
 ### Panel 56
-Shiori answers, **SHIORI:** "Then we'll use the time to find out what happened."
+She adds the new interval, then folds the strip into the protected original before the next pulse reaches the wall.
 
 ### Panel 57
-The group leaves the hall to meet the unnamed source. The public version continues without them.
+Back at the Court, Akira looks at the sealed case. **AKIRA:** "They used our silence." Shiori answers, **SHIORI:** "Then we'll use the time to find out what happened." The group leaves to meet the unnamed source.
 
 ## End-state
 - A public notice blames Abyss inhabitants collectively for the route breach and describes the Cinder archive as complete, although the archive is incomplete.
