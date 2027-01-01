@@ -299,7 +299,8 @@
 9. **Environment and props:** Only source-named archive reproduction, sleeve, citation, chart, medical sheet, bed, window or drawing; preserve separation and custody.
 10. **Lighting and palette:** Neutral archive/medical practical lighting. No gold body glow unless explicitly stated; no transformation lighting.
 11. **Motion and effects:** NONE except source-described page handling, natural light or tremor.
-12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text rendered in artwork. | DOCUMENT TEXT (lettering overlay): "SOLAR—" (remaining letters are lost at the torn edge; do not complete the word).
+
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive acting, strong lineart and painterly controlled shading. Depict exactly: Seraphine points to a torn label. Only SOLAR and the start of another word remain legible. Visible cast: Seraphine. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png. Location Arcane Academy archive/medical observation room, text-locked; no invented environment sheet. Background BG-1. Preserve props, injury, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
