@@ -1344,7 +1344,7 @@
 
 **5. Composition / blocking:** Place only the named actor(s) and relevant prop in clear foreground / midground / background layers. Maintain sightlines between cradle, alcove wall, court entrance and map as applicable. Do not imply the case moves in CH199.
 
-**6. Character identity / exact references:** TEXT-LOCK ONLY — exact approved reference path must be verified from the character-sheet index. Akira uses the current approved daily outfit where visible. Amaya's exact approved reference is not resolved by this lock; do not invent her appearance or substitute a generic design.
+**6. Character identity / exact references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png. Akira uses the current approved daily outfit where visible. Amaya's exact approved reference is not resolved by this lock; do not invent her appearance or substitute a generic design.
 
 **7. Pose / action / hands:** Capture one instant that communicates: Amaya's concealed original remains unseen. Use anatomically clean hands, correct contact and weight; no multi-action pose. Akira remains seated and uses no weapon. Reina remains seated with ankle support.
 
@@ -1378,7 +1378,7 @@
 
 **5. Composition / blocking:** Place only the named actor(s) and relevant prop in clear foreground / midground / background layers. Maintain sightlines between cradle, alcove wall, court entrance and map as applicable. Do not imply the case moves in CH199.
 
-**6. Character identity / exact references:** TEXT-LOCK ONLY — exact approved reference path must be verified from the character-sheet index. Akira uses the current approved daily outfit where visible. Amaya's exact approved reference is not resolved by this lock; do not invent her appearance or substitute a generic design.
+**6. Character identity / exact references:** Amaya: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png. Akira uses the current approved daily outfit where visible. Amaya's exact approved reference is not resolved by this lock; do not invent her appearance or substitute a generic design.
 
 **7. Pose / action / hands:** Capture one instant that communicates: Far away, Amaya opens her folded page. Use anatomically clean hands, correct contact and weight; no multi-action pose. Akira remains seated and uses no weapon. Reina remains seated with ankle support.
 
