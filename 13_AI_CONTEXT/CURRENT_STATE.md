@@ -2762,3 +2762,17 @@ Last updated: 2027-01-01
 - Akira's medical restriction persists; no combat, training, strenuous lifting, blade handling or deliberate power activation. Kael's gauntlet remains drained; the portable frame is in worse condition and unrepaired.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced. Amaya's location and current circumstances remain unrevealed.
 - Visual execution locks, lettering, artwork and rendered visual QC are separate production stages and are not implied by script completion.
+
+
+## Saga IV checkpoint — Chapters 241–250 (2027-01-02)
+- CH241–250 have been scripted as scene-level English masters with varied sequential panel counts: 53, 55, 52, 56, 54, 51, 58, 52, 55 and 57 (543 total; all at least 50 and no repeated count in the batch).
+- CH241 returns to the public index rather than violating CH240's one-time sealed-record permission. The party separates remembered details from the visible public entry and later annotation. Amaya independently identifies an added continuation on a working copy, removes that strip and protects the concealed original; the intercut remains location-opaque.
+- CH242 introduces Tarin's three filed name versions: a chosen name, a temporary work designation and an unauthorized copied variant. The third slip has a blurred copied witness mark and no signature; it is held for keeper review.
+- CH243–245 an unnamed echo broker sells copied recollection impressions with missing provenance. A damaged copy shows a blurred pale-haired figure resembling Amaya, but no date, original, source or location. Akira corrects his initial certainty and refuses to treat it as a route.
+- CH246 Tarin gives a limited first-hand account but refuses to leave the settlement without family. CH247 the group inspects a public-side service passage; it collapses under local strain and is closed without anyone crossing or being injured.
+- CH248 Akira refuses a second unverified pale-haired impression and stays to protect Tarin's family when the copied name disturbs recognition.
+- CH249 introduces the Name-Eater, a bounded curse exploiting a visible false identity record and spoken false name. Its observed effect is temporary misrecognition within roughly one room's width; each feeding consumes one attached paper tag. Covering the copy and independent living recognition interrupt the observed effect.
+- CH250 Akira deliberately breaches his medical restriction to use NULL SIGHT once. He identifies the trigger (false name spoken), anchor (copied witness mark), and effect (temporary misrecognition), but cannot cancel the curse. Sensory overload, doubled afterimages and worsened right-hand tremor carry forward.
+- Tarin and family remain in the Quiet Country. The keeper retains the copied slip and controls access. The echo broker's impression is separate from the party's evidence.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or further power use. Kael's gauntlet remains drained and portable anchor frame lower brace remains flexed.
+- No Veil clue, statue event, Stone activation, new transformation or new power is introduced. Amaya's actual location remains unknown.
