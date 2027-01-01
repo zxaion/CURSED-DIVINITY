@@ -657,3 +657,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 ## 2027-01-01 — Chapter 003 production continuity update
 - One bread heel; one shopping list transfers counter P01 to table P19; refrigerator note is household schedule; closed food container remains on table after P36; observer sleeve plain neutral dark.
 - No injury, knowledge, power-stage, pendant-custody or relationship-state change.
+
+
+## Chapters 131–134 character-state checkpoint — 2027-01-01
+
+- **Akira Kurogane:** Remains on the supported transport board in CH133–134. Left-forearm injury, blunt impact trauma, right-hand fine-motor tremor and prior NULL TRACE/Eidolon strain remain unresolved. No training, combat clearance, deliberate SOLARIUS output or new transformation. His route call in CH134 is an error; he admits it and stops making further route calls.
+- **Reina Ashford:** CH134's unstable upper-cut shelf causes her to drop to one knee and catch the edge. Seraphine confirms she can bear weight but must avoid another slip. Ankle strain remains active; no recovery is established.
+- **Kael Veyron:** His gauntlet remains drained and unusable through CH133–134. He uses physical support and inert objects; no recharge, repair or gauntlet output.
+- **Varkesh:** CH133 shows a ward marker dimming while exposed to his sustained visible line and briefly relighting when a pebble interrupts that line; a second marker behind a stone corner remains lit. This is a narrow observed interruption, not proof of full trigger, range or universal weakness.
+- **Kaito Fujimori:** Continues withholding the copied name. The copied disposition fragment remains distinct from the token photograph and marker reading; his allegiance and the information source remain unknown.
+- **Aoi / Shiori / Miko / Seraphine / Mio:** CH133 observations remain bounded: Aoi keeps marker reading separate from token photograph; Shiori records the stone-corner geometry; Seraphine warns that the full trigger is unknown; Mio spots the line shift; Miko cannot give a precise duration count. No new ability or knowledge beyond those scene observations.
+- **Location / route:** The team remains in the Human Realm ravine and shallow shelter. CH134's upper cut proves unstable; the team redraws a lower route crossing the dry channel. No realm crossing or new destination.
