@@ -314,3 +314,10 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 209 | Watchers at the Margin | Assistant-authored CANON | 45 | Pending | Pending |
 | 210 | Terms of Passage | Assistant-authored CANON | 47 | Pending | Pending |
 - Total: **456 narrative panels**. Story audit: CH201_210_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
+
+
+## Stage 1 source reconciliation — Chapters 031–037 (verified 2027-01-01)
+- **Written scripts:** All seven active English masters are assistant-authored CANON under delegated story-development authority; this status was already present in the active scripts and is not a new story approval.
+- **Source-to-lock:** All seven visual-lock source SHAs now match the current active scripts. Historical source comparison found only a DRAFT-to-CANON status metadata change in each script; panel content was unchanged.
+- **Structure:** 373/373 sequential panels and 5,968/5,968 numbered fields verified; every panel has exactly fields 1–16.
+- **Visual review:** Lock review remains pending where previously recorded. No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval is implied.

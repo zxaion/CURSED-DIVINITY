@@ -2108,3 +2108,10 @@
 - Established the first confirmed Human Realm-to-Abyss crossing in Chapter 204 with Origin Anchor, authenticated Destination Signature and Threshold Window; arrival is separated and no return route is yet established.
 - Preserved Akira's medical restrictions and declined a premature SOLARIUS activation. Amaya's intercuts remain location-opaque.
 - Added story audit and voice cards. Visual locks, artwork, lettering, final QC and release remain pending.
+
+
+## 2027-01-01 — Stage 1 CH031–CH037 visual-lock source reconciliation
+- Compared each recorded historical script blob with the active English-master script; the only difference in all seven was the script-status metadata line changing from DRAFT to assistant-authored CANON under delegated authority.
+- Updated the source SHA in CH031–CH037 visual-lock files; corrected stale script-status wording in the CH032–CH034 lock headers.
+- Verified all 373 sequential panel locks and 5,968 numbered fields (exactly 16 fields per panel). Dialogue, narration, SFX, panel order and visual content were not changed.
+- Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate approval gates.

@@ -175,3 +175,10 @@
 - **Continuity:** Akira remains medically restricted and declines SOLARIUS output. No new transformation, repeatable TSUKUYOMI or NULL GENESIS activation. The Abyss crossing has no established return route. Amaya remains location-opaque. Boundary watchers are unidentified; no settlement access or faction is established.
 - **Visual specification:** 16-field locks and character visibility matrices remain pending.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 031–037 — written canon and visual-lock source reconciliation (2027-01-01)
+- **Written script status:** The seven active English-master scripts are assistant-authored CANON under the creator's delegated story-development authority.
+- **Visual specification:** Existing lock files were retained and source-SHA synchronized to the active masters: CH031 50 panels; CH032 53; CH033 50; CH034 60; CH035 58; CH036 54; CH037 48. All 373 panels contain 16 ordered fields each (5,968 fields total).
+- **Change scope:** Historical source comparison confirmed metadata-only status changes in the scripts. No narrative panel, dialogue, narration, SFX, panel order or visual lock content was revised in this operation.
+- **Artwork approval:** NONE ADDED. Artwork, lineart/color, lettering/layout, final visual QC, binary archival, chapter completion and publication/release remain separate gates.

@@ -2313,3 +2313,10 @@ Last updated: 2027-01-01
 - [x] Corrected roadmap continuity: Chapter 197 has no signal; the Chapter 201 lead is registry route evidence.
 - [x] Akira remains medically restricted; no SOLARIUS activation.
 - [ ] Story audit follow-up, visual locks, visibility matrices, artwork, lettering and release remain pending.
+
+
+## 2027-01-01 — Stage 1 visual-lock source reconciliation (CH031–CH037)
+- Reconciled the source SHA in all seven existing 16-field visual-lock files to the active English-master script SHA.
+- Retrieved and compared each previously referenced source blob with the active script. Each of the seven source diffs contains only one status-metadata line change from DRAFT to assistant-authored CANON; narrative panel content, dialogue, narration, SFX and panel order are unchanged.
+- Verified 373/373 panel locks and 5,968/5,968 numbered fields: CH031 50, CH032 53, CH033 50, CH034 60, CH035 58, CH036 54, CH037 48; all fields 1–16 are present in order.
+- CH032–CH034 lock metadata now reflects the current script status. Visual-lock review and artwork gates remain separate; no artwork, lettering, final visual QC, archival, chapter completion or publication approval is claimed.

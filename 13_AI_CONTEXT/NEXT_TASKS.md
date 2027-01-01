@@ -1929,3 +1929,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Create matching 16-field visual locks and panel-by-panel character visibility matrices after story audit.
 - [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain pending.
 - **Next writing batch:** Chapters 211–220, continue Arc A — The Threshold Below. The route instrument may prove obsolete; preserve the local watchers' limited terms and do not invent a safe return route.
+
+
+## Stage 1 — CH031–CH037 visual-lock source reconciliation (2027-01-01)
+- [x] Compare the historical source blob recorded in each of the seven locks with the active English-master script.
+- [x] Confirm all seven script diffs are metadata-only status changes; no panel, dialogue, narration, SFX or sequence changes.
+- [x] Update all seven lock source SHAs and correct stale script-status wording in CH032–CH034 lock headers.
+- [x] Verify all 373 panel locks contain exactly 16 ordered fields (5,968 total fields).
+- [x] Keep artwork, lettering, final visual QC, archival, chapter completion and publication/release as separate pending gates.
+- **Next task:** Stage A2 — create missing character visibility matrices for Chapters 011–064, preserving existing matrix rows for Chapters 065–070.

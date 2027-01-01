@@ -151,3 +151,8 @@ For every future 10-chapter story batch, complete and QC the story first, then c
 - Chapter 001 is outside this audit scope. Its previously recorded release status is not modified or reassessed here.
 - No existing file was edited, replaced, renamed, or deleted as part of this read-only audit.
 
+
+
+## Stage 1 remediation closeout — 2027-01-01
+
+**Status: COMPLETE.** The seven previously stale source references in CH031–CH037 have been reconciled to the active English-master blob SHAs. Before updating, each historical source blob was compared with its active script: in every chapter, the only changed line was the script-status metadata changing from DRAFT to assistant-authored CANON under delegated creative authority. Narrative panels, panel order, dialogue, narration and SFX are unchanged. Structural verification confirms 50/50, 53/53, 50/50, 60/60, 58/58, 54/54 and 48/48 sequential panel locks respectively, each with exactly 16 ordered fields per panel (373 panels; 5,968 fields). No visual content was rewritten. Artwork and all downstream approval gates remain separate.
