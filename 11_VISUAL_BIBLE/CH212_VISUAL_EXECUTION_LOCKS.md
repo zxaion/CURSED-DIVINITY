@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** worn staff; loose ceiling stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: At the shelter entrance, Kael slides his staff beneath a loose ceiling stone and levers it just enough to test the weight. The others stay outside the stone's fall line.
@@ -39,11 +39,11 @@
 1. **Beat / purpose:** stone shifts; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** loose ceiling stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The stone shifts against the roof seam. Dust spills around Kael's staff; he lowers the pressure instead of trying to force it back into place.
@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori points toward the opposite side of the shelter, away from the unstable ceiling. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori points toward the opposite side of the shelter, away from the unstable ceiling.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori points toward the opposite side of the shelter, away from the unstable ceiling.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Inside, three low stone ledges ring a cold hearth. Shiori checks the narrow floor space between them before allowing the group farther in.
@@ -93,11 +93,11 @@
 1. **Beat / purpose:** one ledge cracked; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: One ledge has a crack running through its top. Aoi notices it and keeps her weight off the stone.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori stands just inside the entrance and leaves the opening clear. The anchor frame has not yet been brought through.
@@ -133,7 +133,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi crouches beside a shallow stack of bowls near the wall. She lifts the top bowl only enough to inspect its rim.
@@ -147,11 +147,11 @@
 1. **Beat / purpose:** one split base; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The base of one bowl is split. Aoi sets it back where she found it, keeping the pieces together.
@@ -169,7 +169,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael follows the drainage groove along the floor and scrapes loose grit aside with the end of his staff. He keeps the staff away from the cracked ledge.
@@ -183,11 +183,11 @@
 1. **Beat / purpose:** Thin water thread emerges; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A thin thread of water appears in the groove and runs toward the hearth. Kael pulls the staff clear so the flow can be seen.
@@ -205,7 +205,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Mineral dust clouds the thread as it passes the shallow channel. The water becomes difficult to see against the pale grit.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi checks the charcoal filter rig. Only a small amount of charcoal remains inside its frame; she does not treat the water as safe.
@@ -241,7 +241,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael breaks the remaining charcoal into smaller pieces over an empty cloth. He keeps the fragments together instead of dropping them into the channel.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira holds the cloth open with his left hand while seated beside the wall. His right hand trembles above his knee; he does not use it to steady the cloth.
@@ -273,11 +273,11 @@
 1. **Beat / purpose:** right hand trembles.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left.
-8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The tremor interrupts the movement of his right fingers. Akira draws that hand back and keeps the cloth supported with his left.
@@ -295,7 +295,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori moves a heavy basket away from Akira's side of the work area. She sets it beside the wall, clear of his knees and the water groove.
@@ -313,7 +313,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira watches Kael sort the charcoal pieces. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira watches Kael sort the charcoal pieces.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** charcoal filter; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira watches Kael sort the charcoal pieces.
@@ -331,7 +331,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael glances over without stopping his work. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael glances over without stopping his work.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the reaction without adding an emotion.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -345,11 +345,11 @@
 1. **Beat / purpose:** Filter rigged above channel; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The filter is rigged above the drainage channel, with the charcoal held in place rather than poured into the water. Aoi checks the spacing beneath it.
@@ -367,7 +367,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi places a shallow bowl under the filter and watches the first run collect. She keeps the bowl separate from the untreated flow.
@@ -385,7 +385,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori marks the collected water as untreated on the group's notes. She leaves the mark visible beside the bowl.
@@ -403,7 +403,7 @@
 5. **Composition / blocking:** The trembling bowl occupies the lower foreground while Akira, Kael, Shiori and Aoi turn their attention toward the shelter wall in the same instant. Keep the vibration readable through the bowl's disturbed surface and the group's coordinated eyelines; do not show a source or cause.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** A low vibration travels through the shelter wall. The bowl's surface trembles, and everyone looks toward the stone.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the reaction without adding an emotion.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: A low vibration travels through the shelter wall. The bowl's surface trembles, and everyone looks toward the stone.
@@ -417,11 +417,11 @@
 1. **Beat / purpose:** dust falls from ceiling seam; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Tall emphasis panel, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Dust drops from the ceiling seam in a thin line. Kael steps away from the loose stone and looks up.
@@ -435,11 +435,11 @@
 1. **Beat / purpose:** entrance marker stays fixed.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Short insert, 9:16. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The entrance marker remains fixed in its position. Aoi checks it from where she stands; the vibration has not visibly displaced it.
@@ -457,7 +457,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael places a wooden wedge beneath the loose ceiling stone, using the staff to guide it into position. He does not stand beneath the stone.
@@ -471,11 +471,11 @@
 1. **Beat / purpose:** wedge holds under pressure; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The wedge holds when Kael applies light pressure through the staff. He releases the pressure slowly and watches for movement.
@@ -493,7 +493,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori raises a hand toward the group and keeps everyone back from the braced section. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori raises a hand toward the group and keeps everyone back from the braced section.
-8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
+8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori raises a hand toward the group and keeps everyone back from the braced section.
@@ -511,7 +511,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** ridge map; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira shifts the map and evidence sleeve away from the drainage groove. He moves them with his left hand, keeping the papers dry.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi examines the shallow cuts beside the groove. She follows their direction with her eyes without tracing them with a finger.
@@ -547,7 +547,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The cuts continue toward the drain and end at the channel. Their placement follows the water path; they do not form symbols.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it.
-8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael points toward the narrow ledge opposite the cracked one. He tests its front edge with the staff before suggesting it.
@@ -583,7 +583,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks from the ledge to the anchor frame waiting outside. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks from the ledge to the anchor frame waiting outside.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Show the exact eye-line shift in the beat; let the head turn carry the reaction without adding an emotion.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael looks from the ledge to the anchor frame waiting outside.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Focused gaze follows the person or direction being signalled; keep the gesture economical.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori assigns positions with short gestures: the sound ledge stays unused, the entrance remains clear, and the map and evidence stay against the solid wall.
@@ -619,7 +619,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** layered wall; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira settles against the wall at the place Shiori indicated. He keeps his left arm close and leaves the wrapped compass beside him.
@@ -633,11 +633,11 @@
 1. **Beat / purpose:** covered compass beside him; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The wrapped compass lies on the stone beside Akira, away from the drainage groove. Its cloth covering remains secure.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
@@ -651,11 +651,11 @@
 1. **Beat / purpose:** he leaves it wrapped.; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Akira looks at the bundle, then turns his attention back to the shelter. He leaves the compass wrapped.
@@ -673,7 +673,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Pale light passes across the ridge outside the entrance. Its source is not visible from inside the shelter.
@@ -691,7 +691,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Kael moves toward the entrance to look outside. He stops before stepping beyond the shelter's cover.
@@ -709,7 +709,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out.
-8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
+8. **Expression / performance:** Tie the eye-line to the source action; keep facial tension restrained and do not assign an unstated emotion.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori catches his attention with a raised hand. Kael turns back toward her rather than continuing out.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps her gaze on the pale light beyond the entrance. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori keeps her gaze on the pale light beyond the entrance.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Shiori keeps her gaze on the pale light beyond the entrance.
@@ -745,7 +745,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl.
-8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The group waits in their assigned places. Kael remains near the entrance, Shiori beside the braced ceiling, and Aoi by the water bowl.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The dust settles along the floor and the ledge. No further vibration follows. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The dust settles along the floor and the ledge. No further vibration follows.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The dust settles along the floor and the ledge. No further vibration follows.
@@ -781,7 +781,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: Aoi returns to the entrance marker and checks its edge against the stone around it. She does not move the marker.
@@ -795,11 +795,11 @@
 1. **Beat / purpose:** position unchanged; preserve exact beat, add no cause or clue.
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge / narrow shelter approach; time unknown. Date/weather unestablished.
-4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
+4. **POV / camera:** Oblique close insert at the evidence plane; retain a clear edge, seam or landmark to preserve spatial orientation.
 5. **Composition / blocking:** Single readable instant from the source beat: The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Restrained motion only as stated in the source beat: The marker remains in the same position. Aoi compares it with her earlier observation and closes her notes.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Aoi records the shelter as temporarily stable, with the ceiling brace and untreated water still requiring caution. The group remains inside without claiming the shelter is safe.
-8. **Expression / performance:** No explicit emotional reaction is scripted. Use a task-focused, restrained face; direct the gaze toward the object or action in field 7. Do not invent an emotional beat.
+8. **Expression / performance:** Keep faces out of frame; carry the beat through the exact prop placement, visible environmental state and spatial relation.
 9. **Environment / props:** No new prop is introduced in this beat. Retain only previously established scene props in their continuity positions; add no signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** Static observational beat; no added motion, particles, aura or effects.
