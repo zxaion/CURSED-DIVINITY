@@ -1059,3 +1059,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Route:** staged rescue notice is sealed and not pursued. CH260 identifies only a candidate path toward an abandoned Cinder-era transit station; exact name, location, condition and route remain unknown. No safe crossing, Origin Anchor, Destination Signature or Threshold Window is established.
 - **Equipment:** Kael's gauntlet remains drained; portable anchor frame lower brace remains flexed and unrepaired. CH247 service passage remains collapsed and closed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
+
+
+## CH261–270 checkpoint — 2027-01-02
+- **Akira:** reaches the Cinder station while seated/restricted. No power use after CH251 NULL TRACE; right-hand fine control remains delayed. He does not fight, train, lift strenuously or handle his blade.
+- **Amaya:** CH265 advances her independent thread eight chapters after CH257. In an unidentified room she recognizes a second custody mark, separates a damaged original fragment from its working copy, hides the original and leaves the copy exposed. No location, captor, route, destination or recipient is revealed; no Lunar Authority technique is used.
+- **Miko / Reina Ashford:** remain in the Human Realm with the sealed lunar case. CH264 Miko recognizes a two-path custody impression on the case's outer wrapper. The case remains sealed; no transfer, communication with the Abyss party or new Stone event occurs.
+- **Kael:** gauntlet remains drained; portable anchor frame lower brace remains flexed and unrepaired. He does not use a new ability.
+- **Black Seraphim:** a limited three-person retrieval unit arrives at the Cinder station in CH263 to recover one Cinder route leaf. They use a missing credential half, retrieve one sealed fragment and leave without attacking or attempting to conquer the station. No broader deployment is established.
+- **Astaroth / historical records:** CH265 confirms the former office title Seraph of Divergence. CH267 confirms a dissent against the Immutable Concordance before later counter-operation authorization. CH268 documents Compulsory Oaths and recorded refusals while binding continued. CH269 links the counter-operation to a later fracture onset but lacks the causal sequence. These records complicate motive without excusing coercion or establishing sole causation of the Celestial Fracture.
+- **Immutable Concordance:** only a partial draft is found; it proposes fixed interpretation of Origin principles and is not proof of enacted policy.
+- **Closed-Gate Edict:** station records show crossing authority withdrawn, local Cinder function bounded and prepared anchors required. Author and full mechanism remain unknown. Local flicker is not proof of a recent Astaroth exertion.
+- **Station archive:** two custody sockets confirm deliberate separation; Black Seraphim removed one fragment, and the second custody path remains unknown. The station door remains credential-locked; no realm crossing occurs.
+- No Veil clue, statue event, Stone activation, new power or transformation is introduced. Amaya's actual location remains unknown.
