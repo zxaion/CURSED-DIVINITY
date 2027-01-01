@@ -95,3 +95,64 @@
 - CH202's “moving seam” is an interpretation of detection-plate pulses. No visible seam, gate, portal, opening or crossing is established.
 - The boundary-station reference supplies a signature format only; CH203 later obtains an authentic impression. Do not backfill that impression into CH202.
 - CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved. No artwork or publication approval is added by this audit.
+
+
+## CH203 — Three Conditions — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Chapter memberi Akira tujuan operasional dan mengembalikan agensi Amaya dengan keputusan yang punya konsekuensi, tetapi format salinan dan impresi autentik harus terbaca sebagai dua benda berbeda.
+
+1. **Apa yang diinginkan Akira?** Akira ingin memverifikasi tujuan lintasan tanpa mengambil risiko menyeberang berdasarkan salinan yang belum terautentikasi (P01–18, P22–26, P39–45).
+2. **Apa yang menghalangi?** Tim hanya memiliki format tanda penerima dan outline salinan; impresi autentik belum ditemukan, sementara kondisi asal dan lintasan belum lengkap (P07–16, P18–21, P40–44).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira menerima keputusan untuk tetap di sanctuary sementara Shiori dan Kael mengambil impresi; ia kehilangan kesempatan ikut mengambil risiko langsung dan harus menunggu (P20–27).
+4. **Apa yang berbeda di akhir dibanding awal?** Tim memperoleh impresi batu autentik yang cocok dengan format registri, tetapi Threshold Window masih belum tersedia dan lintasan belum diizinkan (P39–45).
+5. **Momen mana yang akan diingat pembaca?** Amaya melipat salinan yang telah diubah dan menjawab “A route that lies.” tanpa memberi Astaroth tujuan yang diminta (P30–38).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Dua syarat kini terpisah dan terverifikasi, tetapi tim masih harus mendapatkan jendela lintasan yang stabil (P40–45; CH204 P01–11).
+
+**Tiga masalah terbesar**
+- **P08–16:** format seal dan outline salinan diperkenalkan berturut-turut. Dampak: pembaca bisa menyamakan format dengan bukti autentik. Perbaikan visual: format tetap pada lembar arsip, outline salinan dalam sleeve terpisah, dan impresi batu autentik baru muncul P40.
+- **P18–27:** perjalanan Shiori/Kael ke cache dan penugasan mereka terasa cepat. Dampak: pengambilan berisiko terbaca seperti perpindahan tanpa ruang. Perbaikan visual: pertahankan arch sebagai batas ruang; jangan menggambar portal atau lompatan lokasi.
+- **P30–38:** konteks visual Amaya sengaja minim. Dampak: pembaca bisa kehilangan urutan copy–alteration–concealment. Perbaikan visual: fokus pada dua lembar berbeda dan tangan Amaya; latar tetap location-opaque.
+
+**Tiga kekuatan yang jangan diubah**
+- P22–26: Seraphine menghentikan Akira tanpa mempermalukannya; jawaban Akira menjaga humor dan karakter.
+- P30–38: Amaya membaca pemalsuan, menyembunyikan yang asli, dan menolak memberikan tujuan kepada Astaroth; ini tindakan mandiri.
+- P40–45: impresi autentik tiba, tetapi keputusan menyeberang tetap ditunda sampai syarat ketiga terpenuhi.
+
+**Kontinuitas / drawability:** Akira tetap duduk dan dibatasi medis. Case tetap sealed dan berada di sanctuary. Shiori dan Kael keluar lewat court arch dan kembali dari cache lokal yang masih di Human Realm. Aoi/Shiori tidak memiliki sheet terverifikasi dalam folder BATCH_01–08 yang diperiksa; gunakan TEXT-LOCK ONLY. Amaya tidak boleh diberi arsitektur atau tanda lokasi yang dapat dikenali. Astaroth hanya suara off-panel.
+
+**Konflik kanon:** Tidak ada konflik fondasi. P44 menahan otorisasi crossing; jangan menggeser otorisasi ke CH203.
+
+## CH204 — The First Lost Step — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Chapter mengubah persiapan menjadi peristiwa besar dan memberi konsekuensi fisik langsung pada Akira, tetapi geografi arrival zone wajib jelas agar pemisahan kelompok tidak terbaca sebagai hilangnya anggota.
+
+1. **Apa yang diinginkan Akira?** Akira ingin ikut menyeberang sebagai anggota noncombat agar tetap terlibat dalam pencarian jalur menuju Amaya (P08–20).
+2. **Apa yang menghalangi?** Jendela hanya stabil beberapa napas, Reina tidak bisa mengejar bila ada masalah, dan kondisi medis Akira tetap membatasi aktivitasnya (P05–20).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira menerima syarat satu langkah dan pemantauan Shiori, lalu menyeberang tanpa hak bertarung; tremor tangan kanannya memburuk setelah tiba (P18–24, P39–40).
+4. **Apa yang berbeda di akhir dibanding awal?** Empat pelintas berada di Abyss dalam zona kedatangan terbatas tetapi terpisah, sementara Reina dan Miko tetap bersama case di Human Realm (P13–17, P26–45).
+5. **Momen mana yang akan diingat pembaca?** Setelah kaki Akira mendarat di batu hitam, ruang di sampingnya kosong dan anggota tim terlihat terpencar di balik ridge (P26–32).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Tim harus menyatukan posisi dan bergerak di lingkungan yang belum dipahami, sementara lintasan sudah menutup dan tidak ada jalur pulang yang terjamin (P33–45; CH205 P01–07).
+
+**Tiga masalah terbesar**
+- **P18–20:** izin Akira berpotensi disalahartikan sebagai medical clearance. Dampak: pembaca bisa mengira pembatasan medis dicabut. Perbaikan visual: pertahankan pendampingan Shiori dan batas noncombat; tidak ada latihan, serangan atau aktivasi kekuatan.
+- **P21–32:** empat posisi setelah tiba perlu geografi yang dapat dibaca. Dampak: pembaca mungkin mengira anggota tim menghilang. Perbaikan visual: establishing wide P26/P32 menempatkan Akira, Shiori, Kael dan Aoi dalam satu relief geografis; ridge menjadi pembatas rendah.
+- **P33–45:** gema suara, instruksi Seraphine, penutupan lintasan dan pemeriksaan kondisi Akira terjadi berdekatan. Dampak: ritme akhir bisa terasa seperti daftar instruksi. Perbaikan: beri jeda visual pada P27–32 dan P38–40; jangan menambah efek baru.
+
+**Tiga kekuatan yang jangan diubah**
+- P13–17: Reina menyatakan batas kemampuannya sendiri dan menerima tugas menjaga case; ia tetap punya agensi.
+- P18–24: Akira memilih ikut dengan batas tegas, bukan memperoleh izin bertarung atau kekuatan baru.
+- P26–32: arrival separation adalah kejutan visual yang mudah diingat dan menjadi hook berikutnya.
+
+**Kontinuitas / drawability:** Origin Anchor, authenticated Destination Signature, dan Threshold Window harus tampil sebagai tiga syarat berbeda. Shiori membawa impresi; Kael membawa frame; Aoi membawa notes; Akira di belakang. Reina dan Miko tertinggal bersama case. Setelah P38 tidak ada threshold terlihat atau jalur pulang. Akira tremor memburuk; ia menstabilkan tangan dengan jaket, bukan mengaktifkan kemampuan. P205 meneruskan posisi yang terpisah dan kondisi medan.
+
+**Konflik kanon:** Tidak ada konflik fondasi. Izin perjalanan Akira adalah noncombat-only dan bukan medical clearance.
+
+## CH203–204 shared production review
+- English master scripts unchanged: CH203 45 panels; CH204 45 panels.
+- CH203 authentic stone impression is not present until Shiori returns at P40; copied format and outline remain distinct.
+- Amaya's P30–38 action is independent and location-opaque; Astaroth is voice-only; no identifiable architecture, route destination or recipient.
+- CH204 crossing requires distinct Origin Anchor, authenticated Destination Signature and brief Threshold Window. Arrival separation is within a limited zone; no time displacement or return route.
+- Akira remains medically restricted and noncombat-only. Reina remains behind with Miko and sealed case; ankle strain persists.
+- Aoi and Shiori approved character sheets were not found in inspected BATCH_01–08 folders; locks mark TEXT-LOCK ONLY. No approved environment reference was verified for sanctuary court, station or Abyss arrival.
+- CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved; no visual workaround.
+- Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
