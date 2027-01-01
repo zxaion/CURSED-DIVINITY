@@ -2654,7 +2654,7 @@ Last updated: 2027-01-01
 - Targeted English-master corrections were applied to CH217 P38–40, CH219 P41–45 and CH220 P41. No other dialogue was changed in this pass.
 - CH217's rejection cause remains unresolved after the frame foot is aligned; CH218's obligation remains one repair at the lower shelf marker; CH219–220 grant outer-shelter approach only, not settlement entry or escort.
 - Amaya's CH216 P43–45 decision remains location-opaque; she destroys her working comparison copy and loses its measurements while preserving the concealed original.
-- Aoi / Shiori visual appearance remains TEXT-LOCK ONLY because matching sheets were not found in inspected folders. Anonymous watchers and residents remain generic.
+- Aoi / Shiori use the approved Batch 09 sheets `New character/Akane aoi.png` and `New character/Shiori Amane.png`; anonymous watchers and residents remain generic.
 - Story verdict remains REVISI BESAR pending a full scene-expansion / final audit pass. Visual specification is complete as a documentation layer, not artwork.
 - CH221 was not found in the inspected episode directory; no following-chapter continuity has been invented.
 - Artwork generation, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
