@@ -77,7 +77,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The frame shifts under that pressure. Kael releases it at once and watches the bent section settle. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The frame shifts under that pressure. Kael releases it at once and watches the bent section settle.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -113,7 +113,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The next threshold has a lower cargo tolerance than the previous one. Shiori turns the page so the others can read the note. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The next threshold has a lower cargo tolerance than the previous one. Shiori turns the page so the others can read the note.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -311,7 +311,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline on the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at Kael. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira looks at Kael.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -347,7 +347,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The clamp slips without catching the tripod leg. Kael stops before the leg can fall against the frame. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The clamp slips without catching the tripod leg. Kael stops before the leg can fall against the frame.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -419,7 +419,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The tied pieces are visibly broken equipment, not a cache of spare parts. Aoi leaves the bundle beside the discard point. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The tied pieces are visibly broken equipment, not a cache of spare parts. Aoi leaves the bundle beside the discard point.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -455,7 +455,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The frame rests level for one brief moment. Shiori watches the lower brace rather than calling the adjustment successful. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The frame rests level for one brief moment. Shiori watches the lower brace rather than calling the adjustment successful.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -473,7 +473,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The brace remains bent. When Kael eases his hold, the frame's slight flex is still visible. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The brace remains bent. When Kael eases his hold, the frame's slight flex is still visible.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -545,7 +545,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira stops writing and rests the pen on the paper. He lets his right hand settle without trying to force it still. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira stops writing and rests the pen on the paper. He lets his right hand settle without trying to force it still.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** paper; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -581,7 +581,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The clamp's split edge opens under its own tension. Kael sets it with the discarded tripod parts; it cannot be reused. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The clamp's split edge opens under its own tension. Kael sets it with the discarded tripod parts; it cannot be reused.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -635,7 +635,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The lighter cargo may help the frame's stability at the next threshold. Shiori marks it as a possible improvement, not a guarantee. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The lighter cargo may help the frame's stability at the next threshold. Shiori marks it as a possible improvement, not a guarantee.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** frame, threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -725,7 +725,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Medium-wide group composition: Akira, Shiori, Kael and Aoi gather the lighter portable frame, route map and sealed evidence for departure. Keep the discarded tripod clearly separated on the ground behind them. Do not assign an unestablished individual carrying role; show coordinated shared handling.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -743,7 +743,7 @@
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: No one calls the route cleared. Shiori keeps the crossing status open on the notes. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No one calls the route cleared. Shiori keeps the crossing status open on the notes.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** notes; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -779,7 +779,7 @@
 3. **Location / time:** Amaya intercut; location and route opaque. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Freeze the decisive instant as Amaya tears the working copy across the altered interval. The concealed original remains fully out of view; keep the room's architecture and location unreadable. The prior comparison is conveyed by the aligned papers, not by adding a second action to the pose.
-6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
+6. **Identity / references:** Amaya Kurogane — approved character sheet; keep this intercut location-opaque.
 7. **Pose / action:** In an unseen room, Amaya compares the working copy with the concealed original. She aligns the altered interval, then tears the working copy across that section.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** papers; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -797,7 +797,7 @@
 3. **Location / time:** Amaya intercut; location and route opaque. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: She drops the pieces into separate water cups. The ink loosens and her handwritten measurements become unreadable; the concealed original stays out of sight. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
+6. **Identity / references:** Amaya Kurogane — approved character sheet; keep this intercut location-opaque.
 7. **Pose / action:** She drops the pieces into separate water cups. The ink loosens and her handwritten measurements become unreadable; the concealed original stays out of sight.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** water cups/channel; no invented signs, symbols or equipment.
@@ -815,7 +815,7 @@
 3. **Location / time:** Amaya intercut; location and route opaque. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Astaroth waits for the corrected interval. Amaya keeps the original hidden, but her own comparison record is gone and the measurements she made cannot be recovered. Preserve the established camera axis and scene-master background level.
-6. **Identity / references:** Amaya Kurogane — approved character sheet; preserve the approved identity and keep the intercut location-opaque.
+6. **Identity / references:** Amaya Kurogane — approved character sheet; keep this intercut location-opaque.
 7. **Pose / action:** Astaroth waits for the corrected interval. Amaya keeps the original hidden, but her own comparison record is gone and the measurements she made cannot be recovered.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
