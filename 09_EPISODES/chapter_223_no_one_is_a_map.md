@@ -151,13 +151,13 @@ The resident turns the cart around rather than cross the unmarked section.
 ### Panel 48
 Shiori marks the missing confirmation point, not a destination, on the party's map.
 
-### Panel 43
+### Panel 49
 The woman points at the changed entry. She says the correction was made after the last water shortage.
 
-### Panel 44
+### Panel 50
 She leaves before anyone can ask another question.
 
-### Panel 45
+### Panel 51
 Shiori studies the altered route entry. The change has no witness mark.
 
 ## End-state
