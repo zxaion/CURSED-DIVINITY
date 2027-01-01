@@ -2720,3 +2720,7 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH290 the route is stable enough for one cycle, but the four travelers remain on the Abyss side; the crossing is deferred to CH294. Akira's reflected-perception limitation persists: reflections are unreliable for navigation and route judgment; direct vision remains usable. No further TSUKUYOMI use until separately earned recovery/training.
 - Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened. The portable frame remains in the Abyss; Kael's gauntlet remains drained.
 - The Cinder evidence returns incomplete and source-separated. No Veil clue, statue event, Stone activation, new power or transformation.
+
+
+### Amaya cadence additions — 2027-01-02
+- CH281, CH289 and CH297 advance Amaya's independent thread at eight-chapter intervals: she records a changing pulse interval, compares and preserves the shortened measurement, then moves the concealed original to a second hiding fold. No location, captor, route, destination or recipient is revealed; no power is used.
