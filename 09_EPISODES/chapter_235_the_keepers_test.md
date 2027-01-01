@@ -2,183 +2,183 @@
 
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
-**Status:** DRAFT — initial scene map; not production-ready  
+**Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
 **Narrative panel count:** 53
 
 ## Panel-by-panel production script
 
 ### Panel 01
-The custodians ask the party to disclose exactly what they know about the relay evidence and its risks.
+The keeper places the party's notes on a workbench, leaving the marker sketch face down.
 
 ### Panel 02
-A character makes a small choice that costs time, comfort, or credibility.
+**KEEPER:** "Tell me what you know. Start with what you saw."
 
 ### Panel 03
-The scene shifts to the person most affected by the decision.
+Shiori keeps her hands off the papers. **SHIORI:** "The public notice was removed. The marker's upper cut is newer than its lower groove."
 
 ### Panel 04
-The visible consequence forces the group to revise its plan.
+**KEEPER:** "And the person who cut it?"
 
 ### Panel 05
-A close view catches the small physical detail before anyone comments.
+**SHIORI:** "Unknown."
 
 ### Panel 06
-One member of the group challenges the assumption behind the last observation.
+Kael shifts his weight. **KAEL:** "The cut rhythm resembles a Shadow Guild-style method."
 
 ### Panel 07
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper looks directly at him. **KEEPER:** "Does that mean the Guild did it?"
 
 ### Panel 08
-The action is tested against the actual material, and the first attempt does not work.
+**KAEL:** "No. It means the method resembles one I've seen."
 
 ### Panel 09
-A pause exposes a disagreement the group had been avoiding.
+**KEEPER:** "Where?"
 
 ### Panel 10
-The next step is negotiated in front of the people who will bear its consequences.
+Kael's jaw tightens. **KAEL:** "Somewhere I won't use as proof here."
 
 ### Panel 11
-The result is limited; the group records only what they can directly support.
+A resident scoffs from the doorway. **RESIDENT:** "Convenient."
 
 ### Panel 12
-A character makes a small choice that costs time, comfort, or credibility.
+Kael turns. **KAEL:** "You want a name. I don't have one."
 
 ### Panel 13
-The scene shifts to the person most affected by the decision.
+Aoi opens her notes to the two separate observations. She points to the dates, not the suspected maker.
 
 ### Panel 14
-The visible consequence forces the group to revise its plan.
+**AOI:** "We can show the order of the cuts. We can't date the lower groove."
 
 ### Panel 15
-A close view catches the small physical detail before anyone comments.
+The keeper picks up the sketch. **KEEPER:** "Then why bring it to me?"
 
 ### Panel 16
-One member of the group challenges the assumption behind the last observation.
+**AOI:** "Because the public page lists the marker as six. The surface could read eight."
 
 ### Panel 17
-A local resident interrupts with a practical concern that changes the immediate task.
+The keeper lays the sketch down. **KEEPER:** "That difference can divert a traveler."
 
 ### Panel 18
-The action is tested against the actual material, and the first attempt does not work.
+Shiori nods. **SHIORI:** "It already changed how we read the route."
 
 ### Panel 19
-A pause exposes a disagreement the group had been avoiding.
+**KEEPER:** "Did you follow it?"
 
 ### Panel 20
-The next step is negotiated in front of the people who will bear its consequences.
+**SHIORI:** "No. We stopped at the last confirmed point."
 
 ### Panel 21
-The result is limited; the group records only what they can directly support.
+The keeper looks toward Akira, seated at the far end of the shelter. **KEEPER:** "And you?"
 
 ### Panel 22
-A character makes a small choice that costs time, comfort, or credibility.
+**AKIRA:** "I stayed where my chair was."
 
 ### Panel 23
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "You saw the marker?"
 
 ### Panel 24
-The visible consequence forces the group to revise its plan.
+**AKIRA:** "From the lane. I didn't touch it."
 
 ### Panel 25
-A close view catches the small physical detail before anyone comments.
+A resident points at the party's folded route map. **RESIDENT:** "You still came here looking for a way deeper."
 
 ### Panel 26
-One member of the group challenges the assumption behind the last observation.
+**SHIORI:** "Yes. We haven't hidden that."
 
 ### Panel 27
-A local resident interrupts with a practical concern that changes the immediate task.
+**RESIDENT:** "And if your route brings trouble to our door?"
 
 ### Panel 28
-The action is tested against the actual material, and the first attempt does not work.
+Shiori looks at the removed notice board outside. **SHIORI:** "Then you should know what we actually found."
 
 ### Panel 29
-A pause exposes a disagreement the group had been avoiding.
+The keeper opens a small drawer and removes a second marker rubbing. Its lines are faint and incomplete.
 
 ### Panel 30
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "This was made before the latest cut. Compare only what you can see."
 
 ### Panel 31
-The result is limited; the group records only what they can directly support.
+Kael leans over the rubbing without touching it. His eyes track the short angled strokes.
 
 ### Panel 32
-A character makes a small choice that costs time, comfort, or credibility.
+**KAEL:** "The spacing is close. The direction isn't."
 
 ### Panel 33
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "Meaning?"
 
 ### Panel 34
-The visible consequence forces the group to revise its plan.
+**KAEL:** "The hand may have used the same habit. The mark doesn't point to the same place."
 
 ### Panel 35
-A close view catches the small physical detail before anyone comments.
+Aoi sets her page beside the rubbing. One stroke aligns; two do not.
 
 ### Panel 36
-One member of the group challenges the assumption behind the last observation.
+**AOI:** "One match. Two differences."
 
 ### Panel 37
-A local resident interrupts with a practical concern that changes the immediate task.
+The resident folds their arms. **RESIDENT:** "So you learned nothing."
 
 ### Panel 38
-The action is tested against the actual material, and the first attempt does not work.
+**AOI:** "We learned not to call it the same mark."
 
 ### Panel 39
-A pause exposes a disagreement the group had been avoiding.
+The keeper takes the rubbing back. **KEEPER:** "That answer is worth more than a guess."
 
 ### Panel 40
-The next step is negotiated in front of the people who will bear its consequences.
+Shiori asks what the keepers need from the party. **SHIORI:** "What would make the risk clearer?"
 
 ### Panel 41
-The result is limited; the group records only what they can directly support.
+**KEEPER:** "A comparison with the physical marker. Supervised. No removal."
 
 ### Panel 42
-A character makes a small choice that costs time, comfort, or credibility.
+Kael glances at the doorway. **KAEL:** "And if the comparison points nowhere?"
 
 ### Panel 43
-The scene shifts to the person most affected by the decision.
+**KEEPER:** "Then it points nowhere."
 
 ### Panel 44
-The visible consequence forces the group to revise its plan.
+The resident objects. **RESIDENT:** "You're giving outsiders another look."
 
 ### Panel 45
-A close view catches the small physical detail before anyone comments.
+**KEEPER:** "I'm giving them one look. I decide where it ends."
 
 ### Panel 46
-One member of the group challenges the assumption behind the last observation.
+Aoi closes the notes. **AOI:** "We'll follow those limits."
 
 ### Panel 47
-A local resident interrupts with a practical concern that changes the immediate task.
+Akira shifts his supported arm and winces. He waits for the ache to pass before speaking.
 
 ### Panel 48
-The action is tested against the actual material, and the first attempt does not work.
+**AKIRA:** "One look. No extra guesses."
 
 ### Panel 49
-A pause exposes a disagreement the group had been avoiding.
+The keeper turns the marker rubbing face down and places it in the drawer.
 
 ### Panel 50
-The next step is negotiated in front of the people who will bear its consequences.
+**KEEPER:** "Tomorrow. Bring the public page. Leave your tools here."
 
 ### Panel 51
-The result is limited; the group records only what they can directly support.
+Kael looks at his inactive gauntlet. **KAEL:** "Wasn't planning to use it."
 
 ### Panel 52
-A character makes a small choice that costs time, comfort, or credibility.
+**KEEPER:** "Good. Then we understand each other."
 
 ### Panel 53
-The keeper unlocks the marker comparison cabinet, then stands in the doorway.
+The keeper locks the drawer. The resident stays in the doorway, unconvinced.
 
 ## End-state
-- The custodians ask the party to disclose exactly what they know about the relay evidence and its risks.
-- Akira refuses to claim the marker proves a specific faction's guilt.
-- Kael explains the pattern match and its uncertainty, risking his credibility.
-- Shiori discloses the party's limited consultation and the notice removal without revealing protected witness details.
-- The keepers grant a supervised marker comparison, not unrestricted access.
-- Akira's medical restriction remains active; no combat, training, strenuous lifting, blade handling or deliberate power activation occurs.
-- Kael's gauntlet remains drained; the portable frame's lower brace remains flexed unless explicitly repaired in a later chapter.
+- The party discloses only what it directly observed: a removed public notice, a newer upper cut, an older lower groove, and an uncertain marker number.
+- Kael states that the cut resembles a Shadow Guild-style method but refuses to attribute it to the Guild or a named person.
+- The comparison rubbing matches one feature but differs in two; it does not establish a common maker or operation.
+- The keeper grants one supervised comparison with the physical marker, without removal or alteration.
+- The resident remains opposed to giving outsiders further access.
+- Akira remains seated and medically restricted; no lifting, combat, training, blade handling or power activation.
+- Kael's gauntlet remains drained; the portable anchor frame's lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new transformation or new power is introduced.
-- Amaya's parallel thread remains location-opaque; no captor, route, destination or recipient is revealed.
+- Amaya's location and current circumstances remain unrevealed.
 
 ## Continuity handoff
-- The Quiet Country remains an independent community with its own internal disagreements.
-- The party's access remains limited to the exact permissions described above; no general alliance or escort is implied.
-- Shadow Guild-style method is a resemblance only, not proof of Guild responsibility.
-- The route-window discrepancy is preserved as partial evidence; culprit and full mechanism remain unresolved.
+- The CH236 marker comparison is limited to one supervised inspection; the keeper controls the physical marker.
+- The party's account does not establish a culprit, a faction operation, or a supernatural mechanism.
+- The marker's lower groove and the public number discrepancy remain unresolved.
+- No shelter, route or archive permissions are expanded by the keeper's decision.
