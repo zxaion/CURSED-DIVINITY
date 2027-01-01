@@ -490,3 +490,13 @@
 - Added 16-field visual locks (752 and 736 fields), script-derived visibility matrices (47 and 46 rows), and shared environment / instrument / route continuity lock; exact source SHAs embedded.
 - CH201 repeated notation is route evidence only, source unknown; no personal signal, identity or destination. CH202's unstable seam is represented only through instrument pulses; no portal or crossing. Old station reference provides a format, not an authenticated signature.
 - Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapters 203–204 — audit and visual-spec synchronization (2027-01-02)
+- Existing assistant-authored CANON English-master scripts retained unchanged: CH203 45 panels; CH204 45 panels.
+- Both receive REVISI RINGAN. Six-question audits, three issues and three strengths per chapter are recorded in `13_AI_CONTEXT/CH201_210_STORY_AUDIT.md`.
+- Added 16-field visual locks (720 fields each), script-derived visibility matrices (45 rows each), and shared environment / prop / continuity lock; exact source SHAs embedded.
+- CH203 preserves Amaya's independent location-opaque refusal. Authentic destination impression first appears at P40 and remains separate from copied format / outline.
+- CH204 establishes the first confirmed crossing in this sequence using distinct Origin Anchor, authenticated Destination Signature and brief Threshold Window. Four travelers arrive separated within a limited zone; no return route or time displacement.
+- Akira's travel permission is noncombat-only, not medical clearance. Reina remains with Miko and the sealed case in the Human Realm.
+- Approval is limited to audit and visual-spec synchronization. Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate gates.
