@@ -2234,3 +2234,11 @@
 - Added CH195–196 environment / prop continuity lock; empty cradle test precedes case approach, case remains sealed, and one unexplained internal rattle stops CH196 movement.
 - Recorded CH197 transition gap: CH196 ends only a few inches past first floor seam; CH197 opens with case in alcove. Next pair must bridge visibly.
 - Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval implied.
+
+
+## 2027-01-02 — CH197–198 audit and visual synchronization
+- Audited CH197 (45 panels) and CH198 (45 panels); both REVISI RINGAN. English master scripts unchanged.
+- Added 16-field visual execution locks (720 fields each) and character visibility matrices (45 rows each), with exact source blob SHAs.
+- Added CH197–198 environment / prop continuity lock; recorded the CH196-to-CH197 alcove transfer gap and CH198 P30 sheath-handling restriction conflict.
+- Preserved case seal/latch state, passive katana test with no second tick or gauge response, Reina ankle strain and Kael drained gauntlet.
+- Updated story audit, character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals. No artwork or publication approval implied.
