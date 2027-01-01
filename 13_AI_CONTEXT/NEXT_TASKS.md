@@ -2384,3 +2384,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 ### Boundary verification — 2027-01-02
 - Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
 - Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
+
+### CH211–220 story audit — 2027-01-02
+- [x] Complete six-question reader audit for each chapter with panel evidence.
+- [x] Assign individual chapter verdicts: CH211–218 REVISI RINGAN; CH219–220 REVISI BESAR.
+- [x] Check CH210 boundary, injuries, props, evidence categories, Amaya's 6–8 chapter cadence and CH221 directory status.
+- [x] Record three major problems, three strengths, canon conflicts and revision plan in `CH211_220_STORY_AUDIT.md`.
+- [ ] Stage 2: restructure CH219 P41–45 and CH220 P41–45; clarify CH217–218 anonymous figure blocking; compress repetitive evidence-recording beats. Do not start until publisher authorizes the Stage 2 revision.
+- [ ] CH221 remains absent from the inspected `09_EPISODES` directory; do not invent its premise.
