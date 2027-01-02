@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** E — War of Thresholds  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02).  
-**Narrative panel count:** 52
+**Narrative panel count:** 51
 
 ## Panel-by-panel production script
 
