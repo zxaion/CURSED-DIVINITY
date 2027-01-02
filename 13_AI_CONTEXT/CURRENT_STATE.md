@@ -2909,8 +2909,18 @@ Last updated: 2027-01-01
 ## Saga V Arc B checkpoint — CH321–340 (2027-01-02)
 - CH321–330 were audited for panel sequence, chapter handoff, realm positions, Akira's medical limits, Kael's equipment/route-strip separation, Renji's authority limits and Amaya's cadence. Corrections: CH329 now includes Amaya's independent beat at P56–P60; CH330 has ten seats, nine occupied and one vacant.
 - Audit finding: the Arc B meeting-heavy run has a repetitive procedural rhythm and often gives institutional positions more page weight than personal consequences. CH322–330 remain scene-level scripts, but this batch is not marked SIAP PANEL; targeted dramatic/voice review remains advisable before visual locks.
-- CH331–340 added as scene-level English-master scripts with panel counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (616 total; all varied within 50–70).
+- CH331–340 added as scene-level English-master scripts with panel counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (606 total; all varied within 50–70).
 - CH331 establishes a voluntary three-street mutual-aid proposal; CH332 refuses blanket broker immunity; CH333 keeps a missing-person entry unresolved; CH334 defeats sweeping enforcement; CH335 secures five signatures and one Divine reservation on a limited protocol; CH336 conducts a public-side-only patrol; CH337 exposes a false crossing report and advances Amaya's independent thread; CH338 excludes the forged packet from decisions; CH339 signs a limited coalition; CH340 approves a civilian protection network while rejecting compulsory cross-realm closures.
 - Amaya's independent beats now occur at CH321, CH329 and CH337, each eight chapters apart. Her location, captor, route, destination and recipient remain unknown; no new Lunar Authority technique is used.
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use is scripted. Kael's gauntlet remains drained and route strip sealed/separate. No Veil clue, Stone activation, statue event, new power or transformation.
 - Written scripts are assistant-authored under delegated authority; publisher review, visual locks, artwork, lettering and publication remain separate gates.
+
+
+## Saga V Arc C checkpoint — CH341–350 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential narrative counts: 54 / 56 / 55 / 52 / 58 / 54 / 52 / 55 / 53 / 56 (545 total; all vary within 50–70).
+- CH341 returns the group to a city still living with unresolved service closures; CH342 shows fragmented footage and the risk of exposing private addresses; CH343 introduces a protected school witness who chooses the limits of their testimony.
+- CH344 exposes conflicting municipal explanations without proving deliberate deception. CH345 establishes incomplete camera exports and an unresolved blind interval; Amaya independently compares pulse records at P43–P55, eight chapters after CH337.
+- CH346 centers a family refusing relocation until a missing relative's room is checked. CH347 replaces an unsupported cover story with a bounded public statement. CH348 establishes a consent-based temporary clinic shelter. CH349–350 show the social harm of an unverified anti-Cursed rumor and a public response without identifying its originator.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use. Kael's gauntlet remains drained; his portable frame and flexed brace remain in the Abyss; route strip stays sealed and separate.
+- School witness identity and school remain protected. No Veil clue, Stone activation, statue event, new power or transformation.
+- These are assistant-authored scripts under delegated creative authority; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
