@@ -2620,3 +2620,19 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue CH391–400: pursue the missing volunteer and partial verification data through separate evidence tracks; explore Dorian's divided loyalties without assuming allegiance; preserve the marker's independent inspection and local consent.
 - [ ] Advance Amaya's independent thread by CH393 at the latest (8 chapters after CH385).
 - [ ] Keep Akira medically restricted until explicit in-story clearance; no new ability or transformation without setup.
+
+
+
+## Saga V Arc E — CH391–400 completed scripting position (2027-01-02)
+- [x] Create CH391–400 as full English-master scene scripts; verify sequential narrative panel IDs and variable counts (544 total).
+- [x] Protect displaced families without promising a general corridor or declaring an unsafe route open.
+- [x] Establish the false-flag attack through bounded evidence and a provisional contractor/courier chain; do not assign realm-wide blame or invent a mastermind.
+- [x] Advance Amaya at CH393 P60–P65, eight chapters after CH385, preserving location/captor/route/destination/recipient opacity and separate pulse records.
+- [x] Preserve Akira's medical restrictions in CH394; no NULL GENESIS use or physical intervention.
+- [x] Introduce Varek Sorn as a former Ash Register-chain contact; preserve Kael's refusal of the modified untrusted brace.
+- [x] Show the coalition abandoning a strategic position to prevent civilian entrapment; the temporary evacuation corridor closes after use.
+- [x] Keep rival authority cooperation witnessed and time-limited; no unified command is restored.
+- [x] Establish a conditional possible approach to the Divine Realm and begin costly negotiations for a one-group inspection window; no opening is attempted.
+- [ ] Continue CH401–410 from the Saga V roadmap: develop the second-witness negotiation, reserve-anchor repair cost, and the missing volunteer thread without collapsing them into one mystery.
+- [ ] Advance Amaya's independent thread by CH401 at the latest (8 chapters after CH393).
+- [ ] Keep Akira medically restricted until explicit in-story clearance; do not use NULL GENESIS or introduce a new ability without setup.
