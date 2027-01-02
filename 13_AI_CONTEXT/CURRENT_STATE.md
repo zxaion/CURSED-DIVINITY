@@ -2924,3 +2924,13 @@ Last updated: 2027-01-01
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use. Kael's gauntlet remains drained; his portable frame and flexed brace remain in the Abyss; route strip stays sealed and separate.
 - School witness identity and school remain protected. No Veil clue, Stone activation, statue event, new power or transformation.
 - These are assistant-authored scripts under delegated creative authority; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
+
+
+## Saga V Arc C checkpoint — CH351–360 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential narrative counts: 54 / 52 / 63 / 55 / 58 / 53 / 55 / 54 / 56 / 60 (560 total; all counts vary within 50–70).
+- CH351 records the school witness's bounded account of two adults, a crate and a pale glove; CH352 authenticates only part of a damaged camera recording and refuses to overstate what it proves.
+- CH353 discovers an unstable hidden threshold beneath a station corridor. Amaya's independent beat appears at P58–P63, eight chapters after CH345; no location/captor/route/destination/recipient reveal.
+- CH354 evacuates passengers without crossing the threshold. CH355 makes the opening publicly undeniable but does not identify its destination or mechanism. CH356 issues a bounded public correction; CH357 respects the witness's chosen form and limits; CH358 shows divided civic response.
+- CH359 documents a route-adjacent protection-map blind spot. CH360 adopts a local, consent-based protection policy with named contacts and review, while the missing-person case remains unresolved.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use. Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss; route strip remains sealed and separate.
+- No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
