@@ -130,3 +130,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 07 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
 | 08 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
 
+
+## Chapter 002 — Panels 09–10 (creator-approved full-color artwork, 2027-01-02)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 09 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator ("ACC") | Wide classroom shot; student reaches toward the marker near the floor-standing display board; door remains open; board upright and slightly unstable. |
+| 10 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator ("ACC") | Medium insert at the doorway; student's hand releases the door edge as it begins its closing arc; display board remains upright. |
+
