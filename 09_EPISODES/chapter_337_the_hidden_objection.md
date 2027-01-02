@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** B — Sixfold Dissent  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
-**Narrative panel count:** 58
+**Narrative panel count:** 63
 
 ## Panel-by-panel production script
 
@@ -192,3 +192,18 @@ The chapter ends before either claim can be quietly substituted for the other.
 - The civilian-protection network is limited; central emergency command is not restored.
 - The forged patrol packet remains excluded from operational decisions; its author and delivery source remain unknown.
 - The Quiet Country closures, missing-person entry and route-family gaps remain unresolved.
+
+### Panel 59
+In an unidentified room, Amaya pauses as a faint tap reaches the door.
+
+### Panel 60
+A narrow strip slides into view; she waits until the sound outside fades.
+
+### Panel 61
+She compares its pulse interval with the working scrap kept in a separate seam.
+
+### Panel 62
+The intervals differ; she keeps the new strip apart and does not touch the concealed original.
+
+### Panel 63
+Amaya hides the working scrap in another fold and returns to her task without revealing where she is.
