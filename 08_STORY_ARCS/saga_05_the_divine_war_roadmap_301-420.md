@@ -266,3 +266,11 @@ At Chapter 420:
 - CH369 advances Amaya at P56–P61; CH377 advances her again at P52–P57, eight chapters later, with location/captor/route/destination/recipient opacity preserved.
 - CH377's inspection confirms power isolation only; the route remains NOT CLEARED. CH378 records separate jurisdictional withdrawals; CH379 shows a local unit refusing a civilian-clearing order without joining the coalition; CH380 fractures the old unified enforcement arrangement into separate local mandates.
 - Saga V continues toward the Divine Gate arc; preserve voluntary coalition cooperation, route verification, distinct realm interests and the CH404–406 Amaya threshold decisions.
+## Arc D implementation checkpoint — CH381–390 (2027-01-02)
+- Assistant-authored English-master scripts are present for all ten chapters; verified counts: 51, 52, 51, 51, 58, 51, 54, 51, 50 and 50 (519 total).
+- CH381–382 establishes a hardline blockade and one witnessed medical handoff, not a general corridor. CH383's specific Black Seraphim team attacks the verification point and steals its plate.
+- CH384 keeps Akira medically restricted and on the public side; his contribution is ordinary observation and a warning about the brace/cable. No physical intervention or power use.
+- CH385 prioritizes civilians over pursuit; an operative escapes with partial data. Amaya advances at P53–P58, eight chapters after CH377, preserving location/captor/route/destination/recipient opacity.
+- CH386 separates the convoy and leaves one volunteer unlocated. CH387 introduces Dorian Hale, Lucien's former academy contact serving a rival authority; cooperation is bounded and witnessed.
+- CH388 Reina leads a mixed team and orders withdrawal from an unstable underpass. CH389 depicts Astaroth's Cinder Authority through a prepared local relay, with feedback and detectable Cinder Trace after major exertion.
+- CH390 preserves separate incident hypotheses and confirms that a timing overlap is not attribution. The verification marker remains closed pending independent review.
