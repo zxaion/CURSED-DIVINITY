@@ -738,3 +738,22 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The station threshold is publicly witnessed but not crossed; its destination and mechanism remain unknown.
 - The witness remains anonymous and controls the scope of their public statement. The local protection policy is consent-based and does not create central command authority.
 - Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
+
+## Saga V — CH361–370 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 361 | The Emergency Clause | 50 | Assistant-authored scene script; Amaya beat P48–P52 | Pending |
+| 362 | The Objection Filed | 50 | Assistant-authored scene script | Pending |
+| 363 | The Price of Centralization | 56 | Assistant-authored scene script | Pending |
+| 364 | A Custodian's Confession | 59 | Assistant-authored scene script | Pending |
+| 365 | The Reform Table | 54 | Assistant-authored scene script | Pending |
+| 366 | The Hardline Vote | 54 | Assistant-authored scene script | Pending |
+| 367 | The Open Route Petition | 56 | Assistant-authored scene script | Pending |
+| 368 | Astaroth's Broadcast | 57 | Assistant-authored scene script | Pending |
+| 369 | The Missing Sentence | 55 | Assistant-authored scene script | Pending |
+| 370 | The Right to Refuse | 63 | Assistant-authored scene script | Pending |
+
+- Total: 554 sequential narrative panels. Amaya advances at CH361, eight chapters after CH353; no location/captor/route/destination/recipient reveal.
+- The centralization test worsens a local passage; no sabotage or single mastermind is established. Oren Vale's confession is bounded to his own knowledge and conduct.
+- The community route remains closed; the identity-record refusal clause passes separately, while broader seizure limits remain unresolved.
+- Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
