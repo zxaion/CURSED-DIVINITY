@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** D — The Broken Compact  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02).  
-**Narrative panel count:** 55
+**Narrative panel count:** 61
 
 ## Panel-by-panel production script
 
@@ -172,6 +172,24 @@ He says it is someone who stays when leaving is easier.
 ### Panel 55
 The father looks toward the door.
 
+
+### Panel 56
+In a room with no visible window, Amaya lays the pulse strip beside her earlier working scrap.
+
+### Panel 57
+She aligns the two marks; the interval has shortened by one narrow beat.
+
+### Panel 58
+Her fingers pause over the new mark, then she leaves the original untouched.
+
+### Panel 59
+She tears a clean corner from the working sheet and copies only the interval.
+
+### Panel 60
+A faint vibration crosses the surface beneath her palm; she withdraws her hand.
+
+### Panel 61
+Amaya folds the copy into a separate seam and keeps the older strip where it was.
 ## End-state
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or NULL GENESIS use.
 - The route remains closed pending inspection and local consent; no route is declared safe.
