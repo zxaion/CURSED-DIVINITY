@@ -2568,3 +2568,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Approve a limited civilian protection network in CH340 without restoring central emergency command or compulsory route closures.
 - [ ] Run a focused dramatic/voice pass on CH321–340 before creating visual locks; reduce meeting-heavy procedural repetition and increase personal consequence without changing approved canon.
 - [ ] Continue with CH341–350 only after the focused pass; preserve the Human Realm witness arc and Amaya's next independent beat no later than CH345.
+
+
+## Saga V Arc C — current production position (2027-01-02)
+- [x] Create CH341–350 as English-master scene scripts; verify every declared panel count against sequential panel headings.
+- [x] Preserve the school witness's consent and anonymity; keep the incomplete station footage unresolved.
+- [x] Advance Amaya's independent thread at CH345, eight chapters after CH337, without disclosing her location or captor.
+- [ ] Write CH351–360 as full scene scripts, following the Human Witness roadmap and preserving the protected witness's agency.
+- [ ] Maintain the distinction between incomplete evidence, public rumor and objective truth; do not infer a crossing from the missing camera interval.
+- [ ] Continue the Amaya parallel thread by CH353 at the latest (6–8 chapter cadence after CH345).
+- [ ] Keep Akira medically inactive until a supported in-story clearance; no new power or transformation without setup.
