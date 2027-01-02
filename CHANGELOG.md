@@ -2330,3 +2330,11 @@
 - A community petition receives 112 signatures without reopening the route. Astaroth's broadcast is challenged through the complete archive; the missing second-witness sentence is restored without attributing the edit.
 - The identity-record refusal right passes 6–3–1; broad route-seizure limits remain unresolved. No central emergency command is restored.
 - Updated Current State, Next Tasks, Continuity Log, Character State Ledger and Chapter Status Index. Visual locks, artwork, lettering, final QC, archival and publication remain separate.
+## 2027-01-02 — Saga V Arc D Chapters 371–380
+- Added ten English-master scene scripts with verified panel counts 52, 53, 53, 51, 52, 51, 57, 52, 54 and 55 (530 total; sequential IDs).
+- Advanced Amaya's independent thread at CH369 P56–P61 and CH377 P52–P57, eight chapters apart; preserved location/captor/route/destination/recipient opacity and introduced no new Lunar Authority technique.
+- Established bounded Custodian accountability and Ilyra Venn's limited defense testimony; her address and original note remain protected.
+- Depicted a specific Black Seraphim archive sabotage; three independent copies preserve the core record while the missing page and operator remain unknown.
+- The provisional amendment passes 5–4–1 with reservations. The station route remains NOT CLEARED after independent inspection.
+- Four distinct offices withdraw cooperation; Mara Venn's local unit refuses a civilian-clearing order without joining the coalition. CH380 confirms the old unified enforcement arrangement is no longer enforceable.
+- Updated Current State, Next Tasks, Continuity Log, Character State Ledger, Chapter Status Index and Saga V roadmap. Visual locks, artwork, lettering, final QC, archival and publication remain separate.
