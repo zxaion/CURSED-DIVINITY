@@ -2608,3 +2608,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue CH381–390: develop consequences of the fractured mandates, protect the civilian route-review process, trace the specific archive sabotage through verifiable leads, and keep the coalition's surviving cooperation voluntary.
 - [ ] Advance Amaya's independent thread by CH385 at the latest (8 chapters after CH377); preserve all location and recipient boundaries.
 - [ ] Keep Akira medically restricted until explicit in-story clearance; no new ability or transformation without setup.
+## Saga V Arc D — CH381–390 completed scripting position (2027-01-02)
+- [x] Create CH381–390 as English-master scene scripts; verify declared counts and sequential panel IDs (519 total).
+- [x] Keep the blockade and medical handoff bounded; preserve local mandates and do not imply a general safe corridor.
+- [x] Depict a specific Black Seraphim attack on the verification point; keep identities and wider command links unresolved.
+- [x] Preserve Akira's medical restrictions and keep his CH384 role to public-side observation and warning only.
+- [x] Advance Amaya at CH385, eight chapters after CH377, without revealing protected location/captor/route/destination/recipient or adding a new technique.
+- [x] Introduce Dorian Hale as Lucien's former academy contact serving a rival authority; preserve limited, witnessed cooperation without forcing a defection.
+- [x] Give Reina responsibility for a difficult withdrawal in CH388; keep the missing volunteer unresolved.
+- [x] Use Astaroth's bounded Cinder Authority through a prepared relay with feedback and detectable trace; no universal reach or trace-as-locator.
+- [ ] Continue CH391–400: pursue the missing volunteer and partial verification data through separate evidence tracks; explore Dorian's divided loyalties without assuming allegiance; preserve the marker's independent inspection and local consent.
+- [ ] Advance Amaya's independent thread by CH393 at the latest (8 chapters after CH385).
+- [ ] Keep Akira medically restricted until explicit in-story clearance; no new ability or transformation without setup.
