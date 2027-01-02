@@ -2837,3 +2837,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH386 convoy split and missing volunteer remain unresolved. CH387 introduces Dorian Hale, Lucien's former academy contact, as a rival-authority officer who grants only a witnessed, time-limited search corridor.
 - CH388 Reina leads a mixed team and withdraws from an unstable underpass. CH389 shows Astaroth's bounded Cinder Authority through a prepared local relay; feedback and detectable Cinder Trace follow major exertion. The trace is not a locator or universal signal.
 - CH390 preserves separate incident hypotheses; timing overlap does not prove coordination or attribution. Route marker remains closed pending independent inspection.
+
+
+
+## CH391–400 — 2027-01-02
+- CH391 protects displaced families through a clinic waiting arrangement; no general passage is opened and no crossing is promised.
+- CH392 introduces a repainted relief cart, matching report templates, a missing maintenance page and a protected child's bounded recollection. Evidence remains separated by source.
+- CH393 establishes a staged attack intended to frame a neighboring realm. The provisional operative chain points to a private logistics contractor and courier mark, but does not identify a named mastermind or justify blame against a realm population. Amaya's independent beat appears at P60–P65, eight chapters after CH385; original and working pulse records remain separate and her location/captor/route/destination/recipient remain unknown.
+- CH394's local marker hazard is separate from the Cinder relay. Akira observes and communicates from a supported chair; he does not use NULL GENESIS or physically intervene. Local isolation weakens but does not eliminate the hazard.
+- CH395 introduces Varek Sorn as Kael's former Ash Register-chain contact. His account is partial; an untrusted modified brace is preserved as a sample and not installed. CH396 withdraws from a strategic position to prevent civilian entrapment.
+- CH397 allows a controlled evacuation through a locally inspected outer corridor; the corridor closes for renewed inspection after the group passes. Dorian's assistance remains witnessed and time-limited.
+- CH398 records incompatible emergency mandates and no accepted central commander. CH399 maps a conditional possible approach to the Divine Realm, clearly marked NOT CLEARED. CH400 begins negotiation for a costly, one-group inspection window; no threshold opening is attempted.
+- The missing relief volunteer remains unlocated. Akira's medical restrictions and Kael's drained gauntlet/equipment state persist. No Veil clue, Stone activation, statue event, new power or transformation.
