@@ -2829,3 +2829,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH369 now includes Amaya's location-opaque pulse comparison at P56–P61; CH377 advances her again at P52–P57, eight chapters later. She preserves separate records and does not use a new Lunar Authority technique.
 - CH377 route inspection confirms power isolation only; the passage remains NOT CLEARED. CH378 records separate jurisdictional withdrawals. CH379 Mara Venn refuses an order to clear a civilian clinic approach and does not join the coalition. CH380 ends the old unified enforcement arrangement; local mandates persist.
 - Akira's medical restrictions and Kael's equipment state remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
+## 2027-01-02 — Saga V Arc D scene scripting CH381–390
+- Added ten English-master scripts with sequential verified counts 51 / 52 / 51 / 51 / 58 / 51 / 54 / 51 / 50 / 50 (519 total).
+- The blockade and temporary medical handoff remain bounded; no general civilian corridor is open. A specific Black Seraphim team attacks the verification point and steals its plate; individual identities and wider command links remain unknown.
+- Akira remains behind the public safety line in CH384 and uses ordinary observation only. He warns about the shifted brace and loose cable; no physical intervention, combat, power use or medical clearance.
+- Amaya's location-opaque pulse comparison appears at CH385 P53–P58, eight chapters after CH377. She keeps original and working records separate; no new Lunar Authority technique or protected disclosure.
+- CH386 convoy split and missing volunteer remain unresolved. CH387 introduces Dorian Hale, Lucien's former academy contact, as a rival-authority officer who grants only a witnessed, time-limited search corridor.
+- CH388 Reina leads a mixed team and withdraws from an unstable underpass. CH389 shows Astaroth's bounded Cinder Authority through a prepared local relay; feedback and detectable Cinder Trace follow major exertion. The trace is not a locator or universal signal.
+- CH390 preserves separate incident hypotheses; timing overlap does not prove coordination or attribution. Route marker remains closed pending independent inspection.
