@@ -2811,3 +2811,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH356 public representative corrects premature electrical-fault statement. CH357 witness chooses an initials-only public statement and declines follow-up. CH358 public response remains divided.
 - CH359 route-adjacent map overlap establishes a protection-classification blind spot, not proof that the threshold was previously active. CH360 local protection policy includes consent, accessible exit, named contacts, public review and no forced testimony; missing-person case remains unresolved.
 - Akira's medical restrictions and Kael's equipment state remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
+
+## 2027-01-02 — Saga V Arc D scene scripting CH361–370
+- Added CH361–370 with verified sequential counts 50 / 50 / 56 / 59 / 54 / 54 / 56 / 57 / 55 / 63 (554 total).
+- CH361 invokes a disputed emergency seizure with missing initiating authority and omitted review condition; Amaya advances her independent pulse comparison at P48–P52 without revealing location/captor/route/destination/recipient.
+- CH362 files a local objection and preserves the missing signer's participation. CH363 shows a central signal masking a delayed local marker response and worsening passage instability; no sabotage is proven.
+- CH364 Oren Vale provides bounded first-person knowledge of downgraded reports and his own receipt signature; his daughter remains unnamed. CH365 drafts local consent, dual verification, appeal and sunset review.
+- CH366 total closure passes 5–4–1 under the disputed clause; a refugee family is directly affected. CH367 community petition receives 112 signatures but does not reopen or certify the route.
+- CH368 Astaroth broadcasts an unratified draft clause; CH369 identifies the missing second-witness sentence from the complete archive, without identifying the editor or broadcast source.
+- CH370 a separate identity-record refusal clause passes 6–3–1; broader route-seizure limits fail threshold. This is not a central command restoration.
+- Akira's medical restrictions persist; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. No Veil clue, Stone activation, statue event, new power or transformation.
