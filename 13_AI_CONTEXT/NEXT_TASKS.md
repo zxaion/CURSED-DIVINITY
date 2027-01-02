@@ -2558,3 +2558,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Keep CH330 vote outcome bounded: central emergency command not restored; local authorities remain in place.
 - [ ] Audit CH321–330 against adjacent chapters, character state, canon rules and approved production material before visual-lock work.
 - [ ] Continue scripting CH331–340 only after the Arc B continuity audit; next Amaya independent beat due no later than CH337.
+
+
+## Saga V Arc B — CH321–340 completion checkpoint (2027-01-02)
+- [x] Audit CH321–330 against the available canon rules, story bible, continuation guide, roadmap, state ledger, approvals log and adjacent chapter CH320; correct CH329 Amaya cadence and CH330 seat arithmetic.
+- [x] Script CH331–340 as English-master scenes with varied counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (616 total; all 50–70).
+- [x] Keep the local aid proposal voluntary, broker immunity bounded, missing-person fate unresolved, enforcement motion defeated, route custody local, and forged report unauthenticated.
+- [x] Advance Amaya independently in CH337, eight chapters after CH329, with location and custody opacity intact.
+- [x] Approve a limited civilian protection network in CH340 without restoring central emergency command or compulsory route closures.
+- [ ] Run a focused dramatic/voice pass on CH321–340 before creating visual locks; reduce meeting-heavy procedural repetition and increase personal consequence without changing approved canon.
+- [ ] Continue with CH341–350 only after the focused pass; preserve the Human Realm witness arc and Amaya's next independent beat no later than CH345.
