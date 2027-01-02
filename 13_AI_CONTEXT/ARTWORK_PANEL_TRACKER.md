@@ -86,3 +86,12 @@ For every subsequent panel, update this tracker after generating version 1. Mark
 | 09 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Wide classroom view; display board is floor-standing on its A-frame, upright and slightly unstable; student near display reaches toward marker; doorway student holds door open. |
 | 10 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Medium insert of same doorway student releasing the door edge; board remains upright in the background. Creator approval recorded; binary artwork is not yet committed to GitHub. |
 
+
+
+## Chapter 002 — Panels 11–12 (creator-approved full-color artwork, 2027-01-02)
+
+| Panel | Version 1: Line art | Creator approval | Version 2: Full color | Creator approval | Notes |
+|---:|---|---|---|---|---|
+| 11 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Low-angle fall of unsecured A-frame display after door movement; scattered papers and impact SFX. Creator accepted noted QC caveats (stand geometry and paper placement). Binary artwork is not yet committed to GitHub. |
+| 12 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Wide aftermath; students gather around fallen display, marker-holding student remains present. Creator accepted noted QC caveat (pseudo-text artifacts on display papers). Binary artwork is not yet committed to GitHub. |
+
