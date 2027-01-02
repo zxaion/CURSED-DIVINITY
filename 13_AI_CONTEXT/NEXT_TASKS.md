@@ -2562,7 +2562,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 ## Saga V Arc B — CH321–340 completion checkpoint (2027-01-02)
 - [x] Audit CH321–330 against the available canon rules, story bible, continuation guide, roadmap, state ledger, approvals log and adjacent chapter CH320; correct CH329 Amaya cadence and CH330 seat arithmetic.
-- [x] Script CH331–340 as English-master scenes with varied counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (616 total; all 50–70).
+- [x] Script CH331–340 as English-master scenes with varied counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (606 total; all 50–70).
 - [x] Keep the local aid proposal voluntary, broker immunity bounded, missing-person fate unresolved, enforcement motion defeated, route custody local, and forged report unauthenticated.
 - [x] Advance Amaya independently in CH337, eight chapters after CH329, with location and custody opacity intact.
 - [x] Approve a limited civilian protection network in CH340 without restoring central emergency command or compulsory route closures.
@@ -2578,3 +2578,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Maintain the distinction between incomplete evidence, public rumor and objective truth; do not infer a crossing from the missing camera interval.
 - [ ] Continue the Amaya parallel thread by CH353 at the latest (6–8 chapter cadence after CH345).
 - [ ] Keep Akira medically inactive until a supported in-story clearance; no new power or transformation without setup.
+
+
+## Saga V Arc D — next production position (2027-01-02)
+- [x] Create CH351–360 as English-master scene scripts; verify declared panel counts and sequential panel IDs.
+- [x] Keep the witness anonymous and preserve the limits on their public testimony.
+- [x] Establish the station threshold as publicly witnessed without identifying its destination or allowing a crossing.
+- [x] Advance Amaya's independent thread at CH353, eight chapters after CH345.
+- [ ] Write CH361–370 as full scene scripts following the Broken Compact roadmap; examine the disputed emergency clause and the danger of centralizing route authority.
+- [ ] Ensure institutional reform has personal costs and independent motives; avoid repeating meeting/vote scenes without visible consequences.
+- [ ] Continue Amaya's independent thread by CH361 at the latest (6–8 chapter cadence after CH353).
+- [ ] Keep Akira medically inactive until supported in-story medical clearance; no new power or transformation without setup.
