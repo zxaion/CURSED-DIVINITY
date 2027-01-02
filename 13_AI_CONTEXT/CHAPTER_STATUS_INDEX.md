@@ -675,3 +675,23 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH329 retains Amaya's independent, location-opaque measurement beat.
 - CH330 vote does not restore central emergency command; existing local authorities remain in place.
 - This checkpoint does not constitute a chapter-by-chapter story audit, visual-lock approval, artwork QC, lettering approval, archival completion or publication approval.
+
+
+## Saga V — CH331–340 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 331 | A Local Mandate | 59 | Assistant-authored scene script | Pending |
+| 332 | The Broker's Offer | 69 | Assistant-authored scene script | Pending |
+| 333 | A Name on the List | 57 | Assistant-authored scene script | Pending |
+| 334 | The Vote That Failed | 61 | Assistant-authored scene script | Pending |
+| 335 | The Smaller Agreement | 62 | Assistant-authored scene script | Pending |
+| 336 | The First Joint Patrol | 62 | Assistant-authored scene script | Pending |
+| 337 | The Hidden Objection | 63 | Assistant-authored scene script | Pending |
+| 338 | The Evidence of Forgery | 59 | Assistant-authored scene script | Pending |
+| 339 | A Coalition of Limits | 54 | Assistant-authored scene script | Pending |
+| 340 | The Vote to Protect | 60 | Assistant-authored scene script | Pending |
+
+- CH329 now contains Amaya P56–P60; CH337 contains her next independent beat P59–P63. Eight-chapter cadence is preserved.
+- CH330 seat count: ten total, nine occupied, one vacant; four votes for, three against, two abstentions.
+- CH340 approves a limited civilian protection network; compulsory cross-realm closures are rejected. No central emergency command is restored.
+- Scripts only; visual locks, artwork, lettering, QC, archival, chapter completion and publication remain pending.
