@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** C — The Human Witness  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02).  
-**Narrative panel count:** 57
+**Narrative panel count:** 63
 
 ## Panel-by-panel production script
 
@@ -121,6 +121,18 @@ The blue line disappears.
 The floor is whole again, but the hollow response remains.
 ### Panel 57
 The station supervisor closes the corridor and calls emergency maintenance.
+### Panel 58
+A quiet cut to an unidentified room.
+### Panel 59
+Amaya lays the working scrap beside the narrow strip she has kept concealed.
+### Panel 60
+She compares the pulse interval again; the one-beat difference remains.
+### Panel 61
+A sound comes from beyond the unseen door.
+### Panel 62
+Amaya folds the working scrap and hides it in a different seam, leaving the original untouched.
+### Panel 63
+She waits in silence until the sound passes.
 
 ## End-state
 - Akira remains medically restricted and does not fight, train, lift heavily, handle a blade or use NULL GENESIS.
@@ -128,7 +140,7 @@ The station supervisor closes the corridor and calls emergency maintenance.
 - The school witness controls their testimony and remains anonymous. Their school, exact travel time and platform are withheld; no follow-up contact occurs without consent.
 - The clinic shelter and local protection policy remain consent-based, limited and locally accountable; no central command authority is created.
 - Kael's gauntlet remains drained; his portable anchor frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case.
-- Amaya's CH353 beat advances her independent thread without revealing location, captor, route, destination or recipient. No new Lunar Authority technique is introduced.
+- Amaya's CH353 beat advances her independent thread eight chapters after CH345 without revealing location, captor, route, destination or recipient. No new Lunar Authority technique is introduced.
 - No Veil identity/clue, Stone activation, statue event, new power or transformation is introduced.
 
 ## Continuity handoff
