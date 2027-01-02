@@ -1165,3 +1165,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Political state:** five offices sign limited civilian evacuation/route-check protocol; Divine reservation remains. CH339 signs limited cooperation; CH340 approves civilian protection network with six approvals. Separate compulsory-closure motion fails five to one. Central emergency command is not restored; local route custody remains local.
 - **Evidence:** CH333 missing-person entry remains UNLOCATED with fate unknown. CH337–338 disputed crossing packet is unauthenticated and excluded from operational decisions; author and source remain unknown. The actual patrol did not cross the boundary.
 - No Veil identity/clue, Stone activation, statue event, new power or transformation.
+
+
+## CH341–350 checkpoint — 2027-01-02
+- **Akira:** remains in the Human Realm with reflected-perception limitation, right-hand impairment and left-forearm medical restriction. He uses speech and public-boundary coordination only; no combat, training, strenuous lifting, blade handling or power use.
+- **Amaya:** CH345 P43–P55 compares a new pulse interval with the working scrap, records a one-beat difference, and moves the working scrap to another seam while leaving the original concealed. This is eight chapters after CH337. Location, captor, route, destination and recipient remain unknown; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case. No route is certified safe.
+- **Renji:** remains an independent civic advocate without realm seat, vote or command authority. His proposed private security coordination is declined by the clinic manager; no command role is created.
+- **Reina:** establishes a temporary clinic shelter with consent, two-night limit, local oversight and appeal contact. It is not a supernatural barrier.
+- **Civilian witness:** school witness provides a bounded account but withholds school identity and has not authorized public testimony. Their request to pause contact is respected.
+- **Missing-person family:** remains in the Human Realm pending a supervised apartment check; no fate or transfer is inferred.
+- **Evidence/public state:** camera exports have a four-minute file gap with clock drift; erasure, crossing and operator remain unproven. Conflicting closure notices share a reference number but do not establish deliberate fraud. Anti-Cursed rumor remains unverified; originator unknown.
