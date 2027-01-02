@@ -1198,3 +1198,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Route governance:** emergency seizure remains disputed; a central test worsens local route instability by masking delayed marker response. No sabotage is established.
 - **Humanitarian passage:** community petition receives 112 signatures; route remains closed pending inspection and consent, not declared safe.
 - **Covenant:** right to refuse identity-record transfer passes separately 6–3–1; broader route-seizure limits fail threshold. No unified emergency command is restored.
+## CH371–380 checkpoint — 2027-01-02
+- **Akira:** remains medically restricted with reflected-perception limitation, right-hand impairment and left-forearm restriction. He observes from public boundaries and does not fight, train, lift heavily, handle a blade or use NULL GENESIS.
+- **Amaya:** advances at CH369 P56–P61 and CH377 P52–P57, eight chapters apart. She compares separate pulse records, notices an uneven shortened interval, and preserves the original and working copies separately. Location, captor, route, destination, recipient, injuries and elapsed captivity time remain OPEN; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case. He does not activate the gauntlet.
+- **Oren Vale:** prior bounded admission remains limited to his receipt and downgrade decision. CH371's finding does not establish who first changed the urgency label.
+- **Ilyra Venn:** local route clerk; her account is limited to contradictory marker readings, moving a warning to review, failing to search a locked overflow tray, and later finding a queue tag. Her home address and original note remain private.
+- **Mara Venn:** local enforcement-unit leader who refuses one order to clear the clinic approach. She does not join the coalition, accept a new command or claim authority beyond her unit's immediate position.
+- **Political state:** provisional amendment passes 5–4–1 with reservations. Four offices issue distinct withdrawal notices. Old unified enforcement arrangement is no longer enforceable; local mandates remain separate and voluntary cooperation persists.
+- **Archive:** three independent pre-sabotage copies preserve matching core entries; one page is absent from all copies. Specific Black Seraphim sabotage is established, but individual operator and wider chain remain unknown.
+- **Route:** station passage remains NOT CLEARED after independent review. Power isolation is confirmed; threshold inactivity and safety are not.
