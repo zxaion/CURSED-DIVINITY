@@ -2821,3 +2821,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH368 Astaroth broadcasts an unratified draft clause; CH369 identifies the missing second-witness sentence from the complete archive, without identifying the editor or broadcast source.
 - CH370 a separate identity-record refusal clause passes 6–3–1; broader route-seizure limits fail threshold. This is not a central command restoration.
 - Akira's medical restrictions persist; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. No Veil clue, Stone activation, statue event, new power or transformation.
+## 2027-01-02 — Saga V Arc D scene scripting CH371–380
+- Added CH371–380 with verified sequential counts 52 / 53 / 53 / 51 / 52 / 51 / 57 / 52 / 54 / 55 (530 total).
+- CH371 limits the Custodian finding to Oren Vale's own receipt and downgrade decision. CH372 introduces Ilyra Venn's bounded testimony: she moved a contradictory warning into review, failed to check a locked overflow tray, and retained a queue tag; her address and original note remain protected.
+- CH373 drafts a provisional amendment with sunset, local consent, independent witnesses, named duty contacts and an appeal route still requiring implementation. CH374 shows a specific Black Seraphim sabotage of the evidence archive without assigning collective guilt.
+- CH375 establishes three independent pre-sabotage copies with matching core entries; the missing page remains missing. CH376 passes the amendment narrowly at 5–4–1, with reservations and no unanimous endorsement.
+- CH369 now includes Amaya's location-opaque pulse comparison at P56–P61; CH377 advances her again at P52–P57, eight chapters later. She preserves separate records and does not use a new Lunar Authority technique.
+- CH377 route inspection confirms power isolation only; the passage remains NOT CLEARED. CH378 records separate jurisdictional withdrawals. CH379 Mara Venn refuses an order to clear a civilian clinic approach and does not join the coalition. CH380 ends the old unified enforcement arrangement; local mandates persist.
+- Akira's medical restrictions and Kael's equipment state remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
