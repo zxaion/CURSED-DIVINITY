@@ -2934,3 +2934,14 @@ Last updated: 2027-01-01
 - CH359 documents a route-adjacent protection-map blind spot. CH360 adopts a local, consent-based protection policy with named contacts and review, while the missing-person case remains unresolved.
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use. Kael's gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss; route strip remains sealed and separate.
 - No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
+
+## Saga V Arc D checkpoint — CH361–370 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential narrative counts: 50 / 50 / 56 / 59 / 54 / 54 / 56 / 57 / 55 / 63 (554 total; counts vary).
+- CH361 invokes the disputed emergency clause and advances Amaya's independent pulse investigation at P48–P52; her location, captor, route, destination and recipient remain unknown.
+- CH362 files a local objection despite attempted suppression. CH363 demonstrates that forcing unlike local markers into one central command rhythm can worsen instability; no sabotage is established.
+- CH364 Custodian Oren Vale admits he signed receipt for reports downgraded to protect Accord standing; he does not identify a single mastermind, and his daughter's identity remains protected.
+- CH365 drafts reform options with local consent, independent checks, appeal and sunset review. CH366 records a narrow hardline total-closure vote under disputed authority, with immediate family-level cost.
+- CH367 receives a 112-signature community petition; the route remains closed and not certified safe. CH368 shows Astaroth's broadcast using an unratified clause draft. CH369 identifies the omitted second-witness condition but does not identify who edited the broadcast.
+- CH370 supports a distinct right to refuse transfer of identity records (6–3–1); broader route-seizure limits fail to reach threshold. The old unified emergency authority is not restored.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. Kael's gauntlet/equipment and sealed route strip remain unchanged.
+- No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
