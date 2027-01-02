@@ -2347,3 +2347,15 @@
 - Reina leads a mixed team and takes responsibility for withdrawing from an unstable underpass; one relief volunteer remains unlocated.
 - Astaroth uses bounded Cinder Authority through a prepared local relay; feedback and a detectable Cinder Trace result. No universal reach or trace-as-locator.
 - Updated Current State, Continuity Log, Character State Ledger, Next Tasks, Chapter Status Index and Saga V roadmap. Visual production remains separate.
+
+
+
+## 2027-01-02 — Saga V Arc E CH391–400
+- Added ten English-master scene scripts with verified sequential narrative counts 55, 54, 65, 52, 57, 51, 53, 51, 52 and 54 (544 total).
+- Protected displaced families without declaring a general corridor safe; separated the false-flag inquiry from the Cinder relay and other route incidents.
+- Established a staged attack intended to frame a neighboring realm, with a provisional private-contractor/courier chain but no named mastermind or realm-wide culpability.
+- Advanced Amaya at CH393 P60–P65, eight chapters after CH385, preserving all location and custody boundaries.
+- Preserved Akira's medical restrictions in CH394 despite the roadmap's planned power test; no NULL GENESIS use or medical clearance was invented.
+- Introduced Varek Sorn as Kael's former Ash Register-chain contact; Kael rejects an untrusted modified brace.
+- Showed a strategic withdrawal to prevent civilian entrapment, a controlled evacuation that closes afterward, incompatible emergency mandates and a conditional Divine Realm approach.
+- CH400 begins a costly negotiation for a one-group inspection window; no opening is attempted. Visual production remains separate.
