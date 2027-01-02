@@ -249,3 +249,12 @@ At Chapter 420:
 - CH322–330 have scene scaffolds only and remain DRAFT pending full scene-level rewrite. Their planned functions remain: Human alert demand; Spirit memory/consent objection; Cursed petition; Divine defense; Abyssal local-control condition; Lost Dimension excluded records; closed-session trade; Akira's refusal to abandon Quiet Country; Custodian split.
 - Amaya's independent thread advances in CH321 and CH329 with all location/captor/route/destination/recipient boundaries preserved.
 - No central emergency command is restored by CH330; Custodians remain divided and only discuss a limited pilot.
+
+## Arc D implementation checkpoint — CH361–370 (2027-01-02)
+- Assistant-authored English-master scene scripts are present for all ten chapters; verified counts: 50, 50, 56, 59, 54, 54, 56, 57, 55 and 63 (554 total).
+- CH361–363 dramatize the disputed emergency clause and the technical risk of centralized route control; the local test does not establish sabotage.
+- CH364 introduces Oren Vale's bounded confession about suppressed/downgraded reports; his daughter's identity remains protected and he does not identify one mastermind.
+- CH365–367 develop reform proposals and a 112-signature community petition; the humanitarian route remains closed pending inspection and consent.
+- CH368–369 challenge Astaroth's use of an unratified draft and restore the omitted second-witness sentence without identifying who edited the broadcast.
+- CH370 secures a separate identity-record refusal right by a 6–3–1 vote; broader route-seizure limits fail threshold. This does not restore central emergency command.
+- Amaya's independent thread advances at CH361; next beat due by CH369. Akira remains medically restricted.
