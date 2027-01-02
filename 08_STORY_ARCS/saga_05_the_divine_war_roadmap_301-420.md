@@ -163,7 +163,7 @@
 | 391 | The Refugee Threshold | The coalition protects a route used by displaced families. |
 | 392 | The False Flag | Evidence shows an attack was staged to make one realm appear responsible for another's losses. |
 | 393 | The Real Culprit | The team identifies the operative chain behind the false flag, not an entire realm population. |
-| 394 | A Domain Under Strain | Akira's power is tested against a threshold hazard; overuse worsens his established costs. |
+| 394 | A Domain Under Strain | Akira's judgment and reflected-perception limits are tested against a threshold hazard while he remains medically restricted; no NULL GENESIS use occurs before explicit medical clearance. |
 | 395 | The Last Safe Marker | Kael secures a route marker while confronting a former contact from the Ash Register chain. |
 | 396 | The Choice to Withdraw | The coalition abandons a strategically valuable position to prevent civilian entrapment. |
 | 397 | The Corridor Holds | The evacuation succeeds through cooperation rather than a decisive combat victory. |
@@ -274,3 +274,7 @@ At Chapter 420:
 - CH386 separates the convoy and leaves one volunteer unlocated. CH387 introduces Dorian Hale, Lucien's former academy contact serving a rival authority; cooperation is bounded and witnessed.
 - CH388 Reina leads a mixed team and orders withdrawal from an unstable underpass. CH389 depicts Astaroth's Cinder Authority through a prepared local relay, with feedback and detectable Cinder Trace after major exertion.
 - CH390 preserves separate incident hypotheses and confirms that a timing overlap is not attribution. The verification marker remains closed pending independent review.
+
+
+### CH394 continuity reconciliation — 2027-01-02
+- The prior roadmap wording called for Akira's power to be tested. The current character-state ledger still prohibits power use and establishes no medical clearance. The chapter is therefore executed as a test of Akira's judgment and reflected-perception limitations under a threshold hazard, with no NULL GENESIS activation. This preserves the hazard and meaningful cost while respecting the active medical restriction.
