@@ -2322,3 +2322,11 @@
 - Added CH322–330 as draft scene scaffolds; explicitly marked them DRAFT pending full dramatic and panel-level rewrite.
 - Advanced Amaya's independent thread at CH321 and CH329 while preserving location opacity.
 - Updated Current State, Character State Ledger, Continuity Log, Next Tasks and Saga V roadmap.
+
+## 2027-01-02 — Saga V Arc D Chapters 361–370
+- Added ten English-master scene scripts with verified panel counts 50, 50, 56, 59, 54, 54, 56, 57, 55 and 63 (554 total).
+- Advanced Amaya's independent thread at CH361 P48–P52 while preserving location and recipient opacity.
+- Exposed the disputed emergency clause, demonstrated the risk of centralized route control, introduced Oren Vale's bounded confession, and showed the human cost of hardline closure.
+- A community petition receives 112 signatures without reopening the route. Astaroth's broadcast is challenged through the complete archive; the missing second-witness sentence is restored without attributing the edit.
+- The identity-record refusal right passes 6–3–1; broad route-seizure limits remain unresolved. No central emergency command is restored.
+- Updated Current State, Next Tasks, Continuity Log, Character State Ledger and Chapter Status Index. Visual locks, artwork, lettering, final QC, archival and publication remain separate.
