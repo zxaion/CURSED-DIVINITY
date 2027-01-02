@@ -258,3 +258,11 @@ At Chapter 420:
 - CH368–369 challenge Astaroth's use of an unratified draft and restore the omitted second-witness sentence without identifying who edited the broadcast.
 - CH370 secures a separate identity-record refusal right by a 6–3–1 vote; broader route-seizure limits fail threshold. This does not restore central emergency command.
 - Amaya's independent thread advances at CH361; next beat due by CH369. Akira remains medically restricted.
+## Arc D implementation checkpoint — CH371–380 (2027-01-02)
+- Assistant-authored English-master scripts are present for all ten chapters; verified counts: 52, 53, 53, 51, 52, 51, 57, 52, 54 and 55 (530 total).
+- CH371 holds individual Custodian officials accountable without declaring the whole office corrupt. CH372 adds Ilyra Venn's bounded defense testimony and a recovered queue tag; her address and original note remain protected.
+- CH373 drafts a provisional amendment with sunset review, independent witnesses, local consent and named public contacts. CH374 depicts a specific Black Seraphim archive sabotage; the operator and wider chain remain unknown.
+- CH375 confirms three pre-sabotage independent copies preserve matching core entries, while the missing page remains absent. CH376 passes the provisional amendment narrowly at 5–4–1 with reservations.
+- CH369 advances Amaya at P56–P61; CH377 advances her again at P52–P57, eight chapters later, with location/captor/route/destination/recipient opacity preserved.
+- CH377's inspection confirms power isolation only; the route remains NOT CLEARED. CH378 records separate jurisdictional withdrawals; CH379 shows a local unit refusing a civilian-clearing order without joining the coalition; CH380 fractures the old unified enforcement arrangement into separate local mandates.
+- Saga V continues toward the Divine Gate arc; preserve voluntary coalition cooperation, route verification, distinct realm interests and the CH404–406 Amaya threshold decisions.
