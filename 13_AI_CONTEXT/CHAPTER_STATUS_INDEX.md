@@ -718,3 +718,23 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The school witness's identity and school remain protected; testimony is not public. The station camera gap remains unresolved and does not prove erasure or a crossing.
 - CH348 shelter is consent-based, temporary and locally overseen; no central command or supernatural barrier is created.
 - Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication remain separate pending gates.
+
+
+## Saga V — CH351–360 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 351 | The Witness Statement | 54 | Assistant-authored scene script | Pending |
+| 352 | The Broken Camera | 52 | Assistant-authored scene script | Pending |
+| 353 | A Door in the Station | 63 | Assistant-authored scene script; Amaya beat P58–P63 | Pending |
+| 354 | Evacuation Line | 55 | Assistant-authored scene script | Pending |
+| 355 | The Cost of Exposure | 58 | Assistant-authored scene script | Pending |
+| 356 | The First Open Statement | 53 | Assistant-authored scene script | Pending |
+| 357 | The Witness Chooses | 55 | Assistant-authored scene script | Pending |
+| 358 | A City That Remembers | 54 | Assistant-authored scene script | Pending |
+| 359 | The Accord's Blind Spot | 56 | Assistant-authored scene script | Pending |
+| 360 | No More Silent Cost | 60 | Assistant-authored scene script | Pending |
+
+- CH353 advances Amaya's independent thread eight chapters after CH345; location/captor/route/destination/recipient remain unknown.
+- The station threshold is publicly witnessed but not crossed; its destination and mechanism remain unknown.
+- The witness remains anonymous and controls the scope of their public statement. The local protection policy is consent-based and does not create central command authority.
+- Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
