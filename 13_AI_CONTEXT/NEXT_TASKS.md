@@ -2585,7 +2585,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Keep the witness anonymous and preserve the limits on their public testimony.
 - [x] Establish the station threshold as publicly witnessed without identifying its destination or allowing a crossing.
 - [x] Advance Amaya's independent thread at CH353, eight chapters after CH345.
-- [ ] Write CH361–370 as full scene scripts following the Broken Compact roadmap; examine the disputed emergency clause and the danger of centralizing route authority.
-- [ ] Ensure institutional reform has personal costs and independent motives; avoid repeating meeting/vote scenes without visible consequences.
-- [ ] Continue Amaya's independent thread by CH361 at the latest (6–8 chapter cadence after CH353).
-- [ ] Keep Akira medically inactive until supported in-story medical clearance; no new power or transformation without setup.
+- [x] Write CH361–370 as full scene scripts following the Broken Compact roadmap; verify sequential panel IDs and variable counts (554 total).
+- [x] Ensure institutional reform has personal costs and independent motives; avoid repeating meeting/vote scenes without visible consequences.
+- [x] Continue Amaya's independent thread at CH361, eight chapters after CH353, without revealing location/captor/route/destination/recipient.
+- [x] Keep Akira medically inactive; no new power or transformation without setup.
+
+## Saga V Arc D — completed scripting position (2027-01-02)
+- [x] Create CH361–370 as English-master scene scripts; verify variable narrative counts and sequential panel IDs (554 total).
+- [x] Advance Amaya's independent thread at CH361, eight chapters after CH353, without revealing location, captor, route, destination or recipient.
+- [x] Preserve Akira's medical restrictions; no new power, transformation or NULL GENESIS use.
+- [x] Show the practical cost of centralization, the disputed emergency clause, bounded Custodian misconduct, the humanitarian petition and the identity-record refusal right.
+- [ ] Continue with CH371–380 following the Broken Compact roadmap: specific Custodian accountability, provisional amendment, evidence-archive sabotage and independent copies, narrow contested vote, route review, jurisdictional withdrawal, local enforcement defection and fracture of the old unified arrangement.
+- [ ] Advance Amaya's independent thread again by CH369 at the latest (6–8 chapter cadence after CH361).
+- [ ] Keep Akira medically inactive until explicit in-story clearance; do not introduce a new ability or transformation without setup.
