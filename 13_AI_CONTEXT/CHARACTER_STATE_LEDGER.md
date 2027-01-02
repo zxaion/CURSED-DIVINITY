@@ -1217,3 +1217,16 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Astaroth:** CH389 uses Cinder Authority through a prepared local relay. Major exertion causes feedback and leaves a detectable Cinder Trace; locality constraint remains intact and no universal law or remote omniscience is implied.
 - **Route / incidents:** medical handoff is a single witnessed exception; corridor remains suspended after the verification plate is stolen. Blockade, convoy split and relay trace remain separate incident groups; timing overlap is not attribution.
 - No Veil clue, Stone activation, statue event, new power or transformation.
+
+
+
+## CH391–400 checkpoint — 2027-01-02
+- **Akira:** remains medically restricted with reflected-perception limitation, right-hand impairment and left-forearm restriction. In CH394 he observes a separate local marker hazard and communicates from a supported chair; he does not use NULL GENESIS, fight, train, lift heavily or handle a blade. No medical clearance is established.
+- **Amaya:** advances at CH393 P60–P65, eight chapters after CH385. She observes another shortened pulse interval, marks the working scrap and keeps the original strip separate. Location, captor, route, destination, recipient, injuries and elapsed captivity time remain OPEN; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case. He rejects Varek Sorn's modified, untrusted brace and does not activate the gauntlet.
+- **Varek Sorn:** former contact in the Ash Register chain; offers a modified brace and gives a partial account of an intermediary. His present allegiance, full chain knowledge and connection to the current route attacks remain unresolved.
+- **Dorian Hale:** remains an officer of a rival authority. His assistance is witnessed, time-limited and bounded; he does not become a coalition commander or certify route safety.
+- **Reina:** protects displaced families, maintains consent-based waiting/relocation choices and takes responsibility for withdrawing from the strategic position in CH396.
+- **False-flag inquiry:** staged attack is established; provisional operative chain points to a private logistics contractor and courier mark. No named mastermind, realm-wide culpability or final prosecution is established.
+- **Route state:** local marker hazard in CH394 is separate from Cinder Trace. Controlled evacuation in CH397 succeeds, then corridor closes for inspection. Possible Divine Realm approach in CH399 is conditional and NOT CLEARED. CH400 negotiation authorizes discussion only; no threshold opening.
+- **Missing relief volunteer:** remains unlocated. No Veil clue, Stone activation, statue event, new power or transformation.
