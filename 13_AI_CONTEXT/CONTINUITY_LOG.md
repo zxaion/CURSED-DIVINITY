@@ -2786,7 +2786,18 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 ## 2027-01-02 — Saga V Arc B audit and CH331–340 scripting
 - Audit of CH321–330 identified two ledger/script mismatches: CH329's prior ledger entry claimed an Amaya beat that was absent from the actual panel sequence; P56–P60 were added, and the count is now 60. CH330's ten-seat chamber arithmetic is corrected: nine occupied seats and one vacant; vote 4–3–2 with one vacancy.
 - CH321–330 are not certified SIAP PANEL as a batch. The core continuity is coherent after correction, but the run is institutionally dialogue-heavy and repeats proposal/rejection/recording beats; a focused dramatic and voice pass is recommended before visual locks.
-- Added CH331–340 English-master scene scripts: 59 / 69 / 57 / 61 / 62 / 62 / 63 / 59 / 54 / 60 panels (616 total). Each chapter uses sequential panel numbering and a distinct story turn.
+- Added CH331–340 English-master scene scripts: 59 / 69 / 57 / 61 / 62 / 62 / 63 / 59 / 54 / 60 panels (606 total). Each chapter uses sequential panel numbering and a distinct story turn.
 - CH331 voluntary local aid; CH332 broker offer rejected without blanket immunity; CH333 missing-person record remains unresolved; CH334 sweeping enforcement motion defeated; CH335 limited protocol has five signatures and one reservation; CH336 patrol does not cross local boundary; CH337 false crossing report appears and Amaya advances; CH338 packet is shown unauthenticated and excluded; CH339 limited coalition signed; CH340 civilian protection network approved while compulsory closure motion fails.
 - Amaya's independent thread now advances at CH321, CH329 and CH337 at eight-chapter intervals. Her location/captor/route/destination/recipient remain unknown.
 - No Veil identity/clue, Stone activation, statue event, new power, transformation, Akira physical exertion or Kael equipment recovery.
+
+
+## 2027-01-02 — Saga V Arc C scene scripting CH341–350
+- Added CH341–350 with verified counts 54 / 56 / 55 / 52 / 58 / 54 / 52 / 55 / 53 / 56 (545 total).
+- CH341 brings the group into the Human Realm city district; public service closures and conflicting notices affect residents. No new threshold response is observed.
+- CH342 fragmented clips circulate; private addresses and a school name are removed from public display. No camera operator is identified.
+- CH343 a school witness voluntarily gives a bounded account of a hidden service door, an indistinct scrape and two adults; they withhold their school and retain control over further contact.
+- CH344 the local authority's electrical-fault explanation conflicts with gas/water closure notices. This establishes inconsistent paperwork, not deliberate fraud.
+- CH345 camera exports contain a four-minute file gap with clock drift; no erasure or crossing is proven. Amaya's independent pulse comparison occurs at P43–P55, eight chapters after CH337; location/captor/route/destination/recipient remain unknown.
+- CH346 a family stays pending a supervised apartment check for a missing relative. CH347 a bounded public update replaces an unsupported cover statement. CH348 the clinic room operates as a two-night consent-based shelter, not a supernatural barrier. CH349–350 an unverified anti-Cursed rumor harms residents; the uploader remains unknown and no faction-wide blame is established.
+- Akira's medical limits and reflected-perception restriction persist; Kael's equipment state and sealed route strip remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
