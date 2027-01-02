@@ -2945,3 +2945,13 @@ Last updated: 2027-01-01
 - CH370 supports a distinct right to refuse transfer of identity records (6–3–1); broader route-seizure limits fail to reach threshold. The old unified emergency authority is not restored.
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. Kael's gauntlet/equipment and sealed route strip remain unchanged.
 - No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
+## Saga V Arc D checkpoint — CH371–380 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential narrative counts: 52 / 53 / 53 / 51 / 52 / 51 / 57 / 52 / 54 / 55 (530 total; counts vary).
+- CH371 establishes Oren Vale's individual accountability without declaring all Custodians corrupt. CH372 adds Ilyra Venn's bounded defense testimony and a recovered queue tag; her address and original note remain protected.
+- CH373 drafts a provisional compact with sunset review, independent witnesses, local consent and named public contacts. CH374 depicts a specific Black Seraphim archive sabotage; no wider faction-wide guilt is inferred.
+- CH375 confirms three pre-sabotage independent copies preserve matching core entries, while the missing page and saboteur identity remain unresolved.
+- CH376 passes the provisional amendment narrowly (5–4–1), with reservations and no triumph. CH377's independent route inspection does not clear the passage; Amaya advances at P52–P57, eight chapters after CH369, without location/captor/route/destination/recipient disclosure.
+- CH378 records four distinct jurisdictional withdrawals. CH379 introduces Mara Venn's local enforcement-unit refusal to clear a civilian clinic approach; the unit does not join the coalition or a new command.
+- CH380 confirms the old unified enforcement arrangement is no longer enforceable; local mandates remain separate and cooperation survives only among willing signatories.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. Kael's gauntlet, frame, brace and sealed route strip remain unchanged.
+- No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
