@@ -775,3 +775,21 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The amendment passes narrowly at 5–4–1; specific archive sabotage is established, but the saboteur's identity remains unknown.
 - The station route remains NOT CLEARED. The old unified enforcement arrangement is fractured; local mandates and voluntary cooperation remain.
 - Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
+## Saga V — CH381–390 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 381 | The First Blockade | 51 | Assistant-authored scene script | Pending |
+| 382 | The Safe Passage | 52 | Assistant-authored scene script | Pending |
+| 383 | The Route Ambush | 51 | Assistant-authored scene script | Pending |
+| 384 | Hold the Marker | 51 | Assistant-authored scene script | Pending |
+| 385 | The Cost of Restraint | 58 | Assistant-authored scene script; Amaya beat P53–P58 | Pending |
+| 386 | The Broken Convoy | 51 | Assistant-authored scene script | Pending |
+| 387 | A Friend in the Other Line | 54 | Assistant-authored scene script | Pending |
+| 388 | The Field Command | 51 | Assistant-authored scene script | Pending |
+| 389 | The Cinder Trace Returns | 50 | Assistant-authored scene script | Pending |
+| 390 | No Single Front | 50 | Assistant-authored scene script | Pending |
+
+- Total: 519 sequential narrative panels. Amaya's CH385 beat follows CH377 by eight chapters.
+- The corridor remains suspended; the verification plate is stolen. The missing volunteer remains unlocated.
+- Cinder Authority operates through a prepared local relay and leaves feedback/trace after major exertion. Timing overlap is not attribution.
+- Scripts only; visual locks, artwork, lettering, final QC and publication remain separate pending gates.
