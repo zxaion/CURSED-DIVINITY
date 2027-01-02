@@ -1154,3 +1154,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 | 321–330 | Amaya | Independent measurement beat in CH321 and CH329; keeps new strip, working scrap and concealed original separate | No location, captor, route, destination or recipient disclosed; measurements do not align conclusively | Captivity location, injuries, route and elapsed time remain OPEN |
 | 321–330 | Kael | Keeps route strip sealed and separate from Cinder case; refuses to infer issuer from document layout | Recognizes only a layout; does not identify sender, route operator or faction | Gauntlet remains drained; portable frame and flexed lower brace remain in Abyss |
 | 321–330 | Renji Takamura | Participates as independent civic advocate; no realm seat or vote | Presses issuer accountability, expiry and appeal; no privileged archive or route knowledge | Exact visual design remains unapproved / not found in inspected character references |
+
+
+## CH321–340 checkpoint — 2027-01-02
+- **Akira:** remains in the Human Realm and medically restricted; reflected surfaces remain unreliable for navigation/route judgment. No combat, training, strenuous lifting, blade handling or power use in CH321–340. No injury or recovery change.
+- **Amaya:** independent beats at CH321, CH329 P56–P60 and CH337 P59–P63, eight chapters apart. She keeps pulse measurements separate and moves working scraps between hiding folds. Location, captor, route, destination, recipient, injuries and elapsed captivity time remain OPEN; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in Abyss; route strip remains sealed and separate from Cinder case. Broker's copied receiving mark and torn stub do not identify a route, operator or faction.
+- **Renji:** remains independent civic advocate without realm seat or vote. No privileged archive or route knowledge is gained.
+- **Reina:** helps draft voluntary three-street mutual aid; no coercive authority, supplier identity or guaranteed delivery is established.
+- **Political state:** five offices sign limited civilian evacuation/route-check protocol; Divine reservation remains. CH339 signs limited cooperation; CH340 approves civilian protection network with six approvals. Separate compulsory-closure motion fails five to one. Central emergency command is not restored; local route custody remains local.
+- **Evidence:** CH333 missing-person entry remains UNLOCATED with fate unknown. CH337–338 disputed crossing packet is unauthenticated and excluded from operational decisions; author and source remain unknown. The actual patrol did not cross the boundary.
+- No Veil identity/clue, Stone activation, statue event, new power or transformation.
