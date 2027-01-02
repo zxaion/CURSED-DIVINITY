@@ -1176,3 +1176,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Civilian witness:** school witness provides a bounded account but withholds school identity and has not authorized public testimony. Their request to pause contact is respected.
 - **Missing-person family:** remains in the Human Realm pending a supervised apartment check; no fate or transfer is inferred.
 - **Evidence/public state:** camera exports have a four-minute file gap with clock drift; erasure, crossing and operator remain unproven. Conflicting closure notices share a reference number but do not establish deliberate fraud. Anti-Cursed rumor remains unverified; originator unknown.
+
+
+## CH351–360 checkpoint — 2027-01-02
+- **Akira:** remains medically restricted with reflected-perception limitation, right-hand impairment and left-forearm medical restriction. He coordinates verbally and remains outside the unstable station corridor; no combat, training, strenuous lifting, blade handling or NULL GENESIS use.
+- **Amaya:** CH353 P58–P63 repeats the pulse comparison, preserves the original strip and relocates only the working scrap. This is eight chapters after CH345. Location, captor, route, destination and recipient remain unknown; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case. He does not activate or force a reading from the gauntlet.
+- **Renji:** remains an independent civic advocate without realm seat, vote or command authority. He signs only the public review attendance line at CH360.
+- **Civilian witness:** chooses an anonymous, initials-only public statement; exact school, platform and travel time remain withheld. No follow-up contact without the witness's consent through the counselor.
+- **Station incident:** a brief unstable threshold appears in the station wall/floor and is publicly recorded. No one crosses; destination, mechanism and cause remain unknown. The affected corridor stays closed.
+- **Civic response:** accessible evacuation succeeds. A route-adjacent map overlap exposes a protection-classification blind spot. CH360 creates a limited local protection policy; it is not a central emergency command.
+- **Missing-person family:** apartment check finds the room but not the missing relative; fate and whereabouts remain unresolved.
