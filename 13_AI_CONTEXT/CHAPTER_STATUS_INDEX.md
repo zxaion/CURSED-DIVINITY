@@ -757,3 +757,21 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The centralization test worsens a local passage; no sabotage or single mastermind is established. Oren Vale's confession is bounded to his own knowledge and conduct.
 - The community route remains closed; the identity-record refusal clause passes separately, while broader seizure limits remain unresolved.
 - Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
+## Saga V — CH371–380 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 371 | The Custodian Trial | 52 | Assistant-authored scene script | Pending |
+| 372 | A Witness for the Defense | 53 | Assistant-authored scene script | Pending |
+| 373 | The Unfinished Compact | 53 | Assistant-authored scene script | Pending |
+| 374 | The Black Seal | 51 | Assistant-authored scene script | Pending |
+| 375 | The Archive Is Shared | 52 | Assistant-authored scene script | Pending |
+| 376 | A Vote Without Triumph | 51 | Assistant-authored scene script | Pending |
+| 377 | The Route Under Review | 57 | Assistant-authored scene script; Amaya beat P52–P57 | Pending |
+| 378 | The Accord Divides | 52 | Assistant-authored scene script | Pending |
+| 379 | The First Defection | 54 | Assistant-authored scene script | Pending |
+| 380 | The Compact Breaks | 55 | Assistant-authored scene script | Pending |
+
+- Total: 530 sequential narrative panels. CH369 Amaya beat P56–P61 and CH377 P52–P57 preserve the 8-chapter independent-thread cadence.
+- The amendment passes narrowly at 5–4–1; specific archive sabotage is established, but the saboteur's identity remains unknown.
+- The station route remains NOT CLEARED. The old unified enforcement arrangement is fractured; local mandates and voluntary cooperation remain.
+- Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication/release remain separate pending gates.
