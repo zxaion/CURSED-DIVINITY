@@ -1187,3 +1187,14 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Station incident:** a brief unstable threshold appears in the station wall/floor and is publicly recorded. No one crosses; destination, mechanism and cause remain unknown. The affected corridor stays closed.
 - **Civic response:** accessible evacuation succeeds. A route-adjacent map overlap exposes a protection-classification blind spot. CH360 creates a limited local protection policy; it is not a central emergency command.
 - **Missing-person family:** apartment check finds the room but not the missing relative; fate and whereabouts remain unresolved.
+
+## CH361–370 checkpoint — 2027-01-02
+- **Akira:** remains medically restricted with reflected-perception limitation, right-hand impairment and left-forearm restriction. He does not fight, train, lift heavily, handle a blade or use NULL GENESIS.
+- **Amaya:** CH361 P48–P52 studies a pulse strip, marks a broken interval and preserves separate working material. No location, captor, route, destination or recipient is revealed; no new Lunar Authority technique.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in the Abyss; sealed route strip remains separate from the Cinder case. He does not activate the gauntlet.
+- **Reina:** continues local coordination and witness-protective public communication; she does not gain central command authority.
+- **Renji:** remains an independent civic advocate; files/photographs public objections and does not acquire realm seat, vote or command authority.
+- **Oren Vale:** Custodian who admits he signed receipt for reports downgraded to preserve institutional standing. His knowledge is bounded to reports he reviewed and actions he personally took; his daughter's identity remains protected.
+- **Route governance:** emergency seizure remains disputed; a central test worsens local route instability by masking delayed marker response. No sabotage is established.
+- **Humanitarian passage:** community petition receives 112 signatures; route remains closed pending inspection and consent, not declared safe.
+- **Covenant:** right to refuse identity-record transfer passes separately 6–3–1; broader route-seizure limits fail threshold. No unified emergency command is restored.
