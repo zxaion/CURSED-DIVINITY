@@ -2904,3 +2904,13 @@ Last updated: 2027-01-01
 - CH322–330 have been expanded from repetitive scaffolds into scene-level English master scripts: CH322 52 panels; CH323 54; CH324 51; CH325 55; CH326 53; CH327 55; CH328 55; CH329 55; CH330 55.
 - CH329 retains Amaya's independent, location-opaque measurement beat. No captive location, route, captor, destination or recipient is disclosed.
 - CH330 leaves existing local authorities in place; central emergency command is not restored. Artwork, lettering, visual locks and publication remain separate pending gates.
+
+
+## Saga V Arc B checkpoint — CH321–340 (2027-01-02)
+- CH321–330 were audited for panel sequence, chapter handoff, realm positions, Akira's medical limits, Kael's equipment/route-strip separation, Renji's authority limits and Amaya's cadence. Corrections: CH329 now includes Amaya's independent beat at P56–P60; CH330 has ten seats, nine occupied and one vacant.
+- Audit finding: the Arc B meeting-heavy run has a repetitive procedural rhythm and often gives institutional positions more page weight than personal consequences. CH322–330 remain scene-level scripts, but this batch is not marked SIAP PANEL; targeted dramatic/voice review remains advisable before visual locks.
+- CH331–340 added as scene-level English-master scripts with panel counts 59, 69, 57, 61, 62, 62, 63, 59, 54 and 60 (616 total; all varied within 50–70).
+- CH331 establishes a voluntary three-street mutual-aid proposal; CH332 refuses blanket broker immunity; CH333 keeps a missing-person entry unresolved; CH334 defeats sweeping enforcement; CH335 secures five signatures and one Divine reservation on a limited protocol; CH336 conducts a public-side-only patrol; CH337 exposes a false crossing report and advances Amaya's independent thread; CH338 excludes the forged packet from decisions; CH339 signs a limited coalition; CH340 approves a civilian protection network while rejecting compulsory cross-realm closures.
+- Amaya's independent beats now occur at CH321, CH329 and CH337, each eight chapters apart. Her location, captor, route, destination and recipient remain unknown; no new Lunar Authority technique is used.
+- Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or power use is scripted. Kael's gauntlet remains drained and route strip sealed/separate. No Veil clue, Stone activation, statue event, new power or transformation.
+- Written scripts are assistant-authored under delegated authority; publisher review, visual locks, artwork, lettering and publication remain separate gates.
