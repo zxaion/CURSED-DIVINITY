@@ -2338,3 +2338,12 @@
 - The provisional amendment passes 5–4–1 with reservations. The station route remains NOT CLEARED after independent inspection.
 - Four distinct offices withdraw cooperation; Mara Venn's local unit refuses a civilian-clearing order without joining the coalition. CH380 confirms the old unified enforcement arrangement is no longer enforceable.
 - Updated Current State, Next Tasks, Continuity Log, Character State Ledger, Chapter Status Index and Saga V roadmap. Visual locks, artwork, lettering, final QC, archival and publication remain separate.
+## 2027-01-02 — Saga V Arc D Chapters 381–390
+- Added ten English-master scene scripts with verified panel counts 51, 52, 51, 51, 58, 51, 54, 51, 50 and 50 (519 total; sequential IDs).
+- Depicted a bounded blockade and single medical handoff, a specific Black Seraphim attack on the verification marker, and theft of its plate.
+- Preserved Akira's medical restrictions; his marker contribution is ordinary observation and a warning from the public side only.
+- Advanced Amaya at CH385 P53–P58, eight chapters after CH377, without protected disclosure or a new Lunar Authority technique.
+- Introduced Dorian Hale as Lucien's former academy contact serving a rival authority; his assistance remains limited and witnessed.
+- Reina leads a mixed team and takes responsibility for withdrawing from an unstable underpass; one relief volunteer remains unlocated.
+- Astaroth uses bounded Cinder Authority through a prepared local relay; feedback and a detectable Cinder Trace result. No universal reach or trace-as-locator.
+- Updated Current State, Continuity Log, Character State Ledger, Next Tasks, Chapter Status Index and Saga V roadmap. Visual production remains separate.
