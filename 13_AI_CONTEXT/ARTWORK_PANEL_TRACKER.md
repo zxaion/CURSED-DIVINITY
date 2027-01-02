@@ -95,3 +95,12 @@ For every subsequent panel, update this tracker after generating version 1. Mark
 | 11 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Low-angle fall of unsecured A-frame display after door movement; scattered papers and impact SFX. Creator accepted noted QC caveats (stand geometry and paper placement). Binary artwork is not yet committed to GitHub. |
 | 12 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Wide aftermath; students gather around fallen display, marker-holding student remains present. Creator accepted noted QC caveat (pseudo-text artifacts on display papers). Binary artwork is not yet committed to GitHub. |
 
+
+
+## Chapter 002 — Panels 13–14 (creator-approved artwork, 2027-01-02)
+
+| Panel | Version 1 | Creator approval | Notes |
+|---:|---|---|---|
+| 13 | Generated artwork in chat | Approved by creator ("ACC") | Brown-haired uniformed student's surprised close-up. QC caveat: output was colored rather than monochrome lineart; accepted by creator. Binary artwork is not yet committed to GitHub. |
+| 14 | Generated artwork in chat | Approved by creator ("ACC") | OTS accusation toward Akira; display board on floor. QC caveat: identity assignment differed from intended generic-student description; accepted by creator. Binary artwork is not yet committed to GitHub. |
+
