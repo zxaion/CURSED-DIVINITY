@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** B — Sixfold Dissent  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02); publisher review and artwork gates remain separate.  
-**Narrative panel count:** 55
+**Narrative panel count:** 60
 
 ## Panel-by-panel production script
 
@@ -181,3 +181,18 @@ On the table, the unsigned silence clause lies open beneath the empty sender lin
 
 ## Continuity handoff
 - Existing local authorities remain in place. The competing proposals and the Custodian vote remain unresolved beyond the recorded result.
+
+### Panel 56
+In an unidentified room, Amaya pauses at a faint sound beyond the door.
+
+### Panel 57
+A narrow strip slides into view; she waits until the sound outside fades.
+
+### Panel 58
+She compares its pulse interval with the working scrap she has kept separate.
+
+### Panel 59
+The marks do not align; she folds the new strip into a different seam.
+
+### Panel 60
+She moves the working scrap to a third hiding fold and leaves the concealed original untouched.
