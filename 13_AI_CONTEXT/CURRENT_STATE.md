@@ -2965,3 +2965,16 @@ Last updated: 2027-01-01
 - CH390 keeps the blockade, convoy split and relay evidence as distinct incidents; overlap is a lead, not attribution. The marker remains under independent review and no single front forms.
 - Akira remains medically restricted; Kael's gauntlet remains drained and his equipment/route strip state unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
 - Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
+
+
+
+## Saga V Arc E checkpoint — CH391–400 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential narrative counts: 55 / 54 / 65 / 52 / 57 / 51 / 53 / 51 / 52 / 54 (544 total; every chapter remains within 50–70 and counts vary).
+- CH391 protects displaced families through a bounded waiting arrangement; the route remains closed and no crossing is promised. CH392 begins the false-flag inquiry through a repainted relief cart, mismatched reports and a protected witness.
+- CH393 establishes that the attack was staged to frame a neighboring realm. The provisional operative chain points to a private logistics contractor and courier mark, but no named mastermind or realm-wide blame is established. Amaya advances at P60–P65, eight chapters after CH385; she preserves the original pulse strip and keeps the working scrap separate, with location/captor/route/destination/recipient still unknown.
+- CH394 depicts a separate local marker hazard and evacuation. Akira remains medically restricted and does not use NULL GENESIS; the marker is isolated by its local crew, and the hazard is not attributed to the Cinder relay.
+- CH395 Kael refuses an untrusted brace offered by former Ash Register contact Varek Sorn; no new allegiance or full chain disclosure is established. CH396 abandons a strategically valuable position to prevent civilian entrapment.
+- CH397 evacuates families through a temporary controlled corridor with local inspection and a strict time-limited observation from Dorian; the corridor closes again afterward. CH398 establishes incompatible emergency claims without a unified commander.
+- CH399 identifies a possible conditional approach to the Divine Realm, not a cleared route. CH400 begins a costly negotiation for a single inspection window; reserve-anchor risk, second-witness requirement and repair costs remain explicit. No opening is attempted.
+- Akira remains medically restricted with reflected-perception limitation, right-hand impairment and left-forearm restriction; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. Kael's gauntlet remains drained; equipment and sealed route strip remain unchanged.
+- No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
