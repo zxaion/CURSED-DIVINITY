@@ -138,3 +138,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 09 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator ("ACC") | Wide classroom shot; student reaches toward the marker near the floor-standing display board; door remains open; board upright and slightly unstable. |
 | 10 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator ("ACC") | Medium insert at the doorway; student's hand releases the door edge as it begins its closing arc; display board remains upright. |
 
+
+## Chapter 002 — Panels 11–12 (creator-approved full-color artwork, 2027-01-02)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 11 | Complete — creator approved | Integrated linework in generated full-color artwork | Full color generated in chat and approved by creator ("ACC") | Low-angle impact view; the door movement disturbs the unsecured A-frame display and it falls toward the table/floor; papers scatter; SFX included. Creator accepted despite noted QC caveats on stand geometry and paper placement. |
+| 12 | Complete — creator approved | Integrated linework in generated full-color artwork | Full color generated in chat and approved by creator ("ACC") | Wide aftermath view; students gather around the fallen display; the student who reached for the marker remains holding it. Creator accepted despite noted QC caveats on paper text artifacts. |
+
