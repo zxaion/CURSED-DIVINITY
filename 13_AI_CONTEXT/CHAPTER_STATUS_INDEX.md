@@ -668,7 +668,7 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 326 | The Abyssal Condition | 53 | Scene-level script; assistant-authored canon | Pending |
 | 327 | The Lost Record | 55 | Scene-level script; assistant-authored canon | Pending |
 | 328 | The Closed Session | 55 | Scene-level script; assistant-authored canon | Pending |
-| 329 | The Price of Neutrality | 55 | Scene-level script; assistant-authored canon | Pending |
+| 329 | The Price of Neutrality | 60 | Scene-level script; Amaya beat restored at P56–P60 | Pending |
 | 330 | The Custodians' Split | 55 | Scene-level script; assistant-authored canon | Pending |
 
 - CH322–330 were expanded from repetitive scaffolds and panel-heading counts were verified against declared totals.
@@ -695,3 +695,6 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH330 seat count: ten total, nine occupied, one vacant; four votes for, three against, two abstentions.
 - CH340 approves a limited civilian protection network; compulsory cross-realm closures are rejected. No central emergency command is restored.
 - Scripts only; visual locks, artwork, lettering, QC, archival, chapter completion and publication remain pending.
+
+
+- Correction: CH329's panel count is 60, not 55; Amaya's independent beat is present at P56–P60. CH337 contains the next Amaya beat at P59–P63 (63 panels total).
