@@ -793,3 +793,24 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - The corridor remains suspended; the verification plate is stolen. The missing volunteer remains unlocated.
 - Cinder Authority operates through a prepared local relay and leaves feedback/trace after major exertion. Timing overlap is not attribution.
 - Scripts only; visual locks, artwork, lettering, final QC and publication remain separate pending gates.
+
+
+
+## CH391–400 — assistant-authored scene scripts
+| Chapter | Title | Panels | Written status | Visual status |
+|---|---|---:|---|---|
+| 391 | The Refugee Threshold | 55 | Assistant-authored scene script | Pending |
+| 392 | The False Flag | 54 | Assistant-authored scene script | Pending |
+| 393 | The Real Culprit | 65 | Assistant-authored scene script; Amaya beat P60–P65 | Pending |
+| 394 | A Domain Under Strain | 52 | Assistant-authored scene script; Akira medically inactive | Pending |
+| 395 | The Last Safe Marker | 57 | Assistant-authored scene script | Pending |
+| 396 | The Choice to Withdraw | 51 | Assistant-authored scene script | Pending |
+| 397 | The Corridor Holds | 53 | Assistant-authored scene script | Pending |
+| 398 | A War Without a Crown | 51 | Assistant-authored scene script | Pending |
+| 399 | The Broken Boundary Map | 52 | Assistant-authored scene script | Pending |
+| 400 | The Gate That Remains | 54 | Assistant-authored scene script | Pending |
+
+- Total: 544 sequential narrative panels. Amaya's CH393 beat follows CH385 by eight chapters.
+- The possible Divine Realm approach remains conditional and NOT CLEARED. CH400 begins negotiation only; no threshold opening is attempted.
+- Akira remains medically restricted; no NULL GENESIS use or medical clearance is established.
+- Scripts only; visual locks, artwork, lettering, final QC and publication remain separate pending gates.
