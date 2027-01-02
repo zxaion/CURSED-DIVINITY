@@ -77,3 +77,12 @@ For every subsequent panel, update this tracker after generating version 1. Mark
 - The scripts and 16-field visual execution locks exist for 559/559 narrative panels across Chapters 101–110.
 - **Artwork status:** NO TRACKER EVIDENCE / NOT VERIFIED for all 559 panels in this tracker. No line-art generation, line-art approval, full-color generation, color approval, lettering, final visual QC or binary archival is claimed by the written closeout.
 - Do not mark any of these panels artwork-complete based on a prompt, visual lock or script. Add panel-level status only after the relevant artwork is generated and reviewed.
+
+
+## Chapter 002 — Panels 09–10 (creator-approved full-color artwork, 2027-01-02)
+
+| Panel | Version 1: Line art | Creator approval | Version 2: Full color | Creator approval | Notes |
+|---:|---|---|---|---|---|
+| 09 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Wide classroom view; display board is floor-standing on its A-frame, upright and slightly unstable; student near display reaches toward marker; doorway student holds door open. |
+| 10 | Integrated linework in generated full-color artwork | Approved by creator ("ACC") | Generated in chat | Approved by creator ("ACC") | Medium insert of same doorway student releasing the door edge; board remains upright in the background. Creator approval recorded; binary artwork is not yet committed to GitHub. |
+
