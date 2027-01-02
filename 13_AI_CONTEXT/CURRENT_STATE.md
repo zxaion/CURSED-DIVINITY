@@ -2955,3 +2955,13 @@ Last updated: 2027-01-01
 - CH380 confirms the old unified enforcement arrangement is no longer enforceable; local mandates remain separate and cooperation survives only among willing signatories.
 - Akira remains medically restricted; no combat, training, strenuous lifting, blade handling or NULL GENESIS use. Kael's gauntlet, frame, brace and sealed route strip remain unchanged.
 - No Veil clue, Stone activation, statue event, new power or transformation. Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
+## Saga V Arc D checkpoint — CH381–390 (2027-01-02)
+- Added ten English-master scene scripts with verified sequential counts: 51 / 52 / 51 / 51 / 58 / 51 / 54 / 51 / 50 / 50 (519 total).
+- CH381–382 establishes a hardline blockade and one narrowly witnessed medical handoff; no general corridor is opened. CH383 records a specific Black Seraphim attack on the verification point and theft of its plate.
+- CH384 keeps Akira behind the public safety line. He identifies an observable shifted brace and warns a responder about a loose cable; he does not touch the marker, fight, train or use NULL GENESIS. The marker remains unstable and closed.
+- CH385 prioritizes the civilian count over pursuit; an operative escapes with partial verification data. Amaya advances at P53–P58, eight chapters after CH377, preserving separate pulse records without revealing protected information or adding a new technique.
+- CH386 splits a relief convoy after conflicting route instructions; the missing volunteer remains unlocated. CH387 introduces Lucien's academy contact Dorian Hale, serving a rival authority; his cooperation is limited to a witnessed search corridor.
+- CH388 Reina leads a mixed team and orders withdrawal from an unstable underpass; the missing volunteer remains unlocated. CH389 Astaroth uses Cinder Authority through a prepared local relay; major exertion leaves feedback and a detectable trace, with no universal reach.
+- CH390 keeps the blockade, convoy split and relay evidence as distinct incidents; overlap is a lead, not attribution. The marker remains under independent review and no single front forms.
+- Akira remains medically restricted; Kael's gauntlet remains drained and his equipment/route strip state unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
+- Scripts only; visual locks, artwork, lettering, final visual QC and publication remain separate gates.
