@@ -146,3 +146,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 11 | Complete — creator approved | Integrated linework in generated full-color artwork | Full color generated in chat and approved by creator ("ACC") | Low-angle impact view; the door movement disturbs the unsecured A-frame display and it falls toward the table/floor; papers scatter; SFX included. Creator accepted despite noted QC caveats on stand geometry and paper placement. |
 | 12 | Complete — creator approved | Integrated linework in generated full-color artwork | Full color generated in chat and approved by creator ("ACC") | Wide aftermath view; students gather around the fallen display; the student who reached for the marker remains holding it. Creator accepted despite noted QC caveats on paper text artifacts. |
 
+
+## Chapter 002 — Panels 13–14 (creator-approved artwork, 2027-01-02)
+
+| Panel | Artwork status | Recorded version | Notes |
+|---:|---|---|---|
+| 13 | Complete — creator approved | Generated artwork in chat; creator explicitly approved with "ACC" | Close-up of the brown-haired uniformed student reacting in surprise. QC had flagged the output as colored rather than monochrome lineart; creator approval supersedes the pending gate. |
+| 14 | Complete — creator approved | Generated artwork in chat; creator explicitly approved with "ACC" | Over-shoulder accusation toward Akira; display board remains on the floor. QC had flagged character assignment against the intended generic-student identity; creator approved the presented output. |
+
