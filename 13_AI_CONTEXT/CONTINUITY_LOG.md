@@ -2801,3 +2801,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH345 camera exports contain a four-minute file gap with clock drift; no erasure or crossing is proven. Amaya's independent pulse comparison occurs at P43–P55, eight chapters after CH337; location/captor/route/destination/recipient remain unknown.
 - CH346 a family stays pending a supervised apartment check for a missing relative. CH347 a bounded public update replaces an unsupported cover statement. CH348 the clinic room operates as a two-night consent-based shelter, not a supernatural barrier. CH349–350 an unverified anti-Cursed rumor harms residents; the uploader remains unknown and no faction-wide blame is established.
 - Akira's medical limits and reflected-perception restriction persist; Kael's equipment state and sealed route strip remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
+
+
+## 2027-01-02 — Saga V Arc C scene scripting CH351–360
+- Added CH351–360 with verified counts 54 / 52 / 63 / 55 / 58 / 53 / 55 / 54 / 56 / 60 (560 total; sequential IDs, no count mismatch).
+- CH351 witness statement remains anonymous and bounded: two adults, a crate, a pale glove, service door stayed closed while observed. CH352 partial camera recovery is consistent with one detail but does not prove identity, contents or full sequence.
+- CH353 station floor seam and wall produce a brief blue-edged opening; no one crosses. Amaya beat at P58–P63, eight chapters after CH345, preserves hidden original and changes only working scrap placement; no location/captor/route/destination/recipient reveal.
+- CH354 accessible evacuation succeeds without entering the unstable corridor. CH355 opening is recorded by multiple civilians and cannot be contained as a private maintenance issue; destination and cause remain unknown.
+- CH356 public representative corrects premature electrical-fault statement. CH357 witness chooses an initials-only public statement and declines follow-up. CH358 public response remains divided.
+- CH359 route-adjacent map overlap establishes a protection-classification blind spot, not proof that the threshold was previously active. CH360 local protection policy includes consent, accessible exit, named contacts, public review and no forced testimony; missing-person case remains unresolved.
+- Akira's medical restrictions and Kael's equipment state remain unchanged. No Veil clue, Stone activation, statue event, new power or transformation.
