@@ -698,3 +698,23 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 
 - Correction: CH329's panel count is 60, not 55; Amaya's independent beat is present at P56–P60. CH337 contains the next Amaya beat at P59–P63 (63 panels total).
+
+
+## Saga V — CH341–350 scripting checkpoint (2027-01-02)
+| Chapter | Title | Panels | Script state | Visual / release |
+|---:|---|---:|---|---|
+| 341 | Back to the Human Realm | 54 | Assistant-authored scene script | Pending |
+| 342 | The Unquiet News | 56 | Assistant-authored scene script | Pending |
+| 343 | A Witness at School | 55 | Assistant-authored scene script | Pending |
+| 344 | The Official Explanation | 52 | Assistant-authored scene script | Pending |
+| 345 | The Missing Minutes | 58 | Assistant-authored scene script; Amaya beat P43–P55 | Pending |
+| 346 | The Family Who Stayed | 54 | Assistant-authored scene script | Pending |
+| 347 | No Easy Cover Story | 52 | Assistant-authored scene script | Pending |
+| 348 | The Safe Room | 55 | Assistant-authored scene script | Pending |
+| 349 | The Rumor Engine | 53 | Assistant-authored scene script | Pending |
+| 350 | Names in the Crowd | 56 | Assistant-authored scene script | Pending |
+
+- CH345 advances Amaya's independent thread eight chapters after CH337; her location/captor/route/destination/recipient remain unknown.
+- The school witness's identity and school remain protected; testimony is not public. The station camera gap remains unresolved and does not prove erasure or a crossing.
+- CH348 shelter is consent-based, temporary and locally overseen; no central command or supernatural barrier is created.
+- Scripts only; visual locks, artwork, lettering, final QC, archival, completion and publication remain separate pending gates.
