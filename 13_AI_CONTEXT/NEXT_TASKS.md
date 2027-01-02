@@ -2598,3 +2598,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue with CH371–380 following the Broken Compact roadmap: specific Custodian accountability, provisional amendment, evidence-archive sabotage and independent copies, narrow contested vote, route review, jurisdictional withdrawal, local enforcement defection and fracture of the old unified arrangement.
 - [ ] Advance Amaya's independent thread again by CH369 at the latest (6–8 chapter cadence after CH361).
 - [ ] Keep Akira medically inactive until explicit in-story clearance; do not introduce a new ability or transformation without setup.
+## Saga V Arc D — CH371–380 completed scripting position (2027-01-02)
+- [x] Create CH371–380 as full English-master scene scripts; verify declared counts and sequential panel IDs (530 total).
+- [x] Keep Custodian accountability individual and bounded; preserve Ilyra Venn's privacy and limited knowledge.
+- [x] Establish specific Black Seraphim archive sabotage while preserving the distinction between a unit operation and faction-wide responsibility.
+- [x] Preserve three independent copies, the missing page, narrow amendment vote (5–4–1), and unresolved route clearance.
+- [x] Advance Amaya at CH369 and CH377, eight chapters apart, without revealing location/captor/route/destination/recipient or adding a new technique.
+- [x] Fracture the old unified enforcement arrangement without creating a replacement central command; Mara Venn's unit refuses a civilian-clearing order but does not join the coalition.
+- [ ] Continue CH381–390: develop consequences of the fractured mandates, protect the civilian route-review process, trace the specific archive sabotage through verifiable leads, and keep the coalition's surviving cooperation voluntary.
+- [ ] Advance Amaya's independent thread by CH385 at the latest (8 chapters after CH377); preserve all location and recipient boundaries.
+- [ ] Keep Akira medically restricted until explicit in-story clearance; no new ability or transformation without setup.
