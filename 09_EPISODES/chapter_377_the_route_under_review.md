@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War  
 **Arc:** D — The Broken Compact  
 **Status:** CANON — assistant-authored under delegated creative authority (2027-01-02).  
-**Narrative panel count:** 51
+**Narrative panel count:** 57
 
 ## Panel-by-panel production script
 
@@ -160,6 +160,24 @@ The boy frees it carefully.
 ### Panel 51
 The passage stays closed.
 
+
+### Panel 52
+Elsewhere, Amaya opens the separate working copy she preserved.
+
+### Panel 53
+She compares the shortened interval against the older pulse marks.
+
+### Panel 54
+The difference repeats, but the gap between pulses is uneven.
+
+### Panel 55
+She starts to draw a connecting line, then stops before it reaches either mark.
+
+### Panel 56
+Amaya folds the page along the blank space and hides the two records separately.
+
+### Panel 57
+A muted knock sounds beyond the frame; she waits until it passes before moving again.
 ## End-state
 - The old unified enforcement arrangement is fractured; local jurisdictions and voluntary signatories retain separate mandates.
 - The provisional amendment passes narrowly but remains contested; route clearance is still independent and local.
